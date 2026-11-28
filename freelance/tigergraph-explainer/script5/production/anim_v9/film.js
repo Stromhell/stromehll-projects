@@ -5,7 +5,7 @@
      arrives with the camera move as a soft-edged wash (same direction and timing as the move), never as a dissolve.
    - One network (#NET) that keeps joining up, lighter than v8.
    - One carry layer (#CARRY): an object leaving station N travels in one move onto the real element it becomes in station N+1. */
-const FILM = {scenes: [], total: 0};
+const FILM = {scenes: [], total: 0, moves: [], chipWin: []};
 const DIRS = {2: 'S', 3: 'R', 4: 'D', 5: 'Z', 6: 'R', 7: 'U', 8: 'R', 9: 'D', 10: 'R', 11: 'U', 12: 'R', 13: 'Z', 14: 'D'};
 const LENS = {2: [960, 600], 5: [1370, 430], 13: [1390, 650]};
 const REVEAL = {12: {t: 1.0, d: 1.3, at: [960, 500]}};      // scene 12 keeps the blue ground until its card lights up
@@ -140,6 +140,7 @@ function camera(net) {
     else if (d === 'Z') { t0 = t0s - 1.15; du = 2.5; ease = 'power2.inOut'; }
     else { t0 = t0s - .75; du = 2.1; }
     MASTER.set(fg, {display: 'block'}, Math.max(0, Math.min(t0, t0s - 1.9)));
+    B.on = Math.max(0, Math.min(t0, t0s - 1.9)); A.off = d === 'Z' ? t0 + du * .72 : d === 'S' ? t0s + .02 : t0 + du + .3; FILM.moves.push({n: B.n, d, t0, du, from: A.pos, to: B.pos});
     // camera
     if (d !== 'S') {
       MASTER.fromTo(rig, {x: -A.pos[0], y: -A.pos[1], z: -A.pos[2]}, {x: -B.pos[0], y: -B.pos[1], z: -B.pos[2], duration: du, ease, immediateRender: false}, t0);
@@ -183,10 +184,23 @@ function finalizeFilm() {
     const d0 = c.style.display && c.style.display !== 'none' ? c.style.display : 'block';   // keep flex chips flex (their text stays centred)
     MASTER.set(c, {display: 'none'}, 0); MASTER.set(c, {display: d0}, Math.max(.001, t0));
     MASTER.set(c, {display: 'none'}, c.endAt || (sc.p.start + sc.p.dur + sc.p.tail + .05));
+    FILM.chipWin.push([Math.max(.001, t0), c.endAt || (sc.p.start + sc.p.dur + sc.p.tail + .05)]);
   });
   MASTER.set({}, {}, FILM.total);
   LIVE.unshift(moveGround);
   window.CUESBY = CUESBY; window.FILM_REPORT = report; window.DURATION = FILM.total;
+  // After Effects layer passes: #mode=bg | net | carry | st&k=N  (one layer of the film at a time, on a transparent page)
+  const hp = new URLSearchParams(location.hash.slice(1)), mode = hp.get('mode');
+  window.AE = {total: FILM.total, moves: FILM.moves, chipWin: FILM.chipWin, stations: FILM.scenes.map((s, i) => ({n: s.n, pos: s.pos, on: i ? s.on : 0, off: s.off ?? FILM.total, start: s.p.start}))};
+  if (mode) {
+    const css = {bg: '#NET,#STAGE,#CARRY{display:none!important}',
+      net: '#BG,#STAGE,#CARRY{display:none!important}',
+      carry: '#BG,#NET{display:none!important}#STAGE{visibility:hidden!important}',
+      st: `#BG,#NET,#CARRY{display:none!important}#RIG,#DOLLY{transform:none!important}#RIG .scn{transform:none!important;opacity:1!important}#RIG .scn:not(.st${hp.get("k")}){display:none!important}.super,.super *{-webkit-text-fill-color:transparent!important;text-shadow:none!important}`,
+      text: `#BG,#NET,#CARRY{display:none!important}#RIG,#DOLLY{transform:none!important}#RIG .scn{transform:none!important;opacity:1!important}#RIG .scn:not(.st${hp.get('k')}){display:none!important}`}[mode];
+    FILM.scenes.forEach(s => s.fg.classList.add('st' + s.n));
+    const st = document.createElement('style'); st.textContent = css + 'html,body{background:transparent!important}'; document.head.appendChild(st);
+  }
   window.seek = t => { MASTER.seek(t, false); LIVE.forEach(f => f()); };
   window.__seek = window.seek;
   window.seek(0);
