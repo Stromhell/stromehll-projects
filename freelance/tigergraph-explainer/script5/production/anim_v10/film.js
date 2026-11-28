@@ -233,6 +233,7 @@ function finalizeFilm() {
       net: '#BG,#STAGE,#CARRY{display:none!important}',
       carry: '#BG,#NET{display:none!important}#STAGE{visibility:hidden!important}',
       st: `#BG,#NET,#CARRY{display:none!important}#RIG,#DOLLY{transform:none!important}#RIG .scn{transform:none!important;opacity:1!important}#RIG .scn:not(.st${hp.get("k")}){display:none!important}.super,.super *{-webkit-text-fill-color:transparent!important;text-shadow:none!important}`,
+      scene: `#BG,#NET,#CARRY{display:none!important}#RIG,#RIGR,#DOLLY{transform:none!important}#RIG .scn{transform:none!important;opacity:1!important}#RIG .scn:not(.st${hp.get('k')}){display:none!important}`,
       text: `#BG,#NET,#CARRY{display:none!important}#RIG,#DOLLY{transform:none!important}#RIG .scn{transform:none!important;opacity:1!important}#RIG .scn:not(.st${hp.get('k')}){display:none!important}`}[mode];
     FILM.scenes.forEach(s => s.fg.classList.add('st' + s.n));
     const st = document.createElement('style'); st.textContent = css + 'html,body{background:transparent!important}'; document.head.appendChild(st);
