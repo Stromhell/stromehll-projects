@@ -1,0 +1,125 @@
+# One Piece capitulo 1200 "La carta de Lili" - Stormi Knows Anime, espanol LatAm v3 (29 Nov 2026: swapped two one-frame GIFs; QA fixes edge strips 2:22 + 5:22, dark shot 2:41)
+# Format: PAGE | options | narration. ch=1199 for recap pages. c=x,y,w,h normalised crop; page = full page scroll; ai=file in 03 Frames/art
+# Voice: Kokoro em_santa 1.1, lang es. No intro. Recap of 1199 first. Chapter recap + light theory only (deep Gear 6 theory lives in the Gear 6 video).
+@ Gancho
+8 | bg=black punch c=0,0.62,1,0.38 | Ochocientos años. Esa carta esperó ochocientos años. Y por fin, Robin la abrió.
+9 | bg=aura:#7a3cff punch c=0,0,1,0.39 | Y lo que dice cambia todo. Joy Boy e Imu eran amigos. Y la que escribe, también.
+16 | bg=speed:#e3262e c=0.05,0.43,0.48,0.57 gif=anime-shocked-face_1 | Mientras tanto, algo controla el cuerpo de Luffy. Y no quiere devolverlo.
+17 | bg=black c=0,0.69,1,0.31 | Y un caballero de Dios le da a Elbaph un consejo horrible. Abandonen a sus hijos.
+1 | bg=halftone:#e3262e c=0.05,0.25,0.9,0.68 | Esto es One Piece, capítulo mil doscientos. La carta de Lili. Un número redondo, y Oda lo celebró a lo grande.
+@ Resumen rápido
+12 | bg=black ch=1199 c=0,0,1,0.76 | Resumen rápido del capítulo anterior. Luffy se convirtió en un mono gigante, con un rayo en una mano y una nube en la otra.
+6 | bg=speed:#ffd23d ch=1199 c=0,0,1,0.68 | Sonaron los tambores, pero con un ritmo diferente. Y los gigantes no sabían si era Nika o no.
+11 | bg=aura:#7a3cff ch=1199 c=0.36,0.5,0.64,0.5 | Las sombras de Imu llegaron al barco de los niños gigantes.
+12 | bg=speed:#e3262e ch=1199 c=0,0.79,1,0.21 | Y Luffy saltó contra el barco de Dorry y Brogy, mientras Sanji le gritaba: ¿qué haces, Luffy?
+13 | bg=paper ch=1199 c=0,0.69,1,0.31 | Y en la biblioteca, Robin dijo: voy a leer la carta. Así terminó el mil ciento noventa y nueve.
+@ La portada
+1 | bg=paper c=0.05,0.25,0.9,0.68 | Primero, la portada. Robin de mesera, y medio pueblo asomado por la puerta para verla. La mesera de la que todos hablan.
+1 | bg=paper c=0.55,0.3,0.45,0.5 gif=anime-gasp_1 gpos=bl | Robin sirviendo café y los clientes con corazones en los ojos. Oda, sabemos lo que hiciste.
+@ El rayo cae
+2 | bg=speed:#e3262e punch c=0,0,1,0.56 | Y arrancamos donde nos quedamos. Luffy mono baja el rayo directo sobre el barco de Dorry y Brogy. Doom, doom.
+2 | bg=paper c=0,0.59,1,0.18 | Los gigantes solo alcanzan a mirar. Y Sanji, en la cubierta, dice lo obvio. Eso no está bien.
+3 | bg=speed punch c=0,0,1,0.61 | El golpe es brutal. Alguien grita: ¡Luffy! Pero el mono no escucha.
+3 | bg=black c=0.31,0.64,0.64,0.36 | Y el rayo sigue de largo. Una línea de luz que cruza todo el pueblo.
+4 | bg=black punch c=0,0,1,0.73 | La explosión levanta una nube del tamaño de una montaña.
+4 | bg=paper c=0.2,0.75,0.8,0.25 | Y un gigante lo dice, temblando. Esto es la tierra de los gigantes. Aquí estas cosas no deberían pasar.
+@ El barco cae
+5 | bg=paper c=0,0,0.54,0.45 | En el barco de los niños, todos miran arriba. ¡Los capitanes! Y uno grita: ¡no, el ultra raro Bjorn!
+5 | bg=black c=0.61,0,0.39,0.73 | El barco de Dorry y Brogy cae entre las nubes, partido por el rayo.
+5 | bg=speed c=0.61,0.74,0.39,0.26 | Agárrense fuerte. Y se estrellan.
+5 | bg=aura:#e3262e c=0,0.47,0.54,0.39 | Y el mono, feliz. Ookaa. Como si fuera un juego.
+@ Sanji despierta a Luffy
+6 | bg=black c=0,0,1,0.23 | Pero Sanji ya no se ríe. Oye, tú. Si le tocas un pelo a mi tripulación...
+6 | bg=speed:#e3262e punch c=0,0.26,1,0.41 stamp=¡TE_VAS_A_ARREPENTIR! | ...te vas a arrepentir. Y le da una patada al mono en pleno pecho.
+6 | bg=paper c=0.05,0.69,0.68,0.31 | Y ahí pasa algo. La cara de Luffy aparece por un segundo. Este tipo no soy yo. ¡No tengo control sobre mi cuerpo!
+6 | bg=paper c=0.75,0.69,0.25,0.31 gif=anime-shocked-face_2 | Sanji se queda helado. ¿Luffy?
+7 | bg=speed:#ffd23d c=0,0,1,0.41 | Y empieza una pelea rarísima. Luffy contra su propio cuerpo. ¡Cállate, sigo vivo! ¡Deja de jugar con mi cuerpo!
+7 | bg=paper c=0,0,1,0.41 | Y Sanji le dice algo que da miedo. Tu cuerpo se está muriendo, Monkey D. Luffy.
+@ La voluntad de la fruta
+7 | bg=paper c=0,0.43,1,0.15 | Entonces un viejo gigante le pregunta a Sanji: ¿conoces a las bestias carceleras de Impel Down?
+7 | bg=paper c=0,0.43,1,0.57 | Cuando una fruta del diablo tipo Zoan despierta, la voluntad que vive en la fruta intenta devorar a su usuario.
+7 | bg=paper c=0,0.58,0.5,0.42 gif=anime-mind-blown_1 | Sanji no entiende. Pero si Luffy no es un... Y el gigante lo corta. Te lo explico después. Este es un momento de vida o muerte para Luffy.
+7 | bg=aura:#7a3cff c=0,0,1,0.41 | Recuerden a Minotauro y los otros carceleros de Impel Down. Bestias sin control. Eso le está pasando a Luffy ahora.
+@ La carta de Lili
+8 | bg=aura:#7a3cff c=0,0,1,0.32 | Y ahora sí. La biblioteca de Elbaph, detrás de la biblioteca del búho. Robin empieza a leer.
+8 | bg=aura:#ffd23d punch c=0.22,0,0.78,0.32 | Mi nombre es Nefertari D. Lili. Así empieza la carta. Y al lado, una imagen con alas. Nika.
+8 | bg=paper ai=giant_children.png | Me escondí en Elbaph para escapar de la Alianza. Si te guiaron hasta este cuarto, supongo que el alcance de la Alianza llegó hasta aquí.
+8 | bg=paper c=0,0.62,1,0.38 gif=anime-sad-flashback_1 | Joy Boy dijo una vez: en el futuro lejano aparecerá alguien que comparta mi sueño.
+8 | bg=aura:#7a3cff c=0,0.62,1,0.38 | Y Lili pregunta: ¿por fin sonaron los tambores de la liberación, que el joven Imu teme tanto?
+9 | bg=black c=0,0,0.38,0.39 | El joven Imu. Lo dice como quien habla de un niño que conoció. Porque lo conoció.
+9 | bg=paper c=0.38,0,0.62,0.39 | En mi época hubo una guerra colosal, tan terrible que cambió la forma del mundo. Y los dos en el centro eran mis amigos. Joy Boy e Imu.
+9 | bg=paper c=0.72,0,0.28,0.39 gif=anime-crying-tears_2 gpos=bl | Ojalá los tres pudiéramos seguir siendo amigos, como en los buenos tiempos.
+9 | bg=black c=0,0.42,1,0.21 | Pero las fuerzas de Joy Boy perdieron. Junto con el mundo que se hundió en el mar.
+9 | bg=paper c=0,0.66,1,0.34 | Y si tuviera que resumir quién es Joy Boy, es el hombre más odiado del mundo, y el hombre que más gratitud recibió.
+@ Imu quería ser Dios
+10 | bg=speed:#ffd23d c=0,0,1,0.33 | Cuando los reyes del mundo atacaron su sueño, los que ayudaron a Joy Boy fueron las otras razas. Los que no se parecían a los humanos. Y la gente que él salvó.
+10 | bg=paper c=0,0.36,1,0.64 | Para los soldados de la Alianza, que solo habían visto humanos, esa coalición de criaturas era un terror. Pero Lili, aunque era princesa del lado de la Alianza, cayó de rodillas y lloró al verlos.
+10 | bg=black punch c=0,0.75,1,0.25 stamp=IMU_QUERÍA_SER_DIOS | Y aquí está la frase del capítulo. Imu quería ser Dios.
+10 | bg=aura:#ffd23d punch c=0,0.75,1,0.25 stamp=JOY_BOY_QUERÍA_SER_LIBRE | Joy Boy quería ser libre.
+10 | bg=paper ai=ancient_war.png | Piénsenlo. Toda la historia de One Piece en dos líneas. Un dios contra la libertad.
+@ La banda Galleila
+11 | bg=paper c=0.1,0,0.6,0.46 | Y Lili sigue. El poder más abrumador de esa coalición era una banda de gigantes llamada Galleila, liderada por Douzan, de aquí, de Elbaph.
+11 | bg=paper c=0.1,0,0.6,0.46 gif=anime-mind-blown_2 | Ellos construyeron el Arca Noé en la Isla Gyojin. Y sin ellos, el arma Plutón no se habría terminado.
+11 | bg=black c=0,0.49,1,0.51 | Durante la guerra, la Alianza intentó muchas estrategias sucias para detener a los gigantes. Solo una funcionó. Tomar a sus hijos como rehenes.
+12 | bg=black punch c=0,0,1,0.3 | Y así, la banda Galleila, imparable hasta entonces, cayó con facilidad. Un martillo y un casco tirados en las ruinas.
+12 | bg=speed:#e3262e c=0.05,0.33,0.43,0.32 | Lili explica por qué. Los gigantes viven trescientos años, y sus guerreros se lanzan a la batalla y a la muerte sin miedo.
+12 | bg=paper c=0.49,0.33,0.51,0.32 | Pero sus hijos tardan tres veces más que los humanos en crecer. Las madres y los niños son el tesoro de sus guerreros.
+12 | bg=paper c=0.35,0.68,0.31,0.32 gif=anime-protect-children_1 | No tienen otros valores. Los niños son el salvavidas de su raza.
+13 | bg=aura:#7a3cff c=0,0,1,0.34 | Los niños son la única debilidad de Elbaph. Y solo alguien que vivió esa guerra lo sabría.
+@ La profecía de Lili
+13 | bg=black c=0,0.37,1,0.23 | Y entonces Lili escribe la parte más escalofriante. Si Imu de verdad consiguió la vida eterna, estoy segura de que hará el primer movimiento.
+13 | bg=aura:#7a3cff c=0,0.63,1,0.37 | Vendrá a llevarse a los niños de Elbaph, antes de que el guerrero de la liberación pueda guiar a los pueblos.
+14 | bg=paper c=0,0,1,0.3 | Saul no lo puede creer. ¡Exacto! ¿Quién es esta mujer? Y la carta sigue. Y la próxima vez, sospecho que los convertirá en sus soldados.
+14 | bg=paper c=0.26,0.32,0.74,0.23 gif=anime-gasp_1 | ¿Y entonces qué? Solo espero que mis miedos no tengan fundamento.
+14 | bg=black page | Ochocientos años después, la profecía se cumple frente a ellos. Las sombras ya están en el barco de los niños.
+@ Se llevan a los niños
+14 | bg=aura:#7a3cff c=0,0.58,1,0.42 | Doron, dan don. ¿Qué son estos fantasmas raros? ¡Estamos atrapados! ¡No podemos saltar al mar de nubes!
+15 | bg=speed c=0,0,0.69,0.36 | Y el barco se eleva. Los niños gritan. ¡Johanna! ¡Ylva! ¡Mamá!
+15 | bg=paper c=0.7,0,0.25,0.36 | Y uno lo entiende. Igual nos van a llevar.
+15 | bg=black c=0,0.39,1,0.3 | Imu da la orden. Ya pusieron a los niños en el barco. Killingham, Sommers. ¡Gran señor!
+15 | bg=black c=0,0.71,1,0.29 | ¡Suban al barco de inmediato! Los barcos del Gobierno ya rodean Elbaph.
+@ Luffy contra su cuerpo
+16 | bg=speed:#e3262e punch c=0,0,1,0.42 | Y arriba, el mono ve el barco volando. Ook aaaa. Y Luffy desde adentro grita: ¡suéltame, maldita sea!
+16 | bg=black c=0.05,0.43,0.48,0.57 | Pero la voluntad responde. ¡Nunca! Este cuerpo es fácil de usar. Lo quiero.
+16 | bg=aura:#e3262e c=0.55,0.66,0.45,0.34 gif=anime-evil-laugh_1 | ¡Los mataré a todos! ¡Matar y destruir!
+16 | bg=paper c=0.55,0.44,0.45,0.22 | Y Sanji, en medio de todo. Espera, tengo algo que hacer primero. ¿Qué se supone que haga aquí? Sanji, amigo, te entiendo.
+@ El caballero Gunko
+17 | bg=speed c=0.26,0,0.69,0.25 | Y el capítulo cierra con una llegada. Una caballera aterriza en medio del pueblo destruido.
+17 | bg=paper c=0,0.28,1,0.38 | Escúchame, Elbaph. Soy Manmayer Gunko, caballera de Dios. Ahora llevaremos a sus hijos a Tierra Santa.
+17 | bg=paper c=0,0.28,1,0.38 gif=anime-angry-rage_1 | Los gigantes la reconocen. Esa es una de los demonios.
+17 | bg=black punch c=0,0.69,1,0.31 stamp=¡ABANDONEN_A_SUS_HIJOS! | Así que les doy un consejo. Abandonen a sus hijos. Continuará.
+@ Teoría uno: los tres amigos
+9 | bg=black c=0,0,1,0.39 | Ahora, mis teorías. Y empiezo con la que más me voló la cabeza. Los tres amigos.
+9 | bg=paper c=0.72,0,0.28,0.39 | Lili, Joy Boy e Imu. Los tres eran amigos. Lili no habla de Imu como un monstruo. Habla del joven Imu, con cariño y con miedo.
+10 | bg=paper c=0,0.75,1,0.25 | Para mí, esto explica por qué Imu odia tanto el nombre Nefertari. No es solo una traidora. Es una amiga que eligió el otro lado.
+8 | bg=aura:#7a3cff c=0,0.62,1,0.38 gif=anime-sad-flashback_2 | Y explica por qué Imu teme los tambores. Los escuchó de cerca. Sabe lo que significan.
+@ Teoría dos: por qué los niños
+13 | bg=black c=0,0.63,1,0.37 | Segundo. ¿Para qué quiere Imu a los niños gigantes?
+12 | bg=paper c=0.49,0.33,0.51,0.32 | Lili lo dice claro. Hace ochocientos años fueron rehenes. Esta vez, los convertirá en soldados.
+15 | bg=black c=0,0.39,1,0.3 | Y recuerden: Imu necesita volver pronto a Tierra Santa. No tiene tiempo para conquistar Elbaph. Pero sí para llevarse lo que más vale.
+17 | bg=paper c=0,0.69,1,0.31 | Por eso el consejo de Gunko es tan cruel. Si abandonan a sus hijos, Elbaph pierde su futuro. Si pelean, pierden a sus guerreros.
+@ Teoría tres: el cuerpo de Luffy
+16 | bg=black c=0.05,0.43,0.48,0.57 | Y tercero, Luffy. La voluntad de la fruta dice que su cuerpo es fácil de usar. Y quiere quedárselo.
+7 | bg=paper c=0,0.58,1,0.42 | El viejo gigante dijo que lo explicaría después. Así que Oda nos va a dar una lección completa sobre el despertar de las Zoan.
+6 | bg=paper c=0.05,0.69,0.68,0.31 gif=anime-shocked-face_1 | Mi apuesta corta: Luffy gana esta pelea interna, porque su sueño pesa más que cualquier fruta. Y la teoría larga del Gear seis la tienen en un video aparte en el canal.
+@ Los personajes del capítulo
+6 | bg=speed:#e3262e c=0,0.26,1,0.41 | Ahora, los personajes. Sanji. Patea a su propio capitán para protegerlo de sí mismo. Eso es ser vicecapitán de verdad.
+8 | bg=paper c=0,0.62,1,0.38 | Robin. Lee una carta que cambia la historia del mundo, y la lee en voz alta con una calma increíble.
+14 | bg=paper c=0,0,1,0.3 | Saul. ¿Quién es esta mujer? Lo mismo que gritamos todos en casa.
+12 | bg=paper c=0.35,0.68,0.31,0.32 gif=anime-sad-flashback_1 | Las madres gigantes. En dos paneles, Oda nos recuerda qué es lo que realmente está en juego.
+17 | bg=black c=0,0.69,1,0.31 | Y Gunko. Nueva villana con un consejo que nadie va a seguir. Gigantes enojados, nada bueno para ella.
+@ Lo que viene
+17 | bg=speed page | Entonces, ¿qué viene en el capítulo mil doscientos uno?
+15 | bg=speed c=0,0,0.69,0.36 | Primero, el rescate. El barco de los niños va rumbo a Tierra Santa, y los gigantes de Elbaph no lo van a permitir.
+16 | bg=speed:#e3262e c=0,0,1,0.42 | Segundo, Luffy. Si recupera su cuerpo, va directo por ese barco.
+7 | bg=paper c=0,0.58,1,0.42 | Tercero, la explicación del viejo gigante sobre la voluntad de las frutas.
+8 | bg=aura:#ffd23d c=0.22,0,0.78,0.32 | Y cuarto, la carta. Todavía puede tener más páginas. Y Oda sabe cuándo soltarlas.
+@ Top 3 del capítulo
+1 | bg=halftone:#e3262e c=0.05,0.25,0.9,0.68 | Antes de irnos, mi top tres de momentos.
+6 | bg=speed:#e3262e c=0,0.26,1,0.41 | Número tres. Sanji pateando a Luffy, y Luffy apareciendo por un segundo. Este tipo no soy yo.
+17 | bg=black c=0,0.69,1,0.31 | Número dos. Gunko. Abandonen a sus hijos. Qué manera de cerrar el capítulo mil doscientos.
+10 | bg=aura:#ffd23d c=0,0.75,1,0.25 gif=anime-mind-blown_1 | Y número uno. Imu quería ser Dios. Joy Boy quería ser libre. Mil doscientos capítulos, y Oda lo resume en dos líneas.
+10 | bg=black ai=lily_letter.png | Una carta de ochocientos años, escrita por una princesa que lloró por sus enemigos.
+@ Cierre
+9 | bg=paper c=0.72,0,0.28,0.39 | Y tú, ¿qué crees? ¿Imu y Joy Boy de verdad eran amigos? ¿Qué pasó entre los tres?
+1 | bg=halftone:#e3262e c=0.05,0.25,0.9,0.68 | Déjanos tus teorías en los comentarios, y suscríbete, que el capítulo mil doscientos uno viene con todo.
