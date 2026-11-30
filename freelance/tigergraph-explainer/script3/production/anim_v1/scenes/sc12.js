@@ -34,5 +34,5 @@ tl.fromTo(logo.in, {filter: 'drop-shadow(0 0 0px rgba(67,164,220,0))'}, {filter:
 const tK = atb(1, 'tick', 2) - .2;
 bxs.forEach((b, i) => { const t = tK + i * .1; tl.to(b, {backgroundColor: GREEN, borderColor: GREEN, boxShadow: '0 0 24px rgba(34,181,115,.8)', duration: .18}, t); tl.to(cks[i], {attr: {'stroke-dashoffset': 0}, duration: .22, ease: 'power2.out'}, t + .04); tl.fromTo(b, {scale: 1}, {scale: 1.25, duration: .12, yoyo: true, repeat: 1, immediateRender: false}, t); cue(t, i < 4 ? 'tink' : 'chime', i < 4 ? .5 + i * .06 : .55, -.3); });
 SC.cover = true;   // the dark ground of beat 2 stays until the end card has taken over
-closeMove('none');
+window.CLOSED = true;   // plain fade into the end card: no hand-off whoosh
 finish();

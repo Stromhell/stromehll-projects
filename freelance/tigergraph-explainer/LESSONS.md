@@ -70,3 +70,18 @@ and Pushpam's notes in the Script 5 thread.
 - GSAP cannot tween border-radius from px to %.
 - A plate with z-index can cover the stage unless `#BG` has `isolation:isolate`.
 - Full-frame ProRes 4444 of thin network lines is huge: ship it as a luma matte.
+
+## 6. Added from Script 3 (30 Nov 2026)
+
+- **GSAP negative position trap.** A tween added to a scene timeline at a negative position (the old camera drift at -1 in
+  lib.js `world()`) makes GSAP shift every child of that scene 1 s later when the timeline is first measured. Picture then
+  runs 1 s behind the voice. Start such tweens at 0. This was the real cause of Script 5's "+1 s" confusion.
+- **Word-time lookups match by prefix.** `at('your')` also matches "you're". Pick a word that is unique in the line, and
+  probe the result against the picture.
+- **Dim the content, not the card.** A dimmed card stays opaque and only its text and icon fade, so no line shows through.
+- **A tilted 3D panel cuts through flat cards near it.** Put the tilt on an inner layer with `transform-style: flat`.
+- **Iris hand-off:** fade the old station's foreground during the iris, or it shows through the new station.
+- **Ground change inside a station** (light to dark and back) uses `groundTo()`; set `SC.cover = true` when the station
+  ends on the changed ground, or the old ground flashes during the hand-off.
+- **Still previews need the same warm-up seeks as the full render**, or frame 0 shows later content.
+- Several voice-over beats can share one station (Script 3: 19 beats, 13 stations). Fewer hand-offs, calmer film.
