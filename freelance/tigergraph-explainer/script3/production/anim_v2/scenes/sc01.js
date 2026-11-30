@@ -83,7 +83,7 @@ tl.to(pc, {y: 420, rotation: 24, opacity: 0, duration: .75, ease: 'power2.in'}, 
 // ---- v2 camera: close on the growing bars, across to the alert tile, pull back as the approval card arrives;
 // beat 2: push in on the card, drift onto the number while it counts, slow pull back to show the empty evidence box and the line
 { const g = tA - tC;
-  camPath([[0, 960, 540, 1], [tC + .35, 960, 540, 1], [tC + .35 + g * .26, 670, 470, 1.7], [tC + g * .46, 670, 470, 1.74], [tC + g * .72, 1290, 372, 1.7], [tA - .45, 1290, 372, 1.72], [tA + 1.3, 960, 540, 1],
+  camPath([[0, 960, 540, 1], [tC + .35, 960, 540, 1], [tC + .35 + g * .3, 700, 470, 1.42], [tC + .35 + g * .36, 705, 469, 1.43], [tA - .3, 1225, 392, 1.42], [tA + 1.5, 960, 540, 1],
     [tZ, 960, 540, 1], [tZ + 1.9, 650, 420, 1.42], [tCf, 650, 425, 1.45], [tCf + 1.5, 735, 505, 1.72], [tN - .55, 740, 508, 1.75], [tE + 1.0, 960, 540, 1], [T, 960, 540, 1]]); }
 closeMove('pull');
 finish();

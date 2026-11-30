@@ -85,3 +85,19 @@ and Pushpam's notes in the Script 5 thread.
   ends on the changed ground, or the old ground flashes during the hand-off.
 - **Still previews need the same warm-up seeks as the full render**, or frame 0 shows later content.
 - Several voice-over beats can share one station (Script 3: 19 beats, 13 stations). Fewer hand-offs, calmer film.
+
+## 7. Added from the Script 3 v1 review (Pushpam, 30 Nov 2026)
+
+- **The camera works all the time.** He does not want a wide, still frame while cards appear. Push in on each new card as it arrives,
+  follow the connecting line to the next card, then pull back slowly to the whole layout (reference: his Pinterest clips, saved in
+  script3/feedback). Very slow and smooth. Use `camPath` in script3 anim_v2/lib3.js.
+- **Impact gets a camera shake** (a card dropping in, an action hitting the guardrail).
+- **Slow voice.** Kokoro af_heart at about 0.84. Slow props too (the magnifier at half the v1 speed).
+- **A lone card sits in the middle of the frame** and only moves over when a second element needs the room. Paired elements share one
+  centre line.
+- **Labels are big and bold** (the thin mono "VECTOR SEARCH" label was too weak).
+- **Comparison pairs enter from their own side** (left item from the left, right item from the right).
+- **Sound effects: nothing pitched or musical.** Two-note chirps, rising three-note confirms and sparkly grains read as a game. Use dry
+  clicks, relay ticks, air sweeps, sub thumps, one flat beep (audio/sfx_v7.py).
+- A fast pan shows the 4 sub-frame motion blur as ghost copies: keep pans under about 800 px per second on screen.
+- Scenes are inlined into pages/film.html: run gen_film.py after every scene edit. Never put a `//` comment in the middle of a scene line.

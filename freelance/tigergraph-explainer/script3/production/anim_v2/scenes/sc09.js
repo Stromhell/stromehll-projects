@@ -27,5 +27,6 @@ const tP = at('path') - .2, hop = [[0, AL, API], [1, API, DB], [5, DB, PC]];
 glow([AL], tP, '236,100,8');
 hop.forEach(([k, a, b], i) => { const t = tP + i * .5; ES[k].flow(t, t + .5, .7, '#ffffff', 9); tl.to(ES[k].p, {attr: {'stroke-width': 6}, duration: .3}, t); glow([b], t + .45, b === PC ? '236,100,8' : '120,200,250'); cue(t + .45, 'tink', .55, (b.cx - 960) / 1200); });
 const sup = words('The path|<em>is</em>|the explanation', 0, 925, {size: 64}); sup.querySelector('em').style.color = BLUE; wordsIn(sup, at('clear') - .5, .18); cue(at('clear') - .5, 'chime1', .4);
+camPath([[0, 960, 540, 1], [.8, 960, 540, 1], [T * .62, 960, 500, 1.1], [T - 1.3, 960, 540, 1], [T, 960, 540, 1]]);   // v2: a slow push along the path and back, so the camera never sits still
 closeMove('rise');
 finish();

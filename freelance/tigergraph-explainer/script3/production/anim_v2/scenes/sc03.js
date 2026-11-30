@@ -33,6 +33,6 @@ hi(3, tO); PN.forEach(([x, y], i) => { if (i === 2) return; const n = node(`<div
 // both boxes keep turning a little (nothing parks) [L 1.6]
 [bb, gb].forEach((b, k) => tl.fromTo(b.in, {rotationY: k ? 12 : -12, rotationX: 3}, {rotationY: k ? -12 : 12, rotationX: -3, duration: 5.2, ease: 'sine.inOut', repeat: 3, yoyo: true}, 0));
 // ---- v2 camera: a very slow push while the two boxes arrive, then into the glass box and slowly across it as each word lights
-camPath([[0, 960, 540, 1], [tB, 960, 540, 1.02], [tP - .2, 960, 550, 1.08], [tF - .1, 1345, 610, 1.62], [tO + .9, 1465, 648, 1.7], [Math.min(T - 1.3, tO + 3.2), 960, 540, 1], [T, 960, 540, 1]]);
+camPath([[0, 960, 540, 1], [tB, 960, 540, 1.02], [tP - .2, 960, 550, 1.08], [tF - .1, 1345, 610, 1.62], [tR + .5, 1450, 645, 1.7], [T - 1.05, 960, 540, 1, 'sine.inOut'], [T, 960, 540, 1]]);   // the pull back starts on "rules" so it is slow and finished before the hand-off
 closeMove('rise');
 finish();
