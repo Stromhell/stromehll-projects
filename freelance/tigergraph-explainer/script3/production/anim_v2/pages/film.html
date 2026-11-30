@@ -1,0 +1,643 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../style3.css"><style>#BG,#NET,.scn{position:absolute;inset:0}#BG{background:#0a2647;overflow:hidden;isolation:isolate;z-index:0}.bgl{overflow:hidden}#NET{pointer-events:none}#STAGE{position:absolute;inset:0;perspective:1800px;perspective-origin:50% 50%}#DOLLY,#RIGR,#RIG{position:absolute;inset:0;transform-style:preserve-3d}.plate{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:radial-gradient(circle at var(--cx) var(--cy),#000 calc(var(--r) * 1px - 620px),transparent calc(var(--r) * 1px));mask-image:radial-gradient(circle at var(--cx) var(--cy),#000 calc(var(--r) * 1px - 620px),transparent calc(var(--r) * 1px))}.bgl{z-index:2000}.bgl .bg{background:none!important}#PRING{display:none;position:absolute;left:calc(var(--cx) - var(--q) * 1px);top:calc(var(--cy) - var(--q) * 1px);width:calc(var(--q) * 2px);height:calc(var(--q) * 2px);border-radius:50%;border:9px solid #ec6408;box-shadow:0 0 60px rgba(236,100,8,.55),inset 0 0 60px rgba(236,100,8,.35);box-sizing:border-box}#RIG .scn{width:1920px;height:1080px}#CARRY{position:absolute;inset:0;z-index:45;pointer-events:none}#CAMW{position:absolute;inset:0;transform-origin:960px 540px}</style><script src="../gsap.min.js"></script><script src="../lib.js"></script><script src="../lib3.js"></script><script src="../film.js"></script></head><body><div id="BG"></div><div id="CAMW"><div id="NET"></div><div id="STAGE"><div id="DOLLY"><div id="RIGR"><div id="RIG"></div></div></div></div></div><div id="CARRY"></div><script>beginScene({"n": 1, "dur": 19.792, "tail": 0.6, "start": 0.0, "beats": [0.0, 10.863], "words": [{"w": "if", "t": 0.35, "b": 0}, {"w": "you're", "t": 0.61, "b": 0}, {"w": "a", "t": 0.81, "b": 0}, {"w": "developer", "t": 0.93, "b": 0}, {"w": "i've", "t": 1.73, "b": 0}, {"w": "got", "t": 1.89, "b": 0}, {"w": "a", "t": 2.01, "b": 0}, {"w": "question", "t": 2.13, "b": 0}, {"w": "for", "t": 2.35, "b": 0}, {"w": "you", "t": 2.69, "b": 0}, {"w": "it's", "t": 3.55, "b": 0}, {"w": "2", "t": 3.83, "b": 0}, {"w": "a", "t": 4.09, "b": 0}, {"w": "m", "t": 4.23, "b": 0}, {"w": "and", "t": 4.63, "b": 0}, {"w": "your", "t": 4.99, "b": 0}, {"w": "ai", "t": 5.13, "b": 0}, {"w": "agent", "t": 5.65, "b": 0}, {"w": "wants", "t": 6.07, "b": 0}, {"w": "to", "t": 6.39, "b": 0}, {"w": "roll", "t": 6.59, "b": 0}, {"w": "back", "t": 6.79, "b": 0}, {"w": "a", "t": 7.07, "b": 0}, {"w": "change", "t": 7.25, "b": 0}, {"w": "in", "t": 7.49, "b": 0}, {"w": "production", "t": 7.73, "b": 0}, {"w": "do", "t": 8.93, "b": 0}, {"w": "you", "t": 9.13, "b": 0}, {"w": "click", "t": 9.23, "b": 0}, {"w": "approve", "t": 9.45, "b": 0}, {"w": "most", "t": 11.213, "b": 1}, {"w": "agents", "t": 11.573, "b": 1}, {"w": "give", "t": 11.993, "b": 1}, {"w": "you", "t": 12.313, "b": 1}, {"w": "an", "t": 12.493, "b": 1}, {"w": "answer", "t": 12.633, "b": 1}, {"w": "and", "t": 13.093, "b": 1}, {"w": "a", "t": 13.433, "b": 1}, {"w": "confidence", "t": 13.593, "b": 1}, {"w": "score", "t": 13.953, "b": 1}, {"w": "but", "t": 15.073, "b": 1}, {"w": "confidence", "t": 15.233, "b": 1}, {"w": "isn't", "t": 15.733, "b": 1}, {"w": "evidence", "t": 16.373, "b": 1}, {"w": "you", "t": 17.453, "b": 1}, {"w": "can't", "t": 17.593, "b": 1}, {"w": "audit", "t": 17.953, "b": 1}, {"w": "a", "t": 18.193, "b": 1}, {"w": "percentage", "t": 18.353, "b": 1}], "prev": ""});
+(function(){
+// Station 1 (dark). Beat 1: 2:06 a.m. clock -> the ops console swings in -> the agent's approval card springs forward, cursor hovers Approve.
+// Beat 2: close on the card: an answer and "Confidence 92%"; a magnifier keeps scanning the number and finds nothing behind it; the % cracks and drops.
+const T = window.TOTAL, B2 = window.BEATS[1];
+world('dark');
+// ---- clock: on screen from frame 0, so the first frame is the clean opening state [L 1.1]
+const clock = W_(`<div style="position:relative;width:900px;text-align:center;white-space:nowrap"><span class="mono" style="font-size:210px;font-weight:500;letter-spacing:-4px;color:#fff;text-shadow:0 0 40px rgba(120,200,250,.55)">02<span class="col">:</span>0<span style="display:inline-block;position:relative"><span class="d5" style="display:inline-block">5</span><span class="d6" style="position:absolute;left:0;top:0;display:inline-block">6</span></span></span><span class="mono" style="font-size:70px;font-weight:400;color:#cfe9fa;margin-left:22px">AM</span></div>`, 510, 370, {z: 5});
+gsap.set(clock, {transformOrigin: '50% 50%'});
+const tFlip = atb(0, 'its') - .75, tC = Math.min(atb(0, 'ai') - .55, atb(0, 'and') - .7), tA = atb(0, 'change') - .25, tK = Math.max(atb(0, 'click') - .35, tA + 1.2);   // v2: console a little earlier, card a little later, so the camera has time
+gsap.set(clock.querySelector('.d6'), {opacity: 0, yPercent: 55});
+tl.to(clock.querySelector('.d5'), {yPercent: -55, opacity: 0, duration: .32, ease: 'power2.in'}, tFlip);
+tl.to(clock.querySelector('.d6'), {yPercent: 0, opacity: 1, duration: .38, ease: 'back.out(2)'}, tFlip + .2);
+cue(tFlip + .22, 'clack', .5);
+tl.fromTo(clock.querySelector('.col'), {opacity: 1}, {opacity: .25, duration: .5, ease: 'sine.inOut', repeat: 9, yoyo: true}, .2);
+tl.fromTo(clock, {scale: .96}, {scale: 1.03, duration: tC, ease: 'sine.inOut'}, 0);
+// two thin rings round the clock that keep breathing
+const rings = [330, 430].map((r, i) => { const e = node(`<div class="ring" style="left:${960 - r}px;top:${500 - r}px;width:${2 * r}px;height:${2 * r}px;border:1.5px solid rgba(${i ? '236,100,8,.28' : '120,200,250,.35'})"></div>`); tl.fromTo(e, {scale: .94}, {scale: 1.05, duration: 2.2 + i * .5, ease: 'sine.inOut', repeat: 3, yoyo: true}, 0); return e; });
+shock(960, 500, tFlip + .2, ORANGE, 460);
+const sev = W_(`<div class="dk" style="position:relative;display:flex;align-items:center;gap:14px;padding:14px 26px;border-radius:40px;font-size:28px;font-weight:600;white-space:nowrap">${icon('warn', 30, ORANGE)} SEV-1 · Checkout slowdown</div>`, 960, 700, {z: 6});
+gsap.set(sev, {xPercent: -50}); rise(sev, tFlip + .45, .5, 30); cue(tFlip + .5, 'alarm', .2);
+// ---- console
+const con = box(310, 190, 1300, `
+  <div style="display:flex;align-items:center;gap:12px;font-size:24px;font-weight:600"><span style="width:14px;height:14px;border-radius:50%;background:${ORANGE};box-shadow:0 0 14px ${ORANGE}"></span>Ops Console · Production</div>
+  <div class="dk tA" style="position:absolute;left:40px;top:96px;width:640px;height:330px;border-radius:16px;box-shadow:none;padding:22px 26px"><div class="lab">Payments API · p99 latency</div><div class="bars" style="position:absolute;left:26px;right:26px;bottom:24px;height:230px;display:flex;align-items:flex-end;gap:10px"></div></div>
+  <div class="dk tB" style="position:absolute;left:710px;top:96px;width:550px;height:150px;border-radius:16px;box-shadow:none;padding:22px 26px"><div class="lab" style="color:${ORANGE};display:flex;gap:10px;align-items:center">${icon('warn', 20, ORANGE)} Active alert · SEV-1</div><div style="font-size:34px;font-weight:700;margin-top:10px">Checkout slowdown</div><div class="mono" style="font-size:16px;opacity:.6;margin-top:6px">started 02:04 · us-east</div></div>
+  ${[['Error rate', '4.8%', ORANGE], ['Requests / s', '12.4k', '#fff'], ['p99', '2,310 ms', '#fff']].map(([k, v, c], i) => `<div class="dk st" style="position:absolute;left:${40 + i * 220}px;top:452px;width:200px;height:128px;border-radius:16px;box-shadow:none;padding:18px 22px"><div class="lab" style="font-size:13px">${k}</div><div style="font-size:36px;font-weight:700;margin-top:12px;color:${c}">${v}</div></div>`).join('')}`,
+  'dk', 'height:620px;padding:30px 40px', {z: 3});
+const H = [22, 26, 24, 30, 34, 38, 44, 50, 58, 74, 88, 96, 92, 100], bars = con.querySelector('.bars');
+H.forEach((h, i) => { const b = node(`<div style="flex:1;height:${h}%;border-radius:5px 5px 0 0;background-color:${BLUE};transform-origin:50% 100%"></div>`, bars);
+  tl.fromTo(b, {scaleY: 0}, {scaleY: i > 8 ? .55 : 1, duration: .5, ease: EZO}, tC + .45 + i * .035);
+  if (i > 8) { tl.to(b, {scaleY: 1, backgroundColor: ORANGE, duration: .45, ease: 'back.out(1.6)'}, tC + 1.15 + (i - 9) * .07); tl.to(b, {scaleY: .93, duration: .9, ease: 'sine.inOut', repeat: 12, yoyo: true}, tC + 1.7 + (i - 9) * .13); } });
+cue(tC + 1.15, 'riser', .22);
+// the tilt lives on the panel inside a flattened wrapper, so the console never cuts through the approval card in 3D
+const cp = con.in.firstElementChild; con.in.style.transformStyle = 'flat'; gsap.set(cp, {transformOrigin: '50% 50%', transformPerspective: 1800});
+tl.fromTo(con, {opacity: 0}, {opacity: 1, duration: .5, ease: 'sine.out'}, tC);
+tl.fromTo(cp, {rotationY: 20, rotationX: 6, scale: .82}, {rotationY: -5, rotationX: 2, scale: 1, duration: 1.0, ease: EZO}, tC);
+tl.to(cp, {rotationY: -1, rotationX: 0, duration: B2 - tC - 1, ease: 'sine.inOut'}, tC + 1.0);
+cue(tC, 'whoosh', .4);
+// the clock becomes the console's own clock (top right); rings and the alert chip hand over to the console's alert tile
+tl.to(clock, {x: 548, y: -352, scale: .19, duration: .95, ease: EZ}, tC);
+tl.to(rings, {opacity: 0, scale: 1.3, duration: .6, ease: 'power2.in'}, tC);
+fadeOut(sev, tC + .1, .35, {y: -30});
+// ---- the agent's approval card
+const card = W_(`<div class="dk" style="position:relative;width:640px;padding:32px 38px">
+  <div class="lab" style="display:flex;gap:10px;align-items:center">${icon('bolt', 18, '#7cc4ee')} AI agent · proposed action</div>
+  <div class="ttl" style="font-size:42px;font-weight:700;margin-top:14px;white-space:nowrap">Roll back config change</div>
+  <div class="conf" style="height:0;opacity:0;overflow:visible;display:flex;align-items:center;gap:22px"><span style="font-size:26px;font-weight:300;opacity:.85">Confidence</span><span class="pc" style="font-size:78px;font-weight:700;color:${BLUE};display:inline-block;letter-spacing:-2px">0%</span></div>
+  <div style="display:flex;gap:16px;margin-top:22px"><span class="btn o ap">Approve</span><span class="btn g">Reject</span></div></div>`, 790, 520, {z: 20});
+gsap.set(card, {transformOrigin: '0 0'}); gsap.set(card.in, {transformOrigin: '50% 50%'});
+tl.fromTo(card.in, {opacity: 0, scale: .7, z: -300}, {opacity: 1, scale: 1, z: 0, duration: 1.0, ease: 'power3.out'}, tA); cue(tA, 'pop', .7);
+const ap = card.querySelector('.ap');
+tl.fromTo(ap, {scale: 1}, {scale: 1.07, duration: .55, ease: 'sine.inOut', repeat: 5, yoyo: true, immediateRender: false}, tK + .5);
+const cur = cursor(1560, 980); gsap.set(cur, {opacity: 0});
+tl.fromTo(cur, {opacity: 0, x: 0, y: 0}, {opacity: 1, x: -660, y: -238, duration: .9, ease: EZ}, tK);
+tl.to(cur, {x: '+=10', y: '+=6', duration: .7, ease: 'sine.inOut', repeat: 2, yoyo: true}, tK + .9);
+// ---- beat 2: close on the card
+const tZ = B2 - .25, tCf = atb(1, 'confidence') - .5, tM = atb(1, 'but') - .5, tN = atb(1, 'isnt') - .1, tE = atb(1, 'evidence') - .15, tQ = atb(1, 'audit') - .15, tD = atb(1, 'percentage');
+fadeOut(cur, tZ, .3);
+tl.to(con, {opacity: .04, scale: .93, duration: 1.5, ease: 'sine.inOut'}, tZ); tl.to(clock, {opacity: .07, duration: 1.5, ease: 'sine.inOut'}, tZ);
+tl.to(card, {x: -590, y: -250, scale: 1.4, duration: 1.7, ease: 'sine.inOut'}, tZ);   // card: left 200, top 270, 896 px wide
+const conf = card.querySelector('.conf'), pc = card.querySelector('.pc');
+tl.to(conf, {height: 104, opacity: 1, marginTop: 8, duration: .5, ease: EZO}, tCf);
+count(pc, tCf + .15, 0, 92, 1.0); [0, .14, .28, .45, .66, .95].forEach(d => cue(tCf + .15 + d, 'tick', .45));
+tl.fromTo(card.querySelector('.ttl'), {textShadow: '0 0 0 rgba(120,200,250,0)'}, {textShadow: '0 0 22px rgba(120,200,250,.9)', duration: .4, yoyo: true, repeat: 1}, atb(1, 'answer') - .1);
+// magnifier: one continuous path in, a scan loop that never stops, and out [L 1.6]
+const PX = 648, PY = 512;
+const mag = W_(`<svg style="position:static" width="210" height="210" viewBox="0 0 210 210"><circle cx="86" cy="86" r="70" fill="rgba(190,230,255,.10)" stroke="#fff" stroke-width="9"/><circle cx="86" cy="86" r="70" fill="none" stroke="rgba(67,164,220,.9)" stroke-width="3"/><path d="M138 138l54 54" stroke="#fff" stroke-width="15" stroke-linecap="round"/></svg>`, 0, 0, {z: 40});
+const tX = Math.max(B2 + 6.75, tD + .7), m = {u: 0}, sm = x => x * x * (3 - 2 * x);
+const putM = () => { const a = m.u * Math.PI * 2 * 1.6, kin = sm(Math.min(1, m.u / .24)), kout = sm(Math.max(0, (m.u - .84) / .16));   // v2: half the speed (Pushpam: magnifier was very fast)
+  gsap.set(mag, {x: PX - 86 + Math.cos(a) * 120 + (1 - kin) * 820 + kout * 760, y: PY - 86 + Math.sin(2 * a) * 34 + (1 - kin) * 420 - kout * 620, rotation: Math.sin(a) * 5, opacity: Math.min(1, kin * 3, (1 - kout) * 3)}); };
+tl.fromTo(m, {u: 0}, {u: 1, duration: tX - tM, ease: 'none', onUpdate: putM, immediateRender: true}, tM); putM();
+cue(tM + .2, 'whoosh_s', .4); cue(tM + 1.1, 'whoosh_s', .25);
+// nothing behind the number: an empty evidence box, and the not-equal sign between
+const ne = W_(`<div style="position:relative;font-size:150px;font-weight:700;color:${ORANGE};line-height:1;text-shadow:0 0 40px rgba(236,100,8,.6)">≠</div>`, 1196, 400, {z: 22});
+slam(ne, tN, .4);
+const ev = W_(`<div style="position:relative;width:400px;height:330px;border-radius:22px;border:2.5px dashed rgba(160,215,245,.75);background:rgba(11,37,69,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px">${icon('search', 84, '#fff', 1.6)}<div class="mono" style="font-size:22px;color:#bfe6ff;text-align:center;line-height:1.4">evidence:<br>none found</div></div>`, 1400, 320, {z: 21});
+rise(ev, tE, .55, 40); cue(tE, 'meh', .35);
+tl.fromTo(ev.in, {scale: 1}, {scale: 1.03, duration: 1.1, ease: 'sine.inOut', repeat: 3, yoyo: true}, tE + .6);
+const sup = words('Confidence|<em>≠</em>|evidence', 0, 850, {size: 76}); wordsIn(sup, tN + .25, .16); cue(tN + .25, 'thump', .4);
+// "you can't audit a percentage": the number goes hollow, shakes, cracks and drops out
+tl.to(pc, {color: 'rgba(67,164,220,0)', webkitTextStroke: '2.5px #43a4dc', duration: .3, ease: 'power2.out'}, tQ);
+tl.fromTo(pc, {x: 0}, {x: 7, duration: .06, repeat: 7, yoyo: true, ease: 'sine.inOut', immediateRender: false}, tQ + .3);
+tl.to(pc, {y: 420, rotation: 24, opacity: 0, duration: .75, ease: 'power2.in'}, tD); cue(tD, 'crack', .35);
+// ---- v2 camera: close on the growing bars, across to the alert tile, pull back as the approval card arrives;
+// beat 2: push in on the card, drift onto the number while it counts, slow pull back to show the empty evidence box and the line
+{ const g = tA - tC;
+  camPath([[0, 960, 540, 1], [tC + .35, 960, 540, 1], [tC + .35 + g * .26, 670, 470, 1.7], [tC + g * .46, 670, 470, 1.74], [tC + g * .72, 1290, 372, 1.7], [tA - .45, 1290, 372, 1.72], [tA + 1.3, 960, 540, 1],
+    [tZ, 960, 540, 1], [tZ + 1.9, 650, 420, 1.42], [tCf, 650, 425, 1.45], [tCf + 1.5, 735, 505, 1.72], [tN - .55, 740, 508, 1.75], [tE + 1.0, 960, 540, 1], [T, 960, 540, 1]]); }
+closeMove('pull');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 2, "dur": 3.8, "tail": 0.6, "start": 19.792, "beats": [0.0], "words": [], "prev": ""});
+(function(){
+// Station 2 (dark): title. The question builds word by word; "Multi-hop" lights TG Blue as a light pulse hops across three nodes of a small graph.
+const T = window.TOTAL;
+world('dark');
+const kick = node(`<div class="lab" style="position:absolute;left:230px;top:330px;font-size:20px;padding:8px 14px;border-radius:8px;background:rgba(67,164,220,.16)">Agentic AI · Part 3</div>`); rise(kick, .35, .4, 18);
+const L = [words('Can|You|Trust|Your|AI', 230, 390, {w: 1100, align: 'left', size: 92}), words('Agent|with|<em class="mh">Multi-hop</em>', 230, 498, {w: 1100, align: 'left', size: 92}), words('Decision-making|Tasks?', 230, 606, {w: 1200, align: 'left', size: 92})];
+let i = 0; L.forEach(l => l.ws.forEach(w => { tl.fromTo(w, {y: 40, opacity: 0, rotationX: -50, filter: 'blur(8px)'}, {y: 0, opacity: 1, rotationX: 0, filter: 'blur(0px)', duration: .5, ease: EZO}, .45 + i * .11); i++; }));
+cue(.45, 'whoosh_s', .4);
+const mh = L[1].querySelector('.mh'); mh.style.color = '#fff';
+// graph on the right: three hops
+const g = svgLayer($('#cam'));
+const N = [[1290, 330], [1450, 430], [1640, 350], [1560, 590], [1760, 690]];
+const E = [gedge(g, `M${N[0]} C1360,340 1400,400 ${N[1]}`), gedge(g, `M${N[1]} C1520,440 1580,380 ${N[2]}`), gedge(g, `M${N[1]} C1480,500 1500,560 ${N[3]}`, BLUE, 3.5), gedge(g, `M${N[3]} C1640,600 1700,650 ${N[4]}`, '#9fd3f2', 2.5, {dash: '3 9'})];
+E.forEach((e, k) => e.draw(.5 + k * .22, .6));
+const dots = N.map(([x, y], k) => { const c = svgDot(g, x, y, 11, k === 3 ? ORANGE : '#0b2545'); c.setAttribute('stroke', k === 3 ? ORANGE : '#9fd3f2'); c.setAttribute('stroke-width', 3.5); tl.fromTo(c, {attr: {r: 0}}, {attr: {r: 11}, duration: .4, ease: 'back.out(2)'}, .45 + k * .2); return c; });
+// the hop: 0 -> 1 -> 3 -> 4, landing as "Multi-hop" lights
+const tH = 1.75;
+[[0, tH], [2, tH + .42], [3, tH + .84]].forEach(([k, t]) => E[k].flow(t, t + .6, .6, '#ffffff', 7));
+[1, 3, 4].forEach((k, j) => { tl.to(dots[k], {attr: {r: 17}, duration: .16, yoyo: true, repeat: 1, ease: 'power2.out'}, tH + .38 + j * .42); cue(tH + .38 + j * .42, 'tink', .5, .5); });
+tl.to(mh, {color: BLUE, textShadow: '0 0 34px rgba(67,164,220,.8)', duration: .5, ease: 'power2.out'}, tH + .3);
+tl.fromTo(g, {x: 0, y: 0}, {x: -22, y: 10, duration: T + 1, ease: 'sine.inOut'}, 0);
+E[0].flow(tH + 1.4, T + .5, 1.3); E[2].flow(tH + 1.9, T + .5, 1.3);
+closeMove('rise');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 3, "dur": 16.133, "tail": 0.6, "start": 23.592, "beats": [0.0], "words": [{"w": "so", "t": 0.35, "b": 0}, {"w": "what", "t": 0.59, "b": 0}, {"w": "does", "t": 0.81, "b": 0}, {"w": "it", "t": 0.97, "b": 0}, {"w": "take", "t": 1.11, "b": 0}, {"w": "for", "t": 1.31, "b": 0}, {"w": "an", "t": 1.53, "b": 0}, {"w": "agent", "t": 1.67, "b": 0}, {"w": "to", "t": 2.03, "b": 0}, {"w": "show", "t": 2.31, "b": 0}, {"w": "its", "t": 2.55, "b": 0}, {"w": "evidence", "t": 2.75, "b": 0}, {"w": "a", "t": 4.05, "b": 0}, {"w": "black", "t": 4.23, "b": 0}, {"w": "box", "t": 4.51, "b": 0}, {"w": "gives", "t": 4.87, "b": 0}, {"w": "you", "t": 5.13, "b": 0}, {"w": "an", "t": 5.29, "b": 0}, {"w": "answer", "t": 5.39, "b": 0}, {"w": "but", "t": 6.17, "b": 0}, {"w": "a", "t": 6.31, "b": 0}, {"w": "glass", "t": 6.45, "b": 0}, {"w": "box", "t": 6.77, "b": 0}, {"w": "gives", "t": 7.17, "b": 0}, {"w": "you", "t": 7.47, "b": 0}, {"w": "the", "t": 7.65, "b": 0}, {"w": "answer", "t": 7.79, "b": 0}, {"w": "and", "t": 8.25, "b": 0}, {"w": "the", "t": 8.57, "b": 0}, {"w": "path", "t": 8.69, "b": 0}, {"w": "behind", "t": 8.99, "b": 0}, {"w": "it", "t": 9.45, "b": 0}, {"w": "which", "t": 10.35, "b": 0}, {"w": "facts", "t": 10.55, "b": 0}, {"w": "it", "t": 10.83, "b": 0}, {"w": "used", "t": 11.05, "b": 0}, {"w": "how", "t": 11.77, "b": 0}, {"w": "they", "t": 11.93, "b": 0}, {"w": "connect", "t": 12.13, "b": 0}, {"w": "which", "t": 12.97, "b": 0}, {"w": "rules", "t": 13.15, "b": 0}, {"w": "it", "t": 13.49, "b": 0}, {"w": "checked", "t": 13.71, "b": 0}, {"w": "and", "t": 14.31, "b": 0}, {"w": "in", "t": 14.55, "b": 0}, {"w": "what", "t": 14.71, "b": 0}, {"w": "order", "t": 14.91, "b": 0}], "prev": ""});
+(function(){
+// Station 3 (TG blue): black box vs glass box. The black box only hands out an answer and a score; the glass box shows the same answer
+// and the path inside lights up on "facts ... connect ... rules ... order". Both boxes keep turning slowly.
+const T = window.TOTAL;
+world('blue');
+const hd = words('What does it take to|<em>show the evidence?</em>', 0, 92, {size: 62}); hd.ws.forEach((w, i) => rise(w, .45 + i * .9, .55, 30));
+const tB = at('black') - .35, tBa = at('answer') - .15, tG = at('glass') - .35, tGa = at('answer', 2) - .15, tP = at('path') - .3;
+const mkBox = (cx, inner, style) => { const w = W_(`<div style="position:relative;width:400px;height:400px;border-radius:44px;${style}">${inner}</div>`, cx - 200, 330, {z: 4}); gsap.set(w.in, {transformPerspective: 1500, transformOrigin: '50% 50%'}); w.in.style.transformStyle = 'flat'; return w; };
+const lab = (cx, t) => node(`<div class="lab" style="position:absolute;left:${cx - 200}px;top:276px;width:400px;text-align:center;color:#fff;font-size:20px;letter-spacing:5px">${t}</div>`);
+// black box
+const bb = mkBox(520, `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:190px;font-weight:300;color:#59636f">?</div>`, 'background:linear-gradient(150deg,#232a33 0%,#0b0e12 60%,#020304 100%);box-shadow:0 50px 90px rgba(5,25,50,.55),inset 0 2px 0 rgba(255,255,255,.14)');
+const lb = lab(520, 'Black box');
+tl.fromTo(bb, {x: -900, opacity: 0, rotation: -10}, {x: 0, opacity: 1, rotation: 0, duration: 1.1, ease: 'power3.out'}, tB - .3); cue(tB - .25, 'whoosh', .4, -.5); cue(tB + .45, 'thump', .5, -.4); rise(lb, tB + .3, .4, 16);
+const ta = box(520 - 230, 770, 460, `<div style="font-size:30px;font-weight:700">Roll back config change</div><div class="mono" style="font-size:19px;opacity:.6;margin-top:6px">score 0.92</div>`, 'lt', 'padding:20px 28px', {z: 6});
+tl.fromTo(ta, {y: -120, opacity: 0, scale: .7}, {y: 0, opacity: 1, scale: 1, duration: .5, ease: 'back.out(1.6)'}, tBa); cue(tBa, 'pop', .6, -.4);
+// glass box with the path inside
+const gb = mkBox(1400, `<svg class="pth" width="400" height="400" viewBox="0 0 400 400" style="position:absolute;left:0;top:0"></svg>`, 'background:linear-gradient(150deg,rgba(255,255,255,.50),rgba(255,255,255,.20));border:2px solid rgba(255,255,255,.9);box-shadow:0 50px 90px rgba(5,40,80,.35),inset 0 2px 0 #fff,0 0 70px rgba(255,255,255,.45)');
+const lg = lab(1400, 'Glass box');
+tl.fromTo(gb, {x: 900, opacity: 0, rotation: 10}, {x: 0, opacity: 1, rotation: 0, duration: 1.1, ease: 'power3.out'}, tG - .3); cue(tG - .25, 'whoosh', .4, .5); cue(tG + .45, 'thump', .45, .4); rise(lg, tG + .3, .4, 16);
+const tg = box(1400 - 250, 770, 500, `<div style="font-size:30px;font-weight:700">Roll back config change</div><div style="display:flex;gap:10px;margin-top:12px">${['facts', 'links', 'rules', 'order'].map(c => `<span class="mono cp" style="font-size:18px;padding:6px 14px;border-radius:20px;background-color:rgba(67,164,220,.14);color:#1f6fa3;font-weight:600">${c}</span>`).join('')}</div>`, 'lt', 'padding:20px 28px', {z: 6});
+tl.fromTo(tg, {y: -120, opacity: 0, scale: .7}, {y: 0, opacity: 1, scale: 1, duration: .5, ease: 'back.out(1.6)'}, tGa); cue(tGa, 'pop', .6, .4);
+const sv = gb.querySelector('.pth'), PN = [[60, 215], [150, 150], [215, 250], [300, 170], [335, 290]];
+const es = PN.slice(1).map((p, i) => gedge(sv, `M${PN[i]} L${p}`, NAVY, 4));
+es.forEach((e, i) => e.draw(tP + i * .16, .4));
+const ds = PN.map(([x, y], i) => { const c = svgDot(sv, x, y, 13, '#fff'); c.setAttribute('stroke', NAVY); c.setAttribute('stroke-width', 4.5); tl.fromTo(c, {attr: {r: 0}}, {attr: {r: 13}, duration: .35, ease: 'back.out(2)'}, tP + i * .16); return c; });
+cue(tP, 'whoosh_s', .35, .4);
+const chips = [...tg.querySelectorAll('.cp')], hi = (k, t) => { tl.to(chips[k], {backgroundColor: BLUE, color: '#fff', duration: .25}, t); tl.fromTo(chips[k], {scale: 1}, {scale: 1.18, duration: .16, yoyo: true, repeat: 1}, t); cue(t, 'tink', .5, .4); };
+const tF = at('facts') - .1, tC = at('connect') - .1, tR = at('rules') - .1, tO = at('order') - .15;
+hi(0, tF); ds.forEach((c, i) => tl.to(c, {attr: {fill: BLUE, r: 16}, duration: .2, yoyo: true, repeat: 1, ease: 'power2.out'}, tF + i * .08));
+hi(1, tC); es.forEach((e, i) => { tl.to(e.p, {attr: {stroke: BLUE, 'stroke-width': 6}, duration: .25}, tC + i * .1); e.flow(tC + .2 + i * .12, T + .5, 1.5, '#fff', 5); });
+hi(2, tR); const sh = node(`<div style="position:absolute;left:187px;top:222px;width:56px;height:56px;border-radius:50%;background:${NAVY};display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(10,38,71,.5)">${icon('shield', 34, '#fff', 2)}</div>`, gb.in.firstElementChild);
+tl.fromTo(sh, {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .4, ease: 'back.out(2.2)'}, tR);
+hi(3, tO); PN.forEach(([x, y], i) => { if (i === 2) return; const n = node(`<div class="mono" style="position:absolute;left:${x - 14}px;top:${y - 52}px;width:28px;height:28px;border-radius:50%;background:${ORANGE};color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center">${i > 2 ? i : i + 1}</div>`, gb.in.firstElementChild); tl.fromTo(n, {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: .28, ease: 'back.out(2.4)'}, tO + (i > 2 ? i - 1 : i) * .14); });
+// both boxes keep turning a little (nothing parks) [L 1.6]
+[bb, gb].forEach((b, k) => tl.fromTo(b.in, {rotationY: k ? 12 : -12, rotationX: 3}, {rotationY: k ? -12 : 12, rotationX: -3, duration: 5.2, ease: 'sine.inOut', repeat: 3, yoyo: true}, 0));
+// ---- v2 camera: a very slow push while the two boxes arrive, then into the glass box and slowly across it as each word lights
+camPath([[0, 960, 540, 1], [tB, 960, 540, 1.02], [tP - .2, 960, 550, 1.08], [tF - .1, 1345, 610, 1.62], [tO + .9, 1465, 648, 1.7], [Math.min(T - 1.3, tO + 3.2), 960, 540, 1], [T, 960, 540, 1]]);
+closeMove('rise');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 4, "dur": 3.725, "tail": 0.6, "start": 39.725, "beats": [0.0], "words": [{"w": "the", "t": 0.35, "b": 0}, {"w": "model", "t": 0.53, "b": 0}, {"w": "predicts", "t": 0.83, "b": 0}, {"w": "and", "t": 1.25, "b": 0}, {"w": "the", "t": 1.73, "b": 0}, {"w": "graph", "t": 1.83, "b": 0}, {"w": "proves", "t": 2.09, "b": 0}], "prev": ""});
+(function(){
+// Station 4 (dark): "The model predicts." in light grey lifts away; "The graph proves." lands bold, an orange line whips under "graph".
+const T = window.TOTAL;
+world('dark');
+const g = svgLayer($('#cam'));
+const c1 = gedge(g, 'M1300,210 C1450,200 1520,300 1700,290', BLUE, 3), c2 = gedge(g, 'M220,880 C420,760 620,760 860,900', BLUE, 3);
+c1.draw(.3, 1.2); c2.draw(.5, 1.2); c1.flow(1.2, T + .6, 1.1); c2.flow(1.5, T + .6, 1.1);
+const l1 = words('The|model|predicts.', 0, 360, {size: 88}); gsap.set(l1, {fontWeight: 300, color: '#cfe1ee', letterSpacing: '0px'});
+[at('the') - .1, at('model') - .08, at('predicts') - .08].forEach((t, i) => tl.fromTo(l1.ws[i], {opacity: 0, y: 24, filter: 'blur(6px)'}, {opacity: 1, y: 0, filter: 'blur(0px)', duration: .35, ease: EZO}, t));
+const tG = at('the', 2) - .3;
+tl.to(l1, {y: -40, scale: .78, opacity: .5, duration: .6, ease: EZ}, tG);
+const l2 = words('The|<em class="gr">graph</em>|proves.', 0, 470, {size: 132}); l2.querySelector('.gr').style.color = BLUE;
+[tG + .15, at('graph') - .08, at('proves') - .08].forEach((t, i) => tl.fromTo(l2.ws[i], {opacity: 0, y: 50, scale: 1.25, filter: 'blur(10px)'}, {opacity: 1, y: 0, scale: 1, filter: 'blur(0px)', duration: .42, ease: EZO}, t));
+cue(at('proves') - .05, 'thump', .6);
+// orange underline under "graph", measured from the word itself so it is centred on it [L 1.5]
+const gr = l2.querySelector('.gr'), r = gr.getBoundingClientRect(), hr = l2.getBoundingClientRect();
+const ul = node(`<div style="position:absolute;left:${gr.offsetLeft + gr.parentElement.offsetLeft - 6}px;top:${gr.parentElement.offsetTop + gr.parentElement.offsetHeight + 2}px;width:${gr.offsetWidth + 12}px;height:9px;border-radius:5px;background:${ORANGE};box-shadow:0 0 22px rgba(236,100,8,.8);transform-origin:0 50%"></div>`, l2);
+tl.fromTo(ul, {scaleX: 0}, {scaleX: 1, duration: .38, ease: 'power3.out'}, at('proves') + .2); cue(at('proves') + .2, 'whoosh_s', .4);
+tl.fromTo(l2, {scale: 1}, {scale: 1.04, duration: T - tG, ease: 'sine.inOut'}, tG + .5);
+closeMove('push');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 5, "dur": 5.095, "tail": 0.6, "start": 43.45, "beats": [0.0], "words": [{"w": "let's", "t": 0.35, "b": 0}, {"w": "open", "t": 0.73, "b": 0}, {"w": "the", "t": 0.99, "b": 0}, {"w": "trail", "t": 1.17, "b": 0}, {"w": "behind", "t": 1.47, "b": 0}, {"w": "that", "t": 1.83, "b": 0}, {"w": "rollback", "t": 2.03, "b": 0}, {"w": "with", "t": 2.55, "b": 0}, {"w": "this", "t": 3.07, "b": 0}, {"w": "readiness", "t": 3.31, "b": 0}, {"w": "checklist", "t": 3.69, "b": 0}], "prev": ""});
+(function(){
+// Station 5 (dark): the approval card sits on top; its evidence trail unfolds below it as a five-step list, a scan line passes, step 1 lights.
+const T = window.TOTAL;
+world('dark');
+const lines = svgLayer($('#cam'));   // connector first in the DOM: always behind the cards [L 1.3]
+const card = box(640, 150, 640, `<div class="lab" style="display:flex;gap:10px;align-items:center">${icon('bolt', 18, '#7cc4ee')} AI agent · proposed action</div>
+  <div style="font-size:42px;font-weight:700;margin-top:14px;white-space:nowrap">Roll back config change</div>
+  <div style="display:flex;gap:16px;margin-top:22px"><span class="btn o">Approve</span><span class="btn g">Reject</span></div>`, 'dk', 'padding:32px 38px', {z: 5});
+tl.fromTo(card, {scale: .92}, {scale: 1, duration: 1.1, ease: EZO}, 0);
+const tO = at('open') - .15, tT = at('trail') - .2;
+const STEPS = ['Trace the alert', 'Find the change', 'Measure the impact', 'Check the policy', 'Flag the gap'];
+const pan = box(560, 470, 800, `<div class="lab" style="display:flex;gap:10px;align-items:center">${icon('doc', 20, '#7cc4ee')} Evidence trail</div>
+  ${STEPS.map((s, i) => `<div class="row" style="display:flex;align-items:center;gap:22px;margin-top:${i ? 16 : 24}px;padding:8px 14px;border-radius:14px;background-color:rgba(67,164,220,0)"><div class="no" style="width:46px;height:46px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;background-color:rgba(120,190,240,.18);color:#bfe6ff">${i + 1}</div><div style="font-size:30px;font-weight:600">${s}</div></div>`).join('')}`, 'dk', 'padding:30px 36px 28px', {z: 4});
+gsap.set(pan, {transformOrigin: '50% 0%'});
+tl.fromTo(pan, {scaleY: 0, opacity: 0}, {scaleY: 1, opacity: 1, duration: .7, ease: 'power3.out'}, tO); cue(tO, 'whoosh', .4);
+const cn = gedge(lines, 'M960,300 L960,480', BLUE, 3); cn.draw(tO - .1, .4); cn.flow(tO + .6, T + .5, 1.2);
+const rows = [...pan.querySelectorAll('.row')]; const rg = Math.min(.42, Math.max(.2, (at('with') - .4 - tT) / 5));   // v2: rows arrive one by one so the camera can pass over each
+rows.forEach((r, i) => { rise(r, tT + i * rg, .5, 22); cue(tT + i * rg, 'tick', .35); });
+// scan line down the panel, then step 1 lights
+const scan = node(`<div style="position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,transparent,#bfe6ff,transparent);box-shadow:0 0 22px #7cc4ee;opacity:0"></div>`, pan.in.firstElementChild);
+const tS = at('with') - .2; tl.fromTo(scan, {y: 40, opacity: 0}, {y: 400, opacity: 1, duration: .9, ease: 'sine.inOut'}, tS); tl.to(scan, {opacity: 0, duration: .2}, tS + .85); cue(tS, 'whoosh_s', .35);
+const tL = at('checklist') - .2;
+tl.to(rows[0], {backgroundColor: 'rgba(67,164,220,.22)', duration: .3}, tL); tl.to(rows[0].querySelector('.no'), {backgroundColor: BLUE, color: '#fff', boxShadow: '0 0 26px rgba(67,164,220,.95)', duration: .3}, tL); cue(tL, 'chime1', .5);
+tl.fromTo(rows[0].querySelector('.no'), {scale: 1}, {scale: 1.16, duration: .5, ease: 'sine.inOut', repeat: 3, yoyo: true}, tL + .3);
+// ---- v2 camera: starts close on the approval card, follows the line down into the trail, passes over each new row, then eases back
+// all the way so the whole slate is in view when step 1 lights
+camPath([[0, 960, 280, 1.5], [tO - .3, 960, 285, 1.55], [tT, 960, 560, 1.5], [tT + rg * 4 + .5, 960, 800, 1.42], [tL + .15, 960, 540, 1], [T, 960, 540, 1]]);
+closeMove('push');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 6, "dur": 53.564, "tail": 0.6, "start": 48.545, "beats": [0.0, 7.521, 20.048, 29.354, 44.179], "words": [{"w": "step", "t": 0.35, "b": 0}, {"w": "one", "t": 0.65, "b": 0}, {"w": "the", "t": 1.47, "b": 0}, {"w": "alert", "t": 1.59, "b": 0}, {"w": "traces", "t": 1.91, "b": 0}, {"w": "to", "t": 2.35, "b": 0}, {"w": "the", "t": 2.67, "b": 0}, {"w": "payments", "t": 2.79, "b": 0}, {"w": "api", "t": 3.09, "b": 0}, {"w": "which", "t": 4.47, "b": 0}, {"w": "depends", "t": 4.65, "b": 0}, {"w": "on", "t": 5.01, "b": 0}, {"w": "one", "t": 5.27, "b": 0}, {"w": "database", "t": 5.61, "b": 0}, {"w": "cluster", "t": 6.05, "b": 0}, {"w": "step", "t": 7.871, "b": 1}, {"w": "two", "t": 8.131, "b": 1}, {"w": "that", "t": 8.911, "b": 1}, {"w": "cluster", "t": 9.031, "b": 1}, {"w": "had", "t": 9.391, "b": 1}, {"w": "a", "t": 9.671, "b": 1}, {"w": "configuration", "t": 9.791, "b": 1}, {"w": "change", "t": 10.371, "b": 1}, {"w": "at", "t": 10.951, "b": 1}, {"w": "1", "t": 11.291, "b": 1}, {"w": "44", "t": 11.571, "b": 1}, {"w": "am", "t": 12.111, "b": 1}, {"w": "20", "t": 13.311, "b": 1}, {"w": "minutes", "t": 13.431, "b": 1}, {"w": "before", "t": 13.751, "b": 1}, {"w": "the", "t": 14.111, "b": 1}, {"w": "slowdown", "t": 14.271, "b": 1}, {"w": "began", "t": 14.891, "b": 1}, {"w": "every", "t": 16.131, "b": 1}, {"w": "fact", "t": 16.411, "b": 1}, {"w": "carries", "t": 16.751, "b": 1}, {"w": "its", "t": 17.151, "b": 1}, {"w": "source", "t": 17.391, "b": 1}, {"w": "and", "t": 17.771, "b": 1}, {"w": "its", "t": 18.271, "b": 1}, {"w": "time", "t": 18.471, "b": 1}, {"w": "stamp", "t": 18.711, "b": 1}, {"w": "step", "t": 20.398, "b": 2}, {"w": "three", "t": 20.678, "b": 2}, {"w": "the", "t": 21.598, "b": 2}, {"w": "same", "t": 21.738, "b": 2}, {"w": "cluster", "t": 22.018, "b": 2}, {"w": "supports", "t": 22.438, "b": 2}, {"w": "checkout", "t": 23.038, "b": 2}, {"w": "and", "t": 23.478, "b": 2}, {"w": "refunds", "t": 23.938, "b": 2}, {"w": "service", "t": 25.538, "b": 2}, {"w": "levels", "t": 25.538, "b": 2}, {"w": "for", "t": 25.878, "b": 2}, {"w": "12", "t": 26.218, "b": 2}, {"w": "premium", "t": 26.618, "b": 2}, {"w": "accounts", "t": 27.078, "b": 2}, {"w": "are", "t": 27.718, "b": 2}, {"w": "at", "t": 27.938, "b": 2}, {"w": "risk", "t": 28.078, "b": 2}, {"w": "step", "t": 29.704, "b": 3}, {"w": "four", "t": 30.024, "b": 3}, {"w": "before", "t": 30.644, "b": 3}, {"w": "acting", "t": 30.884, "b": 3}, {"w": "this", "t": 31.664, "b": 3}, {"w": "agent", "t": 31.764, "b": 3}, {"w": "checked", "t": 32.124, "b": 3}, {"w": "your", "t": 32.464, "b": 3}, {"w": "rollback", "t": 32.704, "b": 3}, {"w": "policy", "t": 33.144, "b": 3}, {"w": "which", "t": 34.084, "b": 3}, {"w": "lives", "t": 34.264, "b": 3}, {"w": "in", "t": 34.564, "b": 3}, {"w": "the", "t": 34.804, "b": 3}, {"w": "graph", "t": 34.904, "b": 3}, {"w": "alongside", "t": 35.324, "b": 3}, {"w": "the", "t": 35.624, "b": 3}, {"w": "data", "t": 36.084, "b": 3}, {"w": "the", "t": 37.184, "b": 3}, {"w": "change", "t": 37.344, "b": 3}, {"w": "is", "t": 37.684, "b": 3}, {"w": "under", "t": 38.024, "b": 3}, {"w": "an", "t": 38.264, "b": 3}, {"w": "hour", "t": 38.404, "b": 3}, {"w": "old", "t": 38.664, "b": 3}, {"w": "premium", "t": 40.084, "b": 3}, {"w": "customers", "t": 40.084, "b": 3}, {"w": "are", "t": 40.684, "b": 3}, {"w": "at", "t": 41.044, "b": 3}, {"w": "risk", "t": 41.184, "b": 3}, {"w": "the", "t": 42.124, "b": 3}, {"w": "rule", "t": 42.244, "b": 3}, {"w": "allows", "t": 42.504, "b": 3}, {"w": "it", "t": 42.904, "b": 3}, {"w": "step", "t": 44.529, "b": 4}, {"w": "5", "t": 45.009, "b": 4}, {"w": "the", "t": 45.489, "b": 4}, {"w": "agent", "t": 46.009, "b": 4}, {"w": "says", "t": 46.329, "b": 4}, {"w": "what", "t": 46.669, "b": 4}, {"w": "it", "t": 46.889, "b": 4}, {"w": "doesn't", "t": 47.009, "b": 4}, {"w": "know", "t": 47.269, "b": 4}, {"w": "it", "t": 47.689, "b": 4}, {"w": "found", "t": 48.429, "b": 4}, {"w": "no", "t": 48.649, "b": 4}, {"w": "evidence", "t": 48.929, "b": 4}, {"w": "on", "t": 49.369, "b": 4}, {"w": "the", "t": 49.749, "b": 4}, {"w": "refunds", "t": 49.869, "b": 4}, {"w": "data", "t": 50.169, "b": 4}, {"w": "so", "t": 51.029, "b": 4}, {"w": "it", "t": 51.209, "b": 4}, {"w": "asked", "t": 51.309, "b": 4}, {"w": "a", "t": 51.569, "b": 4}, {"w": "human", "t": 51.729, "b": 4}, {"w": "to", "t": 51.969, "b": 4}, {"w": "check", "t": 52.209, "b": 4}], "prev": ""});
+(function(){
+// Station 6 (light, five VO beats): the evidence trail as ONE graph that grows through the five steps, on one slowly swaying plane.
+// 1 Trace the alert: Alert -> Payments API -> DB cluster.   2 Find the change: Config change #4471 lands on the cluster, source + time tags, 20 min timeline.
+// 3 Measure the impact: Checkout, Refunds, 12 premium accounts (SLA at risk).   4 Check the policy (ground turns dark): the policy card docks, two
+// conditions tick, a green tick stamps.   5 Flag the gap (ground back to light): Refunds gets an amber scan ring, the gap card opens, hand-off to a human.
+// All edges are drawn in one svg that sits under every card, and run centre to centre, so lines are always behind cards and always touch them [L 1.3, 1.5].
+const T = window.TOTAL, B = window.BEATS;
+world('light', {drift: false});
+const cam = $('#cam');
+const plane = node('<div style="position:absolute;inset:0"></div>'); gsap.set(plane, {transformPerspective: 2400, transformOrigin: '960px 600px'});
+tl.fromTo(plane, {rotationY: -5, rotationX: 5}, {rotationY: 4, rotationX: 2.5, duration: T + 1, ease: 'sine.inOut'}, 0);
+const panel = node(`<div style="position:absolute;left:90px;top:200px;width:1740px;height:790px;border-radius:44px;background-color:rgba(255,255,255,.62);border:1.5px solid rgba(255,255,255,.95);box-shadow:0 40px 90px rgba(31,111,163,.16)"></div>`, plane);
+tl.fromTo(panel, {opacity: 0, scale: .94}, {opacity: 1, scale: 1, duration: .8, ease: EZO}, .1);
+const sv = svgLayer(plane);
+// ---- header: step number + title, rolled at each step
+const TIT = ['Trace the alert', 'Find the change', 'Measure the impact', 'Check the policy', 'Flag the gap'];
+const hd = node(`<div style="position:absolute;left:110px;top:84px;display:flex;align-items:center;gap:24px"><div class="stepno" style="position:relative">${TIT.map((_, i) => `<span class="sn" style="position:absolute">${i + 1}</span>`).join('')}</div><div class="tt" style="position:relative;height:64px;width:900px">${TIT.map(t => `<div class="st" style="position:absolute;left:0;top:2px;font-size:48px;font-weight:700;white-space:nowrap;color:${NAVY}">${t}</div>`).join('')}</div></div>`);
+const SN = [...hd.querySelectorAll('.sn')], ST = [...hd.querySelectorAll('.st')], disc = hd.querySelector('.stepno');
+gsap.set([SN.slice(1), ST.slice(1)], {opacity: 0}); gsap.set(ST.slice(1), {y: 36});
+tl.fromTo(hd, {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: .5, ease: EZO}, .15);
+const roll = (k, t) => { tl.to([SN[k - 1], ST[k - 1]], {opacity: 0, y: -36, duration: .3, ease: 'power2.in'}, t); tl.fromTo([SN[k], ST[k]], {opacity: 0, y: 36}, {opacity: 1, y: 0, duration: .4, ease: EZO, immediateRender: false}, t + .25);
+  tl.fromTo(disc, {scale: 1}, {scale: 1.22, duration: .2, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false}, t + .25); cue(t + .25, 'step', .8); cue(t + .3, 'tick2', .5); };
+// ---- nodes
+const AL = gnode(300, 600, 'warn', 'Alert', 'checkout slow · 02:04', {parent: plane, icol: ORANGE, style: `border-color:${ORANGE}`}),
+  API = gnode(720, 600, 'api', 'Payments API', '', {parent: plane}), DB = gnode(1140, 600, 'db', 'DB cluster', 'pg-pay-03', {parent: plane}),
+  CFG = gnode(1140, 340, 'gear', 'Config change #4471', '', {parent: plane}),
+  CK = gnode(1570, 430, 'cart', 'Checkout', '', {parent: plane}), RF = gnode(1570, 600, 'refund', 'Refunds', '', {parent: plane}),
+  PR = gnode(1560, 790, 'users', '<span class="n12">12</span> premium accounts', 'SLA at risk', {parent: plane, icol: ORANGE, style: `border-color:${ORANGE}`});
+const ALL = [AL, API, DB, CFG, CK, RF, PR];
+const E = {a: gedge(sv, 'M300,600 L720,600'), b: gedge(sv, 'M720,600 L1140,600'), c: gedge(sv, 'M1140,340 L1140,600'),
+  d: gedge(sv, 'M1140,600 C1330,600 1340,430 1570,430'), e: gedge(sv, 'M1140,600 L1570,600'), f: gedge(sv, 'M1140,600 C1330,600 1330,790 1560,790', ORANGE)};
+const lit = (n, t) => { tl.fromTo(n, {opacity: 0, scale: .8, y: 14}, {opacity: 1, scale: 1, y: 0, duration: .45, ease: 'back.out(1.7)'}, t); cue(t, 'pop', .6, (n.cx - 960) / 1400); };
+// dimming fades a card's CONTENT, never the card: the card stays opaque so no edge ever shows through it [L 1.3]
+const kids = n => [...(n.card || n.in.firstElementChild).children];
+const dim = (ns, t, o = .36) => ns.forEach(n => tl.to(kids(n), {opacity: o, duration: .5, ease: 'sine.inOut'}, t));
+const undim = (n, t, d = .3) => tl.to(kids(n), {opacity: 1, duration: d, ease: 'sine.out'}, t);
+const pulse = (n, t, col = '67,164,220') => tl.fromTo(n.card, {boxShadow: `0 14px 34px rgba(10,38,71,.16), 0 0 0 0 rgba(${col},0)`}, {boxShadow: `0 14px 34px rgba(10,38,71,.16), 0 0 0 14px rgba(${col},.35)`, duration: .28, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false}, t);
+// ---- step 1
+const t1 = atb(0, 'alert') - .3;
+lit(AL, t1); shock(300, 600, t1 + .1, ORANGE, 230, plane); cue(t1 + .1, 'alarm', .2, -.5);
+[API, DB].forEach((n, i) => { gsap.set(kids(n), {opacity: .3}); tl.fromTo(n, {opacity: 0}, {opacity: 1, duration: .5}, t1 + .5 + i * .15); });   // ghosts waiting to be traced
+E.a.draw(atb(0, 'traces') - .1, .75); undim(API, atb(0, 'payment') - .05); pulse(API, atb(0, 'payment')); cue(atb(0, 'payment') - .05, 'tink', .6, -.2);
+E.b.draw(atb(0, 'depends') - .1, .8); undim(DB, atb(0, 'database') - .05); pulse(DB, atb(0, 'database')); cue(atb(0, 'database') - .05, 'tink', .6, .1);
+// ---- step 2
+roll(1, B[1] + .05); dim([AL, API], B[1] + .3);
+const t2 = atb(1, 'configuration') - .2;
+tl.fromTo(CFG, {opacity: 0, y: -300, scale: 1.25}, {opacity: 1, y: 0, scale: 1, duration: .55, ease: 'power3.in'}, t2 - .5); shock(1140, 340, t2 + .05, BLUE, 220, plane); cue(t2 + .05, 'thump', .7, .1);
+tl.fromTo(CFG, {scaleY: .86}, {scaleY: 1, duration: .35, ease: 'elastic.out(1.2,.5)', immediateRender: false}, t2 + .05);
+E.c.draw(t2 + .2, .5); pulse(DB, t2 + .7); cue(t2 + .7, 'tink', .5, .1);
+const tag = (x, txt, t) => { const g = W_(`<div class="mono" style="position:relative;padding:8px 14px;border-radius:9px;background-color:${NAVY};color:#fff;font-size:19px;font-weight:600;white-space:nowrap"><span>${txt}</span></div>`, x, 321, {parent: plane}); gsap.set(g, {transformOrigin: '0 50%', transformPerspective: 900}); tl.fromTo(g, {opacity: 0, rotationY: -80}, {opacity: 1, rotationY: 0, duration: .45, ease: 'back.out(1.6)'}, t); cue(t, 'click', .5, .3); return g; };
+const tg1 = tag(1330, '01:44 AM', atb(1, '44') - .1), tg2 = tag(1470, 'source: deploy-log', atb(1, 'source') - .15);
+tl.fromTo([tg1.in.firstElementChild, tg2.in.firstElementChild], {boxShadow: '0 0 0 rgba(67,164,220,0)'}, {boxShadow: '0 0 26px rgba(67,164,220,.95)', duration: .3, yoyo: true, repeat: 1, stagger: .12, immediateRender: false}, atb(1, 'time') - .1);
+// the 20 minute gap
+const tlb = box(520, 850, 880, `<div style="position:relative;height:16px;margin:6px 6px 14px"><div style="position:absolute;left:0;right:0;top:6px;height:4px;border-radius:2px;background:rgba(67,164,220,.3)"></div><div class="fill" style="position:absolute;left:0;top:6px;height:4px;width:100%;border-radius:2px;background:linear-gradient(90deg,${BLUE},${ORANGE});transform-origin:0 50%"></div><div class="d0" style="position:absolute;left:-8px;top:0;width:16px;height:16px;border-radius:50%;background:${BLUE}"></div><div class="d1" style="position:absolute;left:-10px;top:-2px;width:20px;height:20px;border-radius:50%;background:${ORANGE};box-shadow:0 0 16px ${ORANGE}"></div></div>
+  <div class="mono" style="display:flex;justify-content:space-between;font-size:18px;font-weight:600"><span>01:44 change</span><span class="p20" style="color:${ORANGE};font-size:22px">+20 min</span><span>02:04 slowdown</span></div>`, 'lt', 'padding:20px 30px 18px;border-radius:18px', {parent: plane});
+const t20 = atb(1, '20') - .15;
+rise(tlb, atb(1, 'am') - .1, .45, 30); gsap.set(tlb.querySelector('.fill'), {scaleX: 0}); gsap.set(tlb.querySelector('.p20'), {opacity: 0});
+tl.to(tlb.querySelector('.fill'), {scaleX: 1, duration: 1.0, ease: 'power2.inOut'}, t20 - .7); tl.fromTo(tlb.querySelector('.d1'), {x: 0}, {x: 808, duration: 1.0, ease: 'power2.inOut'}, t20 - .7); cue(t20 - .7, 'whoosh_s', .35);
+tl.fromTo(tlb.querySelector('.p20'), {opacity: 0, scale: 2.2}, {opacity: 1, scale: 1, duration: .3, ease: EZO}, t20 + .3); cue(t20 + .3, 'clack', .5);
+tl.to(tlb.querySelector('.d1'), {scale: 1.3, duration: .7, ease: 'sine.inOut', repeat: 7, yoyo: true}, t20 + .4);
+// ---- step 3
+roll(2, B[2] + .05); fadeOut(tlb, B[2] - .1, .4, {y: 30}); dim([CFG, tg1, tg2], B[2] + .3);
+const t3 = atb(2, 'cluster') - .1; [0, .25].forEach(d => shock(1140, 600, t3 + d, BLUE, 260, plane)); pulse(DB, t3); cue(t3, 'whomp', .5, .1);
+E.d.draw(atb(2, 'checkout') - .45, .5); lit(CK, atb(2, 'checkout') - .1);
+E.e.draw(atb(2, 'refunds') - .45, .5); lit(RF, atb(2, 'refunds') - .1);
+const t12 = atb(2, '12') - .1; E.f.draw(t12 - .5, .55); lit(PR, t12 - .1);
+const n12 = PR.querySelector('.n12'), sub = PR.querySelector('.sub'); count(n12, t12, 0, 12, .8, v => Math.round(v)); gsap.set(sub, {opacity: 0, color: ORANGE});
+tl.to(sub, {opacity: 1, duration: .3}, atb(2, 'risk') - .35); pulse(PR, atb(2, 'risk') - .3, '236,100,8'); cue(atb(2, 'risk') - .3, 'alarm', .2, .5);
+// ---- step 4: the ground turns dark, cards turn dark with it (never white on dark) [L 1.4]
+roll(3, B[3] + .05);
+const tDk = B[3] + .15, gd = groundTo('dark', tDk, 1.4, 940, 820);
+const restyle = (dark, t) => { ALL.forEach(n => { tl.to(n.card, {backgroundColor: dark ? '#10335a' : '#ffffff', color: dark ? '#ffffff' : NAVY, duration: .7, ease: 'sine.inOut'}, t); });
+  tl.to(panel, {backgroundColor: dark ? 'rgba(16,51,90,.5)' : 'rgba(255,255,255,.62)', borderColor: dark ? 'rgba(120,190,240,.45)' : 'rgba(255,255,255,.95)', duration: .9, ease: 'sine.inOut'}, t);
+  tl.to(ST, {color: dark ? '#ffffff' : NAVY, duration: .6}, t); tl.to([tg1.in.firstElementChild, tg2.in.firstElementChild], {backgroundColor: dark ? '#1f5d90' : NAVY, duration: .6}, t); };
+restyle(true, tDk + .25); dim([CK, RF, PR, CFG, tg1, tg2, AL, API], tDk + .2, .5);
+const pol = box(540, 720, 760, `<div class="lab" style="display:flex;gap:10px;align-items:center;color:#7cc4ee">${icon('shield', 20, '#7cc4ee')} Policy · rollback-001</div>
+  <div style="font-size:26px;font-weight:500;line-height:1.35;margin-top:12px">Auto-rollback allowed when the change is <b>under 1 hour old</b> and <b>premium SLAs are at risk</b>.</div>
+  <div style="display:flex;gap:26px;margin-top:14px;font-size:21px;font-weight:600;color:${GREEN}"><span class="c1" style="display:flex;gap:8px;align-items:center">${checkSvg(22, GREEN)} change age 22 min</span><span class="c2" style="display:flex;gap:8px;align-items:center">${checkSvg(22, GREEN)} premium SLA at risk</span></div>`, 'dk', 'padding:24px 30px', {parent: plane});
+const tP = atb(3, 'policy') - .55;
+gsap.set(pol, {transformPerspective: 1600, transformOrigin: '50% 50%'});
+tl.fromTo(pol, {opacity: 0, x: 620, rotationY: -75, scale: .8}, {opacity: 1, x: 0, rotationY: 0, scale: 1, duration: .8, ease: 'back.out(1.1)'}, tP); cue(tP, 'whoosh', .4, .5); cue(tP + .6, 'lock', .6);
+const ep = gedge(sv, 'M1140,600 L1140,735', BLUE, 3.5); ep.draw(atb(3, 'lives') - .2, .45); pulse(DB, atb(3, 'graph') - .1); 
+const c1 = pol.querySelector('.c1'), c2 = pol.querySelector('.c2'); gsap.set([c1, c2], {opacity: 0});
+[[c1, atb(3, 'hour') - .2], [c2, atb(3, 'premium') - .1]].forEach(([c, t]) => { tl.to(c, {opacity: 1, duration: .25}, t); drawCheck(c, t + .05, .3); });
+undim(CFG, atb(3, 'change') - .2); pulse(CFG, atb(3, 'change') - .1); undim(PR, atb(3, 'premium') - .2); pulse(PR, atb(3, 'premium') - .1, '236,100,8');
+const tk = W_(`<div style="position:relative;width:84px;height:84px;border-radius:50%;background:${GREEN};display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px rgba(34,181,115,.25),0 0 44px rgba(34,181,115,.9)">${checkSvg(50)}</div>`, 1258, 678, {parent: plane, z: 9});
+const tOk = atb(3, 'allows') - .1; slam(tk, tOk, .35); drawCheck(tk, tOk + .2, .3); cue(tOk + .25, 'chime', .6);
+Object.values(E).forEach((e, i) => tl.to(e.p, {attr: {stroke: '#bff3da'}, duration: .25, yoyo: true, repeat: 1, ease: 'sine.inOut'}, tOk + .35 + i * .07));   // a soft wave over the path
+tl.fromTo(tk.in, {scale: 1}, {scale: 1.08, duration: .6, ease: 'sine.inOut', repeat: 1, yoyo: true}, tOk + .7);
+// ---- step 5: back to the light ground, opening from Refunds
+roll(4, B[4] + .05);
+const tLt = B[4] + .15; gd.close(tLt, 1.4, 1570, 600); restyle(false, tLt + .2);
+fadeOut(pol, B[4], .45, {y: 40}); fadeOut(tk, B[4], .35, {scale: .6}); tl.to([ep.p, ep.glow], {opacity: 0, duration: .3}, B[4]);
+dim([CFG, PR, DB], tLt + .2);
+const tR = atb(4, 'doesnt') - .25;
+undim(RF, tR, .25); [0, .09, .18, .27].forEach((d, i) => tl.to(kids(RF), {opacity: i % 2 ? 1 : .3, duration: .07}, tR + .3 + d)); undim(RF, tR + .7, .1);
+tl.to(RF.card, {borderColor: '#f0a020', duration: .3}, tR + .3);
+const ring = svgPath(sv, 'M1570,600 m-170,0 a170,74 0 1,0 340,0 a170,74 0 1,0 -340,0', '#f0a020', 3); ring.setAttribute('stroke-dasharray', '10 12');
+tl.fromTo(ring, {opacity: 0}, {opacity: 1, duration: .4}, tR + .2); tl.fromTo(ring, {attr: {'stroke-dashoffset': 0}}, {attr: {'stroke-dashoffset': -440}, duration: T - tR + 1, ease: 'none'}, tR + .2); cue(tR + .2, 'whoosh_s', .4, .5);   // keeps scanning [L 1.6]
+const gap = box(700, 720, 620, `<div class="lab" style="display:flex;gap:10px;align-items:center;color:#d98200">${icon('flag', 20, '#d98200')} Evidence gap</div>
+  <div style="font-size:27px;font-weight:500;line-height:1.35;margin-top:10px">No evidence on whether the change touched the refunds schema.</div>
+  <div class="hc" style="display:flex;gap:10px;align-items:center;margin-top:12px;font-size:24px;font-weight:700;color:#d98200">${icon('user', 24, '#d98200')} Human check recommended</div>`, 'lt', 'padding:22px 28px;border-color:#f0a020;box-shadow:0 24px 60px rgba(10,38,71,.18),0 0 0 6px rgba(240,160,32,.14)', {parent: plane, z: 8});
+const eg = gedge(sv, 'M1570,600 C1500,690 1400,700 1320,770', '#f0a020', 3, {dash: '4 9'});
+const tGp = atb(4, 'found') - .25; gsap.set(gap, {transformOrigin: '100% 0%'});
+tl.fromTo(gap, {opacity: 0, scale: .3}, {opacity: 1, scale: 1, duration: .55, ease: 'back.out(1.4)'}, tGp); eg.draw(tGp - .1, .4); cue(tGp, 'pop', .6, .4);
+const hc = gap.querySelector('.hc'); gsap.set(hc, {opacity: 0});
+const tH = atb(4, 'human') - .45;
+tl.to(hc, {opacity: 1, duration: .3}, tH + .3);
+const hum = W_(`<div style="position:relative;width:120px;height:120px;border-radius:50%;background:#fff;border:3px solid ${BLUE};display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(67,164,220,.16),0 18px 40px rgba(10,38,71,.22)">${icon('user', 62, NAVY, 1.8)}</div>`, 430, 760, {parent: plane, z: 8});
+const eh = gedge(sv, 'M700,820 L490,820', BLUE, 3.5, {dash: '2 10'});
+slideIn(hum, tH, -1, .6, 380); eh.draw(tH + .35, .4);
+tl.fromTo(hum.in, {scale: 1}, {scale: 1.07, duration: .6, ease: 'sine.inOut', repeat: 3, yoyo: true}, tH + .7); cue(tH + .65, 'chime1', .5, -.4);
+// light keeps travelling along every edge once it is drawn, to the end of the station
+[['a', atb(0, 'payment') + .3], ['b', atb(0, 'database') + .3], ['c', t2 + .9], ['d', atb(2, 'checkout') + .4], ['e', atb(2, 'refunds') + .4], ['f', t12 + .5]].forEach(([k, t], i) => E[k].flow(t, T + .6, 2.3 + i * .21, k === 'f' ? '#ffd9bd' : '#ffffff'));
+// ---- v2 camera (Pushpam 30 Nov): the whole slate first, then in on each new card, along each line to the next card, slow pull backs
+{ const pA = atb(0, 'payment') + .25, dA = atb(0, 'database') + .35, t144 = atb(1, '44'), tAm = atb(1, 'am') - .3;
+  shake(t2 + .05, 13);
+  camPath([[0, 960, 540, 1], [t1 - .55, 960, 540, 1], [t1 + .75, 320, 600, 1.85], [atb(0, 'traces') - .1, 330, 600, 1.88], [pA, 720, 600, 1.85], [atb(0, 'depends') - .1, 730, 600, 1.87], [dA, 1130, 590, 1.8],
+    [B[1] + .2, 1130, 560, 1.7], [t2 - .55, 1140, 400, 1.8], [t2 + .25, 1140, 405, 1.82], [t2 + 1.15, 1150, 560, 1.75], [t144 + .35, 1390, 400, 1.6], [tAm, 1400, 405, 1.62], [t20 + .7, 960, 550, 1],
+    [B[2] + .1, 960, 550, 1], [t3 + .45, 1140, 600, 1.8], [atb(2, 'checkout') - .45, 1150, 600, 1.82], [atb(2, 'checkout') + .35, 1500, 455, 1.7], [atb(2, 'refunds') + .35, 1520, 590, 1.7], [t12 + .55, 1500, 760, 1.7], [atb(2, 'risk') + 1.0, 1340, 610, 1.3],
+    [B[3] + .1, 1340, 610, 1.3], [tP + .75, 960, 540, 1],
+    [tR - .2, 960, 540, 1], [tR + .9, 1560, 600, 1.85], [tGp - .2, 1555, 605, 1.87], [tGp + 1.1, 1290, 700, 1.36], [tH - .1, 1285, 702, 1.38], [tH + 1.3, 960, 540, 1], [T, 960, 540, 1]]); }
+closeMove('pull');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 7, "dur": 12.279, "tail": 0.6, "start": 102.109, "beats": [0.0], "words": [{"w": "now", "t": 0.35, "b": 0}, {"w": "you're", "t": 0.71, "b": 0}, {"w": "not", "t": 0.93, "b": 0}, {"w": "trusting", "t": 1.13, "b": 0}, {"w": "a", "t": 1.57, "b": 0}, {"w": "score", "t": 1.75, "b": 0}, {"w": "you're", "t": 2.69, "b": 0}, {"w": "approving", "t": 2.93, "b": 0}, {"w": "a", "t": 3.29, "b": 0}, {"w": "decision", "t": 3.55, "b": 0}, {"w": "you", "t": 3.93, "b": 0}, {"w": "can", "t": 4.23, "b": 0}, {"w": "read", "t": 4.39, "b": 0}, {"w": "and", "t": 5.47, "b": 0}, {"w": "six", "t": 5.67, "b": 0}, {"w": "months", "t": 5.97, "b": 0}, {"w": "from", "t": 6.23, "b": 0}, {"w": "now", "t": 6.53, "b": 0}, {"w": "when", "t": 7.11, "b": 0}, {"w": "someone", "t": 7.35, "b": 0}, {"w": "asks", "t": 7.73, "b": 0}, {"w": "why", "t": 8.13, "b": 0}, {"w": "the", "t": 8.93, "b": 0}, {"w": "same", "t": 9.11, "b": 0}, {"w": "trail", "t": 9.43, "b": 0}, {"w": "is", "t": 9.79, "b": 0}, {"w": "still", "t": 10.07, "b": 0}, {"w": "there", "t": 10.31, "b": 0}, {"w": "to", "t": 10.53, "b": 0}, {"w": "replay", "t": 10.75, "b": 0}], "prev": ""});
+(function(){
+// Station 7 (dark): approve with evidence, then replay it later. Left: the reviewer's note and the full trail on one card; the cursor clicks
+// Approve and a lock snaps shut ("signed 02:07"). Right: calendar pages flip NOV -> MAY, an audit window opens and replays the same trail.
+const T = window.TOTAL;
+world('dark');
+const note = box(120, 120, 780, `<div class="lab" style="display:flex;gap:10px;align-items:center">${icon('user', 20, '#7cc4ee')} Reviewer note · before approving</div>
+  <div style="font-size:25px;font-weight:400;line-height:1.38;margin-top:10px">Refunds schema: <b>not confirmed either way.</b> Rollback approved; refunds kept under watch and the open question logged on the trail.</div>`, 'dk', 'padding:24px 30px', {z: 5});
+slideIn(note, .45, -1, .6, 300);
+const trail = box(120, 350, 780, `<svg class="mt" width="720" height="330" style="position:relative;display:block"></svg>
+  <div style="display:flex;align-items:center;gap:22px;margin-top:8px"><span class="btn o ap" style="background-color:${ORANGE}">Approve</span><span class="sg mono" style="display:flex;align-items:center;gap:10px;font-size:22px;color:#bfe6ff">${icon('lock', 28, '#bfe6ff')} signed 02:07</span></div>`, 'dk', 'padding:26px 30px 28px', {z: 4});
+rise(trail, .25, .6, 40);
+const m1 = miniTrail(trail.querySelector('.mt'), 20, 20, 680, 290);
+m1.edges.forEach((e, i) => { e.draw(.6 + i * .1, .45); e.flow(1.6 + i * .3, T + .5, 2.2, '#fff', 4); });
+Object.values(m1.dots).forEach((c, i) => tl.fromTo(c, {attr: {r: 0}}, {attr: {r: 10}, duration: .3, ease: 'back.out(2)'}, .6 + i * .09));
+const sg = trail.querySelector('.sg'), ap = trail.querySelector('.ap'); gsap.set(sg, {opacity: 0});
+// the click
+const tC = at('approving') - .1, cur = cursor(700, 1000);
+tl.fromTo(cur, {opacity: 0, x: 0, y: 0}, {opacity: 1, x: -480, y: -218, duration: .9, ease: EZ}, tC - 1.0);
+tl.to(cur, {scale: .82, duration: .08, yoyo: true, repeat: 1}, tC); tl.to(ap, {scale: .93, duration: .08, yoyo: true, repeat: 1}, tC);
+shock(215, 780, tC + .05, ORANGE, 150); cue(tC, 'click', .8, -.5);
+tl.to(ap, {backgroundColor: GREEN, boxShadow: '0 0 30px rgba(34,181,115,.6)', duration: .3}, tC + .1); tl.call(() => { ap.textContent = 'Approved'; }, null, tC + .12); tl.call(() => { ap.textContent = 'Approve'; }, null, tC - .5);
+tl.fromTo(sg, {opacity: 0, x: -16}, {opacity: 1, x: 0, duration: .3, ease: EZO}, tC + .35);
+tl.fromTo(sg.querySelector('.shk'), {y: -5}, {y: 0, duration: .16, ease: 'power3.in', immediateRender: false}, tC + .45); cue(tC + .58, 'lock', .7, -.5);
+fadeOut(cur, tC + .8, .4);
+const sup = words('A decision you can|<em>read</em>', 0, 940, {size: 52, w: 780}); gsap.set(sup, {left: 120}); sup.ws.forEach((w, i) => rise(w, at('decision') - .2 + i * .6, .45, 24));
+// six months later
+const tS = at('six') - .25, MON = ['NOV', 'DEC', 'JAN', 'FEB', 'MAR', 'APR', 'MAY'];
+const cal = W_(`<div class="dk" style="position:relative;width:170px;height:170px;border-radius:20px;overflow:hidden;text-align:center"><div style="height:44px;background:${ORANGE}"></div><div class="mo" style="font-size:54px;font-weight:700;line-height:126px;letter-spacing:1px">NOV</div></div>`, 1020, 120, {z: 6});
+rise(cal, tS - .5, .45, 30); const mo = cal.querySelector('.mo'); gsap.set(mo, {transformOrigin: '50% 0%', transformPerspective: 500});
+MON.slice(1).forEach((m, i) => { const t = tS + .1 + i * .2; tl.to(mo, {rotationX: -85, opacity: .2, duration: .09, ease: 'power2.in'}, t); tl.call(() => { mo.textContent = m; }, null, t + .09); tl.to(mo, {rotationX: 0, opacity: 1, duration: .1, ease: 'power2.out'}, t + .1); cue(t + .09, 'tick', .5, .5); });
+tl.call(() => { mo.textContent = 'NOV'; }, null, tS);
+const cap = node(`<div class="mono" style="position:absolute;left:1214px;top:176px;font-size:26px;color:#bfe6ff;font-weight:600">+ 6 months</div>`); rise(cap, tS + 1.35, .4, 16);
+// the audit window
+const aud = box(1020, 330, 780, `<div style="display:flex;align-items:center;gap:16px"><span class="lab" style="padding:7px 12px;border-radius:8px;background:rgba(67,164,220,.18)">Audit · replay</span><span class="mono" style="font-size:18px;color:#bfe6ff">May 14</span></div>
+  <div style="font-size:36px;font-weight:700;margin-top:12px">Why did we roll back #4471?</div>
+  <svg class="mt" width="720" height="290" style="position:relative;display:block;margin-top:6px"></svg>
+  <div style="position:relative;height:6px;border-radius:3px;background:rgba(120,190,240,.22);margin-top:4px"><div class="pg" style="position:absolute;left:0;top:0;height:6px;width:100%;border-radius:3px;background:${BLUE};transform-origin:0 50%"></div></div>
+  <div class="mono" style="display:flex;justify-content:space-between;font-size:18px;color:#bfe6ff;margin-top:14px"><span>trail unchanged · 5 steps · 7 facts · 1 policy</span><span style="display:flex;gap:8px;align-items:center">${icon('lock', 20, '#bfe6ff')} signed 02:07</span></div>`, 'dk', 'padding:26px 30px', {z: 5});
+const tA = at('someone') - .35; gsap.set(aud, {transformPerspective: 1600, transformOrigin: '50% 50%'});
+tl.fromTo(aud, {opacity: 0, z: -500, rotationY: -28, x: 200}, {opacity: 1, z: 0, rotationY: 0, x: 0, duration: .8, ease: EZO}, tA); cue(tA, 'whoosh', .4, .5);
+const m2 = miniTrail(aud.querySelector('.mt'), 20, 16, 680, 250, {col: '#3a6a94'});
+// replay: the same trail re-lights in order while the scrubber runs
+const tR = at('same') - .2, RD = (at('replay') + .5 - tR);
+gsap.set(aud.querySelector('.pg'), {scaleX: 0}); tl.to(aud.querySelector('.pg'), {scaleX: 1, duration: RD, ease: 'none'}, tR);
+m2.order.forEach(([k, e], i) => { const t = tR + i * RD / 7; if (e !== null) { tl.to(m2.edges[e].p, {attr: {stroke: e === 5 ? ORANGE : '#7cc4ee'}, duration: .25}, t - .15); }
+  tl.to(m2.dots[k], {attr: {stroke: k === 'M' ? ORANGE : '#bfe6ff', fill: k === 'M' ? ORANGE : BLUE, r: 13}, duration: .2, ease: 'power2.out'}, t); tl.to(m2.dots[k], {attr: {r: 10}, duration: .3}, t + .2); cue(t, 'tink', .45, .5); });
+m2.edges.forEach((e, i) => { if (i === 5) tl.set(e.p, {attr: {stroke: '#7a4a2a'}}, 0); });
+const ply = W_(`<div style="position:relative;width:64px;height:64px;border-radius:50%;background:${BLUE};display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(67,164,220,.8)">${icon('play', 30, '#fff', 2)}</div>`, 1700, 356, {z: 7});
+tl.fromTo(ply, {opacity: 0, scale: .4}, {opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)'}, tA + .5); tl.fromTo(ply.in, {scale: 1}, {scale: 1.12, duration: .5, ease: 'sine.inOut', repeat: 7, yoyo: true}, tA + .9);
+// ---- v2 camera: the trail card sits in the middle of the frame first; it makes room when the calendar arrives, and the frame opens to the
+// full layout when the audit window comes in
+camPath([[0, 510, 560, 1.14], [tS - .75, 510, 558, 1.16], [tS + .5, 655, 545, 1.08], [tA - .15, 660, 545, 1.09], [tA + 1.25, 960, 540, 1], [T, 960, 540, 1]]);
+closeMove('rise');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 8, "dur": 12.186, "tail": 0.6, "start": 114.388, "beats": [0.0], "words": [{"w": "you", "t": 0.35, "b": 0}, {"w": "might", "t": 0.49, "b": 0}, {"w": "ask", "t": 0.69, "b": 0}, {"w": "why", "t": 1.45, "b": 0}, {"w": "does", "t": 1.65, "b": 0}, {"w": "this", "t": 1.81, "b": 0}, {"w": "need", "t": 1.95, "b": 0}, {"w": "a", "t": 2.13, "b": 0}, {"w": "graph", "t": 2.25, "b": 0}, {"w": "because", "t": 3.19, "b": 0}, {"w": "vector", "t": 3.53, "b": 0}, {"w": "search", "t": 3.85, "b": 0}, {"w": "can", "t": 4.19, "b": 0}, {"w": "only", "t": 4.47, "b": 0}, {"w": "tell", "t": 4.79, "b": 0}, {"w": "you", "t": 5.07, "b": 0}, {"w": "which", "t": 5.31, "b": 0}, {"w": "passages", "t": 5.53, "b": 0}, {"w": "looked", "t": 6.05, "b": 0}, {"w": "similar", "t": 6.59, "b": 0}, {"w": "to", "t": 7.11, "b": 0}, {"w": "the", "t": 7.37, "b": 0}, {"w": "question", "t": 7.49, "b": 0}, {"w": "it", "t": 8.67, "b": 0}, {"w": "can't", "t": 8.83, "b": 0}, {"w": "tell", "t": 9.19, "b": 0}, {"w": "you", "t": 9.37, "b": 0}, {"w": "why", "t": 9.59, "b": 0}, {"w": "they", "t": 9.89, "b": 0}, {"w": "matter", "t": 10.11, "b": 0}, {"w": "to", "t": 10.41, "b": 0}, {"w": "the", "t": 10.67, "b": 0}, {"w": "decision", "t": 10.77, "b": 0}], "prev": ""});
+(function(){
+// Station 8 (light): why a graph. Left: vector search, three loose text chunks with similarity scores that drift, unlinked.
+// Right: graph search, a dark panel where the path draws itself and every link is named. A big "not equal" lands between them.
+const T = window.TOTAL;
+world('light');
+const q = words('Why does this need a|<em>graph?</em>', 0, 84, {size: 62}); q.querySelector('em').style.color = BLUE; q.ws.forEach((w, i) => rise(w, at('why') - .15 + i * (at('graph') - at('why')), .5, 30));
+const tV = at('vector') - .25, tP = at('passages') - .35;
+const lv = node(`<div class="lab" style="position:absolute;left:170px;top:262px;font-size:28px;font-weight:800;letter-spacing:5px;color:${NAVY}">Vector search</div>`); rise(lv, tV, .4, 16);
+const CH = [['“…rollback procedures for payment…”', .87, 190, 330], ['“…configuration changes may cause…”', .84, 250, 500], ['“…premium customer SLA terms…”', .81, 170, 670]];
+CH.forEach(([txt, sc, x, y], i) => {
+  const c = box(x, y, 560, `<div style="display:flex;align-items:center;gap:14px">${icon('doc', 26, '#8fa3b3')}<span class="mono" style="font-size:19px;color:#5b6f80;flex:1;white-space:nowrap">${txt}</span><span class="mono sc" style="font-size:22px;font-weight:700;color:#8fa3b3">0.00</span></div>`, 'lt', 'padding:20px 22px;border-radius:14px;border-color:#d5e0e8;box-shadow:0 14px 34px rgba(10,38,71,.10);background:#f6f9fb');
+  const t = tP + i * .38; tl.fromTo(c, {opacity: 0, y: -260}, {opacity: 1, y: 0, duration: .42, ease: 'power3.in'}, t); tl.fromTo(c.in, {scaleY: .88}, {scaleY: 1, duration: .4, ease: 'elastic.out(1.1,.5)', immediateRender: false}, t + .42); shake(t + .42, 8, .34);   // v2: each chunk drops and the camera feels it
+  count(c.querySelector('.sc'), Math.max(tP + 1.3, at('similar') - .3) + i * .12, 0, sc, .7, v => v.toFixed(2)); cue(Math.max(tP + 1.3, at('similar') - .3) + i * .12, 'tick', .4, -.5);
+  // floaty and unanchored: each chunk keeps drifting its own way
+  tl.to(c.in, {x: [-26, 30, -18][i], y: [-14, 8, 18][i], rotation: [-2.2, 1.6, -1.4][i], duration: 2.6 + i * .5, ease: 'sine.inOut', repeat: 3, yoyo: true}, t + .9);
+});
+// graph search panel
+const tGp = Math.max(at('similar') + .55, tP + 2.0);
+const pn = box(1040, 250, 760, `<div class="lab" style="color:#bfe6ff;font-size:28px;font-weight:800;letter-spacing:5px">Graph search</div><svg class="gs" width="700" height="430" style="position:relative;display:block;margin-top:8px"></svg>
+  <div class="bd" style="display:inline-flex;align-items:center;gap:10px;margin-top:6px;padding:10px 20px;border-radius:30px;background:rgba(34,181,115,.16);border:1.5px solid ${GREEN};color:#7be0b0;font-size:22px;font-weight:700">${checkSvg(24, '#7be0b0')} Explained path · 4 hops</div>`, 'dk', 'padding:28px 30px;border-radius:28px', {z: 4});
+gsap.set(pn, {transformPerspective: 1600}); tl.fromTo(pn, {opacity: 0, x: 240, rotationY: -22}, {opacity: 1, x: 0, rotationY: 0, duration: .75, ease: EZO}, tGp); cue(tGp, 'whoosh', .4, .5);
+const sv = pn.querySelector('.gs'), N = {al: [70, 300, 'Alert'], api: [240, 190, 'API'], db: [430, 300, 'DB'], ch: [430, 80, 'Change'], ac: [610, 380, '12 accts']};
+const EG = [['al', 'api', 'DEPENDS_ON'], ['api', 'db', 'RUNS_ON'], ['ch', 'db', 'CHANGED'], ['db', 'ac', 'SERVES']];
+const tD = Math.max(at('cant') - .2, tGp + 1.5);
+EG.forEach(([a, b, l], i) => { const A = N[a], Bn = N[b], e = gedge(sv, `M${A[0]},${A[1]} L${Bn[0]},${Bn[1]}`, b === 'ac' ? ORANGE : BLUE, 3.5); e.draw(tD + i * .32, .4, 'none'); e.flow(tD + 1.6 + i * .3, T + .5, 1.8, '#fff', 4);
+  const mx = (A[0] + Bn[0]) / 2, my = (A[1] + Bn[1]) / 2, g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  g.innerHTML = `<rect x="${mx - 58}" y="${my - 13}" width="116" height="26" rx="6" fill="#0b2545" stroke="rgba(120,190,240,.55)"/><text x="${mx}" y="${my + 5}" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" font-weight="600" fill="#bfe6ff">${l}</text>`;
+  sv.appendChild(g); tl.fromTo(g, {opacity: 0}, {opacity: 1, duration: .3}, tD + i * .32 + .3); });
+Object.values(N).forEach(([x, y, l], i) => { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'), w = l.length * 13 + 40, o = l === '12 accts';
+  g.innerHTML = `<rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="48" rx="12" fill="#143a63" stroke="${o ? ORANGE : '#7cc4ee'}" stroke-width="2"/><text x="${x}" y="${y + 8}" text-anchor="middle" font-family="Urbane,sans-serif" font-size="22" font-weight="700" fill="#fff">${l}</text>`;
+  sv.appendChild(g); gsap.set(g, {transformOrigin: `${x}px ${y}px`, svgOrigin: `${x} ${y}`}); tl.fromTo(g, {opacity: 0, y: -170}, {opacity: 1, y: 0, duration: .38, ease: 'power3.in'}, tGp + .5 + i * .13); tl.fromTo(g, {scaleY: .82}, {scaleY: 1, duration: .35, ease: 'elastic.out(1.1,.5)', immediateRender: false}, tGp + .88 + i * .13); cue(tGp + .88 + i * .13, 'step', .5, .4); });   // v2: the nodes drop in
+const bd = pn.querySelector('.bd'); gsap.set(bd, {opacity: 0}); tl.fromTo(bd, {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: .4, ease: EZO}, at('decision') - .2); drawCheck(bd, at('decision') - .05, .3);
+tl.fromTo(pn.in.firstElementChild, {boxShadow: '0 30px 70px rgba(10,38,71,.35), 0 0 0 rgba(67,164,220,0)'}, {boxShadow: '0 30px 70px rgba(10,38,71,.35), 0 0 70px rgba(67,164,220,.75)', duration: 1.2, ease: 'sine.inOut', repeat: 3, yoyo: true}, tGp + .8);
+const ne = W_(`<div style="position:relative;font-size:170px;font-weight:700;color:${ORANGE};line-height:1;text-shadow:0 0 40px rgba(236,100,8,.45)">≠</div>`, 868, 440, {z: 9});
+const tNe = tD + 1.25; slam(ne, tNe, .4); shake(tNe + .3, 9, .34);
+const sup = words('Similar|<em>≠</em>|explained', 0, 930, {size: 68}); wordsIn(sup, at('why', 2) - .2, .2);
+// ---- v2 camera: in on the loose chunks as they drop, across to the graph panel as its nodes drop in, back out to the whole comparison
+camPath([[0, 960, 540, 1], [tV - .2, 960, 540, 1], [tP + .5, 480, 520, 1.5], [tGp - .25, 490, 525, 1.53], [tGp + 1.0, 1410, 520, 1.42], [tD + .5, 1415, 522, 1.45], [tNe + .1, 960, 540, 1], [T, 960, 540, 1]]);
+closeMove('push');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 9, "dur": 13.999, "tail": 0.6, "start": 126.574, "beats": [0.0], "words": [{"w": "in", "t": 0.35, "b": 0}, {"w": "a", "t": 0.55, "b": 0}, {"w": "graph", "t": 0.73, "b": 0}, {"w": "search", "t": 0.89, "b": 0}, {"w": "the", "t": 1.69, "b": 0}, {"w": "customers", "t": 1.77, "b": 0}, {"w": "systems", "t": 2.73, "b": 0}, {"w": "changes", "t": 3.79, "b": 0}, {"w": "and", "t": 4.41, "b": 0}, {"w": "rules", "t": 4.45, "b": 0}, {"w": "are", "t": 4.81, "b": 0}, {"w": "connected", "t": 5.09, "b": 0}, {"w": "explicitly", "t": 5.53, "b": 0}, {"w": "so", "t": 7.07, "b": 0}, {"w": "the", "t": 7.31, "b": 0}, {"w": "path", "t": 7.43, "b": 0}, {"w": "the", "t": 7.69, "b": 0}, {"w": "agent", "t": 7.93, "b": 0}, {"w": "followed", "t": 8.21, "b": 0}, {"w": "is", "t": 8.65, "b": 0}, {"w": "pretty", "t": 9.05, "b": 0}, {"w": "clear", "t": 9.31, "b": 0}, {"w": "nothing", "t": 10.41, "b": 0}, {"w": "has", "t": 10.79, "b": 0}, {"w": "to", "t": 11.15, "b": 0}, {"w": "be", "t": 11.31, "b": 0}, {"w": "reconstructed", "t": 11.43, "b": 0}, {"w": "after", "t": 12.09, "b": 0}, {"w": "the", "t": 12.57, "b": 0}, {"w": "fact", "t": 12.75, "b": 0}], "prev": ""});
+(function(){
+// Station 9 (dark): the path, with every connection named. Legend chips light on "customers, systems, changes, rules" together with their nodes;
+// relationship labels flip up as light passes; then one bright pulse walks the path the agent followed.
+const T = window.TOTAL;
+world('dark');
+const plane = node('<div style="position:absolute;inset:0"></div>'); gsap.set(plane, {transformPerspective: 2400, transformOrigin: '960px 560px'});
+tl.fromTo(plane, {rotationY: 6, rotationX: 5, scale: .97}, {rotationY: -4, rotationX: 2, scale: 1.02, duration: T + 1, ease: 'sine.inOut'}, 0);
+const sv = svgLayer(plane);   // edges under every card [L 1.3]
+const LG = ['Customers', 'Systems', 'Changes', 'Rules'].map((t, i) => { const c = node(`<div class="lab" style="position:absolute;left:${130 + i * 208}px;top:110px;font-size:19px;padding:10px 18px;border-radius:10px;background-color:rgba(67,164,220,.14);border:1.5px solid rgba(120,190,240,.4);color:#bfe6ff">${t}</div>`); rise(c, .5 + i * .1, .4, 18); return c; });
+const D = {dark: true, parent: plane};
+const AL = gnode(250, 640, 'warn', 'Alert', '', {...D, icol: ORANGE}), API = gnode(600, 610, 'api', 'Payments API', '', D), DB = gnode(1000, 570, 'db', 'DB cluster', '', D),
+  CH = gnode(900, 310, 'gear', 'Change #4471', '', D), CK = gnode(1370, 380, 'cart', 'Checkout', '', D), PO = gnode(1640, 560, 'shield', 'Policy rollback-001', '', D),
+  PC = gnode(1380, 800, 'users', 'Premium customer', '', {...D, icol: ORANGE, style: `border-color:${ORANGE}`});
+const NS = [AL, API, DB, CH, CK, PO, PC];
+const ED = [[AL, API, 'DEPENDS_ON'], [API, DB, 'RUNS_ON'], [CH, DB, 'CHANGED'], [DB, CK, 'FEEDS'], [CK, PO, 'GOVERNED_BY'], [DB, PC, 'SERVES']];
+const ES = ED.map(([a, b, l], i) => { const e = gedge(sv, `M${a.cx},${a.cy} L${b.cx},${b.cy}`, l === 'SERVES' ? ORANGE : BLUE, 3.5); e.draw(.35 + i * .12, .55); e.flow(1.4 + i * .37, T + .6, 2.4, '#fff', 4.5);
+  const lb = W_(`<div class="mono" style="position:relative;padding:5px 11px;border-radius:7px;background:#0b2545;border:1.5px solid rgba(120,190,240,.6);color:#bfe6ff;font-size:15px;font-weight:600;letter-spacing:1px;white-space:nowrap">${l}</div>`, (a.cx + b.cx) / 2, (a.cy + b.cy) / 2, {parent: plane});
+  gsap.set(lb, {xPercent: -50, yPercent: -50, transformPerspective: 600}); e.lb = lb; return e; });
+NS.forEach((n, i) => { tl.fromTo(n, {opacity: 0, scale: .7}, {opacity: 1, scale: 1, duration: .45, ease: 'back.out(1.6)'}, .3 + i * .1); });
+cue(.3, 'whoosh', .35); cue(.6, 'shimmer', .3);
+const glow = (ns, t, col = '120,200,250') => ns.forEach(n => tl.fromTo(n.card, {boxShadow: `0 14px 34px rgba(0,0,0,.45), 0 0 0px rgba(${col},0)`}, {boxShadow: `0 14px 34px rgba(0,0,0,.45), 0 0 46px rgba(${col},1)`, duration: .35, yoyo: true, repeat: 1, ease: 'sine.inOut', immediateRender: false}, t));
+[['customers', [PC], '236,100,8'], ['systems', [API, DB, CK]], ['changes', [CH]], ['rules', [PO]]].forEach(([w, ns, col], i) => { const t = at(w) - .12;
+  tl.to(LG[i], {backgroundColor: BLUE, color: '#fff', borderColor: '#bfe6ff', duration: .25}, t); tl.fromTo(LG[i], {scale: 1}, {scale: 1.14, duration: .16, yoyo: true, repeat: 1, immediateRender: false}, t); glow(ns, t, col); cue(t, 'tink', .5, (i - 1.5) * .3); });
+// labels flip up on "connected explicitly"
+const tC = at('connected') - .25; ES.forEach((e, i) => { tl.fromTo(e.lb, {opacity: 0, rotationX: -90, y: 10}, {opacity: 1, rotationX: 0, y: 0, duration: .4, ease: 'back.out(1.8)'}, tC + i * .13); cue(tC + i * .13, 'click', .4, (i - 2.5) * .25); });
+// the path the agent followed: one bright pulse Alert -> API -> DB -> Premium customer
+const tP = at('path') - .2, hop = [[0, AL, API], [1, API, DB], [5, DB, PC]];
+glow([AL], tP, '236,100,8');
+hop.forEach(([k, a, b], i) => { const t = tP + i * .5; ES[k].flow(t, t + .5, .7, '#ffffff', 9); tl.to(ES[k].p, {attr: {'stroke-width': 6}, duration: .3}, t); glow([b], t + .45, b === PC ? '236,100,8' : '120,200,250'); cue(t + .45, 'tink', .55, (b.cx - 960) / 1200); });
+const sup = words('The path|<em>is</em>|the explanation', 0, 925, {size: 64}); sup.querySelector('em').style.color = BLUE; wordsIn(sup, at('clear') - .5, .18); cue(at('clear') - .5, 'chime1', .4);
+closeMove('rise');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 10, "dur": 9.135, "tail": 0.6, "start": 140.573, "beats": [0.0], "words": [{"w": "your", "t": 0.35, "b": 0}, {"w": "policies", "t": 0.59, "b": 0}, {"w": "sit", "t": 1.07, "b": 0}, {"w": "in", "t": 1.51, "b": 0}, {"w": "the", "t": 1.69, "b": 0}, {"w": "graph", "t": 1.81, "b": 0}, {"w": "2", "t": 1.99, "b": 0}, {"w": "as", "t": 2.45, "b": 0}, {"w": "guardrails", "t": 3.01, "b": 0}, {"w": "so", "t": 4.37, "b": 0}, {"w": "when", "t": 4.61, "b": 0}, {"w": "an", "t": 4.77, "b": 0}, {"w": "agent", "t": 4.93, "b": 0}, {"w": "refuses", "t": 5.25, "b": 0}, {"w": "to", "t": 5.73, "b": 0}, {"w": "act", "t": 6.01, "b": 0}, {"w": "it", "t": 6.71, "b": 0}, {"w": "can", "t": 6.87, "b": 0}, {"w": "explain", "t": 7.03, "b": 0}, {"w": "that", "t": 7.57, "b": 0}, {"w": "as", "t": 7.79, "b": 0}, {"w": "well", "t": 7.95, "b": 0}], "prev": ""});
+(function(){
+// Station 10 (light): policies live in the graph as guardrails. Policy chips lock onto a rail; an agent action races at the rail, is stopped
+// and bounces back; the "Blocked" card opens from the rail and gives the reason.
+const T = window.TOTAL;
+world('light');
+const sv = svgLayer($('#cam'));   // all lines first: behind every card [L 1.3]
+const rail = node(`<div style="position:absolute;left:951px;top:250px;width:18px;height:520px;border-radius:9px;background:linear-gradient(180deg,#7fcaf2,${BLUE} 50%,#1f6fa3);box-shadow:0 0 34px rgba(67,164,220,.75);transform-origin:50% 100%"></div>`);
+const tG = at('guardrails') - .45;
+tl.fromTo(rail, {scaleY: 0}, {scaleY: 1, duration: 1.2, ease: 'power2.inOut'}, tG - .2); cue(tG - .2, 'whoosh_s', .4);   // v2: grows up from where the policy paths meet, the camera follows it
+tl.fromTo(rail, {boxShadow: '0 0 20px rgba(67,164,220,.5)'}, {boxShadow: '0 0 54px rgba(67,164,220,1)', duration: 1.1, ease: 'sine.inOut', repeat: 5, yoyo: true, immediateRender: false}, tG + .6);
+const gr = gnode(960, 215, 'shield', 'Guardrail', '', {z: 5}); tl.fromTo(gr, {opacity: 0, y: -30}, {opacity: 1, y: 0, duration: .5, ease: 'back.out(1.6)'}, tG + .75); cue(tG + .8, 'lock', .6);
+// policy chips fly in and connect up to the rail
+const PX = [600, 960, 1320], tP = at('policies') - .2;
+['rollback-001', 'access-012', 'pii-003'].forEach((n, i) => { const c = gnode(PX[i], 880, 'shield', n, '', {z: 5}); c.querySelector('.t').insertAdjacentHTML('beforebegin', '<div class="sub" style="margin:0 0 1px">POLICY</div>');
+  tl.fromTo(c, {opacity: 0, y: 220, rotation: (i - 1) * 9}, {opacity: 1, y: 0, rotation: 0, duration: .55, ease: 'back.out(1.4)'}, tP + i * .14); cue(tP + i * .14, 'pop', .5, (i - 1) * .5);
+  const e = gedge(sv, i === 1 ? 'M960,880 L960,768' : `M${PX[i]},880 C${PX[i]},800 960,840 960,768`, BLUE, 3); e.draw(at('graph') - .3 + i * .12, .5); e.flow(at('graph') + .5 + i * .3, T + .5, 2.1, '#fff', 4);
+  tl.fromTo(c.card, {boxShadow: '0 14px 34px rgba(10,38,71,.16), 0 0 0 0 rgba(67,164,220,0)'}, {boxShadow: '0 14px 34px rgba(10,38,71,.16), 0 0 0 12px rgba(67,164,220,.3)', duration: .25, yoyo: true, repeat: 1, immediateRender: false}, at('graph') + .15 + i * .12); });
+cue(at('graph') + .2, 'lock', .5);
+// the agent action
+const ag = gnode(330, 500, 'bolt', 'Agent action', 'delete customer data', {z: 5, icol: ORANGE, style: `border-color:${ORANGE}`});
+const tA = at('agent') - .55; slideIn(ag, tA, -1, .55, 420);
+const arrow = svgPath(sv, 'M330,500 L945,500', ORANGE, 5); arrow.style.filter = `drop-shadow(0 0 8px ${ORANGE})`;
+const L = arrow.getTotalLength(), tH = at('refuses') - .05;
+gsap.set(arrow, {attr: {'stroke-dasharray': L, 'stroke-dashoffset': L}});
+tl.to(arrow, {attr: {'stroke-dashoffset': 0}, duration: .32, ease: 'power2.in'}, tH - .32); cue(tH - .32, 'whoosh_s', .5, -.3);
+tl.to(arrow, {attr: {'stroke-dashoffset': L * .42}, duration: .5, ease: 'elastic.out(1,.45)'}, tH);   // bounces back
+shock(952, 500, tH, ORANGE, 190); cue(tH, 'thump', .8); cue(tH + .02, 'alarm', .2);
+tl.fromTo(rail, {x: 0}, {x: 9, duration: .05, repeat: 7, yoyo: true, ease: 'sine.inOut', immediateRender: false}, tH);
+tl.fromTo(ag, {x: 0}, {x: -22, duration: .12, ease: 'power2.out', yoyo: true, repeat: 1, immediateRender: false}, tH + .04);
+tl.to(arrow, {opacity: .55, duration: 1.2, ease: 'sine.inOut', repeat: 3, yoyo: true}, tH + .6);
+// blocked, with the reason
+const REASON = 'Customer records under legal hold cannot be deleted. 3 of 40 records are on hold.';
+const bl = box(1040, 400, 720, `<div class="lab" style="display:flex;gap:10px;align-items:center;color:${ORANGE}">${icon('block', 22, ORANGE)} Blocked by policy · retention-007</div>
+  <div style="position:relative;font-size:29px;font-weight:500;line-height:1.36;margin-top:12px"><span style="visibility:hidden">${REASON}</span><span class="ty" style="position:absolute;left:0;top:0"></span></div>`, 'lt', `padding:26px 30px;border-color:${ORANGE};box-shadow:0 24px 60px rgba(10,38,71,.18),0 0 0 6px rgba(236,100,8,.12)`, {z: 6});
+gsap.set(bl, {transformOrigin: '0% 50%'}); const tB = at('act') - .35;
+tl.fromTo(bl, {opacity: 0, scaleX: .1, scaleY: .6}, {opacity: 1, scaleX: 1, scaleY: 1, duration: .5, ease: 'back.out(1.3)'}, tB); cue(tB, 'pop', .6, .4);
+const cb = gedge(sv, 'M969,500 L1040,500', ORANGE, 4); cb.draw(tB - .05, .25);
+const ty = bl.querySelector('.ty'), o = {n: 0}, tE = at('explain') - .5;
+tl.fromTo(o, {n: 0}, {n: REASON.length, duration: 1.7, ease: 'none', onUpdate: () => { ty.textContent = REASON.slice(0, Math.round(o.n)); }, immediateRender: true}, tE);
+[0, .3, .6, .9, 1.2, 1.5].forEach(d => cue(tE + d, 'tick', .3, .4));
+const sup = words('Guardrails|with|<em>reasons</em>', 0, 66, {size: 62}); sup.querySelector('em').style.color = BLUE; wordsIn(sup, at('explain') + .1, .16);
+shake(tH, 13);
+// ---- v2 camera: starts close on the policy cards; as their paths rise it pulls back slowly and travels up the rail to show the guardrail
+camPath([[0, 960, 850, 1.5], [at('graph') - .35, 960, 845, 1.53], [tG + 1.5, 960, 540, 1], [T, 960, 540, 1]]);
+closeMove('pull');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 11, "dur": 6.505, "tail": 0.6, "start": 149.708, "beats": [0.0], "words": [{"w": "a", "t": 0.35, "b": 0}, {"w": "reviewer", "t": 0.51, "b": 0}, {"w": "can", "t": 0.87, "b": 0}, {"w": "trace", "t": 1.25, "b": 0}, {"w": "the", "t": 1.51, "b": 0}, {"w": "decision", "t": 1.73, "b": 0}, {"w": "back", "t": 2.11, "b": 0}, {"w": "to", "t": 2.43, "b": 0}, {"w": "the", "t": 2.61, "b": 0}, {"w": "evidence", "t": 2.73, "b": 0}, {"w": "and", "t": 3.15, "b": 0}, {"w": "the", "t": 3.87, "b": 0}, {"w": "policy", "t": 4.01, "b": 0}, {"w": "the", "t": 4.43, "b": 0}, {"w": "agent", "t": 4.71, "b": 0}, {"w": "checked", "t": 5.01, "b": 0}], "prev": ""});
+(function(){
+// Station 11 (TG blue): hub and orbit. An "Explainable decisions" shield in the middle; Reviewer, Evidence and Policy checked swing in on
+// their orbits and stay in slow motion round the hub; proof chips land on their words.
+const T = window.TOTAL;
+world('blue');
+const CX = 960, CY = 520;
+const grp = node(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:${CX}px ${CY}px"></div>`);
+const sv = svgLayer(grp);
+[[560, 250], [800, 360]].forEach(([rx, ry], i) => { const p = svgPath(sv, `M${CX - rx},${CY} a${rx},${ry} 0 1,0 ${2 * rx},0 a${rx},${ry} 0 1,0 ${-2 * rx},0`, 'rgba(255,255,255,.5)', 2); p.setAttribute('stroke-dasharray', '3 12'); tl.fromTo(p, {opacity: 0}, {opacity: 1, duration: .8}, .2 + i * .2); tl.fromTo(p, {attr: {'stroke-dashoffset': 0}}, {attr: {'stroke-dashoffset': i ? 300 : -300}, duration: T + 1, ease: 'none'}, 0); });
+const A0 = -14, A1 = 6; tl.fromTo(grp, {rotation: A0}, {rotation: A1, duration: T + .8, ease: 'sine.out'}, 0);
+const disc = (cx, cy, s, ic, label, t, from) => {
+  const e = gedge(sv, `M${CX},${CY} L${cx},${cy}`, '#ffffff', 4); e.draw(t + .15, .45); e.flow(t + .7, T + .6, 1.5, '#0a2647', 5);
+  const w = W_(`<div style="position:relative;width:${s}px;height:${s}px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px rgba(255,255,255,.28),0 24px 50px rgba(8,40,70,.35)">${icon(ic, Math.round(s * .5), NAVY, 1.7)}</div><div style="position:absolute;left:50%;top:${s + 16}px;transform:translateX(-50%);white-space:nowrap;font-size:${s > 160 ? 40 : 34}px;font-weight:700;color:#fff;text-shadow:0 2px 14px rgba(8,40,70,.5)">${label}</div>`, cx - s / 2, cy - s / 2, {parent: grp, z: 5});
+  tl.fromTo(w, {opacity: 0, x: from[0], y: from[1], scale: .4}, {opacity: 1, x: 0, y: 0, scale: 1, duration: .7, ease: 'back.out(1.3)'}, t); cue(t, 'pop', .6, (cx - CX) / 900);
+  tl.fromTo(w.in, {rotation: -A0}, {rotation: -A1, duration: T + .8, ease: 'sine.out'}, 0);   // labels stay upright while the group turns
+  return w; };
+// hub
+const hub = W_(`<div style="position:relative;width:210px;height:210px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 16px rgba(255,255,255,.3),0 0 90px rgba(255,255,255,.8)">${icon('shield', 116, NAVY, 1.6)}</div>`, CX - 105, CY - 105, {z: 8});
+tl.fromTo(hub, {opacity: 0, y: -400}, {opacity: 1, y: 0, duration: .6, ease: 'bounce.out'}, .1); cue(.3, 'thump', .6);
+tl.fromTo(hub.in, {scale: 1}, {scale: 1.06, duration: .9, ease: 'sine.inOut', repeat: 6, yoyo: true}, .8);
+const hl = node(`<div style="position:absolute;left:0;width:1920px;top:${CY + 126}px;text-align:center;z-index:9"><span style="display:inline-block;padding:8px 28px;border-radius:40px;background:#0a2647;font-size:38px;font-weight:700;color:#fff;box-shadow:0 12px 30px rgba(8,40,70,.35)">Explainable decisions</span></div>`); rise(hl, at('decision') - .3, .45, 20);
+disc(1420, 300, 140, 'user', 'Reviewer', at('reviewer') - .2, [300, -200]);
+disc(440, 610, 180, 'search', 'Evidence', at('evidence') - .3, [-400, 100]);
+disc(1500, 770, 160, 'doc', 'Policy checked', at('policy') - .3, [300, 260]);
+[['why this decision', 250, 250, at('decision') + .1], ['which facts', 640, 850, at('evidence') + .25], ['which policy', 960, 950, at('policy') + .25], ['data source + time', 1130, 150, at('checked') - .1]].forEach(([t, x, y, tt]) => {
+  const c = W_(`<div style="position:relative;display:flex;gap:8px;align-items:center;padding:10px 20px;border-radius:30px;background:#fff;color:${NAVY};font-size:24px;font-weight:600;white-space:nowrap;box-shadow:0 12px 28px rgba(8,40,70,.28)">${checkSvg(22, BLUE)} ${t}</div>`, x, y, {z: 7});
+  pop(c, tt, .4); drawCheck(c, tt + .15, .25); tl.fromTo(c.in, {y: 0}, {y: -8, duration: 1.3, ease: 'sine.inOut', repeat: 3, yoyo: true}, tt + .4); });
+closeMove('rise');
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 12, "dur": 14.089, "tail": 0.6, "start": 156.213, "beats": [0.0, 5.842], "words": [{"w": "so", "t": 0.35, "b": 0}, {"w": "before", "t": 0.59, "b": 0}, {"w": "you", "t": 0.89, "b": 0}, {"w": "trust", "t": 1.11, "b": 0}, {"w": "an", "t": 1.33, "b": 0}, {"w": "agent", "t": 1.55, "b": 0}, {"w": "with", "t": 1.87, "b": 0}, {"w": "multi", "t": 2.15, "b": 0}, {"w": "-step", "t": 2.49, "b": 0}, {"w": "decisions", "t": 2.89, "b": 0}, {"w": "run", "t": 4.17, "b": 0}, {"w": "this", "t": 4.29, "b": 0}, {"w": "checklist", "t": 4.57, "b": 0}, {"w": "if", "t": 6.192, "b": 1}, {"w": "you", "t": 6.392, "b": 1}, {"w": "can't", "t": 6.552, "b": 1}, {"w": "tick", "t": 6.932, "b": 1}, {"w": "all", "t": 7.052, "b": 1}, {"w": "five", "t": 7.272, "b": 1}, {"w": "the", "t": 8.272, "b": 1}, {"w": "agent", "t": 8.292, "b": 1}, {"w": "isn't", "t": 8.652, "b": 1}, {"w": "ready", "t": 9.072, "b": 1}, {"w": "for", "t": 9.292, "b": 1}, {"w": "production", "t": 9.552, "b": 1}, {"w": "but", "t": 10.752, "b": 1}, {"w": "tiger", "t": 11.012, "b": 1}, {"w": "graph", "t": 11.352, "b": 1}, {"w": "is", "t": 11.612, "b": 1}, {"w": "built", "t": 11.932, "b": 1}, {"w": "to", "t": 12.112, "b": 1}, {"w": "tick", "t": 12.352, "b": 1}, {"w": "them", "t": 12.532, "b": 1}, {"w": "all", "t": 12.712, "b": 1}], "prev": ""});
+(function(){
+// Station 12 (light, then dark; two VO beats). Beat 1: the five-item readiness checklist builds, each box ticks blue as it arrives.
+// Beat 2: the ground turns dark and the card with it; "can't tick all five" empties the boxes and a "not ready" tag lands;
+// "TigerGraph is built to tick them all": the card moves left, the logo builds on the right and the five ticks turn green in a cascade.
+const T = window.TOTAL, B2 = window.BEATS[1];
+world('light');
+const ITEMS = ['Shows the path', 'Current context', 'Policies built in', 'Knows when to hand off', 'Replayable'];
+const card = W_(`<div class="cd" style="position:relative;width:820px;padding:40px 50px 44px;border-radius:28px;background-color:#ffffff;color:${NAVY};border:1.5px solid rgba(67,164,220,.4);box-shadow:0 30px 80px rgba(10,38,71,.22)">
+  <div class="lab hdl" style="position:relative;height:22px;font-size:18px"><span class="h1" style="position:absolute;left:0;white-space:nowrap">Readiness checklist</span><span class="h2" style="position:absolute;left:0;white-space:nowrap">Ready for production?</span></div>
+  ${ITEMS.map((t, i) => `<div class="it" style="display:flex;align-items:center;gap:22px;margin-top:${i ? 20 : 26}px"><div class="bx" style="width:54px;height:54px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;background-color:rgba(67,164,220,.12);border:2.5px solid ${BLUE}">${checkSvg(34)}</div><span class="mono" style="font-size:20px;color:${BLUE};font-weight:600">0${i + 1}</span><span style="font-size:42px;font-weight:700;white-space:nowrap">${t}</span></div>`).join('')}</div>`, 550, 190, {z: 5});
+const cd = card.querySelector('.cd'), its = [...card.querySelectorAll('.it')], bxs = [...card.querySelectorAll('.bx')], cks = bxs.map(b => b.querySelector('.ck'));
+const cH = card.offsetHeight; card.style.top = (540 - cH / 2) + 'px';   // v2: the checklist sits on the frame's centre line, the same line as the logo
+gsap.set(card.querySelector('.h2'), {opacity: 0}); gsap.set(card, {transformPerspective: 1800, transformOrigin: '50% 50%'});
+tl.fromTo(card, {opacity: 0, rotationY: 38, rotationX: 8, scale: .86}, {opacity: 1, rotationY: 0, rotationX: 0, scale: 1, duration: .8, ease: EZO}, .15); cue(.15, 'whoosh', .4);
+const t0 = at('trust') - .25, step = (at('checklist') + .1 - t0) / 5;
+its.forEach((r, i) => { const t = t0 + i * step; tl.fromTo(r, {opacity: 0, x: 90}, {opacity: 1, x: 0, duration: .45, ease: EZO}, t);
+  tl.to(bxs[i], {backgroundColor: BLUE, duration: .2}, t + .3); tl.to(cks[i], {attr: {'stroke-dashoffset': 0}, duration: .28, ease: 'power2.out'}, t + .32); cue(t + .32, 'tick2', .5); });
+tl.fromTo(card.in, {scale: 1}, {scale: 1.03, duration: B2, ease: 'sine.inOut'}, .9);
+// ---- beat 2: dark
+const tD = B2 + .1, gd = groundTo('dark', tD, 1.3, 960, 540);
+tl.to(cd, {backgroundColor: '#10335a', color: '#ffffff', borderColor: 'rgba(120,190,240,.55)', boxShadow: '0 30px 80px rgba(0,0,0,.5)', duration: .8, ease: 'sine.inOut'}, tD + .1);
+tl.to(card.querySelector('.h1'), {opacity: 0, y: -14, duration: .3}, tD + .2); tl.fromTo(card.querySelector('.h2'), {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .35, immediateRender: false}, tD + .45);
+// "if you can't tick all five": the ticks go, the boxes wait
+const tN = atb(1, 'cant') - .1;
+bxs.forEach((b, i) => { tl.to(cks[i], {attr: {'stroke-dashoffset': 24}, duration: .2}, tN + i * .07); tl.to(b, {backgroundColor: 'rgba(240,160,32,.10)', borderColor: '#f0a020', duration: .25}, tN + i * .07); cue(tN + i * .07, 'tick', .35); });
+const nr = W_(`<div style="position:relative;display:flex;gap:12px;align-items:center;padding:14px 26px;border-radius:40px;background:#0b2545;border:2px solid #f0a020;color:#ffc56b;font-size:30px;font-weight:700;white-space:nowrap;box-shadow:0 0 34px rgba(240,160,32,.4)">${icon('warn', 30, '#f0a020')} Not ready for production</div>`, 1150, 540 + cH / 2 + 34, {z: 8});
+const tR = atb(1, 'isnt') - .15; tl.fromTo(nr, {opacity: 0, scale: .6, y: 20}, {opacity: 1, scale: 1, y: 0, duration: .4, ease: 'back.out(1.7)'}, tR); cue(tR, 'meh', .4); cue(tR + .05, 'alarm', .18);
+// "but TigerGraph is built to tick them all"
+const tB = atb(1, 'but') - .25;
+fadeOut(nr, tB, .3, {y: 20});
+tl.to(card, {x: -400, rotationY: 9, duration: .9, ease: EZ}, tB); cue(tB, 'whoosh_s', .4, -.3);
+const logo = W_(`<div style="position:relative;height:150px"><img src="../assets/logo_white.png" style="height:150px;width:auto;max-width:none;display:block"></div>`, 1130, 465, {z: 6});
+const lg = logo.in.firstElementChild, tT = atb(1, 'tiger') - .25;
+tl.fromTo(lg, {clipPath: 'inset(0% 100% 0% 0%)'}, {clipPath: 'inset(0% 0% 0% 0%)', duration: .75, ease: 'power2.inOut'}, tT); tl.fromTo(logo, {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: .5, ease: EZO}, tT); cue(tT, 'shimmer', .4, .4);
+tl.fromTo(logo.in, {filter: 'drop-shadow(0 0 0px rgba(67,164,220,0))'}, {filter: 'drop-shadow(0 0 26px rgba(67,164,220,.9))', duration: 1.1, ease: 'sine.inOut', yoyo: true, repeat: 3, immediateRender: false}, tT + .5);
+const tK = atb(1, 'tick', 2) - .2;
+bxs.forEach((b, i) => { const t = tK + i * .1; tl.to(b, {backgroundColor: GREEN, borderColor: GREEN, boxShadow: '0 0 24px rgba(34,181,115,.8)', duration: .18}, t); tl.to(cks[i], {attr: {'stroke-dashoffset': 0}, duration: .22, ease: 'power2.out'}, t + .04); tl.fromTo(b, {scale: 1}, {scale: 1.25, duration: .12, yoyo: true, repeat: 1, immediateRender: false}, t); cue(t, i < 4 ? 'tink' : 'chime', i < 4 ? .5 + i * .06 : .55, -.3); });
+camPath([[0, 960, 540, 1.1], [B2, 960, 540, 1], [T, 960, 540, 1]]);   // v2: slow pull back while the list builds
+SC.cover = true;   // the dark ground of beat 2 stays until the end card has taken over
+window.CLOSED = true;   // plain fade into the end card: no hand-off whoosh
+finish(); SC.tl = tl;
+
+})();
+endScene();</script>
+<script>beginScene({"n": 13, "dur": 8.022, "tail": 0, "start": 170.302, "beats": [0.0], "words": [{"w": "regular", "t": 0.35, "b": 0}, {"w": "models", "t": 0.81, "b": 0}, {"w": "predict", "t": 1.17, "b": 0}, {"w": "tiger", "t": 2.47, "b": 0}, {"w": "graph", "t": 2.47, "b": 0}, {"w": "proves", "t": 2.79, "b": 0}], "prev": ""});
+(function(){
+// Station 13 (TG blue): end card. "Regular models predict." then the TigerGraph logo with "proves.", two buttons and the address.
+// It settles early and holds clean; only a soft glow keeps moving. No exit sound on the last station [L 2.2].
+const T = window.TOTAL;
+world('blue', {drift: false});
+const g = svgLayer($('#cam'));
+[gedge(g, 'M120,900 C270,900 270,800 420,800 C560,800 560,960 700,960', '#ffffff', 2.5, {dash: '2 9'}), gedge(g, 'M1300,140 C1440,140 1440,260 1580,260 C1700,260 1700,150 1820,150', '#ffffff', 2.5, {dash: '2 9'})].forEach((e, i) => { e.draw(.3 + i * .2, 1.0); tl.to([e.p, e.glow], {opacity: i => (i ? .1 : .6), duration: 1}, 1.5); });
+const col = node(`<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff">
+  <div class="l1" style="font-size:48px;font-weight:300;letter-spacing:.5px">${['Regular', 'models', 'predict.'].map(w => `<span class="wd" style="display:inline-block;margin:0 7px">${w}</span>`).join('')}</div>
+  <div style="font-size:118px;font-weight:700;margin-top:26px;display:flex;align-items:flex-end;gap:34px;line-height:1"><img class="lg" src="../assets/logo_white_tight.png" style="height:170px;display:block;margin-bottom:-48px"><span class="pr" style="display:inline-block">proves.</span></div>
+  <div style="margin-top:100px;display:flex;gap:30px;justify-content:center"><span class="btn o b1" style="font-size:34px;padding:18px 40px">Request a demo</span><span class="btn g b2" style="font-size:34px;padding:18px 40px;border-color:#fff">Start free</span></div>
+  <div class="mono url" style="margin-top:56px;font-size:26px;font-weight:500">tigergraph.com</div></div>`);
+[at('regular'), at('models'), at('predict')].forEach((t, i) => tl.fromTo(col.querySelectorAll('.wd')[i], {opacity: 0, y: 22}, {opacity: .92, y: 0, duration: .4, ease: EZO}, t - .1));
+const lg = col.querySelector('.lg'), pr = col.querySelector('.pr'), tT = at('tiger') - .3;
+tl.fromTo(lg, {clipPath: 'inset(0% 100% 0% 0%)', opacity: 0}, {clipPath: 'inset(0% 0% 0% 0%)', opacity: 1, duration: .7, ease: 'power2.inOut'}, tT); cue(tT, 'shimmer', .4);
+tl.fromTo(pr, {opacity: 0, y: 40, scale: 1.15}, {opacity: 1, y: 0, scale: 1, duration: .45, ease: EZO}, at('proves') - .1); cue(at('proves') - .05, 'thump', .5);
+[['.b1', 3.5], ['.b2', 3.68]].forEach(([s, t]) => tl.fromTo(col.querySelector(s), {opacity: 0, y: 44}, {opacity: 1, y: 0, duration: .5, ease: 'back.out(1.6)'}, t)); cue(3.5, 'pop', .4);
+tl.fromTo(col.querySelector('.url'), {opacity: 0}, {opacity: 1, duration: .5}, 4.0);
+tl.fromTo(lg, {filter: 'drop-shadow(0 0 0px rgba(255,255,255,0))'}, {filter: 'drop-shadow(0 0 22px rgba(255,255,255,.75))', duration: 1.3, ease: 'sine.inOut', yoyo: true, repeat: 1, immediateRender: false}, 4.4);
+camPath([[0, 960, 540, 1], [T + (window.TAIL || 0), 960, 540, 1.07]], 'sine.out');   // v2: a slow, slight push on the end slate
+window.CLOSED = true;
+finish(); SC.tl = tl;
+
+})();
+endScene();</script><script>finalizeFilm();</script></body></html>
