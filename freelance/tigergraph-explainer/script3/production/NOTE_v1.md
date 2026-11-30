@@ -21,7 +21,9 @@ travelling, camera breathes). No whoosh into or after the end card. Tech sound p
 - Hard-cut scan (scene change over 0.25): none. Black frame scan: none. Frame 1 read by eye.
 - All 12 hand-offs read by eye on strips from the final file.
 - Loudness -14.1 LUFS, true peak -4.2 dBFS. Audio was measured, not listened to by a person.
-- qa_lean result: see qa_v1/.
+- qa_lean run (renders/TigerGraph_Script3_v1_qa/): every flagged frame and both shot sheets read. One real issue found and fixed
+  before hand-over: the old and new cards showed through each other for about 0.3 s at the 1:36 hand-off. Other flags were
+  'camera still' (wanted: less zoom) and deliberate fades.
 
 ## Choices made (say if you want them changed)
 - Voice speed 0.92 rather than Script 5's 0.85, to keep the film under 2:50.

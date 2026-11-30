@@ -204,8 +204,10 @@ function camera(net) {
       if (0) MASTER.to(nh, {scale: '+=0.05', duration: du, ease}, t0);   // v14: keeps the background network at the same size as before for the rest of the film
     } else if (kind === 'B') {
       // pull back: the old station drops into the distance while the wider one comes into view around the camera
-      MASTER.set(fg, {opacity: 0}, on); MASTER.to(fg, {opacity: 1, duration: du * .26, ease: 'sine.out'}, t0 + du * .42);
-      MASTER.to(A.fg, {opacity: 0, duration: du * .28, ease: 'sine.in'}, t0 + du * .44);
+      // Script 3, station 7: both stations are full of cards, so the old one is gone before the new one shows (no double exposure)
+      const sq7 = B.n === 7;
+      MASTER.set(fg, {opacity: 0}, on); MASTER.to(fg, {opacity: 1, duration: du * .26, ease: 'sine.out'}, t0 + du * (sq7 ? .5 : .42));
+      MASTER.to(A.fg, {opacity: 0, duration: du * (sq7 ? .22 : .28), ease: 'sine.in'}, t0 + du * (sq7 ? .27 : .44));
       MASTER.set(A.fg, {display: 'none'}, t0 + du * .74);
       MASTER.to(nh, {scale: '-=0.04', duration: du, ease}, t0);
     } else if (kind === 'S') {
