@@ -101,3 +101,15 @@ and Pushpam's notes in the Script 5 thread.
   clicks, relay ticks, air sweeps, sub thumps, one flat beep (audio/sfx_v7.py).
 - A fast pan shows the 4 sub-frame motion blur as ghost copies: keep pans under about 800 px per second on screen.
 - Scenes are inlined into pages/film.html: run gen_film.py after every scene edit. Never put a `//` comment in the middle of a scene line.
+
+## 8. Script 3 v2 review (Pushpam, 30 Nov 2026) -> v3
+
+1. **The camera never parks.** After every arrival it keeps a slow drift or slight push until the next move; a hold of even 1-2 s read as "camera suddenly stops". `camPath` (anim_v3/lib3.js) now adds a slow breathing zoom under everything, and holds are written as two slightly different keys.
+2. **Easy-ease on every camera move.** `camPath` is now ONE smooth monotone curve through all keys: it eases in and out of each stop and glides through the keys in between. Do not go back to one tween per pair of keys (stop-start at every key = jitter).
+3. **No detours.** Camera went to the 01:44 tag and then pulled back = "jittery". Go straight to the pull back and let the element sell itself (drop + bounce + shake).
+4. **Slow first move of a step.** 2.5-3 s to push in on the first card, lower zoom (about 1.5) while following branches so pans are short.
+5. **New step: show the title first.** Open each step on the full slate so the step title reads, then push in slowly.
+6. **Pace cards to the camera.** A card that pops in .5 s while the camera needs 1.2 s to reach it is done before it is in frame. Card duration about equals the camera travel (1.2-1.3 s, power2.out), and bring the camera early enough that a side entry happens in frame.
+7. **No hard cuts, ever.** The 0:36 jump was a STALE CHUNK: a scene's camera keys changed and only the later 12 s chunk was re-rendered. After any scene edit re-render EVERY chunk that station touches (or all of them). Check each 12 s boundary frame by frame before delivery.
+8. **Cursor on the button.** Check a still at the click frame; the camera zoom moves things, so do not trust the numbers.
+9. **3D tilt on close shots** (Pushpam, refs): pushed-in camera also rotates in Y/X about its focus point (about 12 deg Y, 7 deg X at full zoom), level on the full slate. Built into `camPath`; keep it subtle so text stays readable, and not on every scene (wide and end-slate shots stay flat).
