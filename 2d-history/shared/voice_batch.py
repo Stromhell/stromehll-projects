@@ -41,6 +41,7 @@ WORDS = [
  (r"\bOman's\b", 'Oh-mahn\'s'), (r"\bOman\b", 'Oh-mahn'), (r"\bQatar's\b", 'Kat-ar\'s'), (r"\bQatar\b", 'Kat-ar'), (r"\bRAF\b", 'R A F'), (r"\bAbdul Karim\b", 'Abdul Ka-reem'),
  (r"\bN3on's\b", 'Neon\'s'), (r"\bN3on\b", 'Neon'), (r"\bArlovski\b", 'Ar-lov-ski'), (r"\bDexerto\b", 'Dex-erto'), (r"\bIBTimes\b", 'I B Times'), (r"\bUFC\b", 'U F C'),
  (r"\bWM\b", 'W M'), (r"\bPGA\b", 'P G A'), (r"\bNBC\b", 'N B C'), (r"\bTwitchCon\b", 'Twitch Con'), (r"\bDoherty\b", 'Doh-er-tee'),
+ (r"\bLinus's\b", "Lie-nus's"), (r"\bLinus\b", 'Lie-nus'), (r"\bMegaLag\b", 'Mega-lag'), (r"\bBillet\b", 'Bill-et'), (r"\bRossman\b", 'Ross-man'), (r"\bNexus\b", 'Nexus'),
  (r"\bGIUK\b", 'G I U K'), (r"\bTallinn\b", 'Tah-lin'),
 (r"\bCUDA\b", 'Kooda'), (r"\bIrimajiri\b", 'Eeri-mah-jeeri'), (r"\bWiessner\b", 'Weess-ner'), (r"\bHadza\b", 'Hahd-za'),
  (r"Ju/'hoansi", 'Zhu-twa-see'), (r"\bHohle Fels\b", 'Hoh-leh Fels'), (r"\bBlombos\b", 'Blom-boss'), (r"\bDobe\b", 'Doh-bay'),

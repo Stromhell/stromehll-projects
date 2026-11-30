@@ -1,0 +1,36 @@
+# LT act authoring brief (for each act writer)
+
+Video: "Trust Me, Bro: How Linus Tech Tips Lost Its Fans" (prefix LT): the $0 Gamer Jet (2026) -> rise from a 2008 shop side project to a $100M offer -> the $250 backpack with no warranty and the Trust Me Bro T-shirt (2022) -> the 2023 water-block row (Gamers Nexus video, Billet Labs prototype tested on the wrong card and auctioned, production pause, mouse film) -> a former employee's allegations and the company's investigation summary -> the Honey affiliate swap (MegaLag video, ~160 segments, dropped 2022, Linus's answer, Rossman) -> back to the jet, the habit. Stormi 2D house style: Gumball-style rig characters on painted plates, same engine as Jack Doherty / Whatnot / Gulf Kings / Prime. UK audience: British spelling on screen.
+Repo dir: /home/user/stromehll-projects/2d-history (branch claude/project-thread-fho1em). DO NOT commit or push; the lead does that. Never delete files. Don't touch /mnt/project-files.
+Do NOT edit shared/ files, the kits (lt_kit.js, jd_kit.js, wn_kit.js, pr_kit.js, ...), plates*.js, head.tmpl/foot.tmpl or another writer's acts. Put act-specific helpers at the top of your own body.js. If a kit prop you need is still a no-op stub (the kit agent is writing them in parallel), draw a temporary version in your body.js helper or re-check later; never edit lt_kit.js.
+
+## What you write
+For each act N assigned to you: `linus-tech-tips/production/acts/actN/body.js`, built with
+`bash linus-tech-tips/production/acts/mk.sh N "short title"` -> acts/actN/act.html.
+- Shot list (VO, visual, on-screen text, sketch spec incl. plate `bg:`, animation note) is in `linus-tech-tips/build/data.py` (S list; act index = position in S). VO per shot = `linus-tech-tips/production/voice/actN.txt` (one paragraph per shot). window.SHOTS must have exactly one entry per paragraph, in order. Only act6 calls endTitle(5) (clean 5 s end card, NO VO, no subtitles, nothing moving fast: subscribe card for "Stormi Explain Everything"; copy how jack-doherty act6 does it). act0's TITLE shot is a normal shot (its VO plays over the title).
+- timing.js: an ESTIMATED acts/actN/timing.js already exists. Real voice timing replaces it later, so ALWAYS anchor actions to words (copy the `at(S, 'word')` helper from jack-doherty/production/acts/_helpers/helpers.js; word as in the VO text), never hard-coded seconds alone. Shot lengths will change by +-30%. Numbers are spoken as words in the VO.
+
+## Pattern to copy
+Same engine as Jack Doherty: read `jack-doherty/production/acts/act0/body.js`, `act3/body.js` and `act6/body.js` closely, plus `jack-doherty/production/acts/_helpers/helpers.js`: plates loaded with K.load(name, PL + name + '.jpg'), per-shot `plate`, `cam` {z,x,y} [from,to] in plate px (plates 2560x1440, canvas 1920x1080), `bed` ambience loops, `light`, `init: S => {...}` with S.D.figs (rig figures, walk-ins), S.D.live (world space after plate), S.D.front, S.D.over (screen-space overlays), S.D.sfx [[time, name, gain]]. Helpers in whatnot/production/tw_kit.js (TW.*), wn_kit.js (WN.*), jack-doherty/production/jd_kit.js (JD.post, JD.counter, JD.stamp...).
+`linus-tech-tips/production/lt_kit.js` (window.LT): cast + props. READ ITS HEADER COMMENT. Cast: LT.LINUS('adult'|'young'|'tee'), LT.STAFF(k), LT.LABTECH, LT.STEVE, LT.FELIX, LT.MEGALAG, LT.ROSSMAN, LT.BUYER, LT.MANAGER, LT.VISITOR, LT.AUCTIONEER, LT.LAWYER.
+Running devices:
+(1) THE TRUST METER: from act0 shot 3 onwards, screen-space gauge top-right via LT.meterHUD(c, lt, v0, v1, t0, d) in S.D.over on most shots (not on title cards that already have it, not on the end card). Levels by act: act0 shot3-4: 0.95; act1: 0.95; act2: 0.95 -> 0.82 (drop on the T-shirt shot); act3: 0.82 -> 0.62 (drop on the apology shot, again small on pause shot); act4: 0.62 -> 0.42 (big drop on last shot); act5: 0.42 -> 0.25 (drops on shots 4 and 6); act6: 0.25 -> 0.08 (drops on shots 3 and 4, hangs flickering near empty on shot 5). Keep it clear of faces and subtitles.
+(2) 'TRUST ME, BRO' stamp (LT.trustStamp) lands whenever Linus brushes off a complaint (act0 title, act2 shots 2 and 4, act5 shot 4, act6 shot 1).
+Name tags (gold name tile, copy ntag from jack-doherty helpers) on first appearance: LINUS SEBASTIAN, STEVE BURKE (GAMERS NEXUS), BILLET LABS (UK), MADISON REEVE (FORMER EMPLOYEE) as text only (she is never drawn), MEGALAG, LOUIS ROSSMAN. Dates as date tags. Big numbers as rolling counters. Workplace claims shown with an 'ALLEGED' tag and the 'COMPANY DISPUTED' / 'NOT SUBSTANTIATED' side right beside it. Honey claim with a 'HIS CLAIM' tag.
+
+## Plates (linus-tech-tips/production/plates/*.jpg, 2560x1440)
+Ready: auction_house, bedroom, boardroom, chart, creator_room, expo_hall (an expo floor; it has 'EXPO 2025' text on the top banner: cover it with a live-drawn banner reading 'TECH EXPO 2023' or frame below it), law_office, office, podcast, title, warehouse.
+New (being painted in parallel in plates_a.js / plates_b.js; check `ls linus-tech-tips/production/plates`; read the comment line above each painter for floor y and hotspots; if missing when you start, code against a stand-in (office / podcast / warehouse) and switch once it exists): hangar, jet_cabin, workshop, spare_room (plates_a), review_studio, repair_shop, tech_studio, test_lab (plates_b).
+Find floor y of reused plates by looking at the image (downscale and Read). Where a plate appears more than once (tech_studio x7, podcast x4, hangar x4), frame a different area, zoom and light each time.
+
+## Rules (Pushpam's, all are hard fails; also read /mnt/project-files/system/qa/FEEDBACK-LESSONS.json, read-only)
+- Real people stylised, no likeness, no real logos; 'LINUS TECH TIPS', 'GAMERS NEXUS', 'HONEY' etc. may appear only as plain text in our own font. Madison Reeve is never drawn (post card / text only).
+- Every VO line has a visible action showing what is said. Nothing static > 2-3 s: camera drift/push on every shot, idle breathing, ambient motion.
+- No overlaps; nothing floats (feet on the floor line, seated people on a real chair, held objects in hands); nobody pops in (walk in/out of frame or a camera reveal); complete bodies; varied poses; consistent scale; real-world object sizes vs people (a jet is huge: a person reaches about the bottom of its windows; a backpack is knee-to-hip sized; a GPU fits in two hands; UI overlays are clearly screen-space cards, not props on the floor).
+- Cards/text never over faces and stay above the subtitle band (bottom ~200 px of 1080 reserved).
+- SFX on actions (names must exist in shared/sfx; `ls shared/sfx`) and a `bed` ambience per shot. Lots of SFX.
+- Rich detail: live props and light (glows, LED pulses, chat streams, dust, screen flicker) on top of plates so no frame looks plain.
+
+## Check your work (required)
+After building, snapshot frames: `node shared/snap.js linus-tech-tips/production/acts/actN/act.html /tmp/claude-0/ltsnapN.jpg t1,t2,...` (2-3 times per shot) and LOOK at the sheet with Read. No [pageerror] lines allowed. Fix every overlap, float, empty frame, text-over-face, clipped text or wrong scale, re-snap, repeat until clean (max 3 rounds). Do not run full renders (CPU is shared, 4 cores, voice synthesis is running); the lead renders.
+Report back in under 150 words: acts done, plates used (incl. stand-ins to swap), known weak spots.
