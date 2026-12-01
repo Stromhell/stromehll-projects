@@ -1,0 +1,43 @@
+{
+ "video": "act5.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 0.0,
+   "at": "0:00.0",
+   "detail": "camera still for 3.0 s"
+  },
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 48.0,
+   "at": "0:48.0",
+   "detail": "camera still for 4.5 s"
+  },
+  {
+   "level": "FAIL",
+   "check": "slideshow overall",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "camera is still on 47% of the film (target < 35%): every shot needs a motivated move"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 10.83,
+   "at": "0:10.8",
+   "detail": "28% of the frame unchanged across the cut while 59% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 11.0,
+   "at": "0:11.0",
+   "detail": "28% of the frame unchanged across the cut while 59% changed"
+  }
+ ],
+ "still_share": 0.471,
+ "shots": 14,
+ "median_shot_s": 1.08
+}

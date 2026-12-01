@@ -1,0 +1,29 @@
+{
+ "video": "act4.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 13.33,
+   "at": "0:13.3",
+   "detail": "camera still for 4.8 s"
+  },
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 36.33,
+   "at": "0:36.3",
+   "detail": "camera still for 3.3 s"
+  },
+  {
+   "level": "FAIL",
+   "check": "slideshow overall",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "camera is still on 41% of the film (target < 35%): every shot needs a motivated move"
+  }
+ ],
+ "still_share": 0.413,
+ "shots": 11,
+ "median_shot_s": 3.0
+}

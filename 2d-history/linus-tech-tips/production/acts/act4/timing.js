@@ -1,1 +1,762 @@
-window.TIMING={"dur": 64.61, "shots": [{"i": 0, "start": 0, "end": 9.25, "vo_start": 0.6, "vo_end": 9.0, "text": "And then, one day after the Gamers Nexus video, a former employee posted a long thread about why she had left."}, {"i": 1, "start": 9.25, "end": 24.0, "vo_start": 9.55, "vo_end": 23.75, "text": "Madison Reeve alleged she was belittled by managers, buried under an impossible workload, and that she faced inappropriate comments. Every one of those claims was an allegation, and the company disputed them."}, {"i": 2, "start": 24.0, "end": 35.45, "vo_start": 24.3, "vo_end": 35.2, "text": "Fans were furious. The main channel lost around two hundred thousand subscribers that August alone, and the company hired an outside law firm to investigate."}, {"i": 3, "start": 35.45, "end": 52.18, "vo_start": 35.75, "vo_end": 51.93, "text": "In May twenty twenty-four, the company published a summary. It said the claims of bullying and harassment were not substantiated. Critics pointed out that the company paid for the investigation, and the full report was never released."}, {"i": 4, "start": 52.18, "end": 64.61, "vo_start": 52.48, "vo_end": 64.06, "text": "Whatever you believe, the damage was done. For many viewers, it was no longer about one bad review. It was about whether to believe anything the company said."}], "words": [{"w": "And", "s": 0.6, "e": 0.91}, {"w": "then", "s": 0.96, "e": 1.33}, {"w": "one", "s": 1.38, "e": 1.69}, {"w": "day", "s": 1.74, "e": 2.04}, {"w": "after", "s": 2.09, "e": 2.47}, {"w": "the", "s": 2.52, "e": 2.82}, {"w": "Gamers", "s": 2.87, "e": 3.28}, {"w": "Nexus", "s": 3.33, "e": 3.71}, {"w": "video", "s": 3.75, "e": 4.17}, {"w": "a", "s": 4.21, "e": 4.45}, {"w": "former", "s": 4.5, "e": 4.91}, {"w": "employee", "s": 4.96, "e": 5.44}, {"w": "posted", "s": 5.49, "e": 5.9}, {"w": "a", "s": 5.95, "e": 6.19}, {"w": "long", "s": 6.24, "e": 6.58}, {"w": "thread", "s": 6.62, "e": 7.04}, {"w": "about", "s": 7.08, "e": 7.46}, {"w": "why", "s": 7.51, "e": 7.81}, {"w": "she", "s": 7.87, "e": 8.17}, {"w": "had", "s": 8.22, "e": 8.53}, {"w": "left.", "s": 8.58, "e": 8.95}, {"w": "Madison", "s": 9.55, "e": 10.0}, {"w": "Reeve", "s": 10.05, "e": 10.42}, {"w": "alleged", "s": 10.47, "e": 10.92}, {"w": "she", "s": 10.97, "e": 11.27}, {"w": "was", "s": 11.32, "e": 11.63}, {"w": "belittled", "s": 11.68, "e": 12.19}, {"w": "by", "s": 12.24, "e": 12.51}, {"w": "managers", "s": 12.56, "e": 13.08}, {"w": "buried", "s": 13.13, "e": 13.54}, {"w": "under", "s": 13.59, "e": 13.96}, {"w": "an", "s": 14.01, "e": 14.28}, {"w": "impossible", "s": 14.33, "e": 14.88}, {"w": "workload", "s": 14.93, "e": 15.45}, {"w": "and", "s": 15.5, "e": 15.8}, {"w": "that", "s": 15.85, "e": 16.19}, {"w": "she", "s": 16.24, "e": 16.55}, {"w": "faced", "s": 16.6, "e": 16.97}, {"w": "inappropriate", "s": 17.02, "e": 17.68}, {"w": "comments.", "s": 17.73, "e": 18.24}, {"w": "Every", "s": 18.29, "e": 18.67}, {"w": "one", "s": 18.72, "e": 19.02}, {"w": "of", "s": 19.07, "e": 19.34}, {"w": "those", "s": 19.39, "e": 19.77}, {"w": "claims", "s": 19.82, "e": 20.23}, {"w": "was", "s": 20.28, "e": 20.58}, {"w": "an", "s": 20.63, "e": 20.9}, {"w": "allegation", "s": 20.95, "e": 21.54}, {"w": "and", "s": 21.59, "e": 21.89}, {"w": "the", "s": 21.94, "e": 22.25}, {"w": "company", "s": 22.3, "e": 22.74}, {"w": "disputed", "s": 22.79, "e": 23.27}, {"w": "them.", "s": 23.32, "e": 23.7}, {"w": "Fans", "s": 24.3, "e": 24.64}, {"w": "were", "s": 24.69, "e": 25.03}, {"w": "furious.", "s": 25.08, "e": 25.56}, {"w": "The", "s": 25.61, "e": 25.91}, {"w": "main", "s": 25.96, "e": 26.3}, {"w": "channel", "s": 26.35, "e": 26.8}, {"w": "lost", "s": 26.85, "e": 27.19}, {"w": "around", "s": 27.24, "e": 27.65}, {"w": "two", "s": 27.7, "e": 28.0}, {"w": "hundred", "s": 28.05, "e": 28.5}, {"w": "thousand", "s": 28.55, "e": 29.03}, {"w": "subscribers", "s": 29.08, "e": 29.66}, {"w": "that", "s": 29.71, "e": 30.05}, {"w": "August", "s": 30.1, "e": 30.51}, {"w": "alone", "s": 30.56, "e": 30.97}, {"w": "and", "s": 31.02, "e": 31.33}, {"w": "the", "s": 31.38, "e": 31.68}, {"w": "company", "s": 31.73, "e": 32.18}, {"w": "hired", "s": 32.23, "e": 32.6}, {"w": "an", "s": 32.65, "e": 32.92}, {"w": "outside", "s": 32.97, "e": 33.42}, {"w": "law", "s": 33.47, "e": 33.77}, {"w": "firm", "s": 33.82, "e": 34.16}, {"w": "to", "s": 34.21, "e": 34.48}, {"w": "investigate.", "s": 34.53, "e": 35.15}, {"w": "In", "s": 35.75, "e": 36.02}, {"w": "May", "s": 36.07, "e": 36.38}, {"w": "twenty", "s": 36.43, "e": 36.84}, {"w": "twenty-four", "s": 36.89, "e": 37.51}, {"w": "the", "s": 37.56, "e": 37.86}, {"w": "company", "s": 37.91, "e": 38.36}, {"w": "published", "s": 38.41, "e": 38.92}, {"w": "a", "s": 38.97, "e": 39.21}, {"w": "summary.", "s": 39.26, "e": 39.73}, {"w": "It", "s": 39.79, "e": 40.06}, {"w": "said", "s": 40.11, "e": 40.45}, {"w": "the", "s": 40.5, "e": 40.8}, {"w": "claims", "s": 40.85, "e": 41.26}, {"w": "of", "s": 41.31, "e": 41.58}, {"w": "bullying", "s": 41.63, "e": 42.11}, {"w": "and", "s": 42.16, "e": 42.47}, {"w": "harassment", "s": 42.52, "e": 43.06}, {"w": "were", "s": 43.12, "e": 43.46}, {"w": "not", "s": 43.51, "e": 43.81}, {"w": "substantiated.", "s": 43.86, "e": 44.55}, {"w": "Critics", "s": 44.6, "e": 45.05}, {"w": "pointed", "s": 45.09, "e": 45.54}, {"w": "out", "s": 45.59, "e": 45.89}, {"w": "that", "s": 45.94, "e": 46.28}, {"w": "the", "s": 46.33, "e": 46.64}, {"w": "company", "s": 46.69, "e": 47.13}, {"w": "paid", "s": 47.18, "e": 47.52}, {"w": "for", "s": 47.57, "e": 47.88}, {"w": "the", "s": 47.93, "e": 48.23}, {"w": "investigation", "s": 48.28, "e": 48.97}, {"w": "and", "s": 49.02, "e": 49.33}, {"w": "the", "s": 49.38, "e": 49.68}, {"w": "full", "s": 49.73, "e": 50.07}, {"w": "report", "s": 50.12, "e": 50.53}, {"w": "was", "s": 50.58, "e": 50.89}, {"w": "never", "s": 50.94, "e": 51.31}, {"w": "released.", "s": 51.36, "e": 51.88}, {"w": "Whatever", "s": 52.48, "e": 52.96}, {"w": "you", "s": 53.01, "e": 53.31}, {"w": "believe", "s": 53.36, "e": 53.84}, {"w": "the", "s": 53.89, "e": 54.2}, {"w": "damage", "s": 54.25, "e": 54.66}, {"w": "was", "s": 54.71, "e": 55.01}, {"w": "done.", "s": 55.06, "e": 55.44}, {"w": "For", "s": 55.49, "e": 55.79}, {"w": "many", "s": 55.84, "e": 56.18}, {"w": "viewers", "s": 56.23, "e": 56.71}, {"w": "it", "s": 56.76, "e": 57.03}, {"w": "was", "s": 57.08, "e": 57.39}, {"w": "no", "s": 57.44, "e": 57.71}, {"w": "longer", "s": 57.76, "e": 58.17}, {"w": "about", "s": 58.22, "e": 58.59}, {"w": "one", "s": 58.64, "e": 58.95}, {"w": "bad", "s": 59.0, "e": 59.3}, {"w": "review.", "s": 59.35, "e": 59.8}, {"w": "It", "s": 59.85, "e": 60.12}, {"w": "was", "s": 60.17, "e": 60.47}, {"w": "about", "s": 60.52, "e": 60.9}, {"w": "whether", "s": 60.95, "e": 61.39}, {"w": "to", "s": 61.44, "e": 61.71}, {"w": "believe", "s": 61.76, "e": 62.21}, {"w": "anything", "s": 62.26, "e": 62.74}, {"w": "the", "s": 62.79, "e": 63.09}, {"w": "company", "s": 63.14, "e": 63.59}, {"w": "said.", "s": 63.64, "e": 64.01}], "estimated": true}
+window.TIMING={
+"dur": 49.804,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 6.56,
+"text": "And then, one day after the Gamers Nexus video, a former employee posted a long thread about why she had left.",
+"end": 6.835
+},
+{
+"i": 2,
+"start": 6.835,
+"vo_start": 7.11,
+"vo_end": 18.005,
+"text": "Madison Reeve alleged she was belittled by managers, buried under an impossible workload, and that she faced inappropriate comments. Every one of those claims was an allegation, and the company disputed them.",
+"end": 18.28
+},
+{
+"i": 3,
+"start": 18.28,
+"vo_start": 18.555,
+"vo_end": 27.115,
+"text": "Fans were furious. The main channel lost around two hundred thousand subscribers that August alone, and the company hired an outside law firm to investigate.",
+"end": 27.39
+},
+{
+"i": 4,
+"start": 27.39,
+"vo_start": 27.665,
+"vo_end": 39.465,
+"text": "In May twenty twenty-four, the company published a summary. It said the claims of bullying and harassment were not substantiated. Critics pointed out that the company paid for the investigation, and the full report was never released.",
+"end": 39.74
+},
+{
+"i": 5,
+"start": 39.74,
+"vo_start": 40.015,
+"vo_end": 48.854,
+"text": "Whatever you believe, the damage was done. For many viewers, it was no longer about one bad review. It was about whether to believe anything the company said.",
+"end": 49.804
+}
+],
+"words": [
+{
+"w": "And",
+"s": 0.6,
+"e": 0.8
+},
+{
+"w": "then,",
+"s": 0.6,
+"e": 1.36
+},
+{
+"w": "one",
+"s": 0.96,
+"e": 1.6
+},
+{
+"w": "day",
+"s": 1.36,
+"e": 1.92
+},
+{
+"w": "after",
+"s": 1.6,
+"e": 2.12
+},
+{
+"w": "the",
+"s": 1.92,
+"e": 2.38
+},
+{
+"w": "Gamers",
+"s": 2.12,
+"e": 2.74
+},
+{
+"w": "Nexus",
+"s": 2.38,
+"e": 3.14
+},
+{
+"w": "video,",
+"s": 2.74,
+"e": 3.48
+},
+{
+"w": "a",
+"s": 3.48,
+"e": 3.72
+},
+{
+"w": "former",
+"s": 3.48,
+"e": 4.14
+},
+{
+"w": "employee",
+"s": 3.72,
+"e": 4.52
+},
+{
+"w": "posted",
+"s": 4.14,
+"e": 4.84
+},
+{
+"w": "a",
+"s": 4.52,
+"e": 5.04
+},
+{
+"w": "long",
+"s": 4.84,
+"e": 5.34
+},
+{
+"w": "thread",
+"s": 5.04,
+"e": 5.62
+},
+{
+"w": "about",
+"s": 5.34,
+"e": 5.88
+},
+{
+"w": "why",
+"s": 5.62,
+"e": 6.04
+},
+{
+"w": "she",
+"s": 5.88,
+"e": 6.2
+},
+{
+"w": "had",
+"s": 6.04,
+"e": 6.44
+},
+{
+"w": "left.",
+"s": 6.2,
+"e": 6.44
+},
+{
+"w": "Madison",
+"s": 7.11,
+"e": 7.545
+},
+{
+"w": "Reeve",
+"s": 7.11,
+"e": 7.865
+},
+{
+"w": "alleged",
+"s": 7.545,
+"e": 8.065
+},
+{
+"w": "she",
+"s": 7.865,
+"e": 8.345
+},
+{
+"w": "was",
+"s": 8.065,
+"e": 8.465
+},
+{
+"w": "belittled",
+"s": 8.345,
+"e": 8.865
+},
+{
+"w": "by",
+"s": 8.465,
+"e": 9.005
+},
+{
+"w": "managers,",
+"s": 8.865,
+"e": 9.425
+},
+{
+"w": "buried",
+"s": 9.005,
+"e": 9.925
+},
+{
+"w": "under",
+"s": 9.825,
+"e": 10.225
+},
+{
+"w": "an",
+"s": 9.925,
+"e": 10.365
+},
+{
+"w": "impossible",
+"s": 10.225,
+"e": 10.725
+},
+{
+"w": "workload,",
+"s": 10.365,
+"e": 11.885
+},
+{
+"w": "and",
+"s": 11.285,
+"e": 12.005
+},
+{
+"w": "that",
+"s": 11.885,
+"e": 12.165
+},
+{
+"w": "she",
+"s": 12.005,
+"e": 12.445
+},
+{
+"w": "faced",
+"s": 12.165,
+"e": 12.445
+},
+{
+"w": "inappropriate",
+"s": 12.165,
+"e": 12.985
+},
+{
+"w": "comments.",
+"s": 12.445,
+"e": 13.585
+},
+{
+"w": "Every",
+"s": 12.985,
+"e": 14.545
+},
+{
+"w": "one",
+"s": 14.305,
+"e": 14.765
+},
+{
+"w": "of",
+"s": 14.545,
+"e": 14.885
+},
+{
+"w": "those",
+"s": 14.765,
+"e": 15.125
+},
+{
+"w": "claims",
+"s": 14.885,
+"e": 15.405
+},
+{
+"w": "was",
+"s": 15.125,
+"e": 15.685
+},
+{
+"w": "an",
+"s": 15.405,
+"e": 15.825
+},
+{
+"w": "allegation,",
+"s": 15.685,
+"e": 16.625
+},
+{
+"w": "and",
+"s": 16.165,
+"e": 16.745
+},
+{
+"w": "the",
+"s": 16.625,
+"e": 16.985
+},
+{
+"w": "company",
+"s": 16.745,
+"e": 17.465
+},
+{
+"w": "disputed",
+"s": 16.985,
+"e": 17.805
+},
+{
+"w": "them.",
+"s": 17.465,
+"e": 17.805
+},
+{
+"w": "Fans",
+"s": 18.555,
+"e": 18.855
+},
+{
+"w": "were",
+"s": 18.555,
+"e": 19.095
+},
+{
+"w": "furious.",
+"s": 18.855,
+"e": 19.515
+},
+{
+"w": "The",
+"s": 19.095,
+"e": 20.555
+},
+{
+"w": "main",
+"s": 20.435,
+"e": 20.755
+},
+{
+"w": "channel",
+"s": 20.555,
+"e": 20.995
+},
+{
+"w": "lost",
+"s": 20.755,
+"e": 21.295
+},
+{
+"w": "around",
+"s": 20.995,
+"e": 21.555
+},
+{
+"w": "two",
+"s": 21.295,
+"e": 21.555
+},
+{
+"w": "hundred",
+"s": 21.295,
+"e": 22.315
+},
+{
+"w": "thousand",
+"s": 21.895,
+"e": 22.835
+},
+{
+"w": "subscribers",
+"s": 22.315,
+"e": 23.715
+},
+{
+"w": "that",
+"s": 23.435,
+"e": 23.715
+},
+{
+"w": "August",
+"s": 23.435,
+"e": 24.035
+},
+{
+"w": "alone,",
+"s": 23.715,
+"e": 24.675
+},
+{
+"w": "and",
+"s": 24.575,
+"e": 24.895
+},
+{
+"w": "the",
+"s": 24.675,
+"e": 24.895
+},
+{
+"w": "company",
+"s": 24.675,
+"e": 25.235
+},
+{
+"w": "hired",
+"s": 24.895,
+"e": 25.395
+},
+{
+"w": "an",
+"s": 25.235,
+"e": 25.735
+},
+{
+"w": "outside",
+"s": 25.395,
+"e": 25.975
+},
+{
+"w": "law",
+"s": 25.735,
+"e": 26.195
+},
+{
+"w": "firm",
+"s": 25.975,
+"e": 26.375
+},
+{
+"w": "to",
+"s": 26.195,
+"e": 26.795
+},
+{
+"w": "investigate.",
+"s": 26.375,
+"e": 26.795
+},
+{
+"w": "In",
+"s": 27.665,
+"e": 27.865
+},
+{
+"w": "May",
+"s": 27.665,
+"e": 28.065
+},
+{
+"w": "twenty",
+"s": 27.865,
+"e": 28.925
+},
+{
+"w": "twenty-four,",
+"s": 28.885,
+"e": 29.545
+},
+{
+"w": "the",
+"s": 29.165,
+"e": 29.545
+},
+{
+"w": "company",
+"s": 29.165,
+"e": 29.765
+},
+{
+"w": "published",
+"s": 29.545,
+"e": 30.025
+},
+{
+"w": "a",
+"s": 29.765,
+"e": 30.945
+},
+{
+"w": "summary.",
+"s": 30.825,
+"e": 31.545
+},
+{
+"w": "It",
+"s": 31.205,
+"e": 31.805
+},
+{
+"w": "said",
+"s": 31.545,
+"e": 31.805
+},
+{
+"w": "the",
+"s": 31.545,
+"e": 32.025
+},
+{
+"w": "claims",
+"s": 31.805,
+"e": 32.365
+},
+{
+"w": "of",
+"s": 32.025,
+"e": 32.365
+},
+{
+"w": "bullying",
+"s": 32.025,
+"e": 32.965
+},
+{
+"w": "and",
+"s": 32.585,
+"e": 32.965
+},
+{
+"w": "harassment",
+"s": 32.585,
+"e": 33.465
+},
+{
+"w": "were",
+"s": 33.265,
+"e": 34.405
+},
+{
+"w": "not",
+"s": 33.465,
+"e": 34.405
+},
+{
+"w": "substantiated.",
+"s": 33.465,
+"e": 35.165
+},
+{
+"w": "Critics",
+"s": 35.085,
+"e": 35.465
+},
+{
+"w": "pointed",
+"s": 35.165,
+"e": 35.885
+},
+{
+"w": "out",
+"s": 35.725,
+"e": 35.885
+},
+{
+"w": "that",
+"s": 35.725,
+"e": 36.245
+},
+{
+"w": "the",
+"s": 36.025,
+"e": 36.245
+},
+{
+"w": "company",
+"s": 36.025,
+"e": 36.525
+},
+{
+"w": "paid",
+"s": 36.245,
+"e": 36.745
+},
+{
+"w": "for",
+"s": 36.525,
+"e": 36.845
+},
+{
+"w": "the",
+"s": 36.745,
+"e": 37.325
+},
+{
+"w": "investigation,",
+"s": 36.845,
+"e": 37.865
+},
+{
+"w": "and",
+"s": 37.325,
+"e": 37.945
+},
+{
+"w": "the",
+"s": 37.865,
+"e": 38.105
+},
+{
+"w": "full",
+"s": 37.945,
+"e": 38.405
+},
+{
+"w": "report",
+"s": 38.105,
+"e": 38.545
+},
+{
+"w": "was",
+"s": 38.405,
+"e": 38.745
+},
+{
+"w": "never",
+"s": 38.545,
+"e": 39.105
+},
+{
+"w": "released.",
+"s": 38.745,
+"e": 39.105
+},
+{
+"w": "Whatever",
+"s": 40.015,
+"e": 40.374
+},
+{
+"w": "you",
+"s": 40.374,
+"e": 40.614
+},
+{
+"w": "believe,",
+"s": 40.614,
+"e": 40.854
+},
+{
+"w": "the",
+"s": 41.054,
+"e": 41.154
+},
+{
+"w": "damage",
+"s": 41.154,
+"e": 41.374
+},
+{
+"w": "was",
+"s": 41.374,
+"e": 41.554
+},
+{
+"w": "done.",
+"s": 41.554,
+"e": 41.814
+},
+{
+"w": "For",
+"s": 42.554,
+"e": 42.694
+},
+{
+"w": "many",
+"s": 42.694,
+"e": 42.874
+},
+{
+"w": "viewers,",
+"s": 42.874,
+"e": 43.234
+},
+{
+"w": "it",
+"s": 43.574,
+"e": 43.674
+},
+{
+"w": "was",
+"s": 43.674,
+"e": 43.814
+},
+{
+"w": "no",
+"s": 43.814,
+"e": 43.994
+},
+{
+"w": "longer",
+"s": 43.994,
+"e": 44.294
+},
+{
+"w": "about",
+"s": 44.294,
+"e": 44.554
+},
+{
+"w": "one",
+"s": 44.554,
+"e": 44.854
+},
+{
+"w": "bad",
+"s": 44.854,
+"e": 45.114
+},
+{
+"w": "review.",
+"s": 45.114,
+"e": 45.414
+},
+{
+"w": "It",
+"s": 46.234,
+"e": 46.394
+},
+{
+"w": "was",
+"s": 46.394,
+"e": 46.554
+},
+{
+"w": "about",
+"s": 46.554,
+"e": 46.814
+},
+{
+"w": "whether",
+"s": 46.814,
+"e": 46.994
+},
+{
+"w": "to",
+"s": 46.994,
+"e": 47.234
+},
+{
+"w": "believe",
+"s": 47.234,
+"e": 47.454
+},
+{
+"w": "anything",
+"s": 47.454,
+"e": 47.794
+},
+{
+"w": "the",
+"s": 47.794,
+"e": 48.054
+},
+{
+"w": "company",
+"s": 48.054,
+"e": 48.274
+},
+{
+"w": "said.",
+"s": 48.274,
+"e": 48.614
+}
+]
+}

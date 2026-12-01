@@ -1,1 +1,840 @@
-window.TIMING={"dur": 71.04, "shots": [{"i": 0, "start": 0, "end": 11.93, "vo_start": 0.6, "vo_end": 11.68, "text": "Just before Christmas twenty twenty-four, a YouTuber called MegaLag posted a video about Honey, the free browser extension that promised to find you coupon codes."}, {"i": 1, "start": 11.93, "end": 24.63, "vo_start": 12.23, "vo_end": 24.38, "text": "His claim: when you clicked a creator's affiliate link, Honey could quietly swap in its own tag at checkout, taking the commission that should have gone to the creator."}, {"i": 2, "start": 24.63, "end": 39.2, "vo_start": 24.93, "vo_end": 38.95, "text": "Linus's company had been one of Honey's biggest promoters, with around a hundred and sixty sponsored segments. And it had quietly dropped the sponsor back in twenty twenty-two, over exactly this problem."}, {"i": 3, "start": 39.2, "end": 47.86, "vo_start": 39.5, "vo_end": 47.61, "text": "They never warned viewers. Asked why, Linus said telling everyone to uninstall it wouldn't have gone well for him."}, {"i": 4, "start": 47.86, "end": 58.08, "vo_start": 48.16, "vo_end": 57.83, "text": "Right-to-repair campaigner Louis Rossman tore into that answer. It isn't about you, he said. You gave that up when you took the money."}, {"i": 5, "start": 58.08, "end": 71.04, "vo_start": 58.38, "vo_end": 70.49, "text": "By the autumn of twenty twenty-five, views on the channel were down sharply. On his own show, Linus blamed people who had, in his words, poisoned opinion against them."}], "words": [{"w": "Just", "s": 0.6, "e": 0.94}, {"w": "before", "s": 0.99, "e": 1.4}, {"w": "Christmas", "s": 1.45, "e": 1.97}, {"w": "twenty", "s": 2.02, "e": 2.43}, {"w": "twenty-four", "s": 2.48, "e": 3.1}, {"w": "a", "s": 3.15, "e": 3.38}, {"w": "YouTuber", "s": 3.43, "e": 3.91}, {"w": "called", "s": 3.96, "e": 4.37}, {"w": "MegaLag", "s": 4.42, "e": 4.87}, {"w": "posted", "s": 4.92, "e": 5.33}, {"w": "a", "s": 5.38, "e": 5.61}, {"w": "video", "s": 5.66, "e": 6.04}, {"w": "about", "s": 6.09, "e": 6.46}, {"w": "Honey", "s": 6.51, "e": 6.92}, {"w": "the", "s": 6.97, "e": 7.28}, {"w": "free", "s": 7.33, "e": 7.67}, {"w": "browser", "s": 7.72, "e": 8.16}, {"w": "extension", "s": 8.21, "e": 8.73}, {"w": "that", "s": 8.78, "e": 9.12}, {"w": "promised", "s": 9.17, "e": 9.65}, {"w": "to", "s": 9.7, "e": 9.96}, {"w": "find", "s": 10.02, "e": 10.36}, {"w": "you", "s": 10.41, "e": 10.71}, {"w": "coupon", "s": 10.76, "e": 11.17}, {"w": "codes.", "s": 11.22, "e": 11.63}, {"w": "His", "s": 12.23, "e": 12.54}, {"w": "claim", "s": 12.59, "e": 13.0}, {"w": "when", "s": 13.05, "e": 13.39}, {"w": "you", "s": 13.44, "e": 13.74}, {"w": "clicked", "s": 13.79, "e": 14.24}, {"w": "a", "s": 14.29, "e": 14.52}, {"w": "creator's", "s": 14.57, "e": 15.09}, {"w": "affiliate", "s": 15.14, "e": 15.65}, {"w": "link", "s": 15.7, "e": 16.08}, {"w": "Honey", "s": 16.13, "e": 16.5}, {"w": "could", "s": 16.55, "e": 16.93}, {"w": "quietly", "s": 16.98, "e": 17.42}, {"w": "swap", "s": 17.47, "e": 17.81}, {"w": "in", "s": 17.86, "e": 18.13}, {"w": "its", "s": 18.18, "e": 18.49}, {"w": "own", "s": 18.54, "e": 18.84}, {"w": "tag", "s": 18.89, "e": 19.2}, {"w": "at", "s": 19.25, "e": 19.52}, {"w": "checkout", "s": 19.57, "e": 20.08}, {"w": "taking", "s": 20.13, "e": 20.54}, {"w": "the", "s": 20.59, "e": 20.9}, {"w": "commission", "s": 20.95, "e": 21.5}, {"w": "that", "s": 21.55, "e": 21.89}, {"w": "should", "s": 21.94, "e": 22.35}, {"w": "have", "s": 22.4, "e": 22.74}, {"w": "gone", "s": 22.79, "e": 23.13}, {"w": "to", "s": 23.18, "e": 23.45}, {"w": "the", "s": 23.5, "e": 23.8}, {"w": "creator.", "s": 23.85, "e": 24.33}, {"w": "Linus's", "s": 24.93, "e": 25.38}, {"w": "company", "s": 25.43, "e": 25.87}, {"w": "had", "s": 25.92, "e": 26.23}, {"w": "been", "s": 26.28, "e": 26.62}, {"w": "one", "s": 26.67, "e": 26.97}, {"w": "of", "s": 27.02, "e": 27.29}, {"w": "Honey's", "s": 27.34, "e": 27.79}, {"w": "biggest", "s": 27.84, "e": 28.28}, {"w": "promoters", "s": 28.33, "e": 28.88}, {"w": "with", "s": 28.93, "e": 29.27}, {"w": "around", "s": 29.32, "e": 29.73}, {"w": "a", "s": 29.78, "e": 30.02}, {"w": "hundred", "s": 30.07, "e": 30.51}, {"w": "and", "s": 30.56, "e": 30.87}, {"w": "sixty", "s": 30.92, "e": 31.29}, {"w": "sponsored", "s": 31.34, "e": 31.86}, {"w": "segments.", "s": 31.91, "e": 32.42}, {"w": "And", "s": 32.47, "e": 32.78}, {"w": "it", "s": 32.83, "e": 33.1}, {"w": "had", "s": 33.15, "e": 33.45}, {"w": "quietly", "s": 33.5, "e": 33.95}, {"w": "dropped", "s": 34.0, "e": 34.44}, {"w": "the", "s": 34.49, "e": 34.8}, {"w": "sponsor", "s": 34.85, "e": 35.29}, {"w": "back", "s": 35.34, "e": 35.68}, {"w": "in", "s": 35.73, "e": 36.0}, {"w": "twenty", "s": 36.05, "e": 36.46}, {"w": "twenty-two", "s": 36.51, "e": 37.1}, {"w": "over", "s": 37.15, "e": 37.49}, {"w": "exactly", "s": 37.54, "e": 37.98}, {"w": "this", "s": 38.03, "e": 38.37}, {"w": "problem.", "s": 38.42, "e": 38.9}, {"w": "They", "s": 39.5, "e": 39.84}, {"w": "never", "s": 39.89, "e": 40.27}, {"w": "warned", "s": 40.32, "e": 40.73}, {"w": "viewers.", "s": 40.78, "e": 41.26}, {"w": "Asked", "s": 41.31, "e": 41.68}, {"w": "why", "s": 41.73, "e": 42.07}, {"w": "Linus", "s": 42.12, "e": 42.5}, {"w": "said", "s": 42.55, "e": 42.89}, {"w": "telling", "s": 42.94, "e": 43.38}, {"w": "everyone", "s": 43.43, "e": 43.91}, {"w": "to", "s": 43.96, "e": 44.23}, {"w": "uninstall", "s": 44.28, "e": 44.8}, {"w": "it", "s": 44.84, "e": 45.12}, {"w": "wouldn't", "s": 45.16, "e": 45.64}, {"w": "have", "s": 45.7, "e": 46.04}, {"w": "gone", "s": 46.09, "e": 46.43}, {"w": "well", "s": 46.48, "e": 46.82}, {"w": "for", "s": 46.87, "e": 47.17}, {"w": "him.", "s": 47.22, "e": 47.56}, {"w": "Right-to-repair", "s": 48.16, "e": 48.88}, {"w": "campaigner", "s": 48.93, "e": 49.48}, {"w": "Louis", "s": 49.53, "e": 49.91}, {"w": "Rossman", "s": 49.96, "e": 50.4}, {"w": "tore", "s": 50.45, "e": 50.79}, {"w": "into", "s": 50.84, "e": 51.18}, {"w": "that", "s": 51.23, "e": 51.57}, {"w": "answer.", "s": 51.62, "e": 52.07}, {"w": "It", "s": 52.12, "e": 52.39}, {"w": "isn't", "s": 52.44, "e": 52.81}, {"w": "about", "s": 52.86, "e": 53.24}, {"w": "you", "s": 53.29, "e": 53.63}, {"w": "he", "s": 53.68, "e": 53.95}, {"w": "said.", "s": 54.0, "e": 54.37}, {"w": "You", "s": 54.42, "e": 54.73}, {"w": "gave", "s": 54.78, "e": 55.12}, {"w": "that", "s": 55.17, "e": 55.51}, {"w": "up", "s": 55.56, "e": 55.83}, {"w": "when", "s": 55.88, "e": 56.22}, {"w": "you", "s": 56.27, "e": 56.57}, {"w": "took", "s": 56.62, "e": 56.96}, {"w": "the", "s": 57.01, "e": 57.32}, {"w": "money.", "s": 57.37, "e": 57.78}, {"w": "By", "s": 58.38, "e": 58.65}, {"w": "the", "s": 58.7, "e": 59.0}, {"w": "autumn", "s": 59.05, "e": 59.46}, {"w": "of", "s": 59.51, "e": 59.78}, {"w": "twenty", "s": 59.83, "e": 60.24}, {"w": "twenty-five", "s": 60.29, "e": 60.91}, {"w": "views", "s": 60.96, "e": 61.34}, {"w": "on", "s": 61.39, "e": 61.66}, {"w": "the", "s": 61.71, "e": 62.01}, {"w": "channel", "s": 62.06, "e": 62.51}, {"w": "were", "s": 62.56, "e": 62.9}, {"w": "down", "s": 62.95, "e": 63.29}, {"w": "sharply.", "s": 63.34, "e": 63.82}, {"w": "On", "s": 63.87, "e": 64.14}, {"w": "his", "s": 64.19, "e": 64.49}, {"w": "own", "s": 64.54, "e": 64.85}, {"w": "show", "s": 64.9, "e": 65.27}, {"w": "Linus", "s": 65.32, "e": 65.7}, {"w": "blamed", "s": 65.75, "e": 66.16}, {"w": "people", "s": 66.21, "e": 66.62}, {"w": "who", "s": 66.67, "e": 66.97}, {"w": "had", "s": 67.02, "e": 67.36}, {"w": "in", "s": 67.41, "e": 67.68}, {"w": "his", "s": 67.73, "e": 68.04}, {"w": "words", "s": 68.09, "e": 68.5}, {"w": "poisoned", "s": 68.55, "e": 69.03}, {"w": "opinion", "s": 69.08, "e": 69.52}, {"w": "against", "s": 69.57, "e": 70.02}, {"w": "them.", "s": 70.07, "e": 70.44}], "estimated": true}
+window.TIMING={
+"dur": 55.092,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 8.758,
+"text": "Just before Christmas twenty twenty-four, a YouTuber called MegaLag posted a video about Honey, the free browser extension that promised to find you coupon codes.",
+"end": 9.033
+},
+{
+"i": 2,
+"start": 9.033,
+"vo_start": 9.308,
+"vo_end": 16.707,
+"text": "His claim: when you clicked a creator's affiliate link, Honey could quietly swap in its own tag at checkout, taking the commission that should have gone to the creator.",
+"end": 16.982
+},
+{
+"i": 3,
+"start": 16.982,
+"vo_start": 17.257,
+"vo_end": 27.938,
+"text": "Linus's company had been one of Honey's biggest promoters, with around a hundred and sixty sponsored segments. And it had quietly dropped the sponsor back in twenty twenty-two, over exactly this problem.",
+"end": 28.213
+},
+{
+"i": 4,
+"start": 28.213,
+"vo_start": 28.488,
+"vo_end": 34.648,
+"text": "They never warned viewers. Asked why, Linus said telling everyone to uninstall it wouldn't have gone well for him.",
+"end": 34.923
+},
+{
+"i": 5,
+"start": 34.923,
+"vo_start": 35.198,
+"vo_end": 43.833,
+"text": "Right-to-repair campaigner Louis Rossman tore into that answer. It isn't about you, he said. You gave that up when you took the money.",
+"end": 44.108
+},
+{
+"i": 6,
+"start": 44.108,
+"vo_start": 44.383,
+"vo_end": 54.142,
+"text": "By the autumn of twenty twenty-five, views on the channel were down sharply. On his own show, Linus blamed people who had, in his words, poisoned opinion against them.",
+"end": 55.092
+}
+],
+"words": [
+{
+"w": "Just",
+"s": 0.6,
+"e": 0.878
+},
+{
+"w": "before",
+"s": 0.6,
+"e": 1.158
+},
+{
+"w": "Christmas",
+"s": 0.878,
+"e": 1.458
+},
+{
+"w": "twenty",
+"s": 1.158,
+"e": 2.258
+},
+{
+"w": "twenty-four,",
+"s": 1.458,
+"e": 3.178
+},
+{
+"w": "a",
+"s": 2.798,
+"e": 3.418
+},
+{
+"w": "YouTuber",
+"s": 3.178,
+"e": 3.978
+},
+{
+"w": "called",
+"s": 3.418,
+"e": 4.318
+},
+{
+"w": "MegaLag",
+"s": 3.978,
+"e": 4.538
+},
+{
+"w": "posted",
+"s": 4.318,
+"e": 4.678
+},
+{
+"w": "a",
+"s": 4.538,
+"e": 4.978
+},
+{
+"w": "video",
+"s": 4.678,
+"e": 5.178
+},
+{
+"w": "about",
+"s": 4.978,
+"e": 5.178
+},
+{
+"w": "Honey,",
+"s": 4.978,
+"e": 5.958
+},
+{
+"w": "the",
+"s": 5.778,
+"e": 6.238
+},
+{
+"w": "free",
+"s": 5.958,
+"e": 6.238
+},
+{
+"w": "browser",
+"s": 5.958,
+"e": 6.638
+},
+{
+"w": "extension",
+"s": 6.238,
+"e": 6.978
+},
+{
+"w": "that",
+"s": 6.638,
+"e": 7.178
+},
+{
+"w": "promised",
+"s": 6.978,
+"e": 7.398
+},
+{
+"w": "to",
+"s": 7.178,
+"e": 7.598
+},
+{
+"w": "find",
+"s": 7.398,
+"e": 7.758
+},
+{
+"w": "you",
+"s": 7.598,
+"e": 8.018
+},
+{
+"w": "coupon",
+"s": 7.758,
+"e": 8.378
+},
+{
+"w": "codes.",
+"s": 8.018,
+"e": 8.378
+},
+{
+"w": "His",
+"s": 9.308,
+"e": 9.647
+},
+{
+"w": "claim:",
+"s": 9.308,
+"e": 9.867
+},
+{
+"w": "when",
+"s": 9.647,
+"e": 10.227
+},
+{
+"w": "you",
+"s": 10.107,
+"e": 10.367
+},
+{
+"w": "clicked",
+"s": 10.227,
+"e": 10.747
+},
+{
+"w": "a",
+"s": 10.507,
+"e": 10.747
+},
+{
+"w": "creator's",
+"s": 10.507,
+"e": 11.347
+},
+{
+"w": "affiliate",
+"s": 10.967,
+"e": 11.687
+},
+{
+"w": "link,",
+"s": 11.347,
+"e": 12.007
+},
+{
+"w": "Honey",
+"s": 11.987,
+"e": 12.247
+},
+{
+"w": "could",
+"s": 12.007,
+"e": 12.567
+},
+{
+"w": "quietly",
+"s": 12.247,
+"e": 12.887
+},
+{
+"w": "swap",
+"s": 12.567,
+"e": 13.047
+},
+{
+"w": "in",
+"s": 12.887,
+"e": 13.187
+},
+{
+"w": "its",
+"s": 13.047,
+"e": 13.347
+},
+{
+"w": "own",
+"s": 13.187,
+"e": 13.567
+},
+{
+"w": "tag",
+"s": 13.347,
+"e": 13.727
+},
+{
+"w": "at",
+"s": 13.567,
+"e": 14.027
+},
+{
+"w": "checkout,",
+"s": 13.727,
+"e": 14.627
+},
+{
+"w": "taking",
+"s": 14.447,
+"e": 14.847
+},
+{
+"w": "the",
+"s": 14.627,
+"e": 15.107
+},
+{
+"w": "commission",
+"s": 14.847,
+"e": 15.367
+},
+{
+"w": "that",
+"s": 15.107,
+"e": 15.487
+},
+{
+"w": "should",
+"s": 15.367,
+"e": 15.667
+},
+{
+"w": "have",
+"s": 15.487,
+"e": 15.867
+},
+{
+"w": "gone",
+"s": 15.667,
+"e": 16.047
+},
+{
+"w": "to",
+"s": 15.867,
+"e": 16.167
+},
+{
+"w": "the",
+"s": 16.047,
+"e": 16.347
+},
+{
+"w": "creator.",
+"s": 16.167,
+"e": 16.347
+},
+{
+"w": "Linus's",
+"s": 17.257,
+"e": 17.758
+},
+{
+"w": "company",
+"s": 17.257,
+"e": 18.158
+},
+{
+"w": "had",
+"s": 17.918,
+"e": 18.158
+},
+{
+"w": "been",
+"s": 17.918,
+"e": 18.598
+},
+{
+"w": "one",
+"s": 18.458,
+"e": 18.598
+},
+{
+"w": "of",
+"s": 18.458,
+"e": 18.758
+},
+{
+"w": "Honey's",
+"s": 18.598,
+"e": 19.238
+},
+{
+"w": "biggest",
+"s": 18.918,
+"e": 19.238
+},
+{
+"w": "promoters,",
+"s": 18.918,
+"e": 19.918
+},
+{
+"w": "with",
+"s": 19.478,
+"e": 19.918
+},
+{
+"w": "around",
+"s": 19.478,
+"e": 20.418
+},
+{
+"w": "a",
+"s": 19.918,
+"e": 20.418
+},
+{
+"w": "hundred",
+"s": 19.918,
+"e": 20.658
+},
+{
+"w": "and",
+"s": 20.418,
+"e": 21.318
+},
+{
+"w": "sixty",
+"s": 20.658,
+"e": 21.858
+},
+{
+"w": "sponsored",
+"s": 21.318,
+"e": 22.438
+},
+{
+"w": "segments.",
+"s": 21.858,
+"e": 23.278
+},
+{
+"w": "And",
+"s": 22.968,
+"e": 23.278
+},
+{
+"w": "it",
+"s": 22.968,
+"e": 23.378
+},
+{
+"w": "had",
+"s": 23.278,
+"e": 23.518
+},
+{
+"w": "quietly",
+"s": 23.378,
+"e": 23.798
+},
+{
+"w": "dropped",
+"s": 23.518,
+"e": 24.118
+},
+{
+"w": "the",
+"s": 23.798,
+"e": 24.118
+},
+{
+"w": "sponsor",
+"s": 23.798,
+"e": 24.598
+},
+{
+"w": "back",
+"s": 24.318,
+"e": 24.598
+},
+{
+"w": "in",
+"s": 24.318,
+"e": 24.918
+},
+{
+"w": "twenty",
+"s": 24.598,
+"e": 25.158
+},
+{
+"w": "twenty-two,",
+"s": 24.918,
+"e": 26.678
+},
+{
+"w": "over",
+"s": 25.738,
+"e": 27.098
+},
+{
+"w": "exactly",
+"s": 26.678,
+"e": 27.418
+},
+{
+"w": "this",
+"s": 27.098,
+"e": 27.758
+},
+{
+"w": "problem.",
+"s": 27.418,
+"e": 27.758
+},
+{
+"w": "They",
+"s": 28.488,
+"e": 29.108
+},
+{
+"w": "never",
+"s": 28.788,
+"e": 29.628
+},
+{
+"w": "warned",
+"s": 29.108,
+"e": 30.088
+},
+{
+"w": "viewers.",
+"s": 29.628,
+"e": 31.188
+},
+{
+"w": "Asked",
+"s": 31.128,
+"e": 31.428
+},
+{
+"w": "why,",
+"s": 31.188,
+"e": 31.848
+},
+{
+"w": "Linus",
+"s": 31.588,
+"e": 31.848
+},
+{
+"w": "said",
+"s": 31.588,
+"e": 32.028
+},
+{
+"w": "telling",
+"s": 31.848,
+"e": 32.368
+},
+{
+"w": "everyone",
+"s": 32.028,
+"e": 32.708
+},
+{
+"w": "to",
+"s": 32.368,
+"e": 32.848
+},
+{
+"w": "uninstall",
+"s": 32.708,
+"e": 33.228
+},
+{
+"w": "it",
+"s": 32.848,
+"e": 33.448
+},
+{
+"w": "wouldn't",
+"s": 33.228,
+"e": 33.688
+},
+{
+"w": "have",
+"s": 33.448,
+"e": 33.808
+},
+{
+"w": "gone",
+"s": 33.688,
+"e": 33.988
+},
+{
+"w": "well",
+"s": 33.808,
+"e": 34.168
+},
+{
+"w": "for",
+"s": 33.988,
+"e": 34.348
+},
+{
+"w": "him.",
+"s": 34.168,
+"e": 34.468
+},
+{
+"w": "Right-to-repair",
+"s": 35.198,
+"e": 36.473
+},
+{
+"w": "campaigner",
+"s": 36.053,
+"e": 36.733
+},
+{
+"w": "Louis",
+"s": 36.473,
+"e": 37.113
+},
+{
+"w": "Rossman",
+"s": 36.733,
+"e": 37.893
+},
+{
+"w": "tore",
+"s": 37.813,
+"e": 38.173
+},
+{
+"w": "into",
+"s": 37.893,
+"e": 38.393
+},
+{
+"w": "that",
+"s": 38.173,
+"e": 38.593
+},
+{
+"w": "answer.",
+"s": 38.393,
+"e": 38.913
+},
+{
+"w": "It",
+"s": 38.593,
+"e": 39.773
+},
+{
+"w": "isn't",
+"s": 39.473,
+"e": 40.013
+},
+{
+"w": "about",
+"s": 39.773,
+"e": 40.213
+},
+{
+"w": "you,",
+"s": 40.013,
+"e": 40.433
+},
+{
+"w": "he",
+"s": 40.213,
+"e": 40.573
+},
+{
+"w": "said.",
+"s": 40.433,
+"e": 40.793
+},
+{
+"w": "You",
+"s": 40.573,
+"e": 41.933
+},
+{
+"w": "gave",
+"s": 41.673,
+"e": 42.153
+},
+{
+"w": "that",
+"s": 41.933,
+"e": 42.393
+},
+{
+"w": "up",
+"s": 42.153,
+"e": 42.593
+},
+{
+"w": "when",
+"s": 42.393,
+"e": 42.853
+},
+{
+"w": "you",
+"s": 42.593,
+"e": 42.993
+},
+{
+"w": "took",
+"s": 42.853,
+"e": 43.113
+},
+{
+"w": "the",
+"s": 42.993,
+"e": 43.293
+},
+{
+"w": "money.",
+"s": 43.113,
+"e": 43.473
+},
+{
+"w": "By",
+"s": 44.383,
+"e": 44.602
+},
+{
+"w": "the",
+"s": 44.383,
+"e": 44.702
+},
+{
+"w": "autumn",
+"s": 44.602,
+"e": 45.002
+},
+{
+"w": "of",
+"s": 44.702,
+"e": 45.242
+},
+{
+"w": "twenty",
+"s": 45.002,
+"e": 45.982
+},
+{
+"w": "twenty-five,",
+"s": 45.982,
+"e": 46.862
+},
+{
+"w": "views",
+"s": 46.742,
+"e": 47.102
+},
+{
+"w": "on",
+"s": 46.862,
+"e": 47.102
+},
+{
+"w": "the",
+"s": 46.862,
+"e": 47.342
+},
+{
+"w": "channel",
+"s": 47.102,
+"e": 48.122
+},
+{
+"w": "were",
+"s": 47.602,
+"e": 48.122
+},
+{
+"w": "down",
+"s": 47.602,
+"e": 48.862
+},
+{
+"w": "sharply.",
+"s": 48.702,
+"e": 49.162
+},
+{
+"w": "On",
+"s": 49.002,
+"e": 49.482
+},
+{
+"w": "his",
+"s": 49.162,
+"e": 49.482
+},
+{
+"w": "own",
+"s": 49.162,
+"e": 50.402
+},
+{
+"w": "show,",
+"s": 49.922,
+"e": 50.982
+},
+{
+"w": "Linus",
+"s": 50.402,
+"e": 50.982
+},
+{
+"w": "blamed",
+"s": 50.402,
+"e": 51.342
+},
+{
+"w": "people",
+"s": 50.982,
+"e": 51.802
+},
+{
+"w": "who",
+"s": 51.562,
+"e": 51.802
+},
+{
+"w": "had,",
+"s": 51.562,
+"e": 52.182
+},
+{
+"w": "in",
+"s": 52.042,
+"e": 52.182
+},
+{
+"w": "his",
+"s": 52.042,
+"e": 52.442
+},
+{
+"w": "words,",
+"s": 52.182,
+"e": 53.422
+},
+{
+"w": "poisoned",
+"s": 52.882,
+"e": 53.422
+},
+{
+"w": "opinion",
+"s": 53.422,
+"e": 53.682
+},
+{
+"w": "against",
+"s": 53.422,
+"e": 53.922
+},
+{
+"w": "them.",
+"s": 53.682,
+"e": 53.922
+}
+]
+}

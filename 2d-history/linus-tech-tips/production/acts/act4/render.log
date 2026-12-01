@@ -1,0 +1,14 @@
+frames 150/1494  25 ms/frame
+frames 300/1494  31 ms/frame
+frames 450/1494  42 ms/frame
+frames 600/1494  48 ms/frame
+frames 750/1494  44 ms/frame
+frames 900/1494  43 ms/frame
+frames 1050/1494  43 ms/frame
+frames 1200/1494  44 ms/frame
+frames 1350/1494  44 ms/frame
+DONE 1494 frames 49.80s
+/home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed linus-tech-tips/production/acts/act4/mix.wav 49.80s
+WROTE linus-tech-tips/production/acts/act4/act4.mp4

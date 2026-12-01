@@ -132,7 +132,7 @@ window.SHOTS = [
           // wall screen: verdict, then the auction lot
           c.save(); c.beginPath(); c.rect(696, 256, 816, 446); c.clip(); c.fillStyle = '#0c0e18'; c.fillRect(696, 256, 816, 446);
           if (lt < tAu - .2) { if (lt > tRe) { txt(c, 'THE REVIEW', 1104, 330, 46, '#aab', 'center', 'Oswald'); const a = pop(lt, tBa, .35); c.save(); c.translate(1104, 450); c.scale(a, a); txt(c, 'BAD PRODUCT', 0, 0, 96, '#ff5a4a', 'center', 'Anton'); c.restore(); if (lt > tNo) txt(c, "DON'T BUY IT", 1104, 590, 64, '#fff', 'center', 'Anton'); } }
-          else { txt(c, 'CHARITY AUCTION', 1104, 320, 52, GOLD, 'center', 'Anton'); txt(c, 'LOT: PROTOTYPE WATER BLOCK', 1104, 390, 38, '#fff', 'center', 'Oswald'); JD.counter(c, 1104, 520, 110, 500 + 12000 * E.io(K.seg(lt, tAu, tEv + .2)), '$'); txt(c, 'CURRENT BID', 1104, 620, 32, '#aab', 'center', 'Oswald'); }
+          else { txt(c, 'CHARITY AUCTION', 1104, 320, 52, GOLD, 'center', 'Anton'); txt(c, 'LOT: PROTOTYPE WATER BLOCK', 1104, 390, 38, '#fff', 'center', 'Oswald'); txt(c, K.seg(lt, tAu, tEv + .2) < 1 ? 'BIDDING' + '.'.repeat(1 + Math.floor(lt * 3) % 3) : 'SOLD', 1104, 520, 100, '#fff', 'center', 'Anton'); txt(c, 'PRICE NOT DISCLOSED', 1104, 620, 32, '#aab', 'center', 'Oswald'); }
           c.restore(); TW.glow(c, 1104, 480, 520, lt < tAu - .2 ? '255,80,70' : '255,210,120', .12);
           // spotlight cone + plinth with velvet cushion + the block
           c.save(); c.globalCompositeOperation = 'screen'; const g = c.createLinearGradient(PX, 0, PX, FL); g.addColorStop(0, 'rgba(255,240,200,.02)'); g.addColorStop(1, 'rgba(255,240,200,.2)'); c.fillStyle = g; c.beginPath(); c.moveTo(PX - 40, 0); c.lineTo(PX + 40, 0); c.lineTo(PX + 260, FL); c.lineTo(PX - 260, FL); c.fill(); c.restore();

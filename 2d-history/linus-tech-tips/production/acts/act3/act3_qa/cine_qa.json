@@ -1,0 +1,15 @@
+{
+ "video": "acts/act3/act3.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 47.67,
+   "at": "0:47.7",
+   "detail": "camera still for 3.3 s"
+  }
+ ],
+ "still_share": 0.243,
+ "shots": 14,
+ "median_shot_s": 0.25
+}
