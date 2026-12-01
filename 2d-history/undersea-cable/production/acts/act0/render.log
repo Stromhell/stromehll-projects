@@ -1,0 +1,11 @@
+frames 150/1072  43 ms/frame
+frames 300/1072  43 ms/frame
+frames 450/1072  49 ms/frame
+frames 600/1072  62 ms/frame
+frames 750/1072  73 ms/frame
+frames 900/1072  72 ms/frame
+frames 1050/1072  69 ms/frame
+DONE 1072 frames 35.74s
+/home/user/repo/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed undersea-cable/production/acts/act0/mix.wav 35.74s
