@@ -1,0 +1,519 @@
+{
+ "meta": {
+  "slug": "ksi-sidemen",
+  "prefix": "KS",
+  "title": "Why KSI Really Left the Sidemen",
+  "working_title": "KSI Lost the One Fight He Couldn't Win",
+  "device": "(1) THE RECORD: a boxing-style scorecard HUD (screen top-right) that tallies KSI's wins: Weller W, Logan W, Prime W, then losses tick in red (Fury L, Prime sales L, Misfits L). In the last act a new row appears, 'vs THE SIDEMEN', and the result slot reads 'NO CONTEST' because they never argue back. (2) STORY STAMPS: 'VERSION 1: NOTHING BAD HAPPENED' (May) and 'VERSION 2: TOXIC' (October) stamps land each time KSI's account changes.",
+  "style": "Stormi 2D house style (Gumball-style rig characters on painted plates, same engine as Prime/Jack Doherty/Linus Tech Tips). Real people stylised, no likeness, no real logos (no Sidemen, Prime, Misfits, BGT, YouTube logos; names only as plain text in our own font). KSI's 'physical confrontation' account is shown as HIS CLAIM, with 'SIDEMEN: NO RESPONSE' beside it. Balanced, not a pile-on. Slur shown only as a bleep block, never written or said.",
+  "char_style": "Gumball",
+  "source": "YouTube reference (Stubz, 'KSI's Downfall Is Getting Worse...', youtu.be/WAmEhvb1JpU, 29:15, published 1 Dec 2026, transcript pulled via Pushpam's Chrome 1 Dec 2026). Research only; original script, en-GB. Cross-checked: ITV / NME / Tubefilter (exit 31 May 2026, 'came as a surprise'), Sky Sports (20% Dagenham & Redbridge stake, Mar 2026), Dexerto (exit 'not handled great')."
+ },
+ "stats": {
+  "shots": 39,
+  "words": 1144,
+  "runtime": "7:41",
+  "acts": 7
+ },
+ "acts": [
+  {
+   "name": "Cold open",
+   "folder": "act0-coldopen",
+   "shots": [
+    {
+     "id": "0.01",
+     "type": "MED",
+     "sec": 16.9,
+     "vo": "On the thirty-first of May, twenty twenty-six, KSI sat down in front of a camera and told eighteen million people the hardest thing he'd ever had to say. After twelve years, he was leaving the Sidemen. And, he promised, nothing bad had happened.",
+     "visual": "Creator room at night: a stylised KSI (short black hair, black tee, chain) sits at a desk facing a ring light and a camera on a tripod; he exhales, then speaks; a subscriber counter rolls to 18M; a stamp lands: 'VERSION 1: NOTHING BAD HAPPENED'.",
+     "onscreen": "VERSION 1: NOTHING BAD HAPPENED",
+     "anim": "Slow push-in; ring light flickers on; counter rolls; stamp thumps on 'nothing bad'.",
+     "img": ""
+    },
+    {
+     "id": "0.02",
+     "type": "MED",
+     "sec": 9.1,
+     "vo": "Five months later, he told a very different story. Behind the scenes, he said, things had turned toxic. At one point, physical.",
+     "visual": "Same room, colder light, five months on (calendar flips May -> October); KSI now leans back on a sofa reading comments off a tablet; the first stamp cracks and a second one lands: 'VERSION 2: TOXIC'. A 'HIS CLAIM' tag.",
+     "onscreen": "VERSION 2: TOXIC",
+     "anim": "Calendar pages fly; first stamp cracks; second stamp lands on 'physical' with an impact.",
+     "img": ""
+    },
+    {
+     "id": "0.03",
+     "type": "MED",
+     "sec": 7.5,
+     "vo": "He never said who. He never said when. And the six men he left behind? They've never answered.",
+     "visual": "Painted Sunday-video set: six empty chairs in a row (varied styles), mics on stands; three '?' cards flip up over 'WHO', 'WHEN', 'WHAT'; a 'SIDEMEN: NO RESPONSE' tag fades in.",
+     "onscreen": "SIDEMEN: NO RESPONSE",
+     "anim": "Question cards flip in one by one; slow pan along the empty chairs; dust drifts in the lights.",
+     "img": ""
+    },
+    {
+     "id": "0.04",
+     "type": "MED",
+     "sec": 15.1,
+     "vo": "For a decade, KSI was the loudest voice on British YouTube. He fought Logan Paul, then went into business with him. He sold a drink worth more than a billion dollars a year. He judged Britain's Got Talent.",
+     "visual": "Fast montage on one plate (arena): KSI in boxing gear in a ring under spotlights; cut to a shelf of bright PRIME bottles (plain type, no logo) and a $1.2B counter; cut to a TV talent-show judges' desk with KSI hitting a big gold buzzer. THE RECORD HUD slides in top-right showing 'W W W'.",
+     "onscreen": "THE LOUDEST MAN ON BRITISH YOUTUBE",
+     "anim": "Whip-pans between beats; counter rolls; buzzer flashes gold; HUD ticks W, W, W.",
+     "img": ""
+    },
+    {
+     "id": "0.05",
+     "type": "MED",
+     "sec": 11.7,
+     "vo": "So how does a man who never loses an argument end up losing his oldest friends? To find out, we have to go back to a bedroom in Watford.",
+     "visual": "Title card: 'WHY KSI REALLY LEFT THE SIDEMEN' over a split image: KSI alone on one side, six silhouettes walking away on the other; then the camera dives into a small bedroom window in a Watford terrace at dusk.",
+     "onscreen": "WHY KSI REALLY LEFT THE SIDEMEN",
+     "anim": "Silhouettes walk off; title slams; push through into the window.",
+     "img": ""
+    }
+   ],
+   "sec": 60.3,
+   "words": 150
+  },
+  {
+   "name": "The Bedroom in Watford",
+   "folder": "act1-watford",
+   "shots": [
+    {
+     "id": "1.01",
+     "type": "MED",
+     "sec": 13.2,
+     "vo": "Olajide Olatunji, JJ to his mates, was born in London in nineteen ninety-three and grew up in Watford. His parents came from Nigeria, and they had a plan for him. Doctor. Or lawyer.",
+     "visual": "Teen bedroom in a Watford terrace: a young JJ (school jumper, short hair) at a cluttered desk; his mum and dad lean in the doorway holding a stethoscope card and a lawyer's wig card like suggestions; name tile 'OLAJIDE OLATUNJI \u00b7 JJ'; date tag 1993; small map pin London -> Watford.",
+     "onscreen": "OLAJIDE OLATUNJI \u00b7 'JJ'",
+     "anim": "Parents walk in from the door; cards pop up as thought bubbles; JJ shrugs.",
+     "img": ""
+    },
+    {
+     "id": "1.02",
+     "type": "MED",
+     "sec": 13.6,
+     "vo": "JJ had a different plan. FIFA. He recorded himself pulling off skills, added music, edited it all himself, and uploaded. When he finally turned his face-cam on, at about seventeen, he actually lost subscribers.",
+     "visual": "Close on the CRT-style monitor: a football game with a player doing step-overs; a tiny editing timeline fills with clips; a webcam clicks on; a subscriber counter drops by a few and JJ's jaw drops.",
+     "onscreen": "FACE-CAM ON: SUBSCRIBERS DOWN",
+     "anim": "Timeline clips slide in; webcam light turns red; counter ticks down.",
+     "img": ""
+    },
+    {
+     "id": "1.03",
+     "type": "MED",
+     "sec": 11.3,
+     "vo": "He kept going anyway. By twenty twelve he had a million subscribers, and he left school for YouTube. His parents, who'd paid for a private education, were furious.",
+     "visual": "Counter rolls to 1,000,000 with confetti; JJ drops a school tie in the bin and walks out; dad storms in holding a school fees bill, steam puffs.",
+     "onscreen": "1,000,000 SUBSCRIBERS",
+     "anim": "Counter rolls; tie flutters into the bin; dad's anger puffs.",
+     "img": ""
+    },
+    {
+     "id": "1.04",
+     "type": "MED",
+     "sec": 12.1,
+     "vo": "At Berkhamsted School he'd met a boy called Simon. In October twenty thirteen, Simon, JJ and five other gamers formed a crew in GTA Online. They called it the Sidemen.",
+     "visual": "Night: seven gamers in seven bedrooms shown as a 7-panel grid of headset-wearing silhouettes, all lit by screens; the panels slide together into one group shot; plain-text title 'THE SIDEMEN' rises.",
+     "onscreen": "OCTOBER 2013: THE SIDEMEN",
+     "anim": "Panels slide in from edges and merge; screens flicker; title rises.",
+     "img": ""
+    },
+    {
+     "id": "1.05",
+     "type": "MED",
+     "sec": 18.1,
+     "vo": "Seven friends turned Sunday videos into an empire. A clothing brand. A restaurant chain. A charity football match at Wembley that would raise millions. But JJ was always slightly apart. The biggest name, the loudest voice, and the one who kept looking for a bigger stage.",
+     "visual": "Wembley-style stadium at golden hour: seven stylised friends walk out together in matching kits; icons drop in (hoodie, burger, football, pound coins); JJ steps a pace ahead of the line and looks up at the floodlights.",
+     "onscreen": "SUNDAY VIDEOS \u00b7 CLOTHES \u00b7 RESTAURANTS \u00b7 WEMBLEY",
+     "anim": "Walk-out with crowd roar; icons drop one by one; camera cranes up as JJ steps forward.",
+     "img": ""
+    }
+   ],
+   "sec": 68.3,
+   "words": 171
+  },
+  {
+   "name": "The Fighter",
+   "folder": "act2-fighter",
+   "shots": [
+    {
+     "id": "2.01",
+     "type": "MED",
+     "sec": 12.8,
+     "vo": "In twenty seventeen he nearly walked out. A fake beef with two members turned real, he flew to LA, and talked about leaving. He came back. But he'd found that bigger stage.",
+     "visual": "Living room of a big shared house: JJ grabs a suitcase and walks out of frame left; a plane icon crosses a map London -> LA; then he walks back in, sheepish, and drops the case; a 'BEEF: FAKE -> REAL' tag flips.",
+     "onscreen": "2017: ALMOST GONE",
+     "anim": "Suitcase walk-out; map plane arc; walk-back-in; tag flips.",
+     "img": ""
+    },
+    {
+     "id": "2.02",
+     "type": "MED",
+     "sec": 10.6,
+     "vo": "February twenty eighteen. KSI boxed fellow YouTuber Joe Weller in London. Neither man had boxed before. KSI won in the third round, and millions watched online.",
+     "visual": "Boxing ring, London, packed crowd: KSI (red shorts) vs a stylised Weller (blue shorts, pale, short blond hair); a jab lands, referee waves it off in round 3; view counter rolls up. THE RECORD HUD: 'vs WELLER W'.",
+     "onscreen": "KSI vs WELLER \u00b7 ROUND 3 \u00b7 W",
+     "anim": "Footwork, a combo, Weller stumbles; bell rings; HUD ticks W.",
+     "img": ""
+    },
+    {
+     "id": "2.03",
+     "type": "MED",
+     "sec": 6.0,
+     "vo": "Straight away, he called out the biggest YouTuber in America. Logan Paul said yes.",
+     "visual": "KSI in the ring with a mic pointing straight at the camera; a phone screen slides in with a reply bubble 'YES' from LOGAN PAUL (stylised, swept light-brown hair, white hoodie) who appears on a press stage in a split frame.",
+     "onscreen": "LOGAN PAUL: 'YES'",
+     "anim": "Mic point; split-screen wipe; YES bubble pops with a bass hit.",
+     "img": ""
+    },
+    {
+     "id": "2.04",
+     "type": "MED",
+     "sec": 14.7,
+     "vo": "Their first fight in Manchester ended in a draw. The rematch in Los Angeles, a year later, was a professional bout. KSI won on a split decision. I don't lose, he said. That's just how it is.",
+     "visual": "Arena with giant screens: first a scoreboard 'DRAW \u00b7 MANCHESTER 2018'; then lights change to LA purple, 'SPLIT DECISION \u00b7 KSI'; KSI raises the belt, Logan looks away; quote card 'I DON'T LOSE.' HUD: 'vs LOGAN D, W'.",
+     "onscreen": "'I DON'T LOSE.'",
+     "anim": "Light change between fights; belt lift; confetti; HUD ticks.",
+     "img": ""
+    },
+    {
+     "id": "2.05",
+     "type": "MED",
+     "sec": 10.6,
+     "vo": "And then the strangest twist of all. In January twenty twenty-two, the two men who'd spent eighteen months insulting each other launched a drink together. Prime.",
+     "visual": "Glossy launch stage: KSI and Logan walk in from opposite sides, stop, and shake hands; a giant bottle (plain chunky 'PRIME' type, no logo) rises between them on a platform with smoke.",
+     "onscreen": "JAN 2022: PRIME",
+     "anim": "Walk-ins, handshake on 'together'; bottle rises; smoke and spotlights.",
+     "img": ""
+    },
+    {
+     "id": "2.06",
+     "type": "MED",
+     "sec": 12.4,
+     "vo": "Kids queued outside supermarkets. Bottles were resold for silly money. By twenty twenty-three, Bloomberg reported Prime was on track for one point two billion dollars in sales. KSI was winning everything.",
+     "visual": "Supermarket aisle: a queue of excited kids snakes along the shelves; a reseller holds up a bottle with a big price tag that keeps climbing; a counter rolls to $1.2B. HUD: 'PRIME W'.",
+     "onscreen": "$1.2 BILLION",
+     "anim": "Queue shuffles forward (walk cycles); price tag climbs; counter rolls.",
+     "img": ""
+    }
+   ],
+   "sec": 67.1,
+   "words": 166
+  },
+  {
+   "name": "The Year of Losses",
+   "folder": "act3-losses",
+   "shots": [
+    {
+     "id": "3.01",
+     "type": "MED",
+     "sec": 12.4,
+     "vo": "Then the losses started. In April twenty twenty-three, in a Sidemen video, KSI used an offensive racial term. The video came down. The group called it completely unacceptable, and he apologised.",
+     "visual": "Game-show style set with a letters board: KSI at the desk; a black BLEEP block covers a word card; the 'video' frame on a screen shrinks and is deleted; a statement card 'COMPLETELY UNACCEPTABLE'; KSI at a plain wall reading an apology.",
+     "onscreen": "'COMPLETELY UNACCEPTABLE'",
+     "anim": "Bleep block slams; screen collapses; apology card slides in; KSI's head bows.",
+     "img": ""
+    },
+    {
+     "id": "3.02",
+     "type": "MED",
+     "sec": 9.1,
+     "vo": "That summer, a US senator asked regulators to look at Prime Energy, with two hundred milligrams of caffeine a can. Lawsuits followed.",
+     "visual": "Press podium in Washington style (no flags close-up): a stylised senator points at a giant can graphic; a caffeine bar fills to 200mg; a stack of legal papers thuds onto a desk.",
+     "onscreen": "200mg CAFFEINE",
+     "anim": "Senator points; bar fills; papers thud.",
+     "img": ""
+    },
+    {
+     "id": "3.03",
+     "type": "MED",
+     "sec": 12.4,
+     "vo": "In October, he fought Tommy Fury, the reality star who'd already beaten Jake Paul. KSI lost on points. He appealed. The appeal was rejected. Years later, he still says he won.",
+     "visual": "Arena, Manchester: KSI vs a stylised Fury (tall, dark beard, white shorts); scorecards slide in; 'FURY' highlighted; KSI shakes his head; 'APPEAL: REJECTED' stamp; HUD ticks a red L.",
+     "onscreen": "KSI vs FURY \u00b7 L",
+     "anim": "Exchange of punches; scorecards; appeal stamp; HUD L.",
+     "img": ""
+    },
+    {
+     "id": "3.04",
+     "type": "MED",
+     "sec": 6.4,
+     "vo": "Weeks after the fight, he admitted he was officially burnt out. He kept going anyway.",
+     "visual": "KSI alone on a bench in a dim gym, towel over his head, a battery icon draining to red above him; then he stands and walks off-frame anyway.",
+     "onscreen": "'OFFICIALLY BURNT OUT'",
+     "anim": "Battery drains; slow breathing; stands and walks out.",
+     "img": ""
+    },
+    {
+     "id": "3.05",
+     "type": "MED",
+     "sec": 14.3,
+     "vo": "His song, Thick of It, reached number six in the UK charts, and still became a meme. A kids' lunch kit with Logan and MrBeast drew criticism from other creators, and KSI fired back at them.",
+     "visual": "Chart wall: a music note climbs to No.6; laughing-emoji meme cards swirl round it; a lunch box (plain, no logo) slides in, critic comment cards hit it, KSI swats them back.",
+     "onscreen": "UK No.6 \u00b7 AND A MEME",
+     "anim": "Note climbs; meme cards swirl; swat-back exchange.",
+     "img": ""
+    },
+    {
+     "id": "3.06",
+     "type": "MED",
+     "sec": 15.1,
+     "vo": "Then the money turned. By twenty twenty-five, Forbes estimated Prime's sales at around three hundred million dollars. That's down from one point two billion. And in October twenty twenty-five, his own boxing company, Misfits, removed him as boss.",
+     "visual": "Boardroom: a sales chart line crashes from $1.2B to $300M; a nameplate 'CEO: KSI' is slid off the table by an unseen hand; KSI stands, stunned. HUD ticks two more red L's.",
+     "onscreen": "$1.2BN -> $300M",
+     "anim": "Line crashes with a whoosh-thud; nameplate slides off; HUD L L.",
+     "img": ""
+    }
+   ],
+   "sec": 69.7,
+   "words": 173
+  },
+  {
+   "name": "Leaving the Sidemen",
+   "folder": "act4-leaving",
+   "shots": [
+    {
+     "id": "4.01",
+     "type": "MED",
+     "sec": 19.6,
+     "vo": "By twenty twenty-six, KSI was stepping back from the things that made him. He said he was done with boxing. He became a full-time judge on Britain's Got Talent. And he bought twenty per cent of Dagenham and Redbridge, a non-league club, promising to take them to the Premier League.",
+     "visual": "Three beats on a TV stage then a small football ground: gloves hung on a hook; KSI at a shiny judges' desk; then at a modest stadium terrace holding a scarf ('DAGENHAM & REDBRIDGE' plain text), pointing up at a 'PREMIER LEAGUE' sign far up a ladder of league boards.",
+     "onscreen": "20% OF DAGENHAM & REDBRIDGE",
+     "anim": "Gloves swing; judges' buzzer; ladder of leagues pans up.",
+     "img": ""
+    },
+    {
+     "id": "4.02",
+     "type": "MED",
+     "sec": 15.1,
+     "vo": "At the Sidemen charity match at Wembley that April, he didn't play for the Sidemen at all. He captained the other side, and scored. Two weeks later, he bragged he'd overtaken the group in views on his own.",
+     "visual": "Stadium: KSI in a different-coloured kit with a captain's armband strikes a ball; the net ripples; then a split bar chart 'KSI vs SIDEMEN: VIEWS' with KSI's bar edging past.",
+     "onscreen": "CAPTAIN OF THE OTHER TEAM",
+     "anim": "Run-up and strike; net ripple; crowd roar; bars race.",
+     "img": ""
+    },
+    {
+     "id": "4.03",
+     "type": "MED",
+     "sec": 13.6,
+     "vo": "Then came the thirty-first of May. His leaving video went up on the morning of Soccer Aid, the same day as his final Sidemen video. Some of the boys found out from the internet.",
+     "visual": "Morning: a big upload progress bar hits 100%; phones in several hands buzz with 'KSI LEAVING THE SIDEMEN' notifications; one friend in a car park drops his padel racket.",
+     "onscreen": "31 MAY 2026",
+     "anim": "Upload bar fills; phones buzz in a wave; racket drops.",
+     "img": ""
+    },
+    {
+     "id": "4.04",
+     "type": "MED",
+     "sec": 9.8,
+     "vo": "His brother Deji confirmed it within hours. Even Logan Paul thought it was a stunt, until he messaged KSI. It's real, came the reply.",
+     "visual": "Phone chat on screen: Deji's video card 'IT'S NOT A TROLL'; Logan types 'work or shoot?'; typing dots; reply 'It's real.'",
+     "onscreen": "'IT'S REAL.'",
+     "anim": "Typing dots bounce; reply bubble lands with a thud.",
+     "img": ""
+    },
+    {
+     "id": "4.05",
+     "type": "MED",
+     "sec": 14.3,
+     "vo": "Days later, the remaining six signed a statement. They wished him well. But they also said he'd released the news before they had agreed how to tell their audience. It came as a surprise, they wrote.",
+     "visual": "A statement card on a desk, six pens sign it one by one; highlighted line 'released the news before we had agreed' glows; 'IT CAME AS A SURPRISE'.",
+     "onscreen": "'IT CAME AS A SURPRISE'",
+     "anim": "Signatures write on; highlight sweeps.",
+     "img": ""
+    },
+    {
+     "id": "4.06",
+     "type": "MED",
+     "sec": 12.8,
+     "vo": "Toby asked fans to calm down. It wasn't, he said, one big bust-up. The internet did not calm down. KSI's long-time editor was blamed, and abused online. KSI had to defend him.",
+     "visual": "Toby (stylised, glasses, beard) palms-down 'calm' gesture; then a storm of angry comment cards blows across; KSI steps in front of a nervous editor figure at a laptop, arms out.",
+     "onscreen": "'NOT ONE BIG BUST-UP'",
+     "anim": "Calm gesture; comment storm whooshes; KSI steps in.",
+     "img": ""
+    }
+   ],
+   "sec": 85.2,
+   "words": 214
+  },
+  {
+   "name": "Two Stories",
+   "folder": "act5-two-stories",
+   "shots": [
+    {
+     "id": "5.01",
+     "type": "MED",
+     "sec": 12.1,
+     "vo": "Over the summer, KSI's story kept shifting. In June, he said therapy had helped. In July, on a stream, he said the group had been killing him, physically and mentally.",
+     "visual": "Calendar strip June -> July along the top; KSI on a therapy sofa with a plant and soft lamp; then at a streaming desk with RGB lights, a quote card 'IT WAS KILLING ME' and a 'HIS WORDS' tag.",
+     "onscreen": "'IT WAS KILLING ME'",
+     "anim": "Calendar slides; light changes warm -> RGB; quote card types on.",
+     "img": ""
+    },
+    {
+     "id": "5.02",
+     "type": "MED",
+     "sec": 7.5,
+     "vo": "On a podcast, he said the boys were doing better without him. That he'd been holding them back.",
+     "visual": "Podcast set: KSI at a mic; a graph of six small rising arrows climbs behind him while a weight with 'JJ' on it lifts off them.",
+     "onscreen": "'I WAS HOLDING THEM BACK'",
+     "anim": "Arrows rise as the weight lifts.",
+     "img": ""
+    },
+    {
+     "id": "5.03",
+     "type": "MED",
+     "sec": 7.2,
+     "vo": "In September, someone asked if he was still friends with the Sidemen. Some of us, he said.",
+     "visual": "Stream desk: chat question bubble 'STILL FRIENDS?' scrolls up; KSI pauses, eyes left; caption 'SOME OF US.' types out slowly; chat explodes with '??'.",
+     "onscreen": "'SOME OF US.'",
+     "anim": "Chat scroll; held beat; chat explodes.",
+     "img": ""
+    },
+    {
+     "id": "5.04",
+     "type": "MED",
+     "sec": 9.1,
+     "vo": "In October, he admitted the way he left was not the best. Then, two days later, came the video that changed everything.",
+     "visual": "KSI raises both hands 'my bad'; a quote card 'NOT THE BEST'; then the camera whips to a new video thumbnail frame with a red play button (generic) and an ominous rumble.",
+     "onscreen": "'NOT THE BEST'",
+     "anim": "Hands up; whip pan; rumble.",
+     "img": ""
+    },
+    {
+     "id": "5.05",
+     "type": "MED",
+     "sec": 15.8,
+     "vo": "Reading Reddit comments on camera, he said he'd wanted things to slow down, and others didn't. That the environment was toxic. That there had been physical confrontation. And that he'd left early, partly to get ahead of a newspaper story.",
+     "visual": "KSI on the sofa with a tablet of comment cards; each claim appears as a card with a 'HIS CLAIM' tag: 'I WANTED TO SLOW DOWN', 'TOXIC', 'PHYSICAL CONFRONTATION'; a newspaper slides in folded and he holds a hand up to block it. 'SIDEMEN: NO RESPONSE' tag beside the cards.",
+     "onscreen": "HIS CLAIM \u00b7 SIDEMEN: NO RESPONSE",
+     "anim": "Cards stack one by one; newspaper slide; VERSION 2 stamp.",
+     "img": ""
+    },
+    {
+     "id": "5.06",
+     "type": "MED",
+     "sec": 10.2,
+     "vo": "In May, nothing bad had happened. By October, there were major issues behind the scenes. Two versions. One man. And the Sidemen still haven't responded.",
+     "visual": "Split screen: left 'MAY' KSI at a desk under 'VERSION 1: NOTHING BAD HAPPENED'; right 'OCTOBER' KSI on a sofa under 'VERSION 2: TOXIC'; the split line cracks; below, six empty chairs and a silent phone.",
+     "onscreen": "TWO VERSIONS. ONE MAN.",
+     "anim": "Split wipes in; both stamps land; line cracks; silent phone.",
+     "img": ""
+    }
+   ],
+   "sec": 61.9,
+   "words": 152
+  },
+  {
+   "name": "Falling Upwards",
+   "folder": "act6-ending",
+   "shots": [
+    {
+     "id": "6.01",
+     "type": "MED",
+     "sec": 16.2,
+     "vo": "Today, KSI is back in charge at Misfits, and says he's retired from the ring, unless it's Tommy Fury or Jake Paul. Prime is a fraction of what it was. And the Sidemen still upload every Sunday, without their biggest name.",
+     "visual": "Misfits-style arena (no logo): KSI walks back in under spotlights with a mic; a 'RETIRED*' badge with an asterisk listing 'FURY, JAKE PAUL'; a shrinking bottle; a Sunday calendar page with six faces on a thumbnail.",
+     "onscreen": "RETIRED* (*UNLESS...)",
+     "anim": "Walk-in under spotlights; asterisk blinks; bottle shrinks.",
+     "img": ""
+    },
+    {
+     "id": "6.02",
+     "type": "MED",
+     "sec": 6.8,
+     "vo": "KSI says he's fine. When people call it his downfall, he says he's actually falling upwards.",
+     "visual": "KSI on a podcast stool grinning; the frame tilts and he 'falls' upward through cartoon clouds with an arrow pointing up; 'FALLING UPWARDS' text.",
+     "onscreen": "'FALLING UPWARDS'",
+     "anim": "Camera rolls; clouds drift down as he floats up; comic whoosh.",
+     "img": ""
+    },
+    {
+     "id": "6.03",
+     "type": "MED",
+     "sec": 9.4,
+     "vo": "But for thirteen years, his whole career was built on winning the argument. Against Weller. Against Logan. Against critics, charts and judges' scorecards.",
+     "visual": "THE RECORD HUD fills the screen as a big scoreboard: rows 'WELLER W', 'LOGAN W', 'CRITICS W', 'CHARTS W', 'JUDGES L (APPEALED)' flip in, each with a bell ding.",
+     "onscreen": "THE RECORD",
+     "anim": "Rows flip in on each name; bell dings; slow push.",
+     "img": ""
+    },
+    {
+     "id": "6.04",
+     "type": "MED",
+     "sec": 7.9,
+     "vo": "This time, the people on the other side are his oldest friends. And they've decided not to argue back.",
+     "visual": "A new row on the scoreboard: 'vs THE SIDEMEN'; the result slot spins and settles on 'NO CONTEST'; beyond it, six silhouettes walk away into stadium light, not looking back.",
+     "onscreen": "vs THE SIDEMEN: NO CONTEST",
+     "anim": "Slot spins; settles; silhouettes walk away; crowd hush.",
+     "img": ""
+    },
+    {
+     "id": "6.05",
+     "type": "MED",
+     "sec": 7.9,
+     "vo": "As KSI put it himself: you either grow together, or you grow apart. We grew apart. That's just life.",
+     "visual": "Dusk: KSI alone on the edge of a pitch, hands in pockets, watching the floodlights switch off one by one; long slow pull-back.",
+     "onscreen": "'WE GREW APART'",
+     "anim": "Floodlights clunk off one by one; long pull-back; breath in cold air.",
+     "img": ""
+    }
+   ],
+   "sec": 48.2,
+   "words": 118
+  }
+ ],
+ "hooks": [
+  [
+   "He told 18 million people nothing bad happened. Five months later, a very different story.",
+   9.1
+  ],
+  [
+   "The man who never loses an argument just lost his oldest friends",
+   8.6
+  ],
+  [
+   "Two versions, one man, and the Sidemen have never answered",
+   8.2
+  ]
+ ],
+ "launch": {
+  "titles": [
+   "Why KSI Really Left the Sidemen",
+   "KSI Lost the One Fight He Couldn't Win",
+   "KSI Told Two Different Stories About Leaving the Sidemen"
+  ],
+  "thumb": "Stylised KSI-like figure (short black hair, black tee, chain) looking back over his shoulder, a cracked boxing scoreboard behind him reading 'vs SIDEMEN: NO CONTEST', six silhouettes walking away; text 'TWO STORIES'.",
+  "reels": [
+   "Nothing bad happened",
+   "Version two: toxic",
+   "Six men never answered",
+   "Lost subscribers on face-cam",
+   "Left school for YouTube",
+   "Seven friends, one empire",
+   "Joe Weller round three",
+   "Logan said yes",
+   "I don't lose",
+   "Rivals to Prime",
+   "Lost to Fury, still says he won",
+   "Captained the other team",
+   "Found out from the internet",
+   "Some of us",
+   "Falling upwards"
+  ]
+ },
+ "fixes": [
+  "Exit date 31 May 2026 and 'came as a surprise' line: confirmed by ITV, NME, Tubefilter, LADbible.",
+  "Dagenham & Redbridge: 20% minority stake, March 2026 (Sky Sports). Said 'non-league' (National League South).",
+  "'Physical confrontation', 'toxic', getting ahead of an article: KSI's own claims in his October 2026 Reddit video (per source); shown as HIS CLAIM; Sidemen have not responded.",
+  "Prime $1.2bn: Bloomberg's 2023 'on track' report. ~$300M: Forbes 2025 estimate (as quoted by source). Both attributed.",
+  "Misfits: removed as CEO Oct 2025, back in charge Oct 2026 (source; reported by him at the event).",
+  "Slur (April 2023 Countdown parody): never repeated; described as an offensive racial term; Sidemen 'completely unacceptable' statement and his apology."
+ ],
+ "cuts": [
+  "Original script in our own words (source ~4,600 words, ours ~1,150).",
+  "Cut as unverified or too thin: Australian distributor administration, US court order to search devices, anonymous tabloid 'frozen out' claims, Logan's 'left the group chat' story, Andrew Tate replacement detail.",
+  "Editor not named (he received racist abuse; we don't amplify).",
+  "Prime covered only as one beat: the channel already has a full Prime video (21 Nov)."
+ ]
+}
