@@ -4,7 +4,7 @@ META = dict(
     prefix="UC",
     title="What Happens If You Cut an Undersea Internet Cable?",
     working_title="I Cut the Internet's Undersea Cable (Here's What Happened)",
-    device="A SNIP COUNTER (a little pair of red bolt-cutters with a tally, top-right) clicks up every time a cable gets cut in the story: our saboteur, the 1929 Grand Banks quake (12 at once), Tonga, Shetland, the Baltic anchor. Beside it an OFFLINE CLOCK runs whenever a place is cut off. The counter is the spine of the video; viewer = 'you', drawn as a cartoon frogman saboteur in a black wetsuit and ninja headband.",
+    device="A SNIP COUNTER (a little pair of red bolt-cutters with a tally, top-right) clicks up every time a cable gets cut in the story: our saboteur, the 1929 Grand Banks quake (12 at once), the Red Sea (3), Tonga, Shetland, the Baltic anchors (Eagle S, Fitburg), Perth (2). Beside it an OFFLINE CLOCK runs whenever a place is cut off. The counter is the spine of the video; viewer = 'you', drawn as a cartoon frogman saboteur in a black wetsuit and ninja headband.",
     style="Stormi 2D house style (Gumball-style rig characters on painted plates, same engine as Jack Doherty/Whatnot/Prime). Underwater plates in deep teal with god-rays and drifting particles; cross-section cutaways of the cable drawn like a cake with labelled layers. Real people only as stylised generics (no likeness); no real company logos (cable owners, ship operators, satellite firms named as plain text only). Sabotage claims phrased as suspected/alleged unless a court has ruled. Maps: neutral world map, no disputed borders shown.",
     char_style="Gumball",
     source="YouTube reference (Cleo Abram, 'So You Just Cut A Deep Sea Internet Cable', youtu.be/IiccMHqXxVo, 16:16, 1.29M views; transcript pulled via Pushpam's Chrome 1 Dec 2026). Research only. Extra facts checked: Porthcurno 1870 (PK Porthcurno, Historic England), 1858 cable + Queen Victoria message (IEEE Spectrum, History Today), Tonga 2022 repair (RNZ, The Register, APNIC), Shetland SHEFA-2 Oct 2022 (Press and Journal, Shetland Islands Council, ISPreview), Eagle S/Estlink 2 Dec 2024 (BBC, ERR, NPR). Original script, en-GB.",
@@ -17,6 +17,9 @@ S = [
   ("MED", "So let's do something terrible. Let's swim down there... and cut it.",
    "Our saboteur (frogman, black wetsuit, ninja headband) drops into frame with giant red bolt-cutters, grins at camera, opens the jaws around the cable.", "LET'S CUT IT",
    "bg:underwater;fig:.45,.86,stand,frogman;prop:cutters,.6,.7,1.2;txt:.5,.15,LET'S CUT IT;cam:push", "Saboteur swims in from top, bubbles trail; cutters open with a metallic clack."),
+  ("MED", "Fair warning. In November twenty twenty-six, a court in Finland sent a ship's captain to prison for three and a half years for doing more or less exactly this.",
+   "Snap to a stylised Helsinki courtroom: a gavel slams; a ship's captain in a peaked cap is led away; a newspaper spins in with 'JAILED: 3.5 YEARS'. The saboteur gulps.", "JAILED · 3.5 YEARS",
+   "bg:court;fig:.35,.86,stand,captain;fig:.65,.86,stand,frogman;txt:.5,.15,JAILED 3.5 YEARS;cam:push", "Gavel bang SFX; newspaper spin-in; saboteur's gulp bubble."),
   ("MED", "Because what happens next is far stranger than going offline. Who finds you, how fast, and why the internet barely notices.",
    "Freeze on the snip moment; three quick cards fan out: a radar ping, a ship on the horizon, a world map still glowing.", "WHO FINDS YOU?",
    "bg:underwater;prop:card,.3,.4,.8,PING;prop:ship,.5,.4,.8;prop:map,.75,.4,.6;txt:.5,.15,WHO FINDS YOU?", "Cards slide in one by one on whooshes; SNIP COUNTER appears top-right at 0."),
@@ -100,6 +103,9 @@ S = [
   ("MED", "Worse, you've probably achieved nothing. Busy coastlines have dozens of cables, so the network simply reroutes your traffic down the others. The internet's strength isn't hiding. It's having lots of spares.",
    "Map of a busy coastline with many cable lines; the cut one goes grey and the data dots instantly divert into neighbours; the saboteur shrugs, deflated.", "REROUTED IN SECONDS",
    "bg:map;fig:.85,.86,stand,frogman;txt:.5,.15,REROUTED IN SECONDS", "Dots swerve smoothly onto other lines; sad trombone sting."),
+  ("MED", "Rerouting isn't free, though. In September twenty twenty-five, several cables were cut in the Red Sea near Jeddah, most likely by a ship dragging its anchor. Nothing went fully dark, but internet slowed down from India and Pakistan to the Gulf, and Microsoft warned its cloud would be slower while traffic took the long way round.",
+   "Map of the Red Sea: three cables near Jeddah snap; data dots squeeze onto long detour lines round Africa and over land; speed dials in India, Pakistan and the UAE drop into the yellow; a cloud icon sweats. SNIP COUNTER +3.", "RED SEA · SEPT 2025",
+   "bg:map;prop:anchor,.45,.6,.6;txt:.5,.15,RED SEA SEPT 2025;cam:push", "Cables snap with three quick snips; dots take the long road; dials sag."),
   ("MED", "Most cables aren't cut by saboteurs anyway. The big killers are fishing gear and ship anchors, then nature. In nineteen twenty-nine, an earthquake off Newfoundland set off an underwater avalanche that snapped twelve cables, one after another, over about thirteen hours.",
    "Trawler dragging a net and an anchor scraping the seabed; then a 1929 seabed scene: a wall of mud rolls downhill, snapping cables in sequence; SNIP COUNTER races from 1 to 13.", "1929 · 12 CABLES",
    "bg:seabed;prop:ship,.3,.3,1;txt:.5,.15,1929 · 12 CABLES;cam:panR", "Mud avalanche rolls left to right; each snap pops with SFX; counter spins."),
@@ -112,9 +118,15 @@ S = [
   ("MED", "Closer to home, in October twenty twenty-two, Shetland lost its main link to mainland Scotland after a subsea cable was damaged, reportedly by a fishing vessel. Phones, internet and card machines went down for around twenty-two thousand islanders, until engineers patched it later that day.",
    "Shetland harbour on a grey windy day: a fishing boat chugs off; café card machine flashes ERROR; a local holds a phone up to the sky; SNIP COUNTER +1.", "SHETLAND · OCT 2022",
    "bg:harbour;fig:.3,.86,stand,local;prop:ship,.75,.55,.8;txt:.5,.15,SHETLAND OCT 2022;cam:panL", "Waves chop, flags flap; card machine beeps error."),
-  ("MED", "And then there are the cases nobody calls an accident. On Christmas Day twenty twenty-four, a power cable and several data cables between Finland and Estonia were damaged. Finnish investigators found an anchor scar on the seabed close to a hundred kilometres long, and pointed to a tanker they suspect belongs to Russia's shadow fleet.",
+  ("MED", "And then there are the cases nobody calls an accident. On Christmas Day twenty twenty-four, a power cable and several data cables between Finland and Estonia were damaged. Investigators found an anchor scar close to a hundred kilometres long, and pointed to a tanker they suspect belongs to Russia's shadow fleet.",
    "Baltic at night, snow: a tanker steams along with its anchor dragging behind, carving a long furrow; Finnish patrol boat lights approach; a detective-style map shows the 100 km line. SNIP COUNTER +1.", "ANCHOR DRAGGED ~100 KM",
    "bg:ocean;prop:ship,.4,.5,1.2;prop:anchor,.25,.85,.8;txt:.5,.15,ANCHOR DRAGGED ~100 KM;cam:panR", "Anchor scrapes with grinding SFX; furrow draws on; blue lights flash."),
+  ("MED", "A year later, on New Year's Eve, it happened again in the Gulf of Finland, this time a cargo ship called the Fitburg. And in November twenty twenty-six, a Helsinki court did something new. It convicted the captain and a crew member of aggravated sabotage and jailed them both. The captain says he'll appeal.",
+   "New Year fireworks over Helsinki while a cargo ship's anchor chain rattles down in the dark sea below; cut to the courtroom gavel; two figures led out; an APPEAL stamp lands on the captain's file. SNIP COUNTER +1.", "SABOTAGE · JAILED",
+   "bg:court;fig:.35,.86,stand,captain;fig:.55,.86,stand,crew;txt:.5,.15,SABOTAGE · JAILED;cam:push", "Fireworks pop above, chain rattles below; gavel bang; stamp thump."),
+  ("MED", "And it's not just Europe. In August twenty twenty-six, two cables off Perth in Australia developed faults almost back to back, right as a ship was passing over them. Australian police are assessing it. Nobody has been charged.",
+   "Perth coastline at dusk: a ship crosses a marked protection zone; two cable lines flash red one after the other; a police badge-shaped icon with a magnifying glass hovers over the zone. SNIP COUNTER +2.", "PERTH · AUG 2026",
+   "bg:coast;prop:ship,.5,.45,1;txt:.5,.15,PERTH AUG 2026;cam:panL", "Ship glides across; two quick red flashes; magnifier sweeps."),
   ("MED", "Add it all up and there are around two hundred cable faults every year. Somewhere, right now, one is broken. And yet, you almost never notice. Because there's a fleet of ships whose whole job is to go and fix them.",
    "World map with ~200 little fault pins popping in; then a red cable-repair ship sails into frame from the right, horn blasting.", "~200 FAULTS A YEAR",
    "bg:map;prop:ship,.75,.7,1;txt:.5,.15,~200 FAULTS A YEAR;cam:pull", "Pins pop like popcorn; ship horn; music lifts."),
@@ -144,6 +156,9 @@ S = [
   ("MED", "Now picture doing that in winter, on a ship rolling side to side in a gale. In Tonga, the international link came back about five weeks after the eruption. The cable to Tonga's outer islands took far, far longer.",
    "Ship pitching in a storm at night, crew in waterproofs gripping rails; then dawn: Tongan street, phones light up, people cheer; OFFLINE CLOCK stops at ~5 WEEKS.", "BACK ONLINE · ~5 WEEKS",
    "bg:storm;prop:ship,.5,.6,1.2;txt:.5,.15,BACK ONLINE ~5 WEEKS;cam:static", "Ship rolls hard, rain streaks; then calm dawn, phones ping, cheer."),
+  ("MED", "And sometimes the ships can't even get there. In May twenty twenty-six, Iran said it would charge fees for internet cables under the Strait of Hormuz, and at least one big repair firm paused its work in the Gulf. A cable is only as safe as the waters a repair ship is allowed into.",
+   "Strait of Hormuz map with a toll-booth barrier drawn across the water; a cable ship idles at anchor outside it, crew leaning on the rail; a PAUSED sign swings on its mast.", "REPAIRS PAUSED",
+   "bg:map;prop:ship,.3,.6,1;txt:.5,.15,REPAIRS PAUSED;cam:static", "Barrier drops with a clunk; ship bobs idle; sign swings."),
  ]),
  ("Running Out of Room", "act6-future", [
   ("MED", "This all started with something much slower. In eighteen fifty-eight, Queen Victoria sent ninety-eight words across the first transatlantic cable. It took around sixteen hours to get through, and within weeks the cable was dead.",
@@ -190,9 +205,10 @@ FACT_FIXES = [
  "1929 Grand Banks: 12 cables snapped in sequence over ~13 hours by the quake-triggered turbidity current.",
  "1858 cable: Queen Victoria's 98-word message took ~16 hours (sources say 16 to 17); cable failed within weeks.",
  "Porthcurno: first cable 1870 from Carcavelos, Portugal; later 14 cables, 'most important telegraph station in the British Empire'.",
+ "Recent news added (Pushpam 1 Dec): Fitburg captain + boatswain convicted of aggravated sabotage, Helsinki District Court 5 Nov 2026, 3y6m and 2y10m, captain appealing (Yle, gCaptain); Red Sea ~6 Sep 2025 SMW4 + IMEWE near Jeddah (+FALCON reported), slowdowns India/Pakistan/UAE, Microsoft Azure latency, ICPC: likely commercial shipping anchor (AP, Fortune, Network World); Perth Aug 2026 Indigo West + Indigo Central faults, vessel in area, AFP assessing, sabotage not confirmed (ABC, Tom's Hardware); Hormuz: Iran fee threat 9 May 2026, Alcatel Submarine Networks paused Gulf repairs (TIME, The National, Windward), no fee law passed.",
  "Speeds kept from source: TAT-8 280 Mbit/s (1988), ~1 Pbit/s experimental (2025, 19-core fibre), Starlink ~450 Tbit/s total, one cable 'a couple of hundred' Tbit/s, ~600 cables, >99% of intercontinental data, ~200 faults/yr, amplifiers every ~80 km.",
 ]
 CUTS = ["Original script in our own words (source ~2,600 words, ours ~1,500).", "Cut: sponsor read, named interviewees (replaced by an original captain character and paraphrase), Mariana Trench aside.", "Added UK angle: Porthcurno 1870 and Shetland 2022; plus 1858 cable, 1929 Grand Banks, Tonga detail, Baltic anchor case. British spelling throughout (fibre, polarisation, per cent, torch)."]
 ACTS = [(n, f, [s[:4] for s in shots]) for n, f, shots in S]
 SK = [[(s[4], s[5]) for s in shots] for n, f, shots in S]
-LAUNCH['reels'] = ["The internet is under the sea", "99% isn't satellites", "Porthcurno, 1870", "Garden-hose cable", "Shark nibbles", "Why light doesn't fade", "Snake that swallowed an egg", "Ones and zeros as light", "One cable vs Starlink", "They know where you are", "1929: twelve cables in 13 hours", "Tonga goes dark", "Shetland offline", "100 km anchor scar", "World's hardest claw game"]
+LAUNCH['reels'] = ["Jailed for cutting a cable", "Red Sea slowdown", "The internet is under the sea", "99% isn't satellites", "Porthcurno, 1870", "Garden-hose cable", "Snake that swallowed an egg", "Ones and zeros as light", "One cable vs Starlink", "They know where you are", "1929: twelve cables in 13 hours", "Tonga goes dark", "Shetland offline", "100 km anchor scar", "World's hardest claw game"]
