@@ -1,0 +1,13 @@
+Now the clever bit. Your computer thinks in ones and zeros. So how do you turn ones and zeros into light?
+
+The simplest way is a ship's signal lamp. Light on, light off. On is a one, off is a zero. Except the laser never actually switches off. A shutter in front of it, called a modulator, dims it a little or not at all.
+
+Use four brightness levels instead of two, and every flash carries two bits instead of one. Double the data, same cable.
+
+Then engineers also use the timing of the light wave, its phase. Then the angle the light wobbles in, its polarisation, the same trick your polarised sunglasses use.
+
+And then they send dozens of colours of light down the same strand at once, each one its own channel. Stack all those tricks together and the numbers get silly.
+
+Add up the whole Starlink constellation, around eleven thousand satellites, and you get roughly four hundred and fifty terabits per second. A single modern cable can carry a couple of hundred. One hose on the seabed, doing about half the work of the entire swarm.
+
+Satellites are brilliant for remote places. But for moving the world's data, nothing beats a cable. Which is exactly why you just cut one.
