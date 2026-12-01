@@ -47,10 +47,10 @@ window.SHOTS = [
           TW.glow(c, 1150, 790, 260, '120,170,255', .18 + .08 * Math.sin(lt * 9) * Math.sin(lt * 3.7)); c.fillStyle = `rgba(120,170,255,${.12 + .06 * Math.sin(lt * 11)})`; c.fillRect(960, 650, 380, 280);
           for (let k = 0; k < 40; k++) { const x = 20 + k * 64, y = 200 + Math.sin(k * .9) * 10; TW.glow(c, x, y, 26, k % 2 ? '255,200,90' : '255,140,60', .35 + .3 * Math.sin(lt * 3 + k)); }
           TW.glow(c, 2200, 420, 160, '255,250,220', .2 + .04 * Math.sin(lt)); dust(c, lt, 20, '255,230,190', 0, 2560, 300, 900);
-          if (lt > dropAt) suitcaseFloor(c, 1110, FL + 4, 1.2); }];
+          if (lt > dropAt) suitcaseFloor(c, 1110, FL + 4, 1.2); const sp = K.seg(lt, tSt - .6, tSt); if (sp > 0) TW.glow(c, 1000, FL - 300, 520, '255,240,190', .35 * sp); }];
       S.D.front = [(c, lt) => { // the beef: angry scribble between them, then a spotlight on 'stage'
           const b = K.seg(lt, tBe, tBe + .4) * (1 - K.seg(lt, tOut, tOut + .4)); if (b > 0) { c.save(); c.globalAlpha = b; c.strokeStyle = '#e2342e'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); for (let k = 0; k < 9; k++) { const x = 1440 + k * 26, y = 640 + Math.sin(lt * 18 + k * 2) * 26; k ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); c.restore(); }
-          const sp = K.seg(lt, tSt - .6, tSt); if (sp > 0) { c.save(); c.globalCompositeOperation = 'screen'; const g = c.createLinearGradient(1000, 0, 1000, FL); g.addColorStop(0, `rgba(255,240,190,${.0})`); g.addColorStop(1, `rgba(255,240,190,${.35 * sp})`); c.fillStyle = g; c.beginPath(); c.moveTo(940, -50); c.lineTo(1060, -50); c.lineTo(1260, FL + 30); c.lineTo(740, FL + 30); c.fill(); c.restore(); } }];
+ }];
       S.D.over = [(c, lt) => dateTag(c, '2017: ALMOST GONE', 960, 110, lt, tTw - .2, 48),
         (c, lt) => { // BEEF: FAKE -> REAL flip tag
           const a = pop(lt, tBe - .1, .35) * (1 - K.seg(lt, tFl, tFl + .3)); if (a <= 0) return; const f = K.seg(lt, tRe - .25, tRe + .15), sx = Math.abs(Math.cos(f * Math.PI)), real = f > .5; c.save(); c.translate(1500, 250); c.scale(a * Math.max(.03, sx), a);
@@ -136,19 +136,21 @@ window.SHOTS = [
   // 2.04 glossy launch stage: KSI and Logan walk in from opposite sides, shake on 'together'; a giant PRIME bottle rises on a platform with smoke
   { plate: 'stage_blue', cam: { z: [1.2, 1.32], x: [1280, 1280], y: [700, 690] }, bed: [['crowd_loop', .14], ['hum_loop', .08]], light: { dir: 1, key: 'rgba(150,200,255,.14)' },
     init: S => { const FL = 915, SC = 2.1, tSt = at(S, 'strangest'), tJa = at(S, 'January'), tEi = at(S, 'eighteen'), tIn = at(S, 'insulting'), tLa = at(S, 'launched'), tDk = at(S, 'drink'), tTo = at(S, 'together.'), tPr = at(S, 'Prime.');
-      const shake = (o, lt) => { if (lt > tTo - .3) { o.pose = 'stand'; o.arms = () => ({ shR: 55 + 6 * Math.sin(lt * 14) * (lt < tTo + 1 ? 1 : 0), elR: -20, handR: 'open' }); } if (lt > tPr + .3) { o.arms = null; o.pose = 'cheer'; } };
-      const wk = .05, wd = Math.max(1.5, tTo - .4 - wk);
-      S.D.figs = [{ x: 1150, y: FL, s: SC, ...KS.KSI(), facing: 1, mood: 'neutral', walk: { x0: 420, x1: 1130, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn - .2 && lt < tTo - .3 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'point'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; } },
-        { x: 1410, y: FL, s: SC, ...KS.LOGAN(), facing: -1, mood: 'neutral', walk: { x0: 2140, x1: 1430, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn && lt < tTo - .3 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'shrug'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; } }];
-      const rise = lt => E.out(K.seg(lt, tDk - .2, tPr));
+      const shake = (o, lt) => { if (lt > tLa - .2) { o.pose = 'stand'; o.arms = () => ({ shR: 55 + 6 * Math.sin(lt * 14) * (lt < tTo ? 1 : 0), elR: -20, handR: 'open' }); } if (lt > tTo + .25) { o.arms = null; o.pose = lt < tTo + .75 ? 'walk' : 'cheer'; o.t = lt * 1.5; } if (lt > tPr + .3) { o.arms = null; o.pose = 'cheer'; } };
+      const wk = .05, wd = Math.max(1.5, tLa - .3 - wk);
+      S.D.figs = [{ x: 1150, y: FL, s: SC, ...KS.KSI(), facing: 1, mood: 'neutral', walk: { x0: 420, x1: 1130, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn - .2 && lt < tLa - .2 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'point'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; if (o.pose !== 'walk' || lt > tTo) o.x -= 260 * apart(lt); } },
+        { x: 1410, y: FL, s: SC, ...KS.LOGAN(), facing: -1, mood: 'neutral', walk: { x0: 2140, x1: 1430, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn && lt < tLa - .2 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'shrug'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; if (o.pose !== 'walk' || lt > tTo) o.x += 260 * apart(lt); } }];
+      const apart = lt => E.io(K.seg(lt, tTo + .25, tTo + .75)), rise = lt => E.out(K.seg(lt, tTo + .45, tTo + 1.4));
       S.D.live = [(c, lt) => { // screen glow + PRIME on the big screen, sweeping spotlights, audience phone lights
-          const p = pop(lt, tPr - .1, .5); TW.glow(c, 1280, 450, 800, '80,140,255', .2 + .05 * Math.sin(lt * 2)); if (p > 0) { c.save(); c.translate(1280, 440); c.scale(p, p); txt(c, 'PRIME', 0, 0, 230, '#fff', 'center', 'Anton'); c.restore(); } else if (lt > tJa) txt(c, 'JANUARY 2022', 1280, 450, 120, 'rgba(220,235,255,.75)', 'center', 'Anton');
+          const p = pop(lt, tPr - .1, .5); TW.glow(c, 1280, 450, 800, '80,140,255', .2 + .05 * Math.sin(lt * 2)); if (p > 0) TW.glow(c, 1280, 450, 900, '120,190,255', .3 * p);
           c.save(); c.globalCompositeOperation = 'screen'; for (let k = 0; k < 4; k++) { const a = Math.sin(lt * .7 + k * 1.6) * .35, x0 = 300 + k * 650; c.fillStyle = 'rgba(140,190,255,.09)'; c.beginPath(); c.moveTo(x0, -20); c.lineTo(x0 + Math.sin(a) * 900 - 120, FL + 20); c.lineTo(x0 + Math.sin(a) * 900 + 120, FL + 20); c.fill(); } c.restore();
           for (let k = 0; k < 40; k++) TW.glow(c, (k * 173) % 2560, 1000 + (k * 97) % 400, 22, '255,255,240', .25 + .25 * Math.sin(lt * 3 + k)); }];
-      S.D.front = [(c, lt) => { const u = rise(lt); if (u <= 0) return; smoke(c, lt, 1280, FL + 10, 700, Math.min(1, u * 2)); const y = FL + 40 - 260 * u; c.save(); c.beginPath(); c.rect(0, 0, 2560, FL + 6); c.clip(); c.fillStyle = '#2a3a5a'; c.strokeStyle = INK; c.lineWidth = 5; c.fillRect(1200, y, 160, 70); c.strokeRect(1200, y, 160, 70); TW.glow(c, 1280, y - 120, 220, '90,170,255', .5 * u); PR.bottle(c, 1280, y, 1.5, { col: 'blue', glow: true, shadow: false }); c.restore(); if (u > .9) TW.sparkle(c, 1310, y - 190, lt * 2, .8); }];
+      S.D.live.push((c, lt) => { for (const x of [1130, 1430]) TW.glow(c, x, FL - 300, 420, '255,250,230', .3); c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = 'rgba(255,250,220,.12)'; for (const x of [1130, 1430]) { c.beginPath(); c.moveTo(x - 60, -20); c.lineTo(x + 60, -20); c.lineTo(x + 240, FL + 20); c.lineTo(x - 240, FL + 20); c.fill(); } c.restore();
+        const u = rise(lt); if (u <= 0) return; const y = FL + 1100 - 1100 * u; c.save(); c.beginPath(); c.rect(0, 0, 2560, FL + 4); c.clip(); c.fillStyle = '#2a3a5a'; c.strokeStyle = INK; c.lineWidth = 6; c.fillRect(1170, y - 60, 220, 60); c.strokeRect(1170, y - 60, 220, 60); TW.glow(c, 1280, y - 320, 380, '90,170,255', .5 * u); PR.bottle(c, 1280, y - 60, 9, { col: 'blue', glow: true, shadow: false }); c.restore(); if (u > .9) TW.sparkle(c, 1380, y - 900, lt * 2, 1.2); });
+      S.D.front = [(c, lt) => smoke(c, lt, 1280, FL + 10, 900, Math.min(1, rise(lt) * 2))];
       S.D.over = [(c, lt) => dateTag(c, 'JAN 2022', 360, 110, lt, tJa - .2, 46),
-        (c, lt) => K.card(c, '18 MONTHS OF INSULTS', lt, { at: tEi, x: 560, y: 240, px: 40, rot: -2, bg: '#e2342e', color: '#fff', until: tTo }),
-        (c, lt) => K.card(c, 'FROM RIVALS TO PARTNERS', lt, { at: tTo, x: 560, y: 260, px: 42, rot: 2, bg: GOLD }),
+        (c, lt) => K.card(c, '18 MONTHS OF INSULTS', lt, { at: tEi, x: 340, y: 640, px: 40, rot: -2, bg: '#e2342e', color: '#fff', until: tTo }),
+        (c, lt) => K.card(c, 'FROM RIVALS TO PARTNERS', lt, { at: tTo, x: 340, y: 640, px: 42, rot: 2, bg: GOLD }),
         (c, lt) => KS.recordHUD(c, lt, [...PRE, { who: 'vs LOGAN', res: 'D', t: -1 }, { who: 'vs LOGAN', res: 'W', t: -1 }], {})];
       S.D.sfx = [[.2, 'tension', .15], [tSt, 'whoosh_soft', .3], [tJa, 'stamp', .3], [wk, 'footsteps', .3], [tIn, 'hit', .2], [tDk - .2, 'riser', .3], [tTo, 'pop', .3], [tTo + .1, 'crowd_cheer', .3], [tPr, 'drum', .5], [tPr + .1, 'swell', .3], [tPr + .3, 'chime', .3]]; } },
 

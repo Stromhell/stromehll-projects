@@ -53,7 +53,7 @@ window.SHOTS = [
       S.D.sfx = [[tD, 'pop', .25], [tSa, 'creak', .25], [tSa + .6, 'breath', .3], [tCa, 'tick', .3], [tEi, 'riser', .2], [tEi + 1.3, 'chime', .25], [tTw, 'pop', .25], [tLe, 'whoosh_soft', .3], [tNo, 'stamp', .45], [tNo + .05, 'thud', .3]]; } },
 
   // 0.01 same room, five months on: cold light, calendar flips to OCTOBER; on the sofa with a tablet; v1 cracks, VERSION 2 lands
-  { plate: 'creator_room', cam: { z: [1.45, 1.6], x: [820, 900], y: [920, 940] }, bed: [['hum_loop', .08], ['wind_loop', .05]], light: { dir: -1, key: 'rgba(150,190,255,.15)' },
+  { plate: 'creator_room', cam: { z: [2.05, 2.2], x: [960, 1000], y: [1010, 1020] }, bed: [['hum_loop', .08], ['wind_loop', .05]], light: { dir: -1, key: 'rgba(150,190,255,.15)' },
     init: S => { const tFi = at(S, 'Five'), tDi = at(S, 'different'), tBe = at(S, 'Behind'), tTo = at(S, 'toxic.'), tPh = at(S, 'physical.');
       const FL = 1290, KX = 900;
       const TAB = { near: cc => { cc.save(); unscale(cc); cc.rotate(-.2); cc.fillStyle = '#1a1a22'; cc.strokeStyle = INK; cc.lineWidth = 3; rr(cc, -34, -50, 68, 92, 6); cc.fill(); cc.stroke(); cc.fillStyle = '#9ad8ff'; cc.fillRect(-28, -44, 56, 80); cc.fillStyle = '#fff'; for (let k = 0; k < 4; k++) cc.fillRect(-22, -36 + k * 18, 40, 6); cc.restore(); } };
@@ -66,10 +66,10 @@ window.SHOTS = [
           const u = K.seg(lt, tFi - .2, tFi + 1.4), m = ['MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT'][Math.min(5, Math.floor(u * 6))]; c.save(); c.translate(240, 210); c.rotate(-.03); c.fillStyle = '#f4f0e6'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -110, -110, 220, 220, 10); c.fill(); c.stroke(); c.fillStyle = '#c8302a'; c.fillRect(-110, -110, 220, 60); c.strokeRect(-110, -110, 220, 60); txt(c, '2026', 0, -80, 34, '#fff', 'center', 'Anton'); txt(c, m, 0, 30, 70, INK, 'center', 'Anton');
           if (u > 0 && u < 1) { const ph = (u * 6) % 1; c.save(); c.globalAlpha = 1 - ph; c.translate(60 * ph, -200 * ph); c.rotate(ph); c.fillStyle = '#fffaf0'; rr(c, -100, -40, 200, 140, 6); c.fill(); c.stroke(); c.restore(); } c.restore(); },
         (c, lt) => card(c, '5 MONTHS LATER', lt, { at: tFi, x: 600, y: 120, px: 44, rot: -2, bg: GOLD, until: tTo }),
-        (c, lt) => stampK(c, 1330, 300, .7, 1, 1, K.seg(lt, tDi, tDi + .6)),
-        (c, lt) => { if (lt < tTo) return; c.save(); if (lt > tPh && lt < tPh + .4) c.translate(Math.sin(lt * 90) * 10, Math.cos(lt * 70) * 8); stampK(c, 1330, 300, .85, 2, K.seg(lt, tTo, tTo + .5)); c.restore(); },
-        (c, lt) => { if (lt < tPh) return; const a = E.back(K.seg(lt, tPh, tPh + .3)); c.save(); c.translate(1330, 480); c.scale(a, a); c.rotate(-.04); txt(c, 'PHYSICAL', 6, 6, 92, 'rgba(0,0,0,.5)', 'center', 'Anton'); txt(c, 'PHYSICAL', 0, 0, 92, '#e2342e', 'center', 'Anton'); c.restore(); },
-        (c, lt) => claimK(c, 1330, 580, 1, 'HIS CLAIM', K.seg(lt, tTo + .3, tTo + .7)),
+        (c, lt) => stampK(c, 1420, 280, .7, 1, 1, K.seg(lt, tDi, tDi + .6)),
+        (c, lt) => { if (lt < tTo) return; c.save(); if (lt > tPh && lt < tPh + .4) c.translate(Math.sin(lt * 90) * 10, Math.cos(lt * 70) * 8); stampK(c, 1420, 280, .85, 2, K.seg(lt, tTo, tTo + .5)); c.restore(); },
+        (c, lt) => { if (lt < tPh) return; const a = E.back(K.seg(lt, tPh, tPh + .3)); c.save(); c.translate(1420, 470); c.scale(a, a); c.rotate(-.04); txt(c, 'PHYSICAL', 6, 6, 92, 'rgba(0,0,0,.5)', 'center', 'Anton'); txt(c, 'PHYSICAL', 0, 0, 92, '#e2342e', 'center', 'Anton'); c.restore(); },
+        (c, lt) => claimK(c, 1420, 570, 1, 'HIS CLAIM', K.seg(lt, tTo + .3, tTo + .7)),
         (c, lt) => { if (lt > tPh && lt < tPh + .25) { c.fillStyle = 'rgba(255,255,255,.35)'; c.fillRect(0, 0, SW, SH); } }];
       S.D.sfx = [[tFi - .2, 'paper', .35], [tFi + .5, 'paper', .25], [tFi + 1, 'paper', .2], [tDi, 'paper_tear', .4], [tBe, 'tension', .2], [tTo, 'stamp', .45], [tTo + .3, 'pop', .2], [tPh, 'hit', .5], [tPh + .05, 'thud', .35]]; } },
 
@@ -95,7 +95,8 @@ window.SHOTS = [
       const GUARD = (lt, k, p) => ({ shL: 50 + Math.sin(lt * 6 + k) * 6, elL: -130, shR: 40 + 50 * p, elR: -125 + 120 * p, handL: 'fist', handR: 'fist' });
       S.D.figs = [{ x: 380, y: RF, s: .95, ...KSB, facing: 1, mood: 'angry', anim: (o, lt) => { const p = punch(tFo)(lt) + punch(tFo + .5)(lt); o.arms = () => lt > tBu ? { shR: 70, elR: -15, handR: 'open', shL: 10, elL: 20 } : GUARD(lt, 0, p); o.lean = 4 * p; if (lt > tBu) o.mood = 'smug'; } },
         { x: 640, y: RF, s: .95, ...KS.LOGAN('box'), facing: -1, mood: 'angry', anim: (o, lt) => { const p = punch(tFo + .9)(lt); o.arms = () => lt > tBu ? { shR: 70, elR: -15, handR: 'open', shL: 10, elL: 20 } : GUARD(lt, 2, p); if (lt > tFo + .3 && lt < tFo + .6) o.lean = -8; if (lt > tBu) o.mood = 'happy'; } },
-        { x: 2010, y: DESK, s: .9, ...KSS, pose: 'sit', facing: 1, mood: 'smug', anim: (o, lt) => { const p = K.seg(lt, tJu, tJu + .2) * (1 - K.seg(lt, tJu + .5, tJu + .8)); o.arms = () => ({ shR: 40 + 60 * p, elR: -30 + 20 * p, handR: 'fist' }); if (lt > tJu) o.mood = 'happy'; } }];
+        { x: 1660, y: 1300, s: 1.0, ...KST, facing: -1, mood: 'happy', hold: { near: cc => { cc.save(); unscale(cc); bottleK(cc, 0, 40, 1.9, 'blue'); cc.restore(); } }, anim: (o, lt) => { if (lt < tDr - .45 || lt > tJu - .2) o.x = -9999; o.arms = () => ({ shR: 70 + 10 * Math.sin(lt * 2), elR: -60 }); if (lt > tBi) o.mood = 'smug'; } },
+        { x: 2010, y: DESK, s: 1.0, ...KSS, facing: 1, mood: 'smug', anim: (o, lt) => { const p = K.seg(lt, tJu, tJu + .2) * (1 - K.seg(lt, tJu + .5, tJu + .8)); o.arms = () => ({ shR: 40 + 30 * p, elR: -20 - 30 * p, handR: 'fist' }); o.lean = 4 + 6 * p; if (lt > tJu) o.mood = 'happy'; } }];
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(10,8,20,.3)'; c.fillRect(0, 0, 2560, 1440); // banner over the painted hoop
           c.save(); c.fillStyle = '#16161e'; c.strokeStyle = GOLD; c.lineWidth = 6; rr(c, 1000, 400, 560, 230, 10); c.fill(); c.stroke(); txt(c, 'FRIDAY NIGHT', 1280, 470, 60, GOLD, 'center', 'Anton'); txt(c, 'LIVE', 1280, 560, 80, '#fff', 'center', 'Anton'); c.restore();
           for (let k = 0; k < 3; k++) TW.glow(c, 400 + k * 900, 300, 260, '255,255,255', .2 + .1 * Math.sin(lt * 3 + k));
@@ -107,13 +108,13 @@ window.SHOTS = [
           for (const sy of [880, 1080, 1280]) for (let k = 0; k < 4; k++) bottleK(c, 1110 + k * 115, sy - 2, 1.9 * Math.max(.01, Math.min(1, up * 3 - k * .2)), cols[(k + sy / 200) % 5 | 0]);
           TW.glow(c, 1280, 1050, 380, '120,200,255', .25 * up);
           // judges' desk back + chair, region C
-          seat(c, 2010, DESK, .9, 1, '#5a2030'); } ];
-      S.D.front = [(c, lt) => { const p = K.seg(lt, tJu, tJu + .2) * (1 - K.seg(lt, tJu + .5, tJu + .8)); c.save(); c.fillStyle = '#20202c'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, 1840, 1230, 600, 130, 10); c.fill(); c.stroke(); c.fillStyle = GOLD; rr(c, 1840, 1230, 600, 22, 6); c.fill();
-          c.fillStyle = '#8a6a1a'; rr(c, 2120, 1200 + 8 * p, 110, 34, 8); c.fill(); c.stroke(); c.fillStyle = '#ffd84a'; c.beginPath(); c.ellipse(2175, 1198 + 10 * p, 48, 18, 0, 0, 7); c.fill(); c.stroke(); c.restore(); if (lt > tJu) { const f = 1 - K.seg(lt, tJu, tJu + 1.5); TW.glow(c, 2175, 1100, 700, '255,210,80', .8 * f); for (let k = 0; k < 24; k++) { const ph = ((lt - tJu) * .5 + k / 24) % 1; c.fillStyle = GOLD; c.fillRect(1850 + (k * 97) % 650, 500 + ph * 800, 10, 16); } } }];
+          } ];
+      S.D.front = [(c, lt) => { const p = K.seg(lt, tJu, tJu + .2) * (1 - K.seg(lt, tJu + .5, tJu + .8)); c.save(); c.fillStyle = '#20202c'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, 1840, 1190, 600, 170, 10); c.fill(); c.stroke(); c.fillStyle = GOLD; rr(c, 1840, 1190, 600, 22, 6); c.fill();
+          c.fillStyle = '#8a6a1a'; rr(c, 2140, 1160 + 8 * p, 110, 34, 8); c.fill(); c.stroke(); c.fillStyle = '#ffd84a'; c.beginPath(); c.ellipse(2195, 1158 + 10 * p, 48, 18, 0, 0, 7); c.fill(); c.stroke(); c.restore(); if (lt > tJu) { const f = 1 - K.seg(lt, tJu, tJu + 1.5); TW.glow(c, 2175, 1100, 700, '255,210,80', .8 * f); for (let k = 0; k < 24; k++) { const ph = ((lt - tJu) * .5 + k / 24) % 1; c.fillStyle = GOLD; c.fillRect(1850 + (k * 97) % 650, 500 + ph * 800, 10, 16); } } }];
       S.D.over = [(c, lt) => card(c, 'THE LOUDEST MAN ON BRITISH YOUTUBE', lt, { at: tLo, x: 640, y: 110, px: 44, rot: -2, bg: GOLD, until: tFo + .8 }),
         (c, lt) => card(c, 'BOXER', lt, { at: tFo, x: 480, y: 220, px: 52, rot: 2, bg: '#e2342e', color: '#fff', until: tDr - .3 }),
         (c, lt) => card(c, 'BUSINESS PARTNERS', lt, { at: tBu, x: 560, y: 320, px: 44, rot: -2, until: tDr - .3 }),
-        (c, lt) => { if (lt < tBi - .3 || lt > tJu - .3) return; JD.counter(c, 760, 180, 110, 1.2e9 * E.io(K.seg(lt, tBi - .3, tBi + 1)), '$'); txt(c, 'A YEAR IN DRINK SALES', 760, 270, 40, '#fff', 'center', 'Anton'); },
+        (c, lt) => { if (lt < tBi - .3 || lt > tJu - .3) return; c.fillStyle = 'rgba(10,10,16,.75)'; rr(c, 20, 330, 470, 150, 14); c.fill(); JD.counter(c, 255, 385, 58, 1.2e9 * E.io(K.seg(lt, tBi - .3, tBi + 1)), '$'); txt(c, 'A YEAR IN DRINK SALES', 255, 445, 30, '#fff', 'center', 'Anton'); },
         (c, lt) => card(c, "BRITAIN'S GOT TALENT JUDGE", lt, { at: tJu, x: 560, y: 160, px: 44, rot: -2, bg: GOLD }),
         (c, lt) => hudK(c, lt, [{ who: 'vs WELLER', res: 'W', t: tFo + .2 }, { who: 'vs LOGAN', res: 'W', t: tBu }, { who: 'PRIME', res: 'W', t: tBi }], { alpha: 1 })];
       S.D.sfx = [[.1, 'crowd_cheer', .2], [tLo, 'pop', .2], [tFo + .15, 'hit', .4], [tFo + .65, 'hit', .35], [tFo + 1.05, 'whoosh', .3], [tBu, 'chime', .3], [tDr - .35, 'whoosh', .4], [tDr, 'pop', .25], [tBi, 'coins_cascade', .3], [tBi + .1, 'chime', .25], [tJu - .35, 'whoosh', .4], [tJu, 'hit', .3], [tJu + .05, 'crowd_cheer', .3], [tTa, 'swell', .2]]; } },
@@ -122,7 +123,7 @@ window.SHOTS = [
   { plate: 'title', cam: { z: [1.0, 1.12], x: [1280, 1280], y: [720, 760] }, bed: [['wind_loop', .08], ['hum_loop', .05]], light: {},
     init: S => { const tNe = at(S, 'never'), tLo = at(S, 'losing'), tFr = at(S, 'friends?'), tBa = at(S, 'back'), tBe = at(S, 'bedroom'), tWa = at(S, 'Watford.');
       const FL = 1240, six = [0, 1, 2, 3, 4, 5].map(k => ({ x: 1500 + k * 150, y: FL - k % 2 * 20, s: .9, ...KS.SIDEMAN(k), facing: 1, walk: { x0: 1450 + k * 150, x1: 2900 + k * 150, t0: tLo + k * .15, dur: 6 } }));
-      S.D.figs = [{ x: 700, y: FL, s: 1.1, ...KST, facing: 1, mood: 'sad', anim: (o, lt) => { o.lean = Math.sin(lt) * 2; o.arms = () => ({ shL: 8, elL: 10, shR: 8, elR: 10 }); } }];
+      S.D.figs = [{ x: 620, y: FL + 120, s: 2.2, ...KST, facing: 1, mood: 'sad', anim: (o, lt) => { o.lean = Math.sin(lt) * 2; o.arms = () => ({ shL: 8, elL: 10, shR: 8, elR: 10 }); } }];
       S.D.live = [(c, lt, u) => { c.save(); const g = c.createLinearGradient(0, FL - 40, 0, 1440); g.addColorStop(0, 'rgba(255,220,160,.35)'); g.addColorStop(1, 'rgba(0,0,0,.6)'); c.fillStyle = g; c.fillRect(0, FL - 40, 2560, 500); c.restore(); TW.glow(c, 2400, FL - 200, 700, '255,230,170', .35);
           dust(c, lt, 40, '255,220,255', 0, 2560, 0, 1440); for (const f of six) silFig(c, f, lt, u, S, .08); }];
       S.D.over = [(c, lt) => { const a = E.back(K.seg(lt, tFr - .3, tFr + .1)); if (a <= 0) return; const out = K.seg(lt, tBa, tBa + .5); c.save(); c.globalAlpha = 1 - out; c.translate(960, 300); c.scale(a, a); c.rotate(-.02);

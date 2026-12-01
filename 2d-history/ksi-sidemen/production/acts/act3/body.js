@@ -141,20 +141,22 @@ window.SHOTS = [
 
   // 3.04 chart wall: a music note climbs to No.6; laughing meme cards swirl round it; a plain lunch box slides in, critic comments hit it, KSI swats them back
   { plate: 'chart', cam: { z: [1.08, 1.16], x: [1280, 1300], y: [740, 760] }, bed: [['hum_loop', .1]], light: { dir: 1, key: 'rgba(120,180,255,.12)' },
-    init: S => { const tSo = at(S, 'song,'), tTh = at(S, 'Thick'), tRe = at(S, 'reached'), tSi = at(S, 'six'), tMe = at(S, 'meme.'), tLu = at(S, 'lunch'), tLo = at(S, 'Logan'), tCr = at(S, 'criticism'), tFi = at(S, 'fired'), FL = 1340;
+    init: S => { const tSo = at(S, 'song,'), tTh = at(S, 'Thick'), tRe = at(S, 'reached'), tSi = at(S, 'six'), tMe = at(S, 'meme.'), tLu = at(S, 'lunch'), tLo = at(S, 'Logan'), tCr = at(S, 'criticism'), tFi = at(S, 'fired'), FL = 1155;
       const noteY = lt => 1100 - 600 * E.out(K.seg(lt, tRe - .2, tSi + .2));
-      S.D.live = [(c, lt) => { dust(c, lt, 40, '140,200,255', 0, 2560, 100, 1200);
+      S.D.live = [(c, lt) => { dust(c, lt, 40, '140,200,255', 0, 2560, 100, 1200); TW.glow(c, 1300, 700, 1100, '90,150,255', .18);
+          c.save(); c.globalAlpha = .16 + .03 * Math.sin(lt * 2); c.fillStyle = '#cfe4ff'; c.beginPath(); c.moveTo(1650, 0); c.lineTo(1790, 0); c.lineTo(2020, FL); c.lineTo(1420, FL); c.closePath(); c.fill(); c.restore(); TW.glow(c, 1720, FL, 380, '200,225,255', .35);
+          c.fillStyle = '#16244a'; c.strokeStyle = '#7ab0ff'; c.lineWidth = 4; c.fillRect(1150, FL, 1410, 120); c.beginPath(); c.moveTo(1150, FL); c.lineTo(2560, FL); c.stroke();
           // chart ladder 1..10 on the left half
-          for (let k = 1; k <= 10; k++) { const y = 380 + (k - 1) * 80, hi = k === 6 && lt > tSi; c.fillStyle = hi ? 'rgba(242,193,74,.9)' : 'rgba(20,40,90,.75)'; c.strokeStyle = 'rgba(140,190,255,.6)'; c.lineWidth = 2; TW.rr(c, 300, y - 32, 620, 64, 8); c.fill(); c.stroke(); TW.txt(c, 'No.' + k, 360, y, 32, hi ? INK : '#cfe0ff', 'center', 'Anton'); if (hi) TW.txt(c, 'THICK OF IT · KSI', 640, y, 32, INK, 'center', 'Anton'); }
+          for (let k = 1; k <= 10; k++) { const y = 380 + (k - 1) * 80, hi = k === 6 && lt > tSi; c.fillStyle = hi ? 'rgba(242,193,74,.9)' : 'rgba(20,40,90,.75)'; c.strokeStyle = 'rgba(140,190,255,.6)'; c.lineWidth = 2; TW.rr(c, 200, y - 32, 820, 64, 8); c.fill(); c.stroke(); TW.txt(c, 'No.' + k, 270, y, 32, hi ? INK : '#cfe0ff', 'center', 'Anton'); if (hi) TW.txt(c, 'THICK OF IT · KSI', 650, y, 32, INK, 'center', 'Anton'); }
           TW.txt(c, 'UK CHART', 610, 300, 48, '#fff', 'center', 'Anton');
           // the note climbing
           const ny = Math.max(780, noteY(lt)); if (lt > tSo - .3) { c.save(); c.translate(1000, ny); c.fillStyle = '#f2c14a'; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.ellipse(0, 0, 36, 26, -.4, 0, 7); c.fill(); c.stroke(); c.fillRect(28, -150, 12, 150); c.strokeRect(28, -150, 12, 150); c.beginPath(); c.moveTo(40, -150); c.quadraticCurveTo(90, -120, 70, -70); c.lineWidth = 10; c.stroke(); c.restore(); TW.glow(c, 1000, ny, 160, '242,193,74', .3); }
           // memes orbit the note
-          if (lt > tMe - .4) { const u = K.seg(lt, tMe - .4, tMe + .2); for (let k = 0; k < 4; k++) { const a = lt * 1.2 + k * Math.PI / 2, r = 260 * E.out(u); if (lt > tLu + .5) continue; meme3(c, 1000 + Math.cos(a) * r * 1.3, 760 + Math.sin(a) * r * .7, .9 * u, k, Math.sin(a) * .2); } } }];
-      S.D.figs = [{ x: 1880, y: FL, s: 1.6, ...KS.KSI('hoodie'), facing: -1, mood: 'happy', walk: { x0: 2800, x1: 1880, t0: .2, dur: Math.max(1, tTh - .6) }, anim: (o, lt) => { if (o.pose === 'walk') return; o.lean = Math.sin(lt * 1.5) * 2; o.pose = lt > tSi ? 'cheer' : 'present'; if (lt > tMe) { o.pose = 'shrug'; o.mood = 'smug'; }
+          if (lt > tMe - .4) { const u = K.seg(lt, tMe - .4, tMe + .2); for (let k = 0; k < 4; k++) { const a = lt * 1.2 + k * Math.PI / 2, r = 260 * E.out(u); if (lt > tLu + .5) continue; meme3(c, 1150 + Math.cos(a) * r * 1.35, 720 + Math.sin(a) * r * 1.1, 1.05 * u, k, Math.sin(a) * .2); } } }];
+      S.D.figs = [{ x: 1720, y: FL, s: 2.2, ...KS.KSI('hoodie'), facing: -1, mood: 'happy', walk: { x0: 2900, x1: 1720, t0: .2, dur: Math.max(1, tTh - .6) }, anim: (o, lt) => { if (o.pose === 'walk') return; o.lean = Math.sin(lt * 1.5) * 2; o.pose = lt > tSi ? 'cheer' : 'present'; if (lt > tMe) { o.pose = 'shrug'; o.mood = 'smug'; }
           if (lt > tCr) { o.mood = 'shocked'; o.pose = 'stand'; } if (lt > tFi - .2) { const sw = Math.sin((lt - tFi) * 9) > 0; o.pose = 'point'; o.mood = 'smug'; o.lean = sw ? -6 : 4; } } }];
-      S.D.front = [(c, lt) => { // lunch box on a crate in front of KSI, comments fly in then get swatted back
-          const a = E.out(K.seg(lt, tLu - .3, tLu + .3)); if (a <= 0) return; const bx = 1500 + (1 - a) * 1100; c.fillStyle = '#5a3a20'; c.strokeStyle = INK; c.lineWidth = 5; TW.rr(c, bx - 140, FL - 170, 280, 170, 6); c.fill(); c.stroke(); lunch3(c, bx, FL - 250, .85);
+      S.D.front = [(c, lt) => crowdHeads(c, lt, 1480, 9, 1, '6,10,24'), (c, lt) => { // lunch box on a crate in front of KSI, comments fly in then get swatted back
+          const a = E.out(K.seg(lt, tLu - .3, tLu + .3)); if (a <= 0) return; const bx = 1200 + (1 - a) * 1100; c.fillStyle = '#5a3a20'; c.strokeStyle = INK; c.lineWidth = 5; TW.rr(c, bx - 140, FL - 170, 280, 170, 6); c.fill(); c.stroke(); lunch3(c, bx, FL - 250, .85);
           if (lt > tLo) { TW.txt(c, '+ LOGAN + MrBEAST', bx, FL - 360, 30, '#fff', 'center', 'Anton'); }
           const T = ['this is not ok for kids', 'way too much caffeine vibes', 'cash grab'], tc = tCr - .2; T.forEach((s, k) => { const ti = tc + k * .35; if (lt < ti) return; const u = K.seg(lt, ti, ti + .5); let x = 200 + 1100 * E.out(u) - 600 * (1 - u), y = 520 + k * 110;
             if (lt > tFi + k * .25) { const b = K.seg(lt, tFi + k * .25, tFi + k * .25 + .6); x = 1300 - 1700 * E.inn(b); y -= 300 * b; if (b >= 1) return; } comment3(c, x, y, .95, s, (k - 1) * .05); }); }];
@@ -167,7 +169,7 @@ window.SHOTS = [
   { plate: 'boardroom', cam: { z: [1.15, 1.25], x: [1400, 1440], y: [900, 920] }, bed: [['hum_loop', .1], ['city_loop', .05]], light: { dir: -1, key: 'rgba(160,190,255,.14)' },
     init: S => { const tMo = at(S, 'money'), tFo = at(S, 'Forbes'), tTh = at(S, 'three'), tDo = at(S, 'down'), tOn = at(S, 'one'), tOc = at(S, 'October'), tMi = at(S, 'Misfits,'), tRe = at(S, 'removed'), tBo = at(S, 'boss.'), FL = 1360;
       const crash = lt => E.inn(K.seg(lt, tTh - .5, tTh + .3));
-      S.D.live = [(c, lt) => { for (let k = 0; k < 18; k++) TW.glow(c, 1450 + (k * 173) % 1000, 500 + (k * 97) % 300, 30, '255,220,150', .15 + .1 * Math.sin(lt * 1.5 + k));
+      S.D.live = [(c, lt) => { c.fillStyle = 'rgba(255,215,160,.10)'; c.fillRect(0, 0, 2560, 1440); for (const lx of [500, 1000, 1500, 2000, 2400]) { TW.glow(c, lx, 120, 260, '255,220,160', .45); TW.glow(c, lx, 1250, 420, '255,210,150', .12); } TW.glow(c, 1900, 650, 900, '200,190,255', .18); for (let k = 0; k < 18; k++) TW.glow(c, 1450 + (k * 173) % 1000, 500 + (k * 97) % 300, 30, '255,220,150', .15 + .1 * Math.sin(lt * 1.5 + k));
           // big wall screen on the left with the sales line
           tv3(c, 520, 340, 760, 500, (cc, x, y, w, h) => { cc.fillStyle = '#06101e'; cc.fillRect(x, y, w, h); cc.strokeStyle = 'rgba(120,170,255,.18)'; cc.lineWidth = 2; for (let k = 1; k < 6; k++) { cc.beginPath(); cc.moveTo(x, y + k * h / 6); cc.lineTo(x + w, y + k * h / 6); cc.stroke(); }
             TW.txt(cc, 'PRIME SALES (EST.)', x + 30, y + 40, 32, '#cfe0ff', 'left', 'Anton'); const pts = [[0, .55], [.2, .3], [.45, .12], [.6, .14]]; const cr = crash(lt); pts.push([.6 + .35 * cr, .14 + .7 * cr]);
@@ -175,9 +177,9 @@ window.SHOTS = [
             if (lt > tTh - .5) TW.txt(cc, '$1.2BN', x + 60 + .6 * (w - 120), y + 60 + .14 * (h - 100) - 40, 40, '#4ad86a', 'center', 'Anton'); if (cr >= 1) TW.txt(cc, '~$300M', x + w - 140, y + h - 70, 46, '#ff6a5a', 'center', 'Anton'); });
           TW.glow(c, 620, 580, 600, cr0(lt) ? '255,80,60' : '90,150,255', .12 + .04 * Math.sin(lt * 3)); }];
       const cr0 = lt => lt > tTh;
-      S.D.figs = [{ x: 2150, y: FL, s: 1.5, ...KS.KSI('hoodie'), facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; o.pose = lt > tFo ? 'think' : 'stand'; if (lt > tTh) { o.mood = 'shocked'; o.pose = 'shrug'; } if (lt > tOc) { o.pose = 'stand'; o.mood = 'worried'; } if (lt > tRe) { o.mood = 'shocked'; o.lean = -8; } if (lt > tBo + .6) { o.mood = 'sad'; o.lean = 6; } } }];
+      S.D.figs = [{ x: 1640, y: 1410, s: 2.2, ...KS.KSI('hoodie'), facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; o.pose = lt > tFo ? 'think' : 'stand'; if (lt > tTh) { o.mood = 'shocked'; o.pose = 'shrug'; } if (lt > tOc) { o.pose = 'stand'; o.mood = 'worried'; } if (lt > tRe) { o.mood = 'shocked'; o.lean = -8; } if (lt > tBo + .6) { o.mood = 'sad'; o.lean = 6; } } }];
       S.D.front = [(c, lt) => { // nameplate on the table edge, pushed off by an unseen hand (a sliding shadow + arm sleeve from frame right)
-          const u = K.seg(lt, tRe - .1, tRe + .6), x = 1700 - 520 * E.io(u), fall = Math.max(0, lt - tRe - .6), y = 1040 + fall * fall * 900; if (y > 1600) return;
+          const u = K.seg(lt, tRe - .1, tRe + .6), x = 1300 - 420 * E.io(u), fall = Math.max(0, lt - tRe - .6), y = 1040 + fall * fall * 900; if (y > 1600) return;
           if (u > 0 && u < 1) { c.fillStyle = '#20202a'; c.strokeStyle = INK; c.lineWidth = 4; TW.rr(c, x + 140, 1015, 800, 46, 20); c.fill(); c.stroke(); c.fillStyle = '#e8b890'; c.beginPath(); c.arc(x + 150, 1038, 26, 0, 7); c.fill(); c.stroke(); }
           c.save(); c.translate(x, y); c.rotate(fall * 3); plate3(c, 0, 0, 1, 'BOSS: KSI'); c.restore(); }];
       S.D.over = [(c, lt) => KS.recordHUD(c, lt, A3_ROWS().concat([{ who: 'FURY', res: 'L', t: -9 }, { who: 'PRIME SALES', res: 'L', t: tTh + .4 }, { who: 'MISFITS', res: 'L', t: tRe + .5 }]), {}),
