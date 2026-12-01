@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><title>KS act N</title>
+<style>@font-face{font-family:Anton;src:url(../../../../shared/fonts/Anton.ttf)}@font-face{font-family:Oswald;src:url(../../../../shared/fonts/Oswald.ttf)}@font-face{font-family:Caveat;src:url(../../../../shared/fonts/Caveat.ttf)}@font-face{font-family:SourceSerif;src:url(../../../../shared/fonts/SourceSerif4.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../../../shared/rig_v5.js"></script><script src="../../../../shared/rig_leo.js"></script><script>window.RIGSTYLE = "gumball";</script><script src="../../../../shared/kit.js"></script><script src="../../../../shared/anim.js"></script>
+<script src="../../../../whatnot/production/tw_kit.js"></script><script src="../../../../whatnot/production/xu_kit.js"></script><script src="../../../../whatnot/production/jh_kit.js"></script><script src="../../../../whatnot/production/pr_kit.js"></script><script src="../../../../whatnot/production/wn_kit.js"></script>
+<script src="../../../../jack-doherty/production/jd_kit.js"></script><script src="../../../../linus-tech-tips/production/lt_kit.js"></script><script src="../../ks_kit.js"></script>
+<script src="timing.js"></script>
+<script>
+const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
+const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
+const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
+const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.shots.length - 1]; T.shots.push({ i: T.shots.length, start: last.end, end: last.end + secs, vo_start: last.end, vo_end: last.end, text: '' }); T.dur = last.end + secs; };
+// KS kit test: cast rows + props
+for (const n of ['studio', 'ring']) K.load(n, PL + n + '.jpg');
+const lab = (c, s, x, y) => { c.save(); c.font = '18px Oswald'; c.fillStyle = 'rgba(0,0,0,.6)'; const w = c.measureText(s).width + 12; c.fillRect(x - w / 2, y - 12, w, 24); TW.txt(c, s, x, y, 18, '#fff', 'center', 'Oswald'); c.restore(); };
+const C1 = [['KSI', KS.KSI()], ['young', KS.KSI('young')], ['box', KS.KSI('box')], ['hoodie', KS.KSI('hoodie')], ['kit', KS.KSI('kit')], ['suit', KS.KSI('suit')], ['LOGAN', KS.LOGAN()], ['LOGANbox', KS.LOGAN('box')], ['WELLER', KS.WELLER()], ['FURY', KS.FURY()]];
+const C2 = [['SM0', KS.SIDEMAN(0)], ['SM1', KS.SIDEMAN(1)], ['SM2', KS.SIDEMAN(2)], ['SM3', KS.SIDEMAN(3)], ['SM4', KS.SIDEMAN(4)], ['TOBY', KS.TOBY()], ['SIMONy', KS.SIMON('young')], ['DAD', KS.PARENT(0)], ['MUM', KS.PARENT(1)], ['DEJI', KS.DEJI()], ['EDITOR', KS.EDITOR()], ['FAN0', KS.FAN(0)], ['FAN1', KS.FAN(1)], ['SENATOR', KS.SENATOR()]];
+const row = (L, y, s) => L.map(([n, l], i) => ({ x: 90 + i * (1740 / (L.length - 1)), y, s, ...l, facing: 1, mood: 'neutral', _n: n }));
+const F1 = row(C1, 500, .62), F2 = row(C2, 1040, .5);
+const cast = { plate: 'studio', cam: { z: [1, 1], x: [960, 960], y: [540, 540] }, sub: 'off', figs: [...F1, ...F2], front: [(c) => { [...F1, ...F2].forEach(f => lab(c, f._n, f.x, f.y + 16)); }] };
+const REC = [{ who: 'WELLER', res: 'W', t: 0.2 }, { who: 'LOGAN', res: 'D', t: .6 }, { who: 'LOGAN', res: 'W', t: 1 }, { who: 'FURY', res: 'W', t: 1.3 }, { who: 'TEMPERRR', res: 'NC', t: 1.5 }, { who: 'FLOYD', res: 'L', t: 1.7 }];
+const props = { plate: 'ring', cam: { z: [1, 1], x: [960, 960], y: [540, 540] }, sub: 'off', figs: [],
+  front: [(c, lt) => { KS.stamp(c, 420, 140, .5, 1, 1, 0); KS.stamp(c, 420, 300, .5, 2, 1, Math.min(1, lt / 2));
+    KS.claimTag(c, 1000, 80, 1, 'HIS CLAIM', 1); KS.claimTag(c, 1000, 150, 1, 'SIDEMEN: NO RESPONSE', 1); KS.subCounter(c, 1000, 250, .8, 24130000, 'SUBSCRIBERS');
+    KS.ringlight(c, 120, 1060, .9, 1); KS.camera(c, 330, 1060, .8, .9); KS.chairRow(c, 900, 1060, .55, 7, 1);
+    KS.bottle(c, 1350, 1040, 1, 'blue'); KS.ball(c, 1460, 1000, 40, lt); KS.gloves(c, 640, 600, .8);
+    KS.phone(c, 1700, 760, .65, [{ from: 'LOGAN', text: 'work or shoot?', side: 'l', t: .5 }, { from: 'KSI', text: "let's do it. October. Wembley if they let us", side: 'r', t: 1.4 }, { from: 'LOGAN', text: 'deal', side: 'l', t: 2.6 }], lt);
+    KS.scarf(c, 1100, 450, .6, 'SIDEMEN FC'); KS.statement(c, 200, 620, .5, Math.min(6, lt * 3), Math.min(1, lt)); }],
+  over: [(c, lt) => KS.recordHUD(c, lt, REC, {})] };
+const bigS = Object.assign({}, props, { front: [], over: [(c, lt) => KS.recordHUD(c, lt + 3, REC, { big: Math.min(1, lt) })] });
+window.SHOTS = [cast, props, bigS];
+const z = (base, x, y, zz = 2.4) => Object.assign({}, base, { cam: { z: [zz, zz], x: [x, x], y: [y, y] } });
+SHOTS.push(z(cast, 450, 360, 2.2), z(cast, 1450, 360, 2.2), z(cast, 450, 900, 2.2), z(cast, 1450, 900, 2.2));
+const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
+A.build(); K.boot();
+</script></body></html>

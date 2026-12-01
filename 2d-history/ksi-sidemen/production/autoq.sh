@@ -8,7 +8,7 @@ for n in ${1//,/ }; do
   sleep 5; a=$V/production/acts/act$n
   python3 shared/wt.py $V $n --check > $a/wt.log 2>&1 || { echo "wt fail $n"; continue; }
   (printf 'window.TIMING='; cat $a/timing.json) > $a/timing.js
-  (cd $V/production/acts && (sed "s/KS act N/JD act $n - ${TITLES[$n]}/" head.tmpl; cat act$n/body.js foot.tmpl) > act$n/act.html)
+  (cd $V/production/acts && (sed "s/KS act N/KS act $n - ${TITLES[$n]}/" head.tmpl; cat act$n/body.js foot.tmpl) > act$n/act.html)
   echo "act$n timed $(tail -1 $a/wt.log)"
   bash shared/render_act.sh $V $n 3 > $a/render.log 2>&1 && echo "act$n rendered" || { echo "render fail $n"; tail -3 $a/render.log; }
 done; echo AUTOQ_DONE

@@ -1,0 +1,1 @@
+window.TIMING={"dur": 21, "shots": [{"i": 0, "start": 0, "end": 3}, {"i": 1, "start": 3, "end": 6}, {"i": 2, "start": 6, "end": 9}, {"i": 3, "start": 9, "end": 12}, {"i": 4, "start": 12, "end": 15}, {"i": 5, "start": 15, "end": 18}, {"i": 6, "start": 18, "end": 21}].map(s => Object.assign(s, {vo_start: s.start, vo_end: s.end, text: ""})), "words": []};
