@@ -1,1 +1,1228 @@
-window.TIMING={"dur": 103.68, "shots": [{"i": 0, "start": 0, "end": 16.39, "vo_start": 0.6, "vo_end": 16.14, "text": "This all started with something much slower. In eighteen fifty-eight, Queen Victoria sent ninety-eight words across the first transatlantic cable. It took around sixteen hours to get through, and within weeks the cable was dead."}, {"i": 1, "start": 16.39, "end": 30.25, "vo_start": 16.69, "vo_end": 30.0, "text": "By nineteen eighty-eight, the first fibre-optic cable across the Atlantic carried two hundred and eighty million bits a second. In twenty twenty-five, an experimental fibre pushed past one quadrillion."}, {"i": 2, "start": 30.25, "end": 47.01, "vo_start": 30.55, "vo_end": 46.76, "text": "But there's a ceiling. Back in the nineteen forties, a mathematician called Claude Shannon worked out how much information any channel can carry before noise wins. Engineers say a single strand is now getting close to that limit."}, {"i": 3, "start": 47.01, "end": 56.7, "vo_start": 47.31, "vo_end": 56.45, "text": "So they're getting creative. Older cables had four or six pairs of fibres inside. New ones pack twelve, eighteen, even twenty-four."}, {"i": 4, "start": 56.7, "end": 71.41, "vo_start": 57.0, "vo_end": 71.16, "text": "Some fibres are now hollow, so the light travels through air instead of glass, which is faster. And some cram several cores into one hair-thin strand. That quadrillion-bit record used nineteen of them."}, {"i": 5, "start": 71.41, "end": 89.11, "vo_start": 71.71, "vo_end": 88.86, "text": "Which brings us back to you, standing on the seabed with your bolt-cutters. You found it, you cut it, and the internet shrugged. Your data took another road, a ship set sail, and somebody in a hairnet glued the glass back together."}, {"i": 6, "start": 89.11, "end": 103.68, "vo_start": 89.41, "vo_end": 103.13, "text": "So the next time a video loads instantly from the other side of the planet, remember: it got here through a hose on the ocean floor, and a few hundred people who keep it alive."}], "words": [{"w": "This", "s": 0.6, "e": 0.94}, {"w": "all", "s": 0.99, "e": 1.29}, {"w": "started", "s": 1.34, "e": 1.79}, {"w": "with", "s": 1.84, "e": 2.18}, {"w": "something", "s": 2.23, "e": 2.75}, {"w": "much", "s": 2.79, "e": 3.13}, {"w": "slower.", "s": 3.19, "e": 3.63}, {"w": "In", "s": 3.68, "e": 3.95}, {"w": "eighteen", "s": 4.0, "e": 4.48}, {"w": "fifty-eight", "s": 4.53, "e": 5.15}, {"w": "Queen", "s": 5.2, "e": 5.58}, {"w": "Victoria", "s": 5.62, "e": 6.11}, {"w": "sent", "s": 6.16, "e": 6.5}, {"w": "ninety-eight", "s": 6.54, "e": 7.17}, {"w": "words", "s": 7.21, "e": 7.59}, {"w": "across", "s": 7.64, "e": 8.05}, {"w": "the", "s": 8.1, "e": 8.4}, {"w": "first", "s": 8.46, "e": 8.83}, {"w": "transatlantic", "s": 8.88, "e": 9.54}, {"w": "cable.", "s": 9.59, "e": 10.0}, {"w": "It", "s": 10.05, "e": 10.32}, {"w": "took", "s": 10.37, "e": 10.71}, {"w": "around", "s": 10.76, "e": 11.17}, {"w": "sixteen", "s": 11.22, "e": 11.66}, {"w": "hours", "s": 11.71, "e": 12.09}, {"w": "to", "s": 12.14, "e": 12.41}, {"w": "get", "s": 12.46, "e": 12.76}, {"w": "through", "s": 12.81, "e": 13.29}, {"w": "and", "s": 13.34, "e": 13.65}, {"w": "within", "s": 13.7, "e": 14.11}, {"w": "weeks", "s": 14.16, "e": 14.53}, {"w": "the", "s": 14.58, "e": 14.89}, {"w": "cable", "s": 14.94, "e": 15.31}, {"w": "was", "s": 15.36, "e": 15.67}, {"w": "dead.", "s": 15.72, "e": 16.09}, {"w": "By", "s": 16.69, "e": 16.96}, {"w": "nineteen", "s": 17.01, "e": 17.49}, {"w": "eighty-eight", "s": 17.54, "e": 18.2}, {"w": "the", "s": 18.25, "e": 18.55}, {"w": "first", "s": 18.6, "e": 18.98}, {"w": "fibre-optic", "s": 19.03, "e": 19.61}, {"w": "cable", "s": 19.66, "e": 20.04}, {"w": "across", "s": 20.09, "e": 20.5}, {"w": "the", "s": 20.55, "e": 20.85}, {"w": "Atlantic", "s": 20.9, "e": 21.38}, {"w": "carried", "s": 21.43, "e": 21.88}, {"w": "two", "s": 21.93, "e": 22.23}, {"w": "hundred", "s": 22.28, "e": 22.73}, {"w": "and", "s": 22.78, "e": 23.08}, {"w": "eighty", "s": 23.13, "e": 23.54}, {"w": "million", "s": 23.59, "e": 24.04}, {"w": "bits", "s": 24.09, "e": 24.43}, {"w": "a", "s": 24.48, "e": 24.71}, {"w": "second.", "s": 24.76, "e": 25.21}, {"w": "In", "s": 25.26, "e": 25.53}, {"w": "twenty", "s": 25.58, "e": 25.99}, {"w": "twenty-five", "s": 26.04, "e": 26.66}, {"w": "an", "s": 26.71, "e": 26.98}, {"w": "experimental", "s": 27.03, "e": 27.65}, {"w": "fibre", "s": 27.7, "e": 28.07}, {"w": "pushed", "s": 28.12, "e": 28.53}, {"w": "past", "s": 28.58, "e": 28.92}, {"w": "one", "s": 28.97, "e": 29.28}, {"w": "quadrillion.", "s": 29.33, "e": 29.95}, {"w": "But", "s": 30.55, "e": 30.85}, {"w": "there's", "s": 30.9, "e": 31.35}, {"w": "a", "s": 31.4, "e": 31.63}, {"w": "ceiling.", "s": 31.68, "e": 32.16}, {"w": "Back", "s": 32.21, "e": 32.55}, {"w": "in", "s": 32.6, "e": 32.87}, {"w": "the", "s": 32.92, "e": 33.23}, {"w": "nineteen", "s": 33.28, "e": 33.76}, {"w": "forties", "s": 33.81, "e": 34.29}, {"w": "a", "s": 34.34, "e": 34.57}, {"w": "mathematician", "s": 34.62, "e": 35.28}, {"w": "called", "s": 35.33, "e": 35.74}, {"w": "Claude", "s": 35.79, "e": 36.2}, {"w": "Shannon", "s": 36.25, "e": 36.69}, {"w": "worked", "s": 36.74, "e": 37.15}, {"w": "out", "s": 37.2, "e": 37.51}, {"w": "how", "s": 37.56, "e": 37.86}, {"w": "much", "s": 37.91, "e": 38.25}, {"w": "information", "s": 38.3, "e": 38.89}, {"w": "any", "s": 38.94, "e": 39.24}, {"w": "channel", "s": 39.29, "e": 39.74}, {"w": "can", "s": 39.79, "e": 40.09}, {"w": "carry", "s": 40.14, "e": 40.52}, {"w": "before", "s": 40.57, "e": 40.98}, {"w": "noise", "s": 41.03, "e": 41.4}, {"w": "wins.", "s": 41.45, "e": 41.83}, {"w": "Engineers", "s": 41.88, "e": 42.39}, {"w": "say", "s": 42.44, "e": 42.75}, {"w": "a", "s": 42.8, "e": 43.03}, {"w": "single", "s": 43.08, "e": 43.49}, {"w": "strand", "s": 43.54, "e": 43.95}, {"w": "is", "s": 44.0, "e": 44.27}, {"w": "now", "s": 44.32, "e": 44.62}, {"w": "getting", "s": 44.67, "e": 45.12}, {"w": "close", "s": 45.17, "e": 45.54}, {"w": "to", "s": 45.59, "e": 45.86}, {"w": "that", "s": 45.91, "e": 46.25}, {"w": "limit.", "s": 46.3, "e": 46.71}, {"w": "So", "s": 47.31, "e": 47.58}, {"w": "they're", "s": 47.63, "e": 48.08}, {"w": "getting", "s": 48.13, "e": 48.57}, {"w": "creative.", "s": 48.62, "e": 49.14}, {"w": "Older", "s": 49.19, "e": 49.56}, {"w": "cables", "s": 49.61, "e": 50.02}, {"w": "had", "s": 50.07, "e": 50.38}, {"w": "four", "s": 50.43, "e": 50.77}, {"w": "or", "s": 50.82, "e": 51.09}, {"w": "six", "s": 51.14, "e": 51.44}, {"w": "pairs", "s": 51.49, "e": 51.87}, {"w": "of", "s": 51.92, "e": 52.19}, {"w": "fibres", "s": 52.24, "e": 52.65}, {"w": "inside.", "s": 52.7, "e": 53.14}, {"w": "New", "s": 53.19, "e": 53.5}, {"w": "ones", "s": 53.55, "e": 53.89}, {"w": "pack", "s": 53.94, "e": 54.28}, {"w": "twelve", "s": 54.33, "e": 54.77}, {"w": "eighteen", "s": 54.82, "e": 55.34}, {"w": "even", "s": 55.39, "e": 55.73}, {"w": "twenty-four.", "s": 55.78, "e": 56.4}, {"w": "Some", "s": 57.0, "e": 57.34}, {"w": "fibres", "s": 57.39, "e": 57.8}, {"w": "are", "s": 57.85, "e": 58.15}, {"w": "now", "s": 58.2, "e": 58.51}, {"w": "hollow", "s": 58.56, "e": 59.0}, {"w": "so", "s": 59.05, "e": 59.32}, {"w": "the", "s": 59.37, "e": 59.68}, {"w": "light", "s": 59.73, "e": 60.1}, {"w": "travels", "s": 60.15, "e": 60.6}, {"w": "through", "s": 60.65, "e": 61.09}, {"w": "air", "s": 61.14, "e": 61.45}, {"w": "instead", "s": 61.5, "e": 61.94}, {"w": "of", "s": 61.99, "e": 62.26}, {"w": "glass", "s": 62.31, "e": 62.72}, {"w": "which", "s": 62.77, "e": 63.15}, {"w": "is", "s": 63.2, "e": 63.47}, {"w": "faster.", "s": 63.52, "e": 63.96}, {"w": "And", "s": 64.01, "e": 64.32}, {"w": "some", "s": 64.37, "e": 64.71}, {"w": "cram", "s": 64.76, "e": 65.1}, {"w": "several", "s": 65.15, "e": 65.59}, {"w": "cores", "s": 65.64, "e": 66.02}, {"w": "into", "s": 66.07, "e": 66.41}, {"w": "one", "s": 66.46, "e": 66.76}, {"w": "hair-thin", "s": 66.81, "e": 67.33}, {"w": "strand.", "s": 67.38, "e": 67.82}, {"w": "That", "s": 67.87, "e": 68.21}, {"w": "quadrillion-bit", "s": 68.26, "e": 68.99}, {"w": "record", "s": 69.04, "e": 69.45}, {"w": "used", "s": 69.5, "e": 69.84}, {"w": "nineteen", "s": 69.89, "e": 70.37}, {"w": "of", "s": 70.42, "e": 70.69}, {"w": "them.", "s": 70.74, "e": 71.11}, {"w": "Which", "s": 71.71, "e": 72.09}, {"w": "brings", "s": 72.14, "e": 72.55}, {"w": "us", "s": 72.6, "e": 72.87}, {"w": "back", "s": 72.92, "e": 73.26}, {"w": "to", "s": 73.31, "e": 73.58}, {"w": "you", "s": 73.63, "e": 73.97}, {"w": "standing", "s": 74.02, "e": 74.5}, {"w": "on", "s": 74.55, "e": 74.82}, {"w": "the", "s": 74.87, "e": 75.17}, {"w": "seabed", "s": 75.22, "e": 75.63}, {"w": "with", "s": 75.68, "e": 76.02}, {"w": "your", "s": 76.07, "e": 76.41}, {"w": "bolt-cutters.", "s": 76.46, "e": 77.12}, {"w": "You", "s": 77.17, "e": 77.47}, {"w": "found", "s": 77.52, "e": 77.9}, {"w": "it", "s": 77.95, "e": 78.25}, {"w": "you", "s": 78.3, "e": 78.61}, {"w": "cut", "s": 78.66, "e": 78.96}, {"w": "it", "s": 79.01, "e": 79.32}, {"w": "and", "s": 79.37, "e": 79.67}, {"w": "the", "s": 79.72, "e": 80.03}, {"w": "internet", "s": 80.08, "e": 80.56}, {"w": "shrugged.", "s": 80.61, "e": 81.12}, {"w": "Your", "s": 81.17, "e": 81.51}, {"w": "data", "s": 81.56, "e": 81.9}, {"w": "took", "s": 81.95, "e": 82.29}, {"w": "another", "s": 82.34, "e": 82.79}, {"w": "road", "s": 82.84, "e": 83.21}, {"w": "a", "s": 83.26, "e": 83.5}, {"w": "ship", "s": 83.55, "e": 83.89}, {"w": "set", "s": 83.94, "e": 84.24}, {"w": "sail", "s": 84.29, "e": 84.67}, {"w": "and", "s": 84.72, "e": 85.02}, {"w": "somebody", "s": 85.07, "e": 85.55}, {"w": "in", "s": 85.6, "e": 85.87}, {"w": "a", "s": 85.92, "e": 86.16}, {"w": "hairnet", "s": 86.21, "e": 86.65}, {"w": "glued", "s": 86.7, "e": 87.08}, {"w": "the", "s": 87.13, "e": 87.43}, {"w": "glass", "s": 87.48, "e": 87.86}, {"w": "back", "s": 87.91, "e": 88.25}, {"w": "together.", "s": 88.3, "e": 88.81}, {"w": "So", "s": 89.41, "e": 89.68}, {"w": "the", "s": 89.73, "e": 90.04}, {"w": "next", "s": 90.09, "e": 90.43}, {"w": "time", "s": 90.48, "e": 90.82}, {"w": "a", "s": 90.87, "e": 91.1}, {"w": "video", "s": 91.15, "e": 91.53}, {"w": "loads", "s": 91.58, "e": 91.95}, {"w": "instantly", "s": 92.0, "e": 92.52}, {"w": "from", "s": 92.57, "e": 92.91}, {"w": "the", "s": 92.96, "e": 93.26}, {"w": "other", "s": 93.31, "e": 93.69}, {"w": "side", "s": 93.74, "e": 94.08}, {"w": "of", "s": 94.13, "e": 94.4}, {"w": "the", "s": 94.45, "e": 94.75}, {"w": "planet", "s": 94.8, "e": 95.25}, {"w": "remember", "s": 95.3, "e": 95.81}, {"w": "it", "s": 95.86, "e": 96.13}, {"w": "got", "s": 96.18, "e": 96.49}, {"w": "here", "s": 96.54, "e": 96.88}, {"w": "through", "s": 96.93, "e": 97.37}, {"w": "a", "s": 97.42, "e": 97.66}, {"w": "hose", "s": 97.71, "e": 98.05}, {"w": "on", "s": 98.1, "e": 98.37}, {"w": "the", "s": 98.42, "e": 98.72}, {"w": "ocean", "s": 98.77, "e": 99.15}, {"w": "floor", "s": 99.2, "e": 99.61}, {"w": "and", "s": 99.66, "e": 99.96}, {"w": "a", "s": 100.01, "e": 100.25}, {"w": "few", "s": 100.3, "e": 100.6}, {"w": "hundred", "s": 100.65, "e": 101.1}, {"w": "people", "s": 101.15, "e": 101.56}, {"w": "who", "s": 101.61, "e": 101.91}, {"w": "keep", "s": 101.96, "e": 102.3}, {"w": "it", "s": 102.35, "e": 102.62}, {"w": "alive.", "s": 102.67, "e": 103.08}], "estimated": true}
+window.TIMING={
+"dur": 78.239,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 11.68,
+"text": "This all started with something much slower. In eighteen fifty-eight, Queen Victoria sent ninety-eight words across the first transatlantic cable. It took around sixteen hours to get through, and within weeks the cable was dead.",
+"end": 11.955
+},
+{
+"i": 2,
+"start": 11.955,
+"vo_start": 12.23,
+"vo_end": 22.07,
+"text": "By nineteen eighty-eight, the first fibre-optic cable across the Atlantic carried two hundred and eighty million bits a second. In twenty twenty-five, an experimental fibre pushed past one quadrillion.",
+"end": 22.345
+},
+{
+"i": 3,
+"start": 22.345,
+"vo_start": 22.62,
+"vo_end": 34.98,
+"text": "But there's a ceiling. Back in the nineteen forties, a mathematician called Claude Shannon worked out how much information any channel can carry before noise wins. Engineers say a single strand is now getting close to that limit.",
+"end": 35.255
+},
+{
+"i": 4,
+"start": 35.255,
+"vo_start": 35.53,
+"vo_end": 43.572,
+"text": "So they're getting creative. Older cables had four or six pairs of fibres inside. New ones pack twelve, eighteen, even twenty-four.",
+"end": 43.847
+},
+{
+"i": 5,
+"start": 43.847,
+"vo_start": 44.122,
+"vo_end": 55.721,
+"text": "Some fibres are now hollow, so the light travels through air instead of glass, which is faster. And some cram several cores into one hair-thin strand. That quadrillion-bit record used nineteen of them.",
+"end": 55.996
+},
+{
+"i": 6,
+"start": 55.996,
+"vo_start": 56.271,
+"vo_end": 68.071,
+"text": "Which brings us back to you, standing on the seabed with your bolt-cutters. You found it, you cut it, and the internet shrugged. Your data took another road, a ship set sail, and somebody in a hairnet glued the glass back together.",
+"end": 68.346
+},
+{
+"i": 7,
+"start": 68.346,
+"vo_start": 68.621,
+"vo_end": 77.289,
+"text": "So the next time a video loads instantly from the other side of the planet, remember: it got here through a hose on the ocean floor, and a few hundred people who keep it alive.",
+"end": 78.239
+}
+],
+"words": [
+{
+"w": "This",
+"s": 0.6,
+"e": 0.74
+},
+{
+"w": "all",
+"s": 0.6,
+"e": 1.0
+},
+{
+"w": "started",
+"s": 0.74,
+"e": 1.3
+},
+{
+"w": "with",
+"s": 1.0,
+"e": 1.54
+},
+{
+"w": "something",
+"s": 1.3,
+"e": 1.76
+},
+{
+"w": "much",
+"s": 1.54,
+"e": 1.76
+},
+{
+"w": "slower.",
+"s": 1.54,
+"e": 2.4
+},
+{
+"w": "In",
+"s": 2.04,
+"e": 2.4
+},
+{
+"w": "eighteen",
+"s": 2.04,
+"e": 4.1
+},
+{
+"w": "fifty-eight,",
+"s": 3.44,
+"e": 4.76
+},
+{
+"w": "Queen",
+"s": 4.4,
+"e": 4.76
+},
+{
+"w": "Victoria",
+"s": 4.4,
+"e": 5.06
+},
+{
+"w": "sent",
+"s": 4.76,
+"e": 5.76
+},
+{
+"w": "ninety-eight",
+"s": 5.5,
+"e": 6.04
+},
+{
+"w": "words",
+"s": 5.76,
+"e": 6.24
+},
+{
+"w": "across",
+"s": 6.04,
+"e": 6.44
+},
+{
+"w": "the",
+"s": 6.24,
+"e": 7.06
+},
+{
+"w": "first",
+"s": 6.44,
+"e": 7.06
+},
+{
+"w": "transatlantic",
+"s": 6.44,
+"e": 7.38
+},
+{
+"w": "cable.",
+"s": 7.06,
+"e": 8.28
+},
+{
+"w": "It",
+"s": 8.12,
+"e": 8.52
+},
+{
+"w": "took",
+"s": 8.28,
+"e": 8.52
+},
+{
+"w": "around",
+"s": 8.28,
+"e": 9.1
+},
+{
+"w": "sixteen",
+"s": 8.92,
+"e": 9.32
+},
+{
+"w": "hours",
+"s": 9.1,
+"e": 9.48
+},
+{
+"w": "to",
+"s": 9.32,
+"e": 9.74
+},
+{
+"w": "get",
+"s": 9.48,
+"e": 9.74
+},
+{
+"w": "through,",
+"s": 9.48,
+"e": 10.32
+},
+{
+"w": "and",
+"s": 10.08,
+"e": 10.32
+},
+{
+"w": "within",
+"s": 10.08,
+"e": 10.58
+},
+{
+"w": "weeks",
+"s": 10.32,
+"e": 10.82
+},
+{
+"w": "the",
+"s": 10.58,
+"e": 11.0
+},
+{
+"w": "cable",
+"s": 10.82,
+"e": 11.24
+},
+{
+"w": "was",
+"s": 11.0,
+"e": 11.44
+},
+{
+"w": "dead.",
+"s": 11.24,
+"e": 11.44
+},
+{
+"w": "By",
+"s": 12.23,
+"e": 12.39
+},
+{
+"w": "nineteen",
+"s": 12.23,
+"e": 13.31
+},
+{
+"w": "eighty-eight,",
+"s": 13.27,
+"e": 13.87
+},
+{
+"w": "the",
+"s": 13.53,
+"e": 13.87
+},
+{
+"w": "first",
+"s": 13.53,
+"e": 14.15
+},
+{
+"w": "fibre-optic",
+"s": 13.87,
+"e": 14.47
+},
+{
+"w": "cable",
+"s": 14.15,
+"e": 14.83
+},
+{
+"w": "across",
+"s": 14.47,
+"e": 15.03
+},
+{
+"w": "the",
+"s": 14.83,
+"e": 15.35
+},
+{
+"w": "Atlantic",
+"s": 15.03,
+"e": 15.35
+},
+{
+"w": "carried",
+"s": 15.03,
+"e": 15.73
+},
+{
+"w": "two",
+"s": 15.35,
+"e": 15.73
+},
+{
+"w": "hundred",
+"s": 15.35,
+"e": 16.59
+},
+{
+"w": "and",
+"s": 16.31,
+"e": 16.59
+},
+{
+"w": "eighty",
+"s": 16.31,
+"e": 16.85
+},
+{
+"w": "million",
+"s": 16.59,
+"e": 17.27
+},
+{
+"w": "bits",
+"s": 17.01,
+"e": 17.27
+},
+{
+"w": "a",
+"s": 17.01,
+"e": 17.27
+},
+{
+"w": "second.",
+"s": 17.01,
+"e": 18.59
+},
+{
+"w": "In",
+"s": 17.97,
+"e": 18.59
+},
+{
+"w": "twenty",
+"s": 17.97,
+"e": 19.09
+},
+{
+"w": "twenty-five,",
+"s": 19.05,
+"e": 19.53
+},
+{
+"w": "an",
+"s": 19.09,
+"e": 19.53
+},
+{
+"w": "experimental",
+"s": 19.09,
+"e": 20.63
+},
+{
+"w": "fibre",
+"s": 20.05,
+"e": 20.95
+},
+{
+"w": "pushed",
+"s": 20.63,
+"e": 21.31
+},
+{
+"w": "past",
+"s": 20.95,
+"e": 21.79
+},
+{
+"w": "one",
+"s": 21.31,
+"e": 21.79
+},
+{
+"w": "quadrillion.",
+"s": 21.31,
+"e": 21.79
+},
+{
+"w": "But",
+"s": 22.62,
+"e": 22.82
+},
+{
+"w": "there's",
+"s": 22.62,
+"e": 23.1
+},
+{
+"w": "a",
+"s": 22.82,
+"e": 23.22
+},
+{
+"w": "ceiling.",
+"s": 23.1,
+"e": 23.5
+},
+{
+"w": "Back",
+"s": 23.22,
+"e": 24.46
+},
+{
+"w": "in",
+"s": 24.36,
+"e": 24.58
+},
+{
+"w": "the",
+"s": 24.46,
+"e": 24.68
+},
+{
+"w": "nineteen",
+"s": 24.58,
+"e": 25.36
+},
+{
+"w": "forties,",
+"s": 24.68,
+"e": 25.98
+},
+{
+"w": "a",
+"s": 25.54,
+"e": 25.98
+},
+{
+"w": "mathematician",
+"s": 25.54,
+"e": 26.68
+},
+{
+"w": "called",
+"s": 26.38,
+"e": 26.98
+},
+{
+"w": "Claude",
+"s": 26.68,
+"e": 26.98
+},
+{
+"w": "Shannon",
+"s": 26.68,
+"e": 27.88
+},
+{
+"w": "worked",
+"s": 26.98,
+"e": 28.28
+},
+{
+"w": "out",
+"s": 28.08,
+"e": 28.44
+},
+{
+"w": "how",
+"s": 28.28,
+"e": 28.86
+},
+{
+"w": "much",
+"s": 28.44,
+"e": 28.86
+},
+{
+"w": "information",
+"s": 28.44,
+"e": 29.42
+},
+{
+"w": "any",
+"s": 29.2,
+"e": 29.42
+},
+{
+"w": "channel",
+"s": 29.2,
+"e": 29.66
+},
+{
+"w": "can",
+"s": 29.42,
+"e": 29.94
+},
+{
+"w": "carry",
+"s": 29.66,
+"e": 30.28
+},
+{
+"w": "before",
+"s": 29.94,
+"e": 30.52
+},
+{
+"w": "noise",
+"s": 30.28,
+"e": 30.82
+},
+{
+"w": "wins.",
+"s": 30.52,
+"e": 31.94
+},
+{
+"w": "Engineers",
+"s": 31.6,
+"e": 32.34
+},
+{
+"w": "say",
+"s": 31.94,
+"e": 32.56
+},
+{
+"w": "a",
+"s": 32.34,
+"e": 32.84
+},
+{
+"w": "single",
+"s": 32.56,
+"e": 33.14
+},
+{
+"w": "strand",
+"s": 32.84,
+"e": 33.4
+},
+{
+"w": "is",
+"s": 33.14,
+"e": 33.58
+},
+{
+"w": "now",
+"s": 33.4,
+"e": 33.78
+},
+{
+"w": "getting",
+"s": 33.58,
+"e": 34.1
+},
+{
+"w": "close",
+"s": 33.78,
+"e": 34.26
+},
+{
+"w": "to",
+"s": 34.1,
+"e": 34.4
+},
+{
+"w": "that",
+"s": 34.26,
+"e": 34.66
+},
+{
+"w": "limit.",
+"s": 34.4,
+"e": 34.66
+},
+{
+"w": "So",
+"s": 35.53,
+"e": 35.79
+},
+{
+"w": "they're",
+"s": 35.53,
+"e": 36.17
+},
+{
+"w": "getting",
+"s": 36.09,
+"e": 36.33
+},
+{
+"w": "creative.",
+"s": 36.17,
+"e": 36.75
+},
+{
+"w": "Older",
+"s": 36.33,
+"e": 36.75
+},
+{
+"w": "cables",
+"s": 36.33,
+"e": 37.85
+},
+{
+"w": "had",
+"s": 37.69,
+"e": 38.15
+},
+{
+"w": "four",
+"s": 37.85,
+"e": 38.15
+},
+{
+"w": "or",
+"s": 37.85,
+"e": 38.39
+},
+{
+"w": "six",
+"s": 38.15,
+"e": 38.61
+},
+{
+"w": "pairs",
+"s": 38.39,
+"e": 38.89
+},
+{
+"w": "of",
+"s": 38.71,
+"e": 39.13
+},
+{
+"w": "fibres",
+"s": 38.89,
+"e": 39.33
+},
+{
+"w": "inside.",
+"s": 39.13,
+"e": 39.57
+},
+{
+"w": "New",
+"s": 39.33,
+"e": 40.07
+},
+{
+"w": "ones",
+"s": 39.57,
+"e": 40.07
+},
+{
+"w": "pack",
+"s": 39.57,
+"e": 41.17
+},
+{
+"w": "twelve,",
+"s": 40.95,
+"e": 41.63
+},
+{
+"w": "eighteen,",
+"s": 41.39,
+"e": 41.93
+},
+{
+"w": "even",
+"s": 41.63,
+"e": 42.31
+},
+{
+"w": "twenty-four.",
+"s": 42.01,
+"e": 43.07
+},
+{
+"w": "Some",
+"s": 44.122,
+"e": 44.401
+},
+{
+"w": "fibres",
+"s": 44.122,
+"e": 44.761
+},
+{
+"w": "are",
+"s": 44.401,
+"e": 45.061
+},
+{
+"w": "now",
+"s": 44.761,
+"e": 45.241
+},
+{
+"w": "hollow,",
+"s": 45.061,
+"e": 45.521
+},
+{
+"w": "so",
+"s": 45.241,
+"e": 45.841
+},
+{
+"w": "the",
+"s": 45.801,
+"e": 45.981
+},
+{
+"w": "light",
+"s": 45.841,
+"e": 46.201
+},
+{
+"w": "travels",
+"s": 45.981,
+"e": 46.581
+},
+{
+"w": "through",
+"s": 46.201,
+"e": 46.861
+},
+{
+"w": "air",
+"s": 46.581,
+"e": 47.141
+},
+{
+"w": "instead",
+"s": 46.861,
+"e": 47.441
+},
+{
+"w": "of",
+"s": 47.141,
+"e": 47.621
+},
+{
+"w": "glass,",
+"s": 47.441,
+"e": 47.901
+},
+{
+"w": "which",
+"s": 47.621,
+"e": 48.221
+},
+{
+"w": "is",
+"s": 48.121,
+"e": 48.381
+},
+{
+"w": "faster.",
+"s": 48.221,
+"e": 48.721
+},
+{
+"w": "And",
+"s": 48.381,
+"e": 49.701
+},
+{
+"w": "some",
+"s": 49.581,
+"e": 49.901
+},
+{
+"w": "cram",
+"s": 49.701,
+"e": 50.201
+},
+{
+"w": "several",
+"s": 49.901,
+"e": 50.541
+},
+{
+"w": "cores",
+"s": 50.201,
+"e": 50.801
+},
+{
+"w": "into",
+"s": 50.541,
+"e": 51.081
+},
+{
+"w": "one",
+"s": 50.801,
+"e": 51.301
+},
+{
+"w": "hair-thin",
+"s": 51.081,
+"e": 51.681
+},
+{
+"w": "strand.",
+"s": 51.301,
+"e": 52.661
+},
+{
+"w": "That",
+"s": 52.281,
+"e": 52.661
+},
+{
+"w": "quadrillion-bit",
+"s": 52.281,
+"e": 53.981
+},
+{
+"w": "record",
+"s": 53.581,
+"e": 54.561
+},
+{
+"w": "used",
+"s": 54.221,
+"e": 54.561
+},
+{
+"w": "nineteen",
+"s": 54.221,
+"e": 55.401
+},
+{
+"w": "of",
+"s": 55.201,
+"e": 55.561
+},
+{
+"w": "them.",
+"s": 55.401,
+"e": 55.561
+},
+{
+"w": "Which",
+"s": 56.271,
+"e": 56.431
+},
+{
+"w": "brings",
+"s": 56.271,
+"e": 56.651
+},
+{
+"w": "us",
+"s": 56.431,
+"e": 56.851
+},
+{
+"w": "back",
+"s": 56.651,
+"e": 57.071
+},
+{
+"w": "to",
+"s": 56.851,
+"e": 57.231
+},
+{
+"w": "you,",
+"s": 57.071,
+"e": 57.411
+},
+{
+"w": "standing",
+"s": 57.231,
+"e": 57.851
+},
+{
+"w": "on",
+"s": 57.591,
+"e": 58.091
+},
+{
+"w": "the",
+"s": 57.851,
+"e": 58.191
+},
+{
+"w": "seabed",
+"s": 58.091,
+"e": 58.571
+},
+{
+"w": "with",
+"s": 58.191,
+"e": 58.751
+},
+{
+"w": "your",
+"s": 58.571,
+"e": 58.911
+},
+{
+"w": "bolt-cutters.",
+"s": 58.751,
+"e": 59.591
+},
+{
+"w": "You",
+"s": 59.111,
+"e": 60.371
+},
+{
+"w": "found",
+"s": 60.231,
+"e": 60.611
+},
+{
+"w": "it,",
+"s": 60.371,
+"e": 60.851
+},
+{
+"w": "you",
+"s": 60.611,
+"e": 61.171
+},
+{
+"w": "cut",
+"s": 61.051,
+"e": 61.371
+},
+{
+"w": "it,",
+"s": 61.171,
+"e": 61.851
+},
+{
+"w": "and",
+"s": 61.651,
+"e": 61.991
+},
+{
+"w": "the",
+"s": 61.851,
+"e": 62.171
+},
+{
+"w": "internet",
+"s": 61.991,
+"e": 62.551
+},
+{
+"w": "shrugged.",
+"s": 62.171,
+"e": 63.451
+},
+{
+"w": "Your",
+"s": 63.331,
+"e": 63.671
+},
+{
+"w": "data",
+"s": 63.451,
+"e": 63.871
+},
+{
+"w": "took",
+"s": 63.671,
+"e": 64.091
+},
+{
+"w": "another",
+"s": 63.871,
+"e": 64.371
+},
+{
+"w": "road,",
+"s": 64.091,
+"e": 64.631
+},
+{
+"w": "a",
+"s": 64.571,
+"e": 64.751
+},
+{
+"w": "ship",
+"s": 64.631,
+"e": 64.971
+},
+{
+"w": "set",
+"s": 64.751,
+"e": 65.271
+},
+{
+"w": "sail,",
+"s": 64.971,
+"e": 65.551
+},
+{
+"w": "and",
+"s": 65.271,
+"e": 65.851
+},
+{
+"w": "somebody",
+"s": 65.551,
+"e": 66.051
+},
+{
+"w": "in",
+"s": 65.851,
+"e": 66.131
+},
+{
+"w": "a",
+"s": 66.051,
+"e": 66.311
+},
+{
+"w": "hairnet",
+"s": 66.131,
+"e": 66.811
+},
+{
+"w": "glued",
+"s": 66.491,
+"e": 67.011
+},
+{
+"w": "the",
+"s": 66.811,
+"e": 67.211
+},
+{
+"w": "glass",
+"s": 67.011,
+"e": 67.491
+},
+{
+"w": "back",
+"s": 67.211,
+"e": 67.791
+},
+{
+"w": "together.",
+"s": 67.491,
+"e": 67.791
+},
+{
+"w": "So",
+"s": 68.621,
+"e": 68.769
+},
+{
+"w": "the",
+"s": 68.621,
+"e": 68.869
+},
+{
+"w": "next",
+"s": 68.769,
+"e": 69.049
+},
+{
+"w": "time",
+"s": 68.869,
+"e": 69.289
+},
+{
+"w": "a",
+"s": 69.049,
+"e": 69.409
+},
+{
+"w": "video",
+"s": 69.289,
+"e": 69.609
+},
+{
+"w": "loads",
+"s": 69.409,
+"e": 69.909
+},
+{
+"w": "instantly",
+"s": 69.609,
+"e": 70.349
+},
+{
+"w": "from",
+"s": 69.909,
+"e": 70.709
+},
+{
+"w": "the",
+"s": 70.349,
+"e": 70.869
+},
+{
+"w": "other",
+"s": 70.709,
+"e": 71.009
+},
+{
+"w": "side",
+"s": 70.869,
+"e": 71.229
+},
+{
+"w": "of",
+"s": 71.009,
+"e": 71.329
+},
+{
+"w": "the",
+"s": 71.229,
+"e": 71.449
+},
+{
+"w": "planet,",
+"s": 71.329,
+"e": 71.769
+},
+{
+"w": "remember:",
+"s": 71.449,
+"e": 72.709
+},
+{
+"w": "it",
+"s": 72.169,
+"e": 72.709
+},
+{
+"w": "got",
+"s": 72.169,
+"e": 72.909
+},
+{
+"w": "here",
+"s": 72.709,
+"e": 73.209
+},
+{
+"w": "through",
+"s": 72.909,
+"e": 73.429
+},
+{
+"w": "a",
+"s": 73.209,
+"e": 73.529
+},
+{
+"w": "hose",
+"s": 73.429,
+"e": 73.749
+},
+{
+"w": "on",
+"s": 73.529,
+"e": 73.949
+},
+{
+"w": "the",
+"s": 73.749,
+"e": 74.069
+},
+{
+"w": "ocean",
+"s": 73.949,
+"e": 74.349
+},
+{
+"w": "floor,",
+"s": 74.069,
+"e": 75.229
+},
+{
+"w": "and",
+"s": 74.649,
+"e": 75.309
+},
+{
+"w": "a",
+"s": 75.229,
+"e": 75.469
+},
+{
+"w": "few",
+"s": 75.309,
+"e": 75.689
+},
+{
+"w": "hundred",
+"s": 75.469,
+"e": 75.989
+},
+{
+"w": "people",
+"s": 75.689,
+"e": 76.209
+},
+{
+"w": "who",
+"s": 75.989,
+"e": 76.349
+},
+{
+"w": "keep",
+"s": 76.209,
+"e": 76.509
+},
+{
+"w": "it",
+"s": 76.349,
+"e": 76.749
+},
+{
+"w": "alive.",
+"s": 76.509,
+"e": 76.749
+}
+]
+}
