@@ -32,14 +32,14 @@ const PRE = [{ who: 'vs WELLER', res: 'W', t: -1 }];
 
 window.SHOTS = [
   // 2.00 2017: argument with two members in the big shared house; JJ walks out with a case, plane London -> LA on a map card, walks back in and drops it; BEEF tag flips FAKE -> REAL
-  { plate: 'living_room', cam: { z: [1.15, 1.24], x: [1240, 1300], y: [820, 840] }, bed: [['hum_loop', .12], ['night_loop', .06]], light: { dir: 1, key: 'rgba(255,220,170,.12)' },
+  { xfade: .1, plate: 'living_room', cam: { z: [1.15, 1.24], x: [1240, 1300], y: [820, 840] }, bed: [['hum_loop', .12], ['night_loop', .06]], light: { dir: 1, key: 'rgba(255,220,170,.12)' },
     init: S => { const FL = 1330, SC = 1.75, tTw = at(S, 'seventeen'), tWa = at(S, 'walked'), tBe = at(S, 'beef'), tRe = at(S, 'real,'), tFl = at(S, 'flew'), tLe = at(S, 'leaving.'), tCa = at(S, 'came'), tSt = at(S, 'stage.'), tFo = at(S, 'found');
       const dOut = 2.0, dIn = 1.9, tOut = Math.max(tRe + .3, tFl - .6), tIn = tCa - 1.2, dropAt = tIn + dIn + .1;
-      S.D.figs = [{ x: 1180, y: FL, s: SC, ...KS.KSI(), facing: 1, mood: 'neutral', hold: CASE(1.2), anim: (o, lt) => {
+      S.D.figs = [{ x: 600, y: FL, s: SC, ...KS.KSI(), facing: 1, mood: 'neutral', hold: CASE(1.2), anim: (o, lt) => {
           o.lean = Math.sin(lt * 1.5) * 1.5;
           if (lt < tOut) { if (lt > tWa && lt < tBe) { o.facing = -1; o.pose = 'stand'; o.mood = 'sad'; } if (lt >= tBe) { o.facing = 1; o.mood = 'angry'; o.pose = 'point'; } if (lt < tWa) { o.pose = 'stand'; o.mood = 'sad'; } return; }
-          if (lt < tIn) { const w = R.walkX(lt, 1180, -350, tOut, dOut, SC); o.x = w.x; o.t = w.phase; o.pose = lt < tOut + dOut ? 'walk' : 'stand'; o.facing = -1; o.mood = 'angry'; return; }
-          const w = R.walkX(lt, -350, 1000, tIn, dIn, SC); o.x = w.x; o.t = w.phase; o.facing = 1; o.pose = lt < tIn + dIn ? 'walk' : 'shrug'; o.mood = 'sad'; if (lt > dropAt) o.hold = null;
+          if (lt < tIn) { const w = R.walkX(lt, 600, -350, tOut, dOut, SC); o.x = w.x; o.t = w.phase; o.pose = lt < tOut + dOut ? 'walk' : 'stand'; o.facing = -1; o.mood = 'angry'; return; }
+          const w = R.walkX(lt, -350, 600, tIn, dIn, SC); o.x = w.x; o.t = w.phase; o.facing = 1; o.pose = lt < tIn + dIn ? 'walk' : 'shrug'; o.mood = 'sad'; if (lt > dropAt) o.hold = null;
           if (lt > tFo - .2) { o.pose = 'present'; o.mood = 'smug'; } } },
         { x: 1820, y: FL, s: SC, ...KS.SIDEMAN(1), facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.3 + 1) * 1.5; if (lt > tBe) { o.mood = 'angry'; o.pose = 'point'; } if (lt > tOut + 1) { o.pose = 'shrug'; o.mood = 'sad'; } if (lt > tCa + .4) { o.pose = 'stand'; o.mood = 'happy'; } if (lt > tSt - .3) o.pose = 'wave'; } },
         { x: 2120, y: FL + 10, s: SC, ...KS.SIDEMAN(3), facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.1 + 2) * 1.5; if (lt > tBe + .4) { o.mood = 'angry'; o.pose = 'shrug'; } if (lt > tOut + 1) { o.pose = 'think'; o.mood = 'sad'; } if (lt > tCa + .4) { o.pose = 'stand'; o.mood = 'happy'; } } }];
@@ -47,7 +47,7 @@ window.SHOTS = [
           TW.glow(c, 1150, 790, 260, '120,170,255', .18 + .08 * Math.sin(lt * 9) * Math.sin(lt * 3.7)); c.fillStyle = `rgba(120,170,255,${.12 + .06 * Math.sin(lt * 11)})`; c.fillRect(960, 650, 380, 280);
           for (let k = 0; k < 40; k++) { const x = 20 + k * 64, y = 200 + Math.sin(k * .9) * 10; TW.glow(c, x, y, 26, k % 2 ? '255,200,90' : '255,140,60', .35 + .3 * Math.sin(lt * 3 + k)); }
           TW.glow(c, 2200, 420, 160, '255,250,220', .2 + .04 * Math.sin(lt)); dust(c, lt, 20, '255,230,190', 0, 2560, 300, 900);
-          if (lt > dropAt) suitcaseFloor(c, 1110, FL + 4, 1.2); const sp = K.seg(lt, tSt - .6, tSt); if (sp > 0) TW.glow(c, 1000, FL - 300, 520, '255,240,190', .35 * sp); }];
+          if (lt > dropAt) suitcaseFloor(c, 700, FL + 4, 1.2); const sp = K.seg(lt, tSt - .6, tSt); TW.glow(c, 700, FL - 320, 420, '255,230,200', .25); if (sp > 0) TW.glow(c, 700, FL - 300, 520, '255,240,190', .35 * sp); }];
       S.D.front = [(c, lt) => { // the beef: angry scribble between them, then a spotlight on 'stage'
           const b = K.seg(lt, tBe, tBe + .4) * (1 - K.seg(lt, tOut, tOut + .4)); if (b > 0) { c.save(); c.globalAlpha = b; c.strokeStyle = '#e2342e'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); for (let k = 0; k < 9; k++) { const x = 1440 + k * 26, y = 640 + Math.sin(lt * 18 + k * 2) * 26; k ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); c.restore(); }
  }];
@@ -70,7 +70,7 @@ window.SHOTS = [
       S.D.sfx = [[.2, 'tension', .15], [tTw, 'stamp', .3], [tWa, 'footsteps', .2], [tBe, 'pop', .3], [tBe + .3, 'scrape', .15], [tRe - .1, 'whoosh', .3], [tRe + .1, 'hit', .25], [tOut, 'footsteps', .3], [tOut + 1.4, 'door_slam', .3], [tFl, 'whoosh', .35], [tFl + .8, 'riser', .15], [tLe - .3, 'pop', .25], [tIn, 'footsteps', .3], [dropAt, 'thud', .4], [tSt - .5, 'swell', .3], [tSt, 'chime', .25]]; } },
 
   // 2.01 Feb 2018 London: KSI (red) vs Weller (blue) in the ring; jabs, a combo, ref waves it off in round 3; view counter rolls; HUD 'vs WELLER W'
-  { plate: 'ring', cam: { z: [1.38, 1.48], x: [1270, 1290], y: [930, 945] }, bed: [['crowd_loop', .22]], light: { dir: 1, key: 'rgba(255,255,230,.2)' },
+  { xfade: .1, plate: 'ring', cam: { z: [1.38, 1.48], x: [1270, 1290], y: [930, 945] }, bed: [['crowd_loop', .22]], light: { dir: 1, key: 'rgba(255,255,230,.2)' },
     init: S => { const FL = 1250, SC = 1.5, tFe = at(S, 'February'), tBo = at(S, 'boxed'), tJo = at(S, 'Joe'), tNe = at(S, 'Neither'), tBf = at(S, 'before.'), tWo = at(S, 'won'), tTh = at(S, 'third'), tMi = at(S, 'millions'), tOn = at(S, 'online.');
       const hits = [tBo + .1, tBf, tWo - .3, tWo - .1], stum = lt => Math.max(...hits.map(h => jab(lt, h + .1)));
       S.D.figs = [{ x: 1750, y: FL - 70, s: SC * .92, ...REF(), facing: -1, mood: 'neutral', anim: (o, lt) => { o.x = 1750 - 400 * E.io(K.seg(lt, tTh - .2, tTh + .6)); o.pose = lt > tTh - .2 && lt < tTh + .6 ? 'walk' : 'stand'; o.t = lt * 1.6; if (lt > tTh + .5) { o.pose = 'wave'; o.mood = 'shocked'; } } },
@@ -89,7 +89,7 @@ window.SHOTS = [
       S.D.sfx = [[.2, 'crowd_cheer', .2], [tFe, 'stamp', .3], [tJo, 'pop', .2], ...hits.map(h => [h + .1, 'hit', .4]), [tNe + .4, 'whoosh_soft', .3], [tTh - .1, 'drum', .35], [tTh + .5, 'crowd_cheer', .45], [tTh + .6, 'chime', .35], [tMi - .4, 'tick', .3], [tMi, 'coins_cascade', .15], [tOn, 'camera_shutter', .25]]; } },
 
   // 2.02 the call-out: KSI alone in the ring points the mic down the lens; split panel wipes in with Logan on a press stage; phone reply 'YES'
-  { plate: 'ring', cam: { z: [1.6, 1.72], x: [1290, 1250], y: [930, 950] }, bed: [['crowd_loop', .16]], light: { dir: 1, key: 'rgba(255,240,220,.22)' },
+  { xfade: .1, plate: 'ring', cam: { z: [1.6, 1.72], x: [1290, 1250], y: [930, 950] }, bed: [['crowd_loop', .16]], light: { dir: 1, key: 'rgba(255,240,220,.22)' },
     init: S => { const FL = 1240, tSt = at(S, 'Straight'), tCa = at(S, 'called'), tBi = at(S, 'biggest'), tAm = at(S, 'America.'), tLo = at(S, 'Logan'), tYe = at(S, 'yes.');
       S.D.figs = [{ x: 860, y: FL, s: 1.65, ...KS.KSI('box'), facing: 1, mood: 'smug', hold: MIC(1.4), anim: (o, lt) => { o.lean = Math.sin(lt * 1.6) * 2; o.talk = lt > tSt && lt < tAm; o.arms = () => ({ shR: 60 + 6 * Math.sin(lt * 3), elR: -100, handR: 'fist', shL: 20, elL: -30 }); if (lt > tCa) { o.pose = 'point'; o.arms = null; o.mood = 'angry'; } if (lt > tYe) { o.pose = 'cheer'; o.mood = 'happy'; } } }];
       S.D.live = [(c, lt) => { flashes(c, lt, 50, 0, 2560, 300, 560, .6); TW.glow(c, 1020, 700, 500, '255,250,220', .18); }];
@@ -114,7 +114,7 @@ window.SHOTS = [
       S.D.sfx = [[.2, 'crowd_cheer', .15], [tSt, 'stamp', .25], [tCa, 'whoosh', .35], [tCa + .1, 'crowd_cheer', .3], [tBi, 'pop', .2], [tLo - .5, 'whoosh', .4], [tLo, 'camera_shutter', .3], [tLo + .2, 'phone_ring', .2], [tYe - .3, 'typing', .2], [tYe - .05, 'drum', .5], [tYe, 'pop', .4], [tYe + .2, 'crowd_cheer', .35]]; } },
 
   // 2.03 arena: giant screen 'DRAW · MANCHESTER 2018' -> lights to LA purple -> 'SPLIT DECISION · KSI'; belt up, Logan looks away; confetti; 'I DON'T LOSE.'; HUD D then W
-  { plate: 'arena', cam: { z: [1.12, 1.22], x: [1280, 1300], y: [800, 830] }, bed: [['crowd_loop', .22]], light: { dir: -1, key: 'rgba(255,240,220,.14)' },
+  { xfade: .1, plate: 'arena', cam: { z: [1.12, 1.22], x: [1280, 1300], y: [800, 830] }, bed: [['crowd_loop', .22]], light: { dir: -1, key: 'rgba(255,240,220,.14)' },
     init: S => { const FL = 1260, SC = 1.85, tFi = at(S, 'first'), tMa = at(S, 'Manchester'), tDr = at(S, 'draw.'), tRe = at(S, 'rematch'), tLA = at(S, 'Angeles,'), tPr = at(S, 'professional'), tSp = at(S, 'split'), tDe = at(S, 'decision.'), tLo = at(S, 'lose,'), tHo = at(S, 'how');
       const purple = lt => K.seg(lt, tRe - .2, tRe + .6);
       S.D.figs = [{ x: 1180, y: FL, s: SC, ...KS.KSI('box'), facing: 1, mood: 'neutral', anim: (o, lt) => { const g = GUARD(lt); o.arms = () => g; o.lean = Math.sin(lt * 2) * 2; if (lt > tDr - .2 && lt < tRe) { o.arms = null; o.pose = 'shrug'; o.mood = 'neutral'; } if (lt > tRe) { o.arms = () => g; o.mood = 'angry'; } if (lt > tSp) { o.arms = null; o.pose = 'cheer'; o.mood = 'happy'; } if (lt > tLo - .2) { o.pose = 'cheer'; o.mood = 'smug'; } } },
@@ -134,12 +134,12 @@ window.SHOTS = [
       S.D.sfx = [[.2, 'crowd_cheer', .2], [tFi, 'stamp', .25], [tDr - .3, 'drum', .35], [tDr, 'chime', .25], [tRe - .2, 'whoosh', .4], [tRe, 'swell', .3], [tPr, 'hit', .3], [tSp - .3, 'drum', .5], [tSp, 'crowd_cheer', .5], [tDe, 'chime', .35], [tLo - .3, 'paper', .3], [tHo, 'pop', .2]]; } },
 
   // 2.04 glossy launch stage: KSI and Logan walk in from opposite sides, shake on 'together'; a giant PRIME bottle rises on a platform with smoke
-  { plate: 'stage_blue', cam: { z: [1.2, 1.32], x: [1280, 1280], y: [700, 690] }, bed: [['crowd_loop', .14], ['hum_loop', .08]], light: { dir: 1, key: 'rgba(150,200,255,.14)' },
+  { xfade: .1, plate: 'stage_blue', cam: { z: [1.2, 1.32], x: [1280, 1280], y: [700, 690] }, bed: [['crowd_loop', .14], ['hum_loop', .08]], light: { dir: 1, key: 'rgba(150,200,255,.14)' },
     init: S => { const FL = 915, SC = 2.1, tSt = at(S, 'strangest'), tJa = at(S, 'January'), tEi = at(S, 'eighteen'), tIn = at(S, 'insulting'), tLa = at(S, 'launched'), tDk = at(S, 'drink'), tTo = at(S, 'together.'), tPr = at(S, 'Prime.');
       const shake = (o, lt) => { if (lt > tLa - .2) { o.pose = 'stand'; o.arms = () => ({ shR: 55 + 6 * Math.sin(lt * 14) * (lt < tTo ? 1 : 0), elR: -20, handR: 'open' }); } if (lt > tTo + .25) { o.arms = null; o.pose = lt < tTo + .75 ? 'walk' : 'cheer'; o.t = lt * 1.5; } if (lt > tPr + .3) { o.arms = null; o.pose = 'cheer'; } };
       const wk = .05, wd = Math.max(1.5, tLa - .3 - wk);
-      S.D.figs = [{ x: 1150, y: FL, s: SC, ...KS.KSI(), facing: 1, mood: 'neutral', walk: { x0: 420, x1: 1130, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn - .2 && lt < tLa - .2 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'point'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; if (o.pose !== 'walk' || lt > tTo) o.x -= 260 * apart(lt); } },
-        { x: 1410, y: FL, s: SC, ...KS.LOGAN(), facing: -1, mood: 'neutral', walk: { x0: 2140, x1: 1430, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn && lt < tLa - .2 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'shrug'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; if (o.pose !== 'walk' || lt > tTo) o.x += 260 * apart(lt); } }];
+      S.D.figs = [{ x: 1150, y: FL, s: SC, ...KS.KSI(), facing: 1, mood: 'neutral', walk: { x0: 560, x1: 1130, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn - .2 && lt < tLa - .2 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'point'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; if (o.pose !== 'walk' || lt > tTo) o.x -= 260 * apart(lt); } },
+        { x: 1410, y: FL, s: SC, ...KS.LOGAN(), facing: -1, mood: 'neutral', walk: { x0: 2000, x1: 1430, t0: wk, dur: wd }, anim: (o, lt) => { if (lt > tIn && lt < tLa - .2 && o.pose !== 'walk') { o.mood = 'angry'; o.pose = 'shrug'; } shake(o, lt); if (lt > tTo) o.mood = 'happy'; if (o.pose !== 'walk' || lt > tTo) o.x += 260 * apart(lt); } }];
       const apart = lt => E.io(K.seg(lt, tTo + .25, tTo + .75)), rise = lt => E.out(K.seg(lt, tTo + .45, tTo + 1.4));
       S.D.live = [(c, lt) => { // screen glow + PRIME on the big screen, sweeping spotlights, audience phone lights
           const p = pop(lt, tPr - .1, .5); TW.glow(c, 1280, 450, 800, '80,140,255', .2 + .05 * Math.sin(lt * 2)); if (p > 0) TW.glow(c, 1280, 450, 900, '120,190,255', .3 * p);
@@ -155,7 +155,7 @@ window.SHOTS = [
       S.D.sfx = [[.2, 'tension', .15], [tSt, 'whoosh_soft', .3], [tJa, 'stamp', .3], [wk, 'footsteps', .3], [tIn, 'hit', .2], [tDk - .2, 'riser', .3], [tTo, 'pop', .3], [tTo + .1, 'crowd_cheer', .3], [tPr, 'drum', .5], [tPr + .1, 'swell', .3], [tPr + .3, 'chime', .3]]; } },
 
   // 2.05 supermarket: a queue of kids shuffles forward; a reseller holds up a bottle whose price tag climbs; counter rolls to $1.2BN; HUD 'PRIME W'
-  { plate: 'supermarket_aisle', cam: { z: [1.12, 1.22], x: [1260, 1300], y: [860, 880] }, bed: [['office_loop', .12], ['crowd_loop', .08]], light: { dir: -1, key: 'rgba(255,255,240,.12)' },
+  { xfade: .1, plate: 'supermarket_aisle', cam: { z: [1.12, 1.22], x: [1260, 1300], y: [860, 880] }, bed: [['office_loop', .12], ['crowd_loop', .08]], light: { dir: -1, key: 'rgba(255,255,240,.12)' },
     init: S => { const FL = 1330, SC = 1.6, tKi = at(S, 'Kids'), tQu = at(S, 'queued'), tBo = at(S, 'Bottles'), tRs = at(S, 'resold'), tSi = at(S, 'silly'), tTw = at(S, 'twenty'), tBl = at(S, 'Bloomberg'), tOn = at(S, 'one'), tBn = at(S, 'billion'), tSa = at(S, 'sales.'), tWi = at(S, 'winning');
       const steps = [tQu, tQu + 2.2, tBl, tBl + 2.4, tWi - .6], adv = lt => steps.reduce((s, t) => s + 70 * E.io(K.seg(lt, t, t + .7)), 0), moving = lt => steps.some(t => lt > t && lt < t + .7);
       S.D.figs = [0, 1, 2, 3, 4].map(k => ({ x: 300 + k * 190, y: FL + (k % 2) * 14, s: SC * (.95 + (k % 3) * .04), ...KS.KID(k), facing: 1, mood: 'happy', anim: (o, lt) => { o.x = 300 + k * 190 + adv(lt) - (k === 0 ? 0 : 0); if (moving(lt)) { o.pose = 'walk'; o.t = lt * 1.4 + k; } else { o.pose = k % 2 ? 'cheer' : 'stand'; o.lean = Math.sin(lt * 3 + k) * 3; } if (k === 4 && lt > tBo && !moving(lt)) o.pose = 'point'; } }))

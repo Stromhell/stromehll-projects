@@ -1,0 +1,22 @@
+{
+ "video": "/home/user/stromehll-projects/2d-history/ksi-sidemen/production/acts/act4/act4.mp4",
+ "findings": [
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 41.33,
+   "at": "0:41.3",
+   "detail": "38% of the frame unchanged across the cut while 47% changed"
+  },
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "75% of shots are longer than 8 s (median 20.3 s)"
+  }
+ ],
+ "still_share": 0.077,
+ "shots": 4,
+ "median_shot_s": 20.33
+}

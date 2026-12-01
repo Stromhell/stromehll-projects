@@ -12,6 +12,7 @@ src = open(f'{D}/KS_Title_Description_v1.txt').read().replace('CHAPTERS (filled 
 src = src.replace('He never said who, when or what. The Sidemen have never answered.', 'He never said who, when or what. One member, Harry, has reacted online, but the Sidemen as a group have never officially answered.')
 src = src.replace('and the summer his story kept changing.', 'the summer his story kept changing, and where he is now: retired from boxing at the Copper Box in October 2026, back in charge at Misfits and signing Michael "Venom" Page.')
 src = src.replace('and his October 2026 video;', 'and his October 2026 video; his retirement fight at the Copper Box Arena (October 2026); Misfits Boxing announcements;')
+src = src.replace('is his own claim; the Sidemen have not responded', 'is his own claim; the Sidemen have not officially responded')
 src = src.replace('ksi downfall,', 'ksi downfall, ksi retires, ksi misfits,')
 out = f'{D}/KS_Title_Description_v2.txt'
 if not os.path.exists(out): open(out, 'w').write(src)

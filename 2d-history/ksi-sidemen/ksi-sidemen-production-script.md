@@ -2,7 +2,7 @@
 
 Working title: **KSI Lost the One Fight He Couldn't Win**
 
-7 parts (cold open + 6 acts), 39 shots, 1144 words, about 7:41 at 160 wpm.
+7 parts (cold open + 6 acts), 39 shots, 1173 words, about 7:52 at 160 wpm.
 
 **Running device:** (1) THE RECORD: a boxing-style scorecard HUD (screen top-right) that tallies KSI's wins: Weller W, Logan W, Prime W, then losses tick in red (Fury L, Prime sales L, Misfits L). In the last act a new row appears, 'vs THE SIDEMEN', and the result slot reads 'NO CONTEST' because they never argue back. (2) STORY STAMPS: 'VERSION 1: NOTHING BAD HAPPENED' (May) and 'VERSION 2: TOXIC' (October) stamps land each time KSI's account changes.
 
@@ -14,13 +14,13 @@ Working title: **KSI Lost the One Fight He Couldn't Win**
 - (8.6) The man who never loses an argument just lost his oldest friends
 - (8.2) Two versions, one man, and the Sidemen have never answered
 
-## Cold open  (1:00, 150 words)
+## Cold open  (1:01, 151 words)
 
 | Shot | Type | Sec | VO | Visual | On screen |
 |---|---|---|---|---|---|
 | 0.01 | MED | 16.9 | On the thirty-first of May, twenty twenty-six, KSI sat down in front of a camera and told eighteen million people the hardest thing he'd ever had to say. After twelve years, he was leaving the Sidemen. And, he promised, nothing bad had happened. | Creator room at night: a stylised KSI (short black hair, black tee, chain) sits at a desk facing a ring light and a camera on a tripod; he exhales, then speaks; a subscriber counter rolls to 18M; a stamp lands: 'VERSION 1: NOTHING BAD HAPPENED'. | VERSION 1: NOTHING BAD HAPPENED |
 | 0.02 | MED | 9.1 | Five months later, he told a very different story. Behind the scenes, he said, things had turned toxic. At one point, physical. | Same room, colder light, five months on (calendar flips May -> October); KSI now leans back on a sofa reading comments off a tablet; the first stamp cracks and a second one lands: 'VERSION 2: TOXIC'. A 'HIS CLAIM' tag. | VERSION 2: TOXIC |
-| 0.03 | MED | 7.5 | He never said who. He never said when. And the six men he left behind? They've never answered. | Painted Sunday-video set: six empty chairs in a row (varied styles), mics on stands; three '?' cards flip up over 'WHO', 'WHEN', 'WHAT'; a 'SIDEMEN: NO RESPONSE' tag fades in. | SIDEMEN: NO RESPONSE |
+| 0.03 | MED | 7.9 | He never said who. He never said when. And the six men he left behind? They've never officially answered. | Painted Sunday-video set: six empty chairs in a row (varied styles), mics on stands; three '?' cards flip up over 'WHO', 'WHEN', 'WHAT'; a 'SIDEMEN: NO RESPONSE' tag fades in. | SIDEMEN: NO RESPONSE |
 | 0.04 | MED | 15.1 | For a decade, KSI was the loudest voice on British YouTube. He fought Logan Paul, then went into business with him. He sold a drink worth more than a billion dollars a year. He judged Britain's Got Talent. | Fast montage on one plate (arena): KSI in boxing gear in a ring under spotlights; cut to a shelf of bright PRIME bottles (plain type, no logo) and a $1.2B counter; cut to a TV talent-show judges' desk with KSI hitting a big gold buzzer. THE RECORD HUD slides in top-right showing 'W W W'. | THE LOUDEST MAN ON BRITISH YOUTUBE |
 | 0.05 | MED | 11.7 | So how does a man who never loses an argument end up losing his oldest friends? To find out, we have to go back to a bedroom in Watford. | Title card: 'WHY KSI REALLY LEFT THE SIDEMEN' over a split image: KSI alone on one side, six silhouettes walking away on the other; then the camera dives into a small bedroom window in a Watford terrace at dusk. | WHY KSI REALLY LEFT THE SIDEMEN |
 
@@ -67,7 +67,7 @@ Working title: **KSI Lost the One Fight He Couldn't Win**
 | 4.05 | MED | 14.3 | Days later, the remaining six signed a statement. They wished him well. But they also said he'd released the news before they had agreed how to tell their audience. It came as a surprise, they wrote. | A statement card on a desk, six pens sign it one by one; highlighted line 'released the news before we had agreed' glows; 'IT CAME AS A SURPRISE'. | 'IT CAME AS A SURPRISE' |
 | 4.06 | MED | 12.8 | Toby asked fans to calm down. It wasn't, he said, one big bust-up. The internet did not calm down. KSI's long-time editor was blamed, and abused online. KSI had to defend him. | Toby (stylised, glasses, beard) palms-down 'calm' gesture; then a storm of angry comment cards blows across; KSI steps in front of a nervous editor figure at a laptop, arms out. | 'NOT ONE BIG BUST-UP' |
 
-## Two Stories  (1:02, 152 words)
+## Two Stories  (1:05, 161 words)
 
 | Shot | Type | Sec | VO | Visual | On screen |
 |---|---|---|---|---|---|
@@ -76,13 +76,13 @@ Working title: **KSI Lost the One Fight He Couldn't Win**
 | 5.03 | MED | 7.2 | In September, someone asked if he was still friends with the Sidemen. Some of us, he said. | Stream desk: chat question bubble 'STILL FRIENDS?' scrolls up; KSI pauses, eyes left; caption 'SOME OF US.' types out slowly; chat explodes with '??'. | 'SOME OF US.' |
 | 5.04 | MED | 9.1 | In October, he admitted the way he left was not the best. Then, two days later, came the video that changed everything. | KSI raises both hands 'my bad'; a quote card 'NOT THE BEST'; then the camera whips to a new video thumbnail frame with a red play button (generic) and an ominous rumble. | 'NOT THE BEST' |
 | 5.05 | MED | 15.8 | Reading Reddit comments on camera, he said he'd wanted things to slow down, and others didn't. That the environment was toxic. That there had been physical confrontation. And that he'd left early, partly to get ahead of a newspaper story. | KSI on the sofa with a tablet of comment cards; each claim appears as a card with a 'HIS CLAIM' tag: 'I WANTED TO SLOW DOWN', 'TOXIC', 'PHYSICAL CONFRONTATION'; a newspaper slides in folded and he holds a hand up to block it. 'SIDEMEN: NO RESPONSE' tag beside the cards. | HIS CLAIM · SIDEMEN: NO RESPONSE |
-| 5.06 | MED | 10.2 | In May, nothing bad had happened. By October, there were major issues behind the scenes. Two versions. One man. And the Sidemen still haven't responded. | Split screen: left 'MAY' KSI at a desk under 'VERSION 1: NOTHING BAD HAPPENED'; right 'OCTOBER' KSI on a sofa under 'VERSION 2: TOXIC'; the split line cracks; below, six empty chairs and a silent phone. | TWO VERSIONS. ONE MAN. |
+| 5.06 | MED | 13.6 | In May, nothing bad had happened. By October, there were major issues behind the scenes. Two versions. One man. One of the six, Harry, has reacted online. But the group has never officially responded. | Split screen: left 'MAY' KSI at a desk under 'VERSION 1: NOTHING BAD HAPPENED'; right 'OCTOBER' KSI on a sofa under 'VERSION 2: TOXIC'; the split line cracks; below, six empty chairs and a silent phone. | TWO VERSIONS. ONE MAN. |
 
-## Falling Upwards  (0:48, 118 words)
+## Falling Upwards  (0:55, 137 words)
 
 | Shot | Type | Sec | VO | Visual | On screen |
 |---|---|---|---|---|---|
-| 6.01 | MED | 16.2 | Today, KSI is back in charge at Misfits, and says he's retired from the ring, unless it's Tommy Fury or Jake Paul. Prime is a fraction of what it was. And the Sidemen still upload every Sunday, without their biggest name. | Misfits-style arena (no logo): KSI walks back in under spotlights with a mic; a 'RETIRED*' badge with an asterisk listing 'FURY, JAKE PAUL'; a shrinking bottle; a Sunday calendar page with six faces on a thumbnail. | RETIRED* (*UNLESS...) |
+| 6.01 | MED | 23.3 | In October, KSI retired from boxing, at London's Copper Box Arena. He's back in charge at Misfits, and he's just signed former UFC star Michael Venom Page. His old rival Jake Paul fights in Dubai on Christmas Eve. KSI's verdict? Cute. Prime is a fraction of what it was. And the Sidemen still upload every Sunday, without their biggest name. | Arena (no logo): KSI walks in under spotlights with a mic, a 'RETIRED · COPPER BOX, OCT 2026' banner; a contract signs with 'MICHAEL VENOM PAGE (EX-UFC)'; a fight poster 'JAKE PAUL · DUBAI · 24 DEC' gets a 'CUTE.' sticker; a shrinking bottle; a Sunday calendar page with six faces. | RETIRED · BACK RUNNING MISFITS |
 | 6.02 | MED | 6.8 | KSI says he's fine. When people call it his downfall, he says he's actually falling upwards. | KSI on a podcast stool grinning; the frame tilts and he 'falls' upward through cartoon clouds with an arrow pointing up; 'FALLING UPWARDS' text. | 'FALLING UPWARDS' |
 | 6.03 | MED | 9.4 | But for thirteen years, his whole career was built on winning the argument. Against Weller. Against Logan. Against critics, charts and judges' scorecards. | THE RECORD HUD fills the screen as a big scoreboard: rows 'WELLER W', 'LOGAN W', 'CRITICS W', 'CHARTS W', 'JUDGES L (APPEALED)' flip in, each with a bell ding. | THE RECORD |
 | 6.04 | MED | 7.9 | This time, the people on the other side are his oldest friends. And they've decided not to argue back. | A new row on the scoreboard: 'vs THE SIDEMEN'; the result slot spins and settles on 'NO CONTEST'; beyond it, six silhouettes walk away into stadium light, not looking back. | vs THE SIDEMEN: NO CONTEST |
@@ -120,7 +120,8 @@ Working title: **KSI Lost the One Fight He Couldn't Win**
 - Dagenham & Redbridge: 20% minority stake, March 2026 (Sky Sports). Said 'non-league' (National League South).
 - 'Physical confrontation', 'toxic', getting ahead of an article: KSI's own claims in his October 2026 Reddit video (per source); shown as HIS CLAIM; Sidemen have not responded.
 - Prime $1.2bn: Bloomberg's 2023 'on track' report. ~$300M: Forbes 2025 estimate (as quoted by source). Both attributed.
-- Misfits: removed as CEO Oct 2025, back in charge Oct 2026 (source; reported by him at the event).
+- Misfits: removed as CEO Oct 2025, back in charge Oct 2026; retired from boxing at the Copper Box, Oct 2026; Michael 'Venom' Page signed multi-year Misfits deal (Oct 2026); Jake Paul vs Cedric Doumbe, Dubai, 24 Dec 2026; KSI called it 'cute' (16 Nov 2026 reports).
+- Harry Lewis (W2S) publicly reacted to the toxic/physical claims; no official Sidemen response (LADbible / YouTube reports, Oct-Nov 2026).
 - Slur (April 2023 Countdown parody): never repeated; described as an offensive racial term; Sidemen 'completely unacceptable' statement and his apology.
 
 ## Removed from the transcript
