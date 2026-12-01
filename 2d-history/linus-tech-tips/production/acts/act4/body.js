@@ -1,6 +1,6 @@
 // LT act 4 - The Allegations: a former employee's thread (one day after the GN video), the claims (always labelled ALLEGED, with COMPANY DISPUTED beside them), ~200,000 subscribers lost, outside law firm, May 2024 summary (NOT SUBSTANTIATED, full report not released, critics), the damage.
-// Madison Reeve is NEVER drawn: her name appears only as a text tile. Plates: bedroom, office, chart, law_office, tech_studio* (*STAND-IN podcast until painted: swap PLT value).
-const PLT = { tech_studio: 'podcast' };
+// Madison Reeve is NEVER drawn: her name appears only as a text tile. Plates: bedroom, office, chart, law_office, tech_studio.
+const PLT = { tech_studio: 'tech_studio' };
 for (const n of ['bedroom', 'office', 'chart', 'law_office', ...new Set(Object.values(PLT))]) K.load(n, PL + n + '.jpg');
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 // ---- helpers (copied from jack-doherty/_helpers) ----
@@ -64,7 +64,7 @@ const threadScr = (lt, t0) => (c, w, h) => { c.fillStyle = '#101218'; c.fillRect
     for (let j = 0; j < 3; j++) { c.fillStyle = '#5a6078'; c.fillRect(40, y + 66 + j * 20, w - 120 - ((k * 31 + j * 47) % 90), 9); } }
   c.restore(); };
 const notes = (c, x0, x1, top, n, lt) => { for (let k = 0; k < n; k++) { const x = x0 + (k * 97) % (x1 - x0 - 60), y = top - 10 - Math.floor(k / 6) * 16 - (k % 3) * 4; c.save(); c.translate(x + 30, y); c.rotate(((k * 37) % 20 - 10) / 60 + Math.sin(lt * 2 + k) * .02); c.fillStyle = ['#ffe36a', '#ff9ab0', '#8ae0ff', '#b8ff8a'][k % 4]; c.strokeStyle = INK; c.lineWidth = 2; c.fillRect(-28, -26, 56, 52); c.strokeRect(-28, -26, 56, 52); c.fillStyle = 'rgba(0,0,0,.25)'; c.fillRect(-18, -10, 36, 4); c.fillRect(-18, 2, 26, 4); c.restore(); } };
-const blurBubble = (c, x, y, a) => { if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -170, -70, 340, 140, 30); c.fill(); c.stroke(); c.beginPath(); c.moveTo(60, 66); c.lineTo(110, 120); c.lineTo(100, 66); c.fill(); c.stroke();
+const blurBubble = (c, x, y, a) => { if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -170, -70, 340, 140, 30); c.fill(); c.stroke(); c.beginPath(); c.moveTo(-60, 66); c.lineTo(-120, 125); c.lineTo(-100, 66); c.fill(); c.stroke();
   c.filter = 'blur(5px)'; for (let k = 0; k < 3; k++) { c.fillStyle = '#5a5a6a'; c.fillRect(-130, -38 + k * 32, 260 - k * 50, 14); } c.restore(); };
 
 window.SHOTS = [
@@ -100,9 +100,9 @@ window.SHOTS = [
           txt(c, 'WHAT SHE ALLEGED', x + 30, y + 46, 36, INK, 'left', 'Anton'); txt(c, 'COMPANY RESPONSE', x + w - 30, y + 46, 30, '#3a4a6a', 'right', 'Anton'); c.strokeStyle = '#c8c0ac'; c.lineWidth = 3; c.beginPath(); c.moveTo(x + 20, y + 76); c.lineTo(x + w - 20, y + 76); c.stroke();
           rows.forEach(([t, t0], k) => { const yy = y + 140 + k * 110, r = K.seg(lt, t0, t0 + .3); if (r <= 0) return; c.globalAlpha = r; txt(c, t, x + 200, yy, 34, INK, 'left', 'Anton'); c.globalAlpha = 1; pill(c, x + 100, yy, 'ALLEGED', '#e8761e', lt, t0, 26, 99, 0); pill(c, x + w - 130, yy, 'DISPUTED', '#3a5a9a', lt, t0 + .5, 26, 99, 0); });
           c.restore(); },
-        (c, lt) => blurBubble(c, 1220, 320, pop(lt, tIn, .35)), (c, lt) => pill(c, 1220, 220, 'ALLEGED', '#e8761e', lt, tIn + .2, 28),
-        (c, lt) => K.card(c, 'EVERY CLAIM: AN ALLEGATION', lt, { at: tEv, x: 530, y: 740, px: 36, rot: -1, bg: GOLD }),
-        (c, lt) => JD.stamp(c, 760, 560, .7, 'COMPANY DISPUTED', K.seg(lt, tDi, tDi + .6)),
+        (c, lt) => blurBubble(c, 1200, 310, pop(lt, tIn, .35)), (c, lt) => pill(c, 1360, 230, 'ALLEGED', '#e8761e', lt, tIn + .2, 28),
+        (c, lt) => K.card(c, 'EVERY CLAIM: AN ALLEGATION', lt, { at: tEv, x: 1080, y: 135, px: 34, rot: -1, bg: GOLD }),
+        (c, lt) => JD.stamp(c, 530, 730, .7, 'COMPANY DISPUTED', K.seg(lt, tDi, tDi + .6)),
         (c, lt) => meterHUD(c, lt, M4, M4, 0, 1)];
       S.D.sfx = [[tMa, 'pop', .3], [tAl, 'whoosh', .25], [tBe, 'pop', .25], [tBe + .5, 'tick', .2], [tBu, 'paper', .3], [tIm, 'paper', .25], [tIm + .6, 'paper', .2], [tIn, 'pop', .25], [tIn + .5, 'tick', .2], [tEv, 'tick', .2], [tDi, 'stamp', .45]]; } },
 
@@ -117,9 +117,9 @@ window.SHOTS = [
       S.D.over = [(c, lt) => K.card(c, 'FANS WERE FURIOUS', lt, { at: tFa, x: 520, y: 120, px: 50, rot: -2, bg: '#e2342e', color: '#fff', until: tHi }),
         (c, lt) => { if (lt < tTw - .2) return; const v = 200000 * E.io(K.seg(lt, tTw - .2, tSu + .4)), s = '-' + JD.fmt(v); c.save(); c.font = '130px Anton'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; c.strokeStyle = INK; c.lineWidth = 18; c.strokeText(s, 960, 300); c.fillStyle = '#ff6a5a'; c.fillText(s, 960, 300); c.restore(); txt(c, 'SUBSCRIBERS (APPROX.)', 960, 390, 34, '#fff', 'center', 'Oswald'); },
         (c, lt) => dateTag(c, 'AUGUST 2023 ALONE', 1340, 470, lt, tAu, 36),
-        (c, lt) => { if (lt < tHi) return; const a = E.out(K.seg(lt, tHi, tLa + .3)); WN.envelope(c, 2300 - 1000 * a, 820, 1.4, 0); const b = pop(lt, tLa, .35); if (b > 0) { c.save(); c.translate(2300 - 1000 * a, 700); c.scale(b, b); txt(c, 'OUTSIDE LAW FIRM', 0, 0, 34, '#fff', 'center', 'Anton'); c.restore(); } },
+        (c, lt) => { if (lt < tHi) return; const a = E.out(K.seg(lt, tHi, tLa + .3)); WN.envelope(c, 2300 - 1000 * a, 820, 1.4, 0); pill(c, 2300 - 1000 * a, 590, 'OUTSIDE LAW FIRM', '#3a3a44', lt, tLa, 30); },
         (c, lt) => { if (lt < tLa) return; const f = K.seg(lt, tLa, tIv + 1.2), x = 1000 + Math.sin(f * 6) * 260, y = 720 + Math.cos(f * 5) * 60; c.save(); c.translate(x, y); c.rotate(.5); c.strokeStyle = INK; c.lineWidth = 14; c.beginPath(); c.moveTo(70, 0); c.lineTo(170, 0); c.stroke(); c.strokeStyle = '#a8703a'; c.lineWidth = 9; c.stroke(); c.fillStyle = 'rgba(200,230,255,.25)'; c.strokeStyle = INK; c.lineWidth = 10; c.beginPath(); c.arc(0, 0, 70, 0, 7); c.fill(); c.stroke(); c.restore(); },
-        (c, lt) => pill(c, 1300, 600, 'INVESTIGATION', '#3a5a9a', lt, tIv, 38),
+        (c, lt) => pill(c, 900, 470, 'INVESTIGATION', '#3a5a9a', lt, tIv, 38),
         (c, lt) => meterHUD(c, lt, M4, M4, 0, 1)];
       S.D.sfx = [[tFa, 'crowd_loop', .12], [tFu, 'hit', .3], [tTw - .2, 'riser', .25], [tSu + .3, 'thud', .35], [tAu, 'pop', .25], [tHi, 'whoosh', .3], [tLa + .3, 'paper', .3], [tIv, 'stamp', .35]]; } },
 
@@ -142,17 +142,20 @@ window.SHOTS = [
       S.D.sfx = [[tMa, 'pop', .25], [tPu, 'whoosh', .3], [tPu + .4, 'paper', .3], [tCl, 'tick', .2], [tSb, 'stamp', .45], [tCr, 'pop', .25], [tPa, 'coins', .15], [tFu, 'whoosh_soft', .25], [tNe, 'creak', .3], [tRe, 'thud', .3]]; } },
 
   // 4.04 tech studio, dim: Linus alone on the set; the studio lights click off one by one; the TRUST METER drops a big notch; slow pull-back
-  { plate: PLT.tech_studio, cam: { z: [1.55, 1.18], x: [1280, 1280], y: [960, 820], ease: E.io }, bed: [['hum_loop', .1], ['tension', .08]], light: { dir: -1, key: 'rgba(255,220,180,.14)' },
-    init: S => { const tWh = at(S, 'Whatever'), tDa = at(S, 'damage'), tMa = at(S, 'many'), tRe = at(S, 'review.'), tWt = at(S, 'whether'), tAn = at(S, 'anything'), FL = 1330, SC = 1.9;
-      const offs = [tDa, tMa, tRe, tWt], lights = [[430, -1], [780, -1], [1780, 1], [2130, 1]], offAt = k => offs[k], isOn = (k, lt) => lt < offAt(k);
+  { plate: PLT.tech_studio, cam: { z: [1.65, 1.38], x: [1280, 1280], y: [1010, 900], ease: E.io }, bed: [['hum_loop', .1], ['tension', .08]], light: { dir: -1, key: 'rgba(255,220,180,.14)' },
+    init: S => { const tWh = at(S, 'Whatever'), tDa = at(S, 'damage'), tMa = at(S, 'many'), tRe = at(S, 'review.'), tWt = at(S, 'whether'), tAn = at(S, 'anything'), FL = 1365, SC = 1.9;
+      const offs = [tDa, tMa, tRe, tWt], lights = [[560, -1], [1000, -1], [1560, 1], [2000, 1]], offAt = k => offs[k], isOn = (k, lt) => lt < offAt(k);
       S.D.figs = [{ x: 1280, y: FL, s: SC, ...LT.LINUS(), facing: 1, mood: 'sad', anim: (o, lt) => { o.lean = -3 + Math.sin(lt * .9) * 2; if (lt > tMa) o.facing = -1; if (lt > tAn) { o.facing = 1; o.mood = 'worried'; } } }];
       S.D.live = [(c, lt) => { const n = offs.filter(t => lt > t).length; c.fillStyle = `rgba(4,4,12,${.15 + n * .12})`; c.fillRect(0, 0, 2560, 1440);
-          lights.forEach(([x, d], k) => { const on = isOn(k, lt), fl = on ? 1 : lt < offAt(k) + .12 ? (Math.sin(lt * 90) > 0 ? 1 : 0) : 0; if (fl) { c.save(); c.globalCompositeOperation = 'screen'; const g = c.createRadialGradient(x - d * 60, 700, 0, x - d * 60, 900, 700); g.addColorStop(0, 'rgba(255,240,220,.3)'); g.addColorStop(1, 'rgba(255,240,220,0)'); c.fillStyle = g; c.fillRect(x - 800, 300, 1600, 1100); c.restore(); }
-            shadowE(c, x, FL, 110); c.strokeStyle = '#2a2a32'; c.lineWidth = 10; c.lineCap = 'round'; for (const dx of [-80, 0, 80]) { c.beginPath(); c.moveTo(x, 880); c.lineTo(x + dx, FL); c.stroke(); } c.beginPath(); c.moveTo(x, 880); c.lineTo(x, 720); c.stroke();
-            c.save(); c.translate(x, 650); c.rotate(d * .25); c.fillStyle = '#1e1e24'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -110, -90, 220, 170, 10); c.fill(); c.stroke(); c.fillStyle = fl ? '#fff8ea' : '#3a3a44'; rr(c, -96, -76, 192, 142, 6); c.fill(); if (fl) TW.glow(c, 0, 0, 260, '255,245,225', .5); c.restore(); }); dust(c, lt, 24, '255,240,220', 300, 2000, 300, 1000); }];
+          lights.forEach(([x, d], k) => { const on = isOn(k, lt), fl = on ? 1 : lt < offAt(k) + .12 ? (Math.sin(lt * 90) > 0 ? 1 : 0) : 0;
+            if (fl) { c.save(); c.globalCompositeOperation = 'screen'; const g = c.createLinearGradient(0, 120, 0, 1360); g.addColorStop(0, 'rgba(255,240,215,.35)'); g.addColorStop(1, 'rgba(255,240,215,.04)'); c.fillStyle = g; c.beginPath(); c.moveTo(x - 30, 120); c.lineTo(x + 30, 120); c.lineTo(x + 260 - d * 120, 1360); c.lineTo(x - 260 - d * 120, 1360); c.fill(); c.restore(); TW.glow(c, x - d * 120, 1340, 260, '255,235,200', .25); }
+            c.strokeStyle = '#2a2a32'; c.lineWidth = 8; c.beginPath(); c.moveTo(x, 0); c.lineTo(x, 70); c.stroke(); c.save(); c.translate(x, 100); c.rotate(d * .3); c.fillStyle = '#26262e'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -40, -40, 80, 70, 10); c.fill(); c.stroke(); c.fillStyle = fl ? '#fff8ea' : '#3a3a44'; c.beginPath(); c.ellipse(0, 32, 34, 10, 0, 0, 7); c.fill(); if (fl) TW.glow(c, 0, 34, 120, '255,245,225', .7); c.restore(); });
+          TW.glow(c, 1280, 520, 700, '255,150,60', .12 * (1 - n / 4)); dust(c, lt, 24, '255,240,220', 300, 2000, 300, 1000); }];
       S.D.over = [(c, lt) => K.card(c, 'WHATEVER YOU BELIEVE...', lt, { at: tWh, x: 560, y: 130, px: 40, rot: -2, until: tMa }), (c, lt) => K.card(c, 'THE DAMAGE WAS DONE', lt, { at: tDa, x: 980, y: 230, px: 44, rot: 2, bg: '#e2342e', color: '#fff', until: tWt }),
         (c, lt) => K.card(c, 'NOT ONE BAD REVIEW...', lt, { at: tRe - .6, x: 600, y: 300, px: 34, rot: -2, until: tAn }),
         (c, lt) => { const a = pop(lt, tAn, .45); if (a <= 0) return; c.save(); c.translate(820, 200); c.scale(a, a); c.rotate(-.03); txt(c, 'WHO DO YOU BELIEVE?', 6, 6, 92, 'rgba(0,0,0,.6)', 'center', 'Anton'); txt(c, 'WHO DO YOU BELIEVE?', 0, 0, 92, GOLD, 'center', 'Anton'); c.restore(); },
         (c, lt) => meterHUD(c, lt, M4, .42, tDa, 1.6)];
       S.D.sfx = [[tWh, 'tension', .2], ...offs.map(t => [t, 'tick', .45]), ...offs.map(t => [t + .05, 'thud', .15]), [tDa + .2, 'creak', .35], [tAn, 'hit', .35], [tAn + .3, 'heartbeat', .25]]; } },
 ];
+// no ghosted cards: during the cut cross-fade the previous shot is drawn past its end, so its screen overlays stay hidden then
+window.SHOTS.forEach(D => { const init = D.init; D.init = S => { if (init) init(S); const dur = S.end - S.start; S.D.over = (S.D.over || []).map(f => (c, lt, u, S2) => { if (lt <= dur) f(c, lt, u, S2); }); }; });

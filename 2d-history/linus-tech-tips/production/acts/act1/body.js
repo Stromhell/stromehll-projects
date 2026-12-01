@@ -58,7 +58,7 @@ const tmpMeter = (c, x, y, s, v, t = 0) => { c.save(); c.translate(x, y); c.scal
 const tmpHUD = (c, lt, v0, v1, t0, d) => { const u = K.seg(lt, t0, t0 + d), drop = v1 < v0 - .01; let v = v0 + (v1 - v0) * E.io(u); if (drop && lt > t0 + d) v += Math.sin((lt - t0 - d) * 16) * .035 * Math.exp(-(lt - t0 - d) * 3);
   if (drop && lt > t0 && lt < t0 + d + .9) TW.glow(c, 1720, 150, 200, '255,40,30', .5 * (1 - K.seg(lt, t0 + d, t0 + d + .9)) * (.6 + .4 * Math.sin(lt * 30)));
   tmpMeter(c, 1720, 150, .8, v, lt); };
-const meterHUD = (c, lt, v0, v1, t0, d) => isReal('meterHUD') ? LT.meterHUD(c, lt, v0, v1, t0, d) : tmpHUD(c, lt, v0, v1, t0, d);
+const meterHUD = (c, lt, v0, v1, t0, d) => { c.save(); c.fillStyle = 'rgba(8,8,16,.62)'; c.strokeStyle = 'rgba(255,255,255,.25)'; c.lineWidth = 3; rr(c, 1572, 48, 296, 210, 26); c.fill(); c.stroke(); c.restore(); isReal('meterHUD') ? LT.meterHUD(c, lt, v0, v1, t0, d) : tmpHUD(c, lt, v0, v1, t0, d); };
 // meter that slides in from the right at tIn
 const meterIn = (c, lt, tIn, v0, v1 = v0, t0 = 0, d = 1) => { const a = slideIn(lt, tIn, .6); if (a <= 0) return; c.save(); c.translate((1 - a) * 420, 0); meterHUD(c, lt, v0, v1, t0, d); c.restore(); };
 const tmpGpu = (c, x, y, s, fans = 1, t = 0) => { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#2a2c32'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -160, -65, 320, 130, 12); c.fill(); c.stroke(); c.fillStyle = '#c8ccd2'; c.fillRect(150, -70, 18, 150); c.strokeRect(150, -70, 18, 150); c.fillStyle = '#b08a3a'; c.fillRect(-120, 62, 200, 12);
@@ -89,7 +89,7 @@ const tiles = (c, x, y, lt, t0, n = 13) => { for (let k = 0; k < n; k++) { const
 
 window.SHOTS = [
   // 1.00 2008 spare room at night: young Linus holds up a graphics card box, fumbles it, catches it; a cheap camcorder records him
-  { get plate() { return pick('spare_room', 'bedroom'); }, cam: { z: [1.2, 1.32], x: [1250, 1210], y: [860, 880] }, bed: [['night_loop', .08], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,210,150,.2)' },
+  { get plate() { return pick('spare_room', 'bedroom'); }, cam: { z: [1.5, 1.62], x: [1180, 1220], y: [960, 980] }, bed: [['night_loop', .08], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,210,150,.2)' },
     init: S => { const tTw = at(S, 'two'), tCa = at(S, 'Canada.'), tYo = at(S, 'young'), tSh = at(S, 'shop'), tMa = at(S, 'making'), tCh = at(S, 'cheap'), tVi = at(S, 'videos.'), tNo = at(S, 'No'), tBu = at(S, 'budget'), tCm = at(S, 'camera'), tEn = at(S, 'enthusiasm.');
       const FL = 1300, fum = lt => K.seg(lt, tCh, tCh + .5) * (1 - K.seg(lt, tVi, tVi + .4));
       S.D.figs = [{ x: 1020, y: FL, s: 1.45, ...LT.LINUS('young'), facing: 1, mood: 'happy', talk: [tMa, tEn + .3], hold: HBOX(.55, t => Math.sin(t * 9) * .5 * fum(t)),
@@ -109,7 +109,7 @@ window.SHOTS = [
       S.D.sfx = [[.3, 'hum_loop', .04], [tTw, 'pop', .25], [tCa, 'tick', .2], [tSh, 'paper', .2], [tCh, 'whoosh_soft', .3], [tCh + .3, 'scrape', .2], [tVi, 'thud', .2], [tNo, 'pop', .2], [tBu, 'pop', .2], [tCm, 'camera_shutter', .35], [tEn, 'crowd_cheer', .1]]; } },
 
   // 1.01 same room, other corner: comments bubble up; then he picks up a cardboard box of gear and walks out to start his own company
-  { get plate() { return pick('spare_room', 'bedroom'); }, cam: { z: [1.35, 1.25], x: [1500, 1600], y: [860, 860] }, bed: [['night_loop', .07], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(255,210,150,.2)' },
+  { get plate() { return pick('spare_room', 'bedroom'); }, cam: { z: [1.6, 1.5], x: [1520, 1680], y: [980, 980] }, bed: [['night_loop', .07], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(255,210,150,.2)' },
     init: S => { const tVi = at(S, 'Viewers'), tLo = at(S, 'loved'), tSh = at(S, 'Short'), tFa = at(S, 'fast'), tHo = at(S, 'honest'), tCl = at(S, 'clearly'), tWh = at(S, 'when'), tLe = at(S, 'let'), tTo = at(S, 'took'), tSt = at(S, 'started'), tCo = at(S, 'company.');
       const FL = 1300;
       S.D.figs = [{ x: 1450, y: FL, s: 1.45, ...LT.LINUS('young'), facing: 1, mood: 'happy', walk: { x0: 1450, x1: 2900, t0: tTo, dur: 3.4 }, hold: null,
@@ -117,19 +117,19 @@ window.SHOTS = [
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(10,10,40,.18)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1500, 760, 420, '255,210,140', .2); dust(c, lt, 24, '255,230,200', 900, 1400, 400, 800); if (lt < tLe - .3) cbox(c, 1700, FL - 70, .62); tripodCam(c, 2150, FL, 1.0, lt); }];
       const CM = [['@pc_dave', 'Unedited reviews rock!', tLo], ['@mira_builds', 'Never boring', tSh], ['@techgran', 'Short and honest', tHo], ['@bytes', 'This guy LOVES computers', tCl]];
       S.D.over = [(c, lt) => { CM.forEach(([n, b, t0], k) => { if (lt > tLe + .2) return; const a = E.back(K.seg(lt, t0 - .2, t0 + .2)), y = 760 - k * 150 - (lt - t0) * 14; comment(c, 70 + (k % 2) * 60, y, .95, n, b, a * (1 - K.seg(lt, tLe - .2, tLe + .2))); }); },
-        (c, lt) => card(c, 'SHORT · FAST · HONEST', lt, { at: tSh, x: 1380, y: 120, px: 44, rot: -2, bg: GOLD, until: tLe }),
+        (c, lt) => card(c, 'SHORT · FAST · HONEST', lt, { at: tSh, x: 1150, y: 120, px: 44, rot: -2, bg: GOLD, until: tLe }),
         (c, lt) => card(c, 'THE SHOP LET THE CHANNEL GO', lt, { at: tLe - .2, x: 760, y: 170, px: 38, rot: 1, until: tSt }),
         (c, lt) => { if (lt < tSt - .2) return; JD.stamp(c, 820, 330, .75, 'HIS OWN COMPANY', K.seg(lt, tSt - .2, tSt + .4)); },
         (c, lt) => meterHUD(c, lt, .95, .95, 0, 1)];
       S.D.sfx = [[tVi, 'pop', .2], [tLo, 'chime', .3], [tSh, 'pop', .25], [tFa, 'pop', .2], [tHo, 'pop', .25], [tCl, 'chime', .2], [tLe, 'paper', .25], [tLe + .2, 'thud', .2], [tTo, 'footsteps', .3], [tSt - .2, 'stamp', .45], [tCo, 'door_slam', .2]]; } },
 
   // 1.02 big bright studio: staff cross both ways with cameras and boxes; Linus behind the bench; the subscriber counter rolls to 28M; channel tiles stack up
-  { plate: 'tech_studio', cam: { z: [1.05, 1.15], x: [1280, 1300], y: [760, 780] }, bed: [['office_loop', .08], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,230,200,.22)' },
+  { plate: 'tech_studio', cam: { z: [1.3, 1.4], x: [1260, 1300], y: [930, 940] }, bed: [['office_loop', .08], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,230,200,.22)' },
     init: S => { const tFi = at(S, 'Fifteen'), tLi = at(S, 'Linus'), tHu = at(S, 'hundred'), tTe = at(S, 'test'), tMe = at(S, 'merch'), tDo = at(S, 'dozen'), tTw = at(S, 'twenty-eight'), tSu = at(S, 'subscribers'), tBe = at(S, 'between');
       const FL = 1330, LIN = { x: 1280, y: 1150, s: 1.35, ...LT.LINUS(), facing: 1, mood: 'happy', talk: [tLi, tBe], anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 2; o.pose = lt > tTw - .2 ? 'cheer' : lt > tHu ? 'present' : 'stand'; } };
       S.D.figs = [{ x: 0, y: FL, s: 1.3, ...LT.STAFF(0), facing: 1, hold: HCAM(.55), arms: () => ({ shR: 60, elR: -90 }), walk: { x0: -300, x1: 2900, t0: tHu - 1.2, dur: 6.5 }, mood: 'focus' },
-        { x: 0, y: FL + 30, s: 1.3, ...LT.STAFF(1), facing: -1, hold: HCBOX(.5), arms: CARRY, walk: { x0: 2900, x1: -300, t0: tTe - .6, dur: 6.5 }, mood: 'happy' },
-        { x: 0, y: FL + 10, s: 1.28, ...LT.STAFF(2), facing: 1, hold: HCBOX(.5), arms: CARRY, walk: { x0: -300, x1: 2900, t0: tDo - .3, dur: 6.5 }, mood: 'neutral' }];
+        { x: 0, y: FL + 95, s: 1.36, ...LT.STAFF(1), facing: -1, hold: HCBOX(.5), arms: CARRY, walk: { x0: 2900, x1: -300, t0: tTe - .6, dur: 6.5 }, mood: 'happy' },
+        { x: 0, y: FL - 30, s: 1.24, ...LT.STAFF(2), facing: 1, hold: HCBOX(.5), arms: CARRY, walk: { x0: -300, x1: 2900, t0: tDo - .3, dur: 6.5 }, mood: 'neutral' }];
       S.D.live = [(c, lt) => { TW.glow(c, 1280, 400, 900, '255,230,200', .12); dust(c, lt, 30, '255,240,220', 300, 2000, 300, 800); for (const x of [180, 2380]) TW.glow(c, x, 620, 220, '255,250,240', .3 + .04 * Math.sin(lt * 4 + x)); },
         (c, lt, u, S2) => A.figure(c, LIN, lt, u, S2),
         (c, lt) => { c.drawImage(K.imgs.tech_studio, 690, 1000, 1190, 300, 690, 1000, 1190, 300); TW.glow(c, 1680, 960, 90, '120,220,255', .2 + .1 * Math.sin(lt * 6)); }];
@@ -139,12 +139,12 @@ window.SHOTS = [
         (c, lt) => card(c, 'TEST LAB', lt, { at: tTe, x: 560, y: 300, px: 34, rot: -2, bg: '#fff', until: 99 }),
         (c, lt) => card(c, 'MERCH STORE', lt, { at: tMe, x: 790, y: 300, px: 34, rot: 2, bg: '#fff', until: 99 }),
         (c, lt) => { if (lt < tDo - .2) return; tiles(c, 1500, 700, lt, tDo - .2, 13); txt(c, '12+ CHANNELS', 1600, 800, 34, '#fff', 'center', 'Anton'); },
-        (c, lt) => { if (lt < tTw - .4) return; const a = E.back(K.seg(lt, tTw - .4, tTw)); c.save(); c.translate(1250, 200); c.scale(a, a); c.fillStyle = 'rgba(10,10,20,.78)'; rr(c, -300, -90, 600, 190, 22); c.fill(); JD.counter(c, 0, -10, 110, 28e6 * E.out(K.seg(lt, tTw - .2, tSu + .6)), 'm'); txt(c, '~ SUBSCRIBERS', 0, 70, 32, GOLD, 'center', 'Anton'); c.restore(); },
+        (c, lt) => { if (lt < tTw - .4) return; const a = E.back(K.seg(lt, tTw - .4, tTw)); c.save(); c.translate(1180, 200); c.scale(a, a); c.fillStyle = 'rgba(10,10,20,.78)'; rr(c, -300, -90, 600, 190, 22); c.fill(); JD.counter(c, 0, -10, 110, 28e6 * E.out(K.seg(lt, tTw - .2, tSu + .6)), 'm'); txt(c, '~ SUBSCRIBERS', 0, 70, 32, GOLD, 'center', 'Anton'); c.restore(); },
         (c, lt) => meterHUD(c, lt, .95, .95, 0, 1)];
       S.D.sfx = [[tFi, 'whoosh_soft', .25], [tHu - 1.2, 'footsteps', .25], [tLi, 'chime', .25], [tHu, 'pop', .25], [tTe, 'pop', .25], [tTe - .6, 'footsteps', .2], [tMe, 'pop', .25], [tDo, 'tick', .25], [tDo + .5, 'tick', .2], [tDo + 1, 'tick', .2], [tTw - .4, 'riser', .25], [tSu, 'chime', .35], [tSu + .2, 'crowd_cheer', .12]]; } },
 
   // 1.03 boardroom at night: a suited buyer slides a $100,000,000 cheque along the table; Linus pushes it back with one finger; NO stamp
-  { plate: 'boardroom', cam: { z: [1.25, 1.38], x: [1300, 1300], y: [960, 980] }, bed: [['night_loop', .08], ['hum_loop', .06]], light: { dir: 1, key: 'rgba(200,220,255,.18)' },
+  { plate: 'boardroom', cam: { z: [1.5, 1.6], x: [1330, 1340], y: [975, 975] }, bed: [['night_loop', .08], ['hum_loop', .06]], light: { dir: 1, key: 'rgba(200,220,255,.18)' },
     init: S => { const tTw = at(S, 'twenty-three'), tRe = at(S, 'revealed'), tSo = at(S, 'someone'), tOf = at(S, 'offered'), tBu = at(S, 'buy'), tOn = at(S, 'one'), tDo = at(S, 'dollars.'), tSa = at(S, 'said'), tNo = at(S, 'no.');
       const FL = 1390, chx = lt => 1640 - 560 * E.io(K.seg(lt, tOf, tOn)) + 520 * E.io(K.seg(lt, tSa, tNo + .6));
       S.D.figs = [{ x: 1900, y: FL, s: 1.35, ...LT.BUYER(), facing: -1, mood: 'happy', talk: [tOf, tDo], anim: (o, lt) => { o.lean = Math.sin(lt * .9) * 2; o.pose = lt > tOf - .2 && lt < tOn ? 'reach' : 'stand'; if (lt > tNo) { o.mood = 'shocked'; o.pose = 'shrug'; } } },
@@ -160,7 +160,7 @@ window.SHOTS = [
       S.D.sfx = [[tTw, 'pop', .25], [tRe, 'whoosh_soft', .2], [tOf, 'scrape', .35], [tOn, 'coins', .3], [tDo, 'chime', .25], [tSa, 'scrape', .3], [tNo, 'stamp', .5], [tNo + .1, 'thud', .25]]; } },
 
   // 1.04 the studio lit like a stage: Linus at the bench, thousands of tiny eyes blink in the dark beyond; the meter glows full; slow push-in
-  { plate: 'tech_studio', cam: { z: [1.25, 1.55], x: [1280, 1280], y: [820, 900] }, bed: [['hum_loop', .08], ['drone', .04]], light: { dir: 1, key: 'rgba(255,240,210,.3)' },
+  { plate: 'tech_studio', cam: { z: [1.45, 1.7], x: [1280, 1280], y: [960, 1000] }, bed: [['hum_loop', .08], ['drone', .04]], light: { dir: 1, key: 'rgba(255,240,210,.3)' },
     init: S => { const tBi = at(S, 'big'), tMi = at(S, 'millions'), tTr = at(S, 'trust'), tBu = at(S, 'buy.'), tMs = at(S, 'mistake'), tWa = at(S, 'watched.'), tLi = at(S, 'Linus'), tLo = at(S, 'lot'), tTh = at(S, 'them.');
       const FL = 1300, EY = []; for (let k = 0; k < 140; k++) { const x = (k * 397) % 2560, y = 80 + (k * 211) % 900; if (Math.abs(x - 1280) < 260 && y > 560) continue; EY.push([x, y, .6 + (k % 5) * .15, k * 1.7]); }
       S.D.figs = [{ x: 1280, y: FL, s: 1.45, ...LT.LINUS(), facing: 1, mood: 'happy', hold: HGPU(.42), arms: () => ({ shR: 45, elR: -100 }), anim: (o, lt) => { o.lean = Math.sin(lt * 1) * 2; if (lt > tMs) o.mood = 'worried'; if (lt > tLo) { o.mood = 'shocked'; o.facing = -1; } } }];

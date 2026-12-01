@@ -1,0 +1,19 @@
+frames 150/1462  68 ms/frame
+frames 300/1462  68 ms/frame
+frames 450/1462  70 ms/frame
+frames 600/1462  68 ms/frame
+frames 750/1462  75 ms/frame
+frames 900/1462  87 ms/frame
+frames 1050/1462  90 ms/frame
+frames 1200/1462  87 ms/frame
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at /home/user/stromehll-projects/2d-history/shared/render.js:18:23
+    at async /home/user/stromehll-projects/2d-history/shared/render.js:17:3 {
+  log: []
+}
+
+Node.js v22.23.5

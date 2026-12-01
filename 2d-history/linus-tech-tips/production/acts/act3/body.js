@@ -1,6 +1,6 @@
 // LT act 3 - The Water Block: tech-expo boast, Gamers Nexus 40-minute video, Billet Labs prototype tested on the wrong card, charity auction, defend-then-apologise, upload pause + the mouse film.
-// Plates: expo_hall, review_studio*, workshop*, test_lab* (x2), auction_house, office.  *STAND-INS until painted: see PLT below (swap the map values to the real names once the plates exist).
-const PLT = { review_studio: 'studio', workshop: 'warehouse', test_lab: 'lab' };
+// Plates: expo_hall, review_studio*, workshop*, test_lab* (x2), auction_house, office.  (PLT maps the painted names; all real plates now.)
+const PLT = { review_studio: 'review_studio', workshop: 'workshop', test_lab: 'test_lab' };
 for (const n of ['expo_hall', 'auction_house', 'office', ...new Set(Object.values(PLT))]) K.load(n, PL + n + '.jpg');
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 // ---- helpers (copied from jack-doherty/_helpers) ----
@@ -60,38 +60,34 @@ const M3 = [.82, .82, .82, .82, .82, .68, .62]; // trust meter levels through th
 
 window.SHOTS = [
   // 3.00 expo floor, summer 2023: a lab tech boasts to a visitor's camera, pointing at a WHO TESTS BEST? board; rival names light up
-  { plate: 'expo_hall', cam: { z: [1.05, 1.12], x: [1300, 1360], y: [770, 790] }, bed: [['crowd_loop', .12], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(200,180,255,.16)' },
+  { plate: 'expo_hall', cam: { z: [1.24, 1.32], x: [1360, 1400], y: [840, 845] }, bed: [['crowd_loop', .12], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(200,180,255,.16)' },
     init: S => { const tSu = at(S, 'Summer'), tEx = at(S, 'expo'), tLa = at(S, 'lab'), tBo = at(S, 'boasted'), tTe = at(S, 'test'), tBe = at(S, 'better'), tRi = at(S, 'rival'), tGN = at(S, 'Gamers'), tHU = at(S, 'Hardware'), FL = 1330, SC = 1.9;
-      S.D.figs = [{ x: 1720, y: FL, s: SC, ...LT.LABTECH(0), facing: -1, mood: 'happy', talk: [tLa, tHU + 1.2], anim: (o, lt) => { o.lean = Math.sin(lt * 1.6) * 2; o.pose = lt > tBo && lt < tRi ? 'present' : 'stand'; if (lt > tRi) { o.facing = 1; o.pose = 'point'; o.mood = 'smug'; } if (lt > tBe && lt < tRi) o.mood = 'smug'; } },
-        { x: 1080, y: FL + 10, s: SC * .98, ...LT.VISITOR(1), facing: 1, mood: 'neutral', walk: { x0: 300, x1: 1080, t0: .2, dur: 2.6 }, hold: HOLDCAM(1.2), arms: () => ({ shR: 75, elR: -80 }), anim: (o, lt) => { if (o.pose === 'walk') return; o.lean = Math.sin(lt * 1.3) * 1.5; if (lt > tGN) o.mood = 'surprised'; } }];
+      S.D.figs = [{ x: 1660, y: FL, s: SC, ...LT.LABTECH(0), facing: -1, mood: 'happy', talk: [tLa, tHU + 1.2], anim: (o, lt) => { o.lean = Math.sin(lt * 1.6) * 2; o.pose = lt > tBo && lt < tRi ? 'present' : 'stand'; if (lt > tRi) { o.facing = 1; o.pose = 'point'; o.mood = 'smug'; } if (lt > tBe && lt < tRi) o.mood = 'smug'; } },
+        { x: 1100, y: FL + 10, s: SC * .98, ...LT.VISITOR(1), facing: 1, mood: 'neutral', walk: { x0: 500, x1: 1100, t0: .2, dur: 2.6 }, hold: HOLDCAM(1.2), arms: () => ({ shR: 75, elR: -80 }), anim: (o, lt) => { if (o.pose === 'walk') return; o.lean = Math.sin(lt * 1.3) * 1.5; if (lt > tGN) o.mood = 'surprised'; } }];
       S.D.live = [(c, lt) => { // cover the painted 2025 banners with our 2023 ones
           c.fillStyle = '#10141e'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, 1090, 312, 380, 140, 10); c.fill(); c.stroke(); txt(c, 'TECH EXPO 2023', 1280, 384, 54, '#7affc8', 'center', 'Anton'); TW.glow(c, 1280, 384, 260, '120,255,200', .14 + .04 * Math.sin(lt * 3));
-          const bx = 1950, by = 456, bw = 610, bh = 436; c.fillStyle = '#141a2c'; rr(c, bx, by, bw, bh, 10); c.fill(); c.stroke(); txt(c, 'WHO TESTS BEST?', bx + bw / 2, by + 62, 54, GOLD, 'center', 'Anton');
-          [['OUR LAB', tTe], ['GAMERS NEXUS', tGN], ['HARDWARE UNBOXED', tHU]].forEach(([n, t0], k) => { const on = K.seg(lt, t0, t0 + .3), y = by + 150 + k * 96; c.fillStyle = on > 0 ? `rgba(${k ? '255,90,80' : '90,255,160'},${.25 * on})` : 'rgba(255,255,255,.05)'; rr(c, bx + 30, y - 38, bw - 60, 76, 10); c.fill(); txt(c, n, bx + 60, y, 40, on > 0 ? '#fff' : '#8a90a8', 'left', 'Anton'); if (on > 0) { TW.glow(c, bx + bw / 2, y, 240, k ? '255,90,80' : '90,255,160', .2 * on); txt(c, k ? '?' : '#1', bx + bw - 150, y, 44, k ? '#ff7a6a' : '#7affb0', 'center', 'Anton'); } });
+          const bx = 1950, by = 456, bw = 610, bh = 436; c.fillStyle = '#141a2c'; rr(c, bx, by, bw, bh, 10); c.fill(); c.stroke(); txt(c, 'WHO TESTS BEST?', bx + 190, by + 130, 44, GOLD, 'center', 'Anton');
+          [['OUR LAB', tTe], ['GAMERS NEXUS', tGN], ['HARDWARE UNBOXED', tHU]].forEach(([n, t0], k) => { const on = K.seg(lt, t0, t0 + .3), y = by + 210 + k * 76; c.fillStyle = on > 0 ? `rgba(${k ? '255,90,80' : '90,255,160'},${.25 * on})` : 'rgba(255,255,255,.05)'; rr(c, bx + 30, y - 32, bw - 60, 64, 10); c.fill(); txt(c, n, bx + 50, y, 34, on > 0 ? '#fff' : '#8a90a8', 'left', 'Anton'); if (on > 0) { TW.glow(c, bx + bw / 2, y, 240, k ? '255,90,80' : '90,255,160', .2 * on); txt(c, k ? '?' : '#1', bx + 345, y, 44, k ? '#ff7a6a' : '#7affb0', 'center', 'Anton'); } });
           // booth screens flicker, little far crowd bobs at the counters
           for (const [x, y, col] of [[620, 550, '80,200,255'], [1180, 550, '170,120,255'], [1720, 550, '255,150,80']]) TW.glow(c, x + 160, y + 80, 260, col, .16 + .06 * Math.sin(lt * 5 + x));
           for (let k = 0; k < 12; k++) { const x = 140 + k * 150 + (k % 3) * 20, b = Math.abs(Math.sin(lt * 2.2 + k * 1.7)) * 8, h = 70 + (k * 13) % 26; c.fillStyle = 'rgba(16,14,28,.85)'; c.beginPath(); c.arc(x, 880 - h - b, 15, 0, 7); c.fill(); rr(c, x - 18, 880 - h + 14 - b, 36, h - 14, 10); c.fill(); }
           beams(c, lt, [300, 800, 1300, 1800, 2300], 120, 1100, '200,190,255', .06); dust(c, lt, 26, '220,210,255', 0, 2560, 200, 1100); }];
       S.D.over = [(c, lt) => dateTag(c, 'SUMMER 2023', 250, 100, lt, tSu, 44), (c, lt) => K.card(c, "THE COMPANY'S OWN EXPO", lt, { at: tEx, x: 330, y: 200, px: 32, rot: 2, until: tTe + 1.5 }),
-        (c, lt) => K.card(c, "'WE TEST BETTER'", lt, { at: tBo, x: 960, y: 150, px: 54, rot: -2, bg: GOLD }),
+        (c, lt) => K.card(c, "'WE TEST BETTER'", lt, { at: tBo, x: 720, y: 330, px: 54, rot: -2, bg: GOLD }),
         (c, lt) => meterHUD(c, lt, M3[0], M3[0], 0, 1)];
       S.D.sfx = [[.2, 'footsteps', .2], [tSu, 'pop', .25], [tEx, 'whoosh_soft', .2], [tBo, 'pop', .3], [tTe, 'chime', .25], [tGN, 'tick', .3], [tHU, 'tick', .3], [tHU + .3, 'crowd_cheer', .08]]; } },
 
   // 3.01 dark review studio: a long-haired reviewer at his desk; a 40:00 runtime badge; ERRORS ticks stamp down a list
-  { plate: PLT.review_studio, cam: { z: [1.4, 1.48], x: [1760, 1720], y: [930, 930] }, bed: [['hum_loop', .1], ['tension', .06]], light: { dir: 1, key: 'rgba(120,230,230,.18)' },
-    init: S => { const tMi = at(S, 'mistake.'), tFo = at(S, 'fourteenth'), tGN = at(S, 'Gamers'), tAn = at(S, 'answered'), tFm = at(S, 'forty-minute'), tCl = at(S, 'claim:'), tEr = at(S, 'errors'), tRa = at(S, 'after'), tCo = at(S, 'conflicts'), FL = 1330, SC = 1.9, CX = 1440;
+  { plate: PLT.review_studio, cam: { z: [1.72, 1.8], x: [1360, 1390], y: [790, 790] }, bed: [['hum_loop', .1], ['tension', .06]], light: { dir: 1, key: 'rgba(120,230,230,.18)' },
+    init: S => { const tMi = at(S, 'mistake.'), tFo = at(S, 'fourteenth'), tGN = at(S, 'Gamers'), tAn = at(S, 'answered'), tFm = at(S, 'forty-minute'), tCl = at(S, 'claim:'), tEr = at(S, 'errors'), tRa = at(S, 'after'), tCo = at(S, 'conflicts'), FL = 1130, SC = 1.9, CX = 1280;
       S.D.figs = [{ x: CX, y: FL, s: SC, ...LT.STEVE(), pose: 'sit', facing: 1, mood: 'neutral', talk: [tAn, tCo + 1.5], arms: lt => lt > tEr ? ({ shR: 80 + Math.sin(lt * 3) * 6, elR: -10, shL: 55, elL: -60 }) : ({ shR: 58, elR: -62, shL: 55, elL: -60 }), anim: (o, lt) => { o.lean = 6 + Math.sin(lt * 1.2) * 2; if (lt > tEr) o.mood = 'angry'; if (lt > tCo) o.mood = 'neutral'; } }];
-      S.D.live = [(c, lt) => { // blinds over the stand-in window, acoustic dark, teal backlight
-          c.fillStyle = 'rgba(8,14,22,.6)'; c.fillRect(0, 0, 2560, 1440); for (let y = 100; y < 840; y += 26) { c.fillStyle = '#121a22'; c.fillRect(630, y, 1440, 18); } c.fillStyle = 'rgba(40,200,200,.05)'; c.fillRect(630, 100, 1440, 740);
-          TW.glow(c, 2000, 420, 600, '40,220,210', .14 + .03 * Math.sin(lt * 1.5)); TW.glow(c, 1300, 300, 500, '40,160,220', .1);
-          // test bench rig with blinking LEDs on the right
-          c.fillStyle = '#16161c'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, 2150, 900, 260, 300, 8); c.fill(); c.stroke(); for (let k = 0; k < 8; k++) { c.fillStyle = Math.sin(lt * 4 + k * 2) > 0 ? '#5affd0' : '#1a4a40'; c.fillRect(2180 + (k % 4) * 56, 940 + Math.floor(k / 4) * 40, 20, 10); }
-          shadowE(c, 2280, FL - 120, 160); TW.chair(c, CX, FL - 120 + 120, FL - 63 * SC, 1, '#1e2a30'); dust(c, lt, 20, '150,255,240', 900, 1600, 400, 800); }];
-      S.D.front = [(c, lt) => { desk(c, 1640, 2120, 1070, FL, '#22262e');
-          TW.monitor(c, 1740, 830, 300, 170, (cc, w, h) => { cc.fillStyle = '#0c1418'; cc.fillRect(0, 0, w, h); cc.strokeStyle = '#5affd0'; cc.lineWidth = 3; cc.beginPath(); for (let k = 0; k <= 30; k++) { const x = k * w / 30, y = h * .6 - Math.sin(k * .7 + lt * 2) * 22 - k * 1.5; k ? cc.lineTo(x, y) : cc.moveTo(x, y); } cc.stroke(); cc.fillStyle = '#e2342e'; cc.fillRect(0, h - 10, w * K.seg(lt, 0, S.end - S.start), 10); });
-          c.fillStyle = '#18161e'; c.fillRect(1880, 1036, 20, 30); TW.glow(c, 1890, 920, 240, '90,255,210', .22); }];
+      S.D.live = [(c, lt) => { TW.glow(c, 1280, 420, 700, '40,220,210', .1 + .03 * Math.sin(lt * 1.5)); TW.glow(c, 1620, 730, 260, '90,255,210', .18 + .05 * Math.sin(lt * 6));
+          for (let k = 0; k < 8; k++) { c.fillStyle = Math.sin(lt * 4 + k * 2) > 0 ? '#5affd0' : '#1a4a40'; c.fillRect(140 + (k % 4) * 110, 950 + Math.floor(k / 4) * 14, 14, 6); c.fillRect(1980 + (k % 4) * 110, 950 + Math.floor(k / 4) * 14, 14, 6); }
+          c.fillStyle = '#e2342e'; c.fillRect(1460, 836, 320 * K.seg(lt, 0, S.end - S.start), 8); dust(c, lt, 20, '150,255,240', 500, 1600, 300, 800); }];
+      // the desk front is the plate itself, redrawn over his legs so he sits behind it
+      S.D.front = [(c, lt) => { c.drawImage(K.imgs[PLT.review_studio], 740, 992, 1080, 300, 740, 992, 1080, 300); }];
       S.D.over = [(c, lt) => K.card(c, 'THAT WAS A MISTAKE', lt, { at: tMi - .4, x: 960, y: 120, px: 46, rot: -2, until: tFo + .4 }),
-        (c, lt) => dateTag(c, '14 AUG 2023', 250, 100, lt, tFo, 44), (c, lt) => ntag(c, 620, 230, 'STEVE BURKE (GAMERS NEXUS)', nameOn(lt, tGN, 3.6)),
+        (c, lt) => dateTag(c, '14 AUG 2023', 250, 100, lt, tFo, 44), (c, lt) => ntag(c, 470, 200, 'STEVE BURKE (GAMERS NEXUS)', nameOn(lt, tGN, 3.6)),
         (c, lt) => { const a = pop(lt, tFm, .4); if (a <= 0) return; c.save(); c.translate(1240, 230); c.scale(a, a); c.rotate(.03); c.fillStyle = '#e2342e'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -120, -46, 240, 92, 14); c.fill(); c.stroke(); txt(c, '▶ 40:00', 0, 2, 56, '#fff', 'center', 'Anton'); c.restore(); },
         (c, lt) => { const a = E.out(K.seg(lt, tCl - .3, tCl + .2)); if (a <= 0) return; c.save(); c.translate((1 - a) * 600, 0); const x = 1430, y = 330; c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, x + 8, y + 10, 440, 420, 16); c.fill(); c.fillStyle = '#f6f1e6'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, x, y, 440, 420, 16); c.fill(); c.stroke(); txt(c, 'THE CLAIM', x + 220, y + 44, 40, INK, 'center', 'Anton');
           for (let k = 0; k < 5; k++) { const yy = y + 110 + k * 56; c.fillStyle = '#c8c0ac'; c.fillRect(x + 80, yy - 6, 280 - (k * 37) % 80, 12); tick(c, x + 44, yy, 1, K.seg(lt, tEr + k * ((tCo - tEr) / 5), tEr + k * ((tCo - tEr) / 5) + .25)); }
@@ -101,25 +97,21 @@ window.SHOTS = [
       S.D.sfx = [[tMi, 'tension', .2], [tFo, 'pop', .25], [tGN, 'chime', .2], [tFm, 'hit', .3], [tCl, 'whoosh', .25], [tEr, 'stamp', .3], [tEr + .6, 'stamp', .25], [tRa, 'stamp', .3], [tRa + .6, 'stamp', .25], [tCo, 'paper', .3], [.3, 'typing', .08]]; } },
 
   // 3.02 British workshop: the founder holds the gleaming copper block; whip to the test lab where a tech jams it onto a bigger card; 1 mm gap glows red
-  { draw: (c, lt, u, S) => K.plate(c, lt < S.D.tCut ? PLT.workshop : PLT.test_lab, S.D.cam, u), cam: { z: [1.38, 1.46], x: [1250, 1300], y: [920, 920] }, bed: [['hum_loop', .08], ['office_loop', .05]], light: { dir: -1, key: 'rgba(255,220,180,.18)' },
+  { draw: (c, lt, u, S) => K.plate(c, lt < S.D.tCut ? PLT.workshop : PLT.test_lab, S.D.cam, u), cam: { z: [1.38, 1.46], x: [1300, 1340], y: [900, 900] }, bed: [['hum_loop', .08], ['office_loop', .05]], light: { dir: -1, key: 'rgba(255,220,180,.18)' },
     init: S => { const tWo = at(S, 'worst'), tBi = at(S, 'Billet'), tTi = at(S, 'tiny'), tOn = at(S, 'one-off'), tCo = at(S, 'copper'), tMa = at(S, 'made'), tGr = at(S, 'graphics'), tTe = at(S, 'tested'), tDi = at(S, 'different'), tFi = at(S, 'fit'), FL = 1330, SC = 1.9;
       const tCut = S.D.tCut = Math.max(tGr + .6, tTe - .35), A_ = lt => lt < tCut, gl = lt => (lt * .35) % 1;
-      S.D.figs = [{ x: 980, y: FL, s: SC, ...LT.FELIX(), facing: 1, mood: 'happy', hold: HOLDBLOCK(.32, gl), arms: lt => ({ shR: 62 + Math.sin(lt * 2) * 4, elR: -58, shL: 58, elL: -64 }), anim: (o, lt) => { if (!A_(lt)) { o.x = -9000; return; } o.lean = 4 + Math.sin(lt * 1.4) * 2; if (lt > tMa) o.mood = 'smug'; } },
+      S.D.figs = [{ x: 1260, y: FL, s: SC, ...LT.FELIX(), facing: 1, mood: 'happy', hold: HOLDBLOCK(.32, gl), arms: lt => ({ shR: 62 + Math.sin(lt * 2) * 4, elR: -58, shL: 58, elL: -64 }), anim: (o, lt) => { if (!A_(lt)) { o.x = -9000; return; } o.lean = 4 + Math.sin(lt * 1.4) * 2; if (lt > tMa) o.mood = 'smug'; } },
         { x: 1000, y: FL, s: SC, ...LT.LABTECH(1), facing: 1, mood: 'neutral', pose: 'reach', arms: lt => ({ shR: 70 + Math.sin(lt * 9) * 6 * (lt < tFi + .6 ? 1 : 0), elR: -30, shL: 60, elL: -40 }), anim: (o, lt) => { if (A_(lt)) { o.x = -9000; return; } o.lean = 10 + Math.sin(lt * 1.5) * 2; if (lt > tFi) o.mood = 'worried'; } }];
-      S.D.live = [(c, lt) => { if (A_(lt)) { // workshop dressing on the stand-in: CNC machines, shelves, bench with offcuts, window light
-            c.fillStyle = 'rgba(40,30,20,.18)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1280, 300, 700, '255,230,190', .16);
-            for (const mx of [300, 2080]) { shadowE(c, mx + 130, FL, 200); c.fillStyle = '#5a6a6a'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, mx, 700, 260, FL - 700, 12); c.fill(); c.stroke(); c.fillStyle = '#20282c'; rr(c, mx + 30, 760, 200, 200, 8); c.fill(); c.fillStyle = 'rgba(160,230,255,.25)'; rr(c, mx + 40, 770, 180, 180, 6); c.fill(); const sp = lt * 18; c.fillStyle = '#c8ccd8'; c.fillRect(mx + 120, 790, 20, 90); c.save(); c.translate(mx + 130, 885); c.scale(Math.cos(sp), 1); c.fillRect(-14, 0, 28, 10); c.restore();
-              for (let k = 0; k < 6; k++) { const ph = (lt * 1.5 + k / 6) % 1; c.fillStyle = `rgba(255,180,90,${1 - ph})`; c.fillRect(mx + 130 + Math.cos(k * 2 + lt * 5) * 50 * ph, 900 - ph * 30 + ph * ph * 60, 4, 4); } c.fillStyle = Math.sin(lt * 5) > 0 ? '#5aff7a' : '#1a4a20'; c.fillRect(mx + 210, 990, 22, 12); }
-            bench(c, 1200, 1800, 1080, FL); for (let k = 0; k < 5; k++) { c.fillStyle = ['#c8703a', '#e8a070', '#a85a2a'][k % 3]; c.strokeStyle = INK; c.lineWidth = 2; rr(c, 1270 + k * 90, 1022 - (k % 2) * 6, 60 - (k % 3) * 12, 22, 4); c.fill(); c.stroke(); }
-            c.fillStyle = '#3a3a44'; rr(c, 1640, 990, 90, 56, 6); c.fill(); c.stroke(); c.fillStyle = '#c8302a'; c.fillRect(1700, 1010, 50, 20); // vice
-            c.fillStyle = '#f2f2f2'; rr(c, 1560, 1000, 34, 46, 6); c.fill(); c.stroke(); c.fillStyle = '#2a4a9a'; c.fillRect(1560, 1012, 34, 10); c.fillStyle = '#c8202a'; c.fillRect(1560, 1022, 34, 6); // mug in plain colours
-            if (lt % 3 < 2) for (let k = 0; k < 4; k++) { const ph = (lt * .5 + k / 4) % 1; c.fillStyle = `rgba(255,255,255,${.25 * (1 - ph)})`; c.beginPath(); c.arc(1577 + Math.sin(ph * 6 + k) * 8, 990 - ph * 70, 6 + ph * 10, 0, 7); c.fill(); }
-            dust(c, lt, 30, '255,230,200', 400, 1800, 300, 900); }
+      S.D.live = [(c, lt) => { if (A_(lt)) { // workshop: CNC spindles spark, grey window light, kettle steam on the plate bench
+            TW.glow(c, 1280, 250, 800, '230,240,255', .12);
+            for (const mx of [205, 655]) { TW.glow(c, mx, 790, 70, '255,190,110', .3 + .2 * Math.sin(lt * 23 + mx)); for (let k = 0; k < 7; k++) { const ph = (lt * 1.6 + k / 7) % 1; c.fillStyle = `rgba(255,190,100,${1 - ph})`; c.fillRect(mx + Math.cos(k * 2 + lt * 5) * 50 * ph, 800 - ph * 30 + ph * ph * 70, 4, 4); } }
+            for (let k = 0; k < 4; k++) { const ph = (lt * .5 + k / 4) % 1; c.fillStyle = `rgba(255,255,255,${.3 * (1 - ph)})`; c.beginPath(); c.arc(2335 + Math.sin(ph * 6 + k) * 8, 790 - ph * 90, 7 + ph * 12, 0, 7); c.fill(); }
+            dust(c, lt, 30, '255,240,220', 400, 1800, 300, 900); }
           else { // test lab: bench with the big card
-            c.fillStyle = 'rgba(20,30,50,.12)'; c.fillRect(0, 0, 2560, 1440); for (let k = 0; k < 4; k++) { c.strokeStyle = ['#3a6ad0', '#e2342e', '#2a8a4a', '#3a3a44'][k]; c.lineWidth = 6; c.beginPath(); for (let j = 0; j <= 12; j++) { const x = 600 + j * 110, y = 400 + k * 110 + Math.sin(j * .9 + k) * 30; j ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); }
-            bench(c, 1150, 1900, 1080, FL); gpu(c, 1420, 980, .62, lt * .05); const jam = E.io(K.seg(lt, tDi - .4, tDi + .4)); waterblock(c, 1440 + Math.sin(lt * 30) * 3 * (lt < tFi + .6 ? 1 : 0), 932 - 20 * (1 - jam), .36, 0);
-            if (lt > tFi) TW.glow(c, 1470, 960, 70, '255,40,40', .6 + .3 * Math.sin(lt * 10));
-            TW.monitor(c, 1700, 880, 150, 90, (cc, w, h) => { cc.fillStyle = '#0a1018'; cc.fillRect(0, 0, w, h); cc.fillStyle = lt > tFi ? '#e2342e' : '#5aa0ff'; for (let k = 0; k < 8; k++) cc.fillRect(8 + k * 17, h - 10 - (20 + 30 * Math.abs(Math.sin(lt * 3 + k))), 10, 20 + 30 * Math.abs(Math.sin(lt * 3 + k))); }); TW.glow(c, 2310, 600, 300, '120,255,160', .12 + .05 * Math.sin(lt * 7)); } }];
+            TW.glow(c, 1280, 400, 900, '230,240,255', .1);
+            bench(c, 1150, 1660, 1080, FL); gpu(c, 1400, 980, .62, lt * .05); const jam = E.io(K.seg(lt, tDi - .4, tDi + .4)); waterblock(c, 1420 + Math.sin(lt * 30) * 3 * (lt < tFi + .6 ? 1 : 0), 932 - 20 * (1 - jam), .36, 0);
+            if (lt > tFi) TW.glow(c, 1450, 960, 70, '255,40,40', .6 + .3 * Math.sin(lt * 10));
+            TW.monitor(c, 1500, 900, 120, 76, (cc, w, h) => { cc.fillStyle = '#0a1018'; cc.fillRect(0, 0, w, h); cc.fillStyle = lt > tFi ? '#e2342e' : '#5aa0ff'; for (let k = 0; k < 8; k++) cc.fillRect(8 + k * 17, h - 10 - (20 + 30 * Math.abs(Math.sin(lt * 3 + k))), 10, 20 + 30 * Math.abs(Math.sin(lt * 3 + k))); }); TW.glow(c, 2390, 1000, 200, '255,120,60', .2 + .08 * Math.sin(lt * 7)); } }];
       S.D.over = [(c, lt) => K.card(c, 'THE WORST CASE', lt, { at: tWo, x: 960, y: 120, px: 44, rot: -2, until: tBi + .3 }),
         (c, lt) => ntag(c, 560, 200, 'BILLET LABS (UK)', nameOn(lt, tBi, 4)), (c, lt) => K.card(c, 'TINY BRITISH START-UP', lt, { at: tTi, x: 600, y: 300, px: 30, rot: 2, until: tCut }),
         (c, lt) => inset(c, 1250, 330, 520, 330, E.out(K.seg(lt, tOn, tOn + .4)) * (1 - K.seg(lt, tCut - .3, tCut)), 'ONE-OFF PROTOTYPE', (cc, w, h) => { cc.fillStyle = '#2a2a30'; cc.fillRect(0, 0, w, h); TW.glow(cc, w / 2, h / 2, 260, '255,170,110', .3); waterblock(cc, w / 2, h / 2 - 10, 1.4, (lt * .4) % 1); if (lt > tMa) { gpu(cc, w / 2, h - 20, .9, 0); waterblock(cc, w / 2, h / 2 - 10, 1.4, (lt * .4) % 1); txt(cc, 'MADE FOR ONE CARD', w / 2, 40, 34, '#fff', 'center', 'Anton'); } }),
@@ -150,15 +142,14 @@ window.SHOTS = [
       // seated bidders' heads in the front rows, paddles going up
       S.D.front = [(c, lt) => { for (let k = 0; k < 8; k++) { const x = 160 + k * 300, b = Math.sin(lt * 1.8 + k) * 3; c.fillStyle = 'rgba(28,14,14,.95)'; c.beginPath(); c.arc(x, 1330 + b, 40, 0, 7); c.fill(); rr(c, x - 62, 1370 + b, 124, 120, 30); c.fill();
           const up = lt > tAu ? K.clamp(Math.sin(lt * 2.5 + k * 1.9) * 1.6) : 0; if (up > 0) { const py = 1330 - 160 * up; c.strokeStyle = '#3a2a1a'; c.lineWidth = 8; c.beginPath(); c.moveTo(x + 50, 1400); c.lineTo(x + 60, py + 30); c.stroke(); c.fillStyle = '#f4ecd8'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.arc(x + 60, py, 32, 0, 7); c.fill(); c.stroke(); txt(c, '' + (11 + k * 7), x + 60, py + 2, 26, INK, 'center', 'Anton'); } } }];
-      S.D.over = [(c, lt) => K.card(c, 'THE VERDICT: DO NOT BUY', lt, { at: tBa, x: 400, y: 140, px: 34, rot: -3, until: tAu }),
-        (c, lt) => JD.stamp(c, 1080, 560, .9, 'SOLD', K.seg(lt, tEv, tEv + .6)), (c, lt) => K.card(c, 'SOLD AT AUCTION', lt, { at: tCh, x: 960, y: 110, px: 50, rot: -2, bg: '#e2342e', color: '#fff' }),
+      S.D.over = [(c, lt) => JD.stamp(c, 1080, 560, .9, 'SOLD', K.seg(lt, tEv, tEv + .6)), (c, lt) => K.card(c, 'SOLD AT AUCTION', lt, { at: tCh, x: 960, y: 110, px: 50, rot: -2, bg: '#e2342e', color: '#fff' }),
         (c, lt, u) => { const t0 = tAg - .2; if (lt < t0) return; const f = K.seg(lt, t0, t0 + 2.4), m = K.camAt(S.D.cam, u), y = 380 + E.out(f) * ((FL - 10) * m.sc + m.ty - 380 - 30), x = 760 + Math.sin(f * 9) * 90 * (1 - f) + f * 80; c.save(); c.translate(x, y); c.rotate(Math.sin(f * 11) * .4 * (1 - f) + f * .08); c.fillStyle = '#fffaf0'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(-150, -38, 300, 76); c.strokeRect(-150, -38, 300, 76); txt(c, 'AGREED TO RETURN IT', 0, 0, 28, '#8a2a1a', 'center', 'Anton'); c.restore(); },
         (c, lt) => pill(c, 1260, 230, 'AFTER AGREEING TO SEND IT BACK', '#8a2a1a', lt, tBk - .3, 28),
         (c, lt) => meterHUD(c, lt, M3[3], M3[3], 0, 1)];
       S.D.sfx = [[tRe, 'tick', .2], [tBa, 'hit', .3], [tNo, 'pop', .25], [tAu - .2, 'crowd_loop', .15], [bangs[0], 'thud', .45], [bangs[1], 'thud', .45], [bangs[2], 'thud', .5], [tEv, 'stamp', .4], [tCh, 'coins', .2], [tAg, 'paper', .3], [tBk, 'whoosh_soft', .2]]; } },
 
   // 3.04 office: Linus types a long forum post; it gets crossed out and replaced with SORRY; a cheque flies into a BILLET LABS envelope; the TRUST METER drops
-  { plate: 'office', cam: { z: [1.38, 1.46], x: [1240, 1290], y: [920, 930] }, bed: [['office_loop', .1], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(170,200,255,.16)' },
+  { plate: 'office', cam: { z: [1.62, 1.7], x: [1180, 1220], y: [930, 935] }, bed: [['office_loop', .1], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(170,200,255,.16)' },
     init: S => { const tFi = at(S, 'first'), tDe = at(S, 'defended'), tFo = at(S, 'forum,'), tAp = at(S, 'apologised.'), tPa = at(S, 'paid'), tPr = at(S, 'prototype,'), tBi = at(S, 'Billet'), tOf = at(S, 'offer'), tAf = at(S, 'after'), tVi = at(S, 'video'), tTr = at(S, 'TRUST'), tDr = at(S, 'dropped'), FL = 1330, SC = 1.9, CX = 930;
       S.D.figs = [{ x: CX, y: FL, s: SC, ...LT.LINUS(), pose: 'sit', facing: 1, mood: 'smug', arms: lt => lt < tAp - .3 ? TW.TYPE(1.3)(lt) : lt < tPa ? ({ shR: 60, elR: -70, shL: 40, elL: -100 }) : TW.TYPE(.6)(lt), anim: (o, lt) => { o.lean = 10 + Math.sin(lt * 1.2) * 2; if (lt > tAp - .3) { o.mood = 'sad'; o.lean = 2; } if (lt > tPa) o.mood = 'worried'; if (lt > tTr) o.mood = 'sad'; } }];
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(10,14,30,.18)'; c.fillRect(0, 0, 2560, 1440); for (let k = 0; k < 24; k++) if (Math.sin(lt * (1 + k % 3) + k * 2.3) > .5) { c.fillStyle = 'rgba(255,230,150,.7)'; c.fillRect(720 + (k * 131) % 1100, 600 + (k * 37) % 60, 6, 8); }
@@ -175,20 +166,18 @@ window.SHOTS = [
           if (fly < 1) cheque(c, 1180 + 380 * fly, 420 + 120 * fly - Math.sin(fly * Math.PI) * 120, .8 * a * (1 - .6 * fly), 'PROTOTYPE', -.1 + fly * .3); },
         (c, lt) => pill(c, 1360, 250, 'THE FIRM WAS PAID', '#2a7a3a', lt, tPa, 30, tOf - .2), (c, lt) => K.card(c, "BILLET: THE OFFER ONLY CAME\nAFTER THE GAMERS NEXUS VIDEO", lt, { at: tOf - .2, x: 1350, y: 260, px: 32, rot: -2 }),
         (c, lt) => pill(c, 1600, 360, "BILLET'S SIDE", '#8a2a1a', lt, tOf + .2, 26),
-        (c, lt) => meterHUD(c, lt, M3[4], M3[5], tTr, 1.2), (c, lt) => K.card(c, 'TRUST: DOWN AGAIN', lt, { at: tDr, x: 1500, y: 300, px: 34, rot: 3, bg: '#e2342e', color: '#fff' })];
+        (c, lt) => meterHUD(c, lt, M3[4], M3[5], tTr, 1.2), (c, lt) => K.card(c, 'TRUST: DOWN AGAIN', lt, { at: tDr, x: 960, y: 120, px: 34, rot: 3, bg: '#e2342e', color: '#fff' })];
       S.D.sfx = [[.2, 'typing', .3], [tDe, 'typing', .3], [tFo, 'pop', .2], [tAp - .4, 'paper_tear', .35], [tAp, 'chime', .25], [tPa, 'whoosh', .3], [tPr + .9, 'paper', .3], [tOf, 'tick', .2], [tVi, 'pop', .2], [tTr, 'creak', .35], [tDr, 'thud', .35]]; } },
 
   // 3.05 test lab: PAUSED sign swings down over a studio camera; on the bench a tech peels the plastic film off a mouse's feet with tweezers
-  { plate: PLT.test_lab, cam: { z: [1.3, 1.4], x: [1200, 1260], y: [900, 910] }, bed: [['hum_loop', .1], ['office_loop', .04]], light: { dir: -1, key: 'rgba(220,235,255,.18)' },
+  { plate: PLT.test_lab, cam: { z: [1.15, 1.24], x: [1260, 1300], y: [830, 850] }, bed: [['hum_loop', .1], ['office_loop', .04]], light: { dir: -1, key: 'rgba(220,235,255,.18)' },
     init: S => { const tFi = at(S, 'first'), tTw = at(S, 'twelve'), tPa = at(S, 'paused'), tWe = at(S, 'week'), tFx = at(S, 'fix'), tMo = at(S, 'mouse'), tPu = at(S, 'pulled,'), tFo = at(S, 'forgot'), tPe = at(S, 'peel'), tPl = at(S, 'plastic'), tFe = at(S, 'feet.'), FL = 1330, SC = 1.9, CAMX = 640;
-      S.D.figs = [{ x: 1250, y: FL, s: SC, ...LT.LABTECH(2), facing: 1, mood: 'neutral', pose: 'reach', hold: HOLDTWEEZ(), arms: lt => ({ shR: 66 + Math.sin(lt * 1.3) * 3 + (lt > tPe ? -10 * E.io(K.seg(lt, tPe, tFe)) : 0), elR: -38, shL: 52, elL: -50 }), anim: (o, lt) => { o.lean = 14 + Math.sin(lt * 1.2) * 2; if (lt > tPe) o.mood = 'worried'; if (lt > tFe) o.mood = 'happy'; } }];
-      S.D.live = [(c, lt) => { // whiteboard scrawls, rack LEDs, studio camera on a tripod
-          c.strokeStyle = 'rgba(40,60,120,.6)'; c.lineWidth = 5; c.beginPath(); for (let j = 0; j <= 14; j++) { const x = 600 + j * 90, y = 520 - j * 14 + Math.sin(j) * 30; j ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); txt(c, 'TEST PROCESS v2', 900, 290, 54, 'rgba(200,40,40,.75)', 'center', 'Caveat');
-          for (let k = 0; k < 6; k++) { c.fillStyle = 'rgba(30,40,80,.5)'; c.fillRect(1300, 330 + k * 60, 300 * K.seg(lt, tFx + k * .2, tFx + k * .2 + .4), 6); }
-          for (let k = 0; k < 22; k++) { c.fillStyle = Math.sin(lt * 5 + k * 1.7) > 0 ? '#5affa0' : '#e8a040'; c.fillRect(2200 + (k % 5) * 18, 270 + Math.floor(k / 5) * 70, 9, 6); }
+      S.D.figs = [{ x: 1000, y: FL, s: SC, ...LT.LABTECH(2), facing: 1, mood: 'neutral', pose: 'reach', hold: HOLDTWEEZ(), arms: lt => ({ shR: 66 + Math.sin(lt * 1.3) * 3 + (lt > tPe ? -10 * E.io(K.seg(lt, tPe, tFe)) : 0), elR: -38, shL: 52, elL: -50 }), anim: (o, lt) => { o.lean = 14 + Math.sin(lt * 1.2) * 2; if (lt > tPe) o.mood = 'worried'; if (lt > tFe) o.mood = 'happy'; } }];
+      S.D.live = [(c, lt) => { // studio camera on a tripod, bench with the mouse
+          for (let k = 0; k < 6; k++) TW.glow(c, 1000 + k * 105, 800, 40, '120,200,255', .2 + .1 * Math.sin(lt * 3 + k));
           shadowE(c, CAMX, FL, 150); c.strokeStyle = '#2a2a32'; c.lineWidth = 12; c.lineCap = 'round'; for (const dx of [-110, 0, 110]) { c.beginPath(); c.moveTo(CAMX, 960); c.lineTo(CAMX + dx, FL); c.stroke(); } c.fillStyle = '#2a2a32'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, CAMX - 120, 820, 220, 140, 14); c.fill(); c.stroke(); rr(c, CAMX + 100, 850, 90, 80, 10); c.fill(); c.stroke();
           const rec = lt < tPa; c.fillStyle = rec && Math.sin(lt * 6) > 0 ? '#e2342e' : '#3a1a1a'; c.beginPath(); c.arc(CAMX - 90, 845, 10, 0, 7); c.fill(); if (rec) TW.glow(c, CAMX - 90, 845, 40, '255,40,40', .4);
-          bench(c, 1420, 1980, 1080, FL); mouse(c, 1590, 1030, .25, 1 - K.seg(lt, tPe, tFe)); TW.monitor(c, 1800, 900, 130, 80, (cc, w, h) => { cc.fillStyle = '#0a1018'; cc.fillRect(0, 0, w, h); cc.fillStyle = '#5aa0ff'; cc.fillRect(10, 10, (w - 20) * ((lt * .2) % 1), 12); });
+          bench(c, 1160, 1660, 1080, FL); mouse(c, 1340, 1030, .25, 1 - K.seg(lt, tPe, tFe)); TW.monitor(c, 1480, 900, 130, 80, (cc, w, h) => { cc.fillStyle = '#0a1018'; cc.fillRect(0, 0, w, h); cc.fillStyle = '#5aa0ff'; cc.fillRect(10, 10, (w - 20) * ((lt * .2) % 1), 12); });
           TW.glow(c, 1280, 120, 900, '230,240,255', .1); dust(c, lt, 18, '230,240,255', 400, 1800, 300, 900); }];
       S.D.front = [(c, lt) => { const t0 = tPa - .3; if (lt < t0) return; const d = E.out(K.seg(lt, t0, t0 + .6)), sw = Math.sin((lt - t0) * 5) * .18 * Math.exp(-(lt - t0) * 1.4), y = -300 + d * 980; c.save(); c.translate(CAMX, y - 200); c.rotate(sw); c.strokeStyle = '#8a8e9a'; c.lineWidth = 5; c.beginPath(); c.moveTo(-160, -800); c.lineTo(-160, 200); c.moveTo(160, -800); c.lineTo(160, 200); c.stroke();
           c.fillStyle = '#e2342e'; c.strokeStyle = INK; c.lineWidth = 7; rr(c, -230, 190, 460, 150, 14); c.fill(); c.stroke(); txt(c, '❚❚ PAUSED', 0, 268, 72, '#fff', 'center', 'Anton'); c.restore(); }];
@@ -201,3 +190,5 @@ window.SHOTS = [
         (c, lt) => meterHUD(c, lt, M3[5], M3[6], tPa, 1)];
       S.D.sfx = [[tTw, 'pop', .25], [tPa - .3, 'creak', .4], [tPa + .3, 'thud', .35], [tWe, 'tick', .2], [tWe + .5, 'tick', .15], [tWe + 1, 'tick', .15], [tMo, 'whoosh_soft', .25], [tPu, 'stamp', .4], [tPe, 'scrape', .3], [tPl + .2, 'paper_tear', .3], [tFe, 'pop', .25]]; } },
 ];
+// no ghosted cards: during the cut cross-fade the previous shot is drawn past its end, so its screen overlays stay hidden then
+window.SHOTS.forEach(D => { const init = D.init; D.init = S => { if (init) init(S); const dur = S.end - S.start; S.D.over = (S.D.over || []).map(f => (c, lt, u, S2) => { if (lt <= dur) f(c, lt, u, S2); }); }; });

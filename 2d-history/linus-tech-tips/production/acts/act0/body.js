@@ -58,7 +58,7 @@ const tmpMeter = (c, x, y, s, v, t = 0) => { c.save(); c.translate(x, y); c.scal
 const tmpHUD = (c, lt, v0, v1, t0, d) => { const u = K.seg(lt, t0, t0 + d), drop = v1 < v0 - .01; let v = v0 + (v1 - v0) * E.io(u); if (drop && lt > t0 + d) v += Math.sin((lt - t0 - d) * 16) * .035 * Math.exp(-(lt - t0 - d) * 3);
   if (drop && lt > t0 && lt < t0 + d + .9) TW.glow(c, 1720, 150, 200, '255,40,30', .5 * (1 - K.seg(lt, t0 + d, t0 + d + .9)) * (.6 + .4 * Math.sin(lt * 30)));
   tmpMeter(c, 1720, 150, .8, v, lt); };
-const meterHUD = (c, lt, v0, v1, t0, d) => isReal('meterHUD') ? LT.meterHUD(c, lt, v0, v1, t0, d) : tmpHUD(c, lt, v0, v1, t0, d);
+const meterHUD = (c, lt, v0, v1, t0, d) => { c.save(); c.fillStyle = 'rgba(8,8,16,.62)'; c.strokeStyle = 'rgba(255,255,255,.25)'; c.lineWidth = 3; rr(c, 1572, 48, 296, 210, 26); c.fill(); c.stroke(); c.restore(); isReal('meterHUD') ? LT.meterHUD(c, lt, v0, v1, t0, d) : tmpHUD(c, lt, v0, v1, t0, d); };
 // meter that slides in from the right at tIn
 const meterIn = (c, lt, tIn, v0, v1 = v0, t0 = 0, d = 1) => { const a = slideIn(lt, tIn, .6); if (a <= 0) return; c.save(); c.translate((1 - a) * 420, 0); meterHUD(c, lt, v0, v1, t0, d); c.restore(); };
 const tmpGpu = (c, x, y, s, fans = 1, t = 0) => { c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#2a2c32'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -160, -65, 320, 130, 12); c.fill(); c.stroke(); c.fillStyle = '#c8ccd2'; c.fillRect(150, -70, 18, 150); c.strokeRect(150, -70, 18, 150); c.fillStyle = '#b08a3a'; c.fillRect(-120, 62, 200, 12);
@@ -89,7 +89,7 @@ const fuelCard = (c, x, y, lt, t0) => { const a = E.back(K.seg(lt, t0, t0 + .4))
 
 window.SHOTS = [
   // 0.00 hangar: the white business jet rolls in from the right, wheels turning; Linus walks in from the left and presents it; the video tile slides in: $0*
-  { get plate() { return pick('hangar', 'warehouse'); }, cam: { z: [1.0, 1.08], x: [1280, 1260], y: [720, 760] }, bed: [['wind_loop', .07], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(255,240,200,.22)' },
+  { get plate() { return pick('hangar', 'warehouse'); }, cam: { z: [1.6, 1.72], x: [760, 900], y: [1000, 1000] }, bed: [['wind_loop', .07], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(255,240,200,.22)' },
     init: S => { const tAp = at(S, 'April'), tFa = at(S, 'famous'), tJe = at(S, 'jet.'), tVi = at(S, 'video'), tCa = at(S, 'called'), tGa = at(S, 'Gamer'), tZe = at(S, 'zero'), tDo = at(S, 'dollars.');
       const FL = 1250, JS = 1.6, jx = lt => 4300 - 2900 * E.out(K.seg(lt, .2, Math.max(3, tJe + .4)));
       S.D.figs = [{ x: 700, y: FL + 80, s: 1.25, ...LT.LINUS(), facing: 1, mood: 'happy', walk: { x0: -300, x1: 700, t0: Math.max(.6, tFa - 2), dur: 3 }, talk: [tVi, tDo],
@@ -98,44 +98,45 @@ window.SHOTS = [
           cone(c, 260, FL + 40, .9); cone(c, 2380, FL + 30, .85); },
         (c, lt) => { const x = jx(lt), mv = K.seg(lt, .2, Math.max(3, tJe + .4)) < 1; JET(c, x, FL - 10 + (mv ? Math.sin(lt * 18) * 1.5 : 0), JS, mv ? lt : (lt * .15)); if (mv) puff(c, x - 300, FL, (lt * 2) % 1, 0, 1, 1.6); }];
       S.D.over = [(c, lt) => dateTag(c, 'APRIL 2026', 220, 90, lt, tAp, 42),
-        (c, lt) => ntag(c, 520, 560, 'LINUS SEBASTIAN', nameOn(lt, tFa, 3.4)),
+        (c, lt) => ntag(c, 840, 360, 'LINUS SEBASTIAN', nameOn(lt, tFa, 3.4)),
         (c, lt) => { const a = slideIn(lt, tCa - .3, .5); if (a <= 0) return; c.save(); c.translate((1 - a) * 900, 0); videoTile(c, 1140, 60, 1.0, lt, lt > tZe ? (Math.sin(lt * 8) > 0 ? 1 : .25) : 0); c.restore(); },
         (c, lt) => card(c, 'THE MOST FAMOUS TECH YOUTUBER', lt, { at: tFa, x: 560, y: 190, px: 34, rot: -2, until: tCa + .2 })];
       S.D.sfx = [[.2, 'drone', .25], [.3, 'riser', .15], [Math.max(.6, tFa - 2), 'footsteps', .25], [tAp, 'pop', .25], [tFa, 'pop', .2], [tJe, 'thud', .25], [tCa - .3, 'whoosh', .3], [tGa, 'chime', .3], [tZe, 'coins', .3], [tDo, 'tick', .25], [tDo + .4, 'tick', .2]]; } },
 
   // 0.01 podcast set, an older clip: Linus at the desk wags a finger 'private jets don't seem great'; fuel gauge drains and pours black smoke
-  { plate: 'podcast', cam: { z: [1.55, 1.7], x: [1280, 1300], y: [860, 870] }, bed: [['hum_loop', .08]], light: { dir: -1, key: 'rgba(255,170,255,.18)' },
+  { plate: 'podcast', cam: { z: [2.5, 2.65], x: [1290, 1300], y: [880, 880] }, bed: [['hum_loop', .08]], light: { dir: -1, key: 'rgba(255,170,255,.18)' },
     init: S => { const tSa = at(S, 'same'), tFe = at(S, 'few'), tSd = at(S, 'said'), tPo = at(S, 'podcast'), tPr = at(S, 'private'), tGr = at(S, 'great.'), tAl = at(S, 'All'), tFu = at(S, 'fuel.');
-      S.D.figs = [{ x: 1290, y: 1110, s: 1.4, ...LT.LINUS('tee'), pose: 'sit', facing: 1, mood: 'neutral', talk: [tSd, tFu + .5], anim: (o, lt) => { o.lean = Math.sin(lt * 1.1) * 2;
-        if (lt > tPr - .2 && lt < tAl) { o.mood = 'worried'; o.arms = () => ({ shR: 120, elR: -95 + Math.sin(lt * 14) * 18 }); o.lean = Math.sin(lt * 7) * 4; } else o.arms = null;
+      S.D.figs = [{ x: 1290, y: 1040, s: 1.4, ...LT.LINUS('tee'), pose: 'sit', facing: 1, mood: 'neutral', talk: [tSd, tFu + .5], anim: (o, lt) => { o.lean = Math.sin(lt * 1.1) * 2;
+        if (lt > tPr - .2 && lt < tAl) { o.mood = 'worried'; o.arms = () => ({ shR: 80, elR: -80 + Math.sin(lt * 14) * 18 }); o.lean = Math.sin(lt * 7) * 4; } else o.arms = null;
         if (lt > tAl) { o.pose = 'shrug'; o.mood = 'worried'; } } }];
       S.D.live = [(c, lt) => { TW.glow(c, 1340, 390, 360, '255,60,200', .25 + .08 * Math.sin(lt * 7) * Math.sin(lt * 2.1)); TW.glow(c, 1650, 360, 120, '80,240,255', .25); dust(c, lt, 26, '255,200,255', 700, 1300, 500, 600);
-          TW.chair(c, 1290, 1110, 1110 - 63 * 1.4, 1, '#2a2436'); }];
+          TW.chair(c, 1290, 1040, 1040 - 63 * 1.4, 1, '#2a2436'); }];
       S.D.front = [(c, lt) => { c.drawImage(K.imgs.podcast, 670, 872, 1220, 250, 670, 872, 1220, 250); // desk + mixer redrawn in front of him
           for (let k = 0; k < 6; k++) { const on = Math.sin(lt * (3 + k) + k) > 0; if (on) TW.glow(c, 1199 + k * 32, 905, 16, ['255,200,80', '80,255,160', '255,120,80'][k % 3], .9); } },
         (c, lt) => { // older clip look: warm tint, scanlines, a soft vignette
           c.fillStyle = 'rgba(120,80,30,.12)'; c.fillRect(0, 0, 2560, 1440); c.fillStyle = 'rgba(0,0,0,.08)'; for (let y = (lt * 40) % 8; y < 1440; y += 8) c.fillRect(0, y, 2560, 3); }];
       S.D.over = [(c, lt) => dateTag(c, 'A FEW YEARS EARLIER', 300, 90, lt, tFe, 40),
         (c, lt) => { const a = pop(lt, tSa, .35); if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(10,10,14,.75)'; rr(c, 1560, 50, 300, 64, 12); c.fill(); if (Math.sin(lt * 6) > 0) { c.fillStyle = '#ff3a2a'; c.beginPath(); c.arc(1600, 82, 14, 0, 7); c.fill(); } txt(c, 'AN OLDER CLIP', 1730, 84, 30, '#fff', 'center', 'Anton'); c.restore(); },
-        (c, lt) => bubble(c, "PRIVATE JETS?\nDOESN'T SEEM GREAT.", 600, 330, lt, tPr, 99, 40, 820, 470),
+        (c, lt) => bubble(c, "PRIVATE JETS?\nDOESN'T SEEM GREAT.", 520, 330, lt, tPr, 99, 40, 820, 400),
         (c, lt) => card(c, "'IT DOESN'T SEEM GREAT'", lt, { at: tGr, x: 1330, y: 200, px: 44, rot: 2, bg: GOLD, until: 99 }),
         (c, lt) => fuelCard(c, 1560, 470, lt, tAl - .2),
         (c, lt) => card(c, 'ALL THAT FUEL', lt, { at: tFu - .2, x: 1560, y: 640, px: 36, rot: -2, bg: '#2a2a32', color: '#fff', until: 99 })];
       S.D.sfx = [[tSa, 'whoosh_soft', .25], [tFe, 'paper', .25], [tPo, 'tick', .2], [tPr, 'pop', .3], [tGr, 'thud', .3], [tAl, 'drone', .2], [tFu, 'breath', .3]]; } },
 
   // 0.02 chart: the monthly views line slides down the slope; small viewers turn, wave and walk off the right
-  { plate: 'chart', cam: { z: [1.0, 1.1], x: [1240, 1340], y: [720, 760] }, bed: [['hum_loop', .07], ['trading_loop', .05]], light: { dir: -1, key: 'rgba(180,220,255,.18)' },
+  { plate: 'chart', cam: { z: [1.0, 1.08], x: [1260, 1320], y: [720, 760] }, xfade: .12, bed: [['hum_loop', .07], ['trading_loop', .05]], light: { dir: -1, key: 'rgba(180,220,255,.18)' },
     init: S => { const tVi = at(S, 'views'), tFa = at(S, 'falling.'), tSo = at(S, 'some'), tHa = at(S, 'half.'), tFn = at(S, 'Fans'), tFi = at(S, 'fifteen'), tWa = at(S, 'walking'), tAw = at(S, 'away.');
-      const BASE = 1250, P = []; for (let k = 0; k <= 40; k++) { const f = k / 40; P.push([260 + f * 1960, 380 + 520 * Math.pow(f, 1.4) + Math.sin(f * 19) * 22 * (1 - f)]); }
-      const VW = [[1150, 0, 'adult'], [1380, 1, 'w'], [1600, 2, 'adult'], [1820, 3, 'w'], [2040, 4, 'adult']];
-      S.D.figs = VW.map(([x, k], i) => ({ x, y: BASE, s: .78, ...LT.VISITOR(k), facing: -1, mood: 'happy', phase: i * .7,
-        walk: { x0: x, x1: x + 1700, t0: tFn + .3 + i * .45, dur: 4.2 }, anim: (o, lt) => { if (o.pose === 'walk') return; if (lt > tFa) o.mood = 'worried'; if (lt > tFn - .4 + i * .45 && lt < tFn + .3 + i * .45) { o.pose = 'wave'; o.mood = 'sad'; } } }));
+      const BASE = 1250, P = []; for (let k = 0; k <= 40; k++) { const f = k / 40; P.push([260 + f * 1960, 360 + 380 * Math.pow(f, 1.4) + Math.sin(f * 19) * 22 * (1 - f)]); }
+      const VW = [[1060, 0], [1300, 1], [1540, 2], [1780, 3], [2020, 4]];
+      S.D.figs = VW.map(([x, k], i) => ({ x, y: BASE, s: 1.12, ...LT.VISITOR(k), facing: -1, mood: 'happy', phase: i * .7,
+        walk: { x0: x, x1: x + 1800, t0: tFn + .3 + (4 - i) * .45, dur: 3.6 }, anim: (o, lt) => { if (o.pose === 'walk') return; if (lt > tFa) o.mood = 'worried'; o.facing = -1; if (lt > tFn - .5 + (4 - i) * .45 && lt < tFn + .3 + (4 - i) * .45) { o.pose = 'wave'; o.mood = 'sad'; o.facing = 1; } } }));
       S.D.live = [(c, lt) => { dust(c, lt, 30, '140,190,255', 0, 2560, 100, 1100); const g = c.createLinearGradient(0, BASE, 0, 1440); g.addColorStop(0, '#1a2440'); g.addColorStop(1, '#0a0e1a'); c.fillStyle = g; c.fillRect(0, BASE, 2560, 190); c.strokeStyle = '#4a8aff'; c.lineWidth = 5; c.beginPath(); c.moveTo(0, BASE); c.lineTo(2560, BASE); c.stroke();
           txt(c, 'MONTHLY VIEWS', 260, 300, 40, 'rgba(255,255,255,.7)', 'left', 'Anton');
           const u = K.seg(lt, tVi - .4, tHa + .3), n = Math.floor(u * 40), fr = u * 40 - n; c.lineJoin = 'round'; c.lineCap = 'round';
           c.save(); c.shadowColor = 'rgba(255,80,60,.8)'; c.shadowBlur = 24; c.lineWidth = 14; c.strokeStyle = '#ff5a3a'; c.beginPath(); c.moveTo(...P[0]); for (let k = 1; k <= Math.min(40, n); k++) c.lineTo(...P[k]); if (n < 40) c.lineTo(P[n][0] + (P[n + 1][0] - P[n][0]) * fr, P[n][1] + (P[n + 1][1] - P[n][1]) * fr); c.stroke(); c.restore();
           const [hx, hy] = n < 40 ? [P[n][0] + (P[n + 1][0] - P[n][0]) * fr, P[n][1] + (P[n + 1][1] - P[n][1]) * fr] : P[40]; c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.arc(hx, hy, 16, 0, 7); c.fill(); c.stroke(); TW.glow(c, hx, hy, 90, '255,90,60', .5);
-          if (lt > tHa) { const a = E.back(K.seg(lt, tHa, tHa + .4)); c.save(); c.translate(2260, 940); c.scale(a, a); c.fillStyle = '#e2342e'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(-40, -120); c.lineTo(40, -120); c.lineTo(40, 0); c.lineTo(80, 0); c.lineTo(0, 90); c.lineTo(-80, 0); c.lineTo(-40, 0); c.closePath(); c.fill(); c.stroke(); c.restore(); } }];
+          if (lt > tHa) { const a = E.back(K.seg(lt, tHa, tHa + .4)); c.save(); c.translate(2300, 700); c.scale(a, a); c.fillStyle = '#e2342e'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(-40, -120); c.lineTo(40, -120); c.lineTo(40, 0); c.lineTo(80, 0); c.lineTo(0, 90); c.lineTo(-80, 0); c.lineTo(-40, 0); c.closePath(); c.fill(); c.stroke(); c.restore(); } }];
+      S.D.front = [(c, lt, u, S2) => VW.forEach(([x0], i) => { const t0 = tFn + .3 + (4 - i) * .45, a = pop(lt, t0 - .2, .35) * (1 - K.seg(lt, t0 + 1.6, t0 + 2)); if (a <= 0) return; const x = x0 + 1800 * K.seg(lt, t0, t0 + 3.6); c.save(); c.translate(x, BASE - 400); c.scale(a, a); c.font = '30px Anton'; c.fillStyle = '#e2342e'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -105, -26, 210, 52, 26); c.fill(); c.stroke(); txt(c, 'UNSUBSCRIBED', 0, 2, 28, '#fff', 'center', 'Anton'); c.restore(); })];
       S.D.over = [(c, lt) => { if (lt < tSo - .2) return; const a = E.back(K.seg(lt, tHa - .2, tHa + .3)); if (a <= 0) return; c.save(); c.translate(1180, 160); c.scale(a, a); c.rotate(-.03); txt(c, '-50%', 6, 6, 120, 'rgba(0,0,0,.5)', 'center', 'Anton'); txt(c, '-50%', 0, 0, 120, '#ff5a3a', 'center', 'Anton'); c.restore(); },
         (c, lt) => card(c, 'VIEWS DOWN UP TO 50%', lt, { at: tHa, x: 560, y: 120, px: 46, rot: -2, bg: GOLD, until: 99 }),
         (c, lt) => card(c, 'ON SOME CHANNELS', lt, { at: tSo, x: 560, y: 230, px: 30, rot: 1, bg: '#fff', until: 99 }),
@@ -143,13 +144,13 @@ window.SHOTS = [
       S.D.sfx = [[tVi, 'whoosh_soft', .25], [tFa, 'whoosh', .3], [tSo, 'tick', .2], [tHa, 'hit', .35], [tHa + .1, 'thud', .25], [tFn + .3, 'footsteps', .3], [tFi, 'pop', .2], [tWa, 'footsteps', .25], [tAw, 'drone', .15]]; } },
 
   // 0.03 studio: Linus at the review bench with a graphics card; the TRUST METER drops in (high, wobbling); he shrugs off a little brush-off puff
-  { get plate() { return pick('tech_studio', 'studio'); }, cam: { z: [1.3, 1.5], x: [1700, 1760], y: [860, 900] }, bed: [['hum_loop', .08], ['office_loop', .04]], light: { dir: -1, key: 'rgba(255,220,180,.2)' },
+  { get plate() { return pick('tech_studio', 'studio'); }, cam: { z: [1.45, 1.6], x: [1260, 1300], y: [960, 960] }, bed: [['hum_loop', .08], ['office_loop', .04]], light: { dir: -1, key: 'rgba(255,220,180,.2)' },
     init: S => { const tSo = at(S, 'So'), tTr = at(S, 'trusted'), tVo = at(S, 'voice'), tFa = at(S, 'fans'), tDo = at(S, "don't"), tDi = at(S, "didn't"), tDa = at(S, 'day.'), tSm = at(S, 'small'), tBr = at(S, 'brush-off'), tTi = at(S, 'time.');
-      const FL = 1290;
-      S.D.figs = [{ x: 1830, y: FL, s: 1.45, ...LT.LINUS(), facing: -1, mood: 'happy', talk: [tSo, tTi], hold: HGPU(.42), arms: () => ({ shR: 45, elR: -100 }),
+      const FL = 1300;
+      S.D.figs = [{ x: 1280, y: FL, s: 1.45, ...LT.LINUS(), facing: -1, mood: 'happy', talk: [tSo, tTi], hold: HGPU(.42), arms: () => ({ shR: 45, elR: -100 }),
         anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 2; if (lt > tTr && lt < tFa) { o.pose = 'present'; o.mood = 'happy'; } else o.pose = 'stand'; if (lt > tDo) o.mood = 'worried'; if (lt > tBr - .1 && lt < tTi + .6) { o.pose = 'shrug'; o.arms = null; o.hold = null; o.mood = 'neutral'; } else { o.arms = () => ({ shR: 45, elR: -100 }); } } }];
-      S.D.live = [(c, lt) => { TW.glow(c, 1300, 520, 700, '255,190,140', .14); dust(c, lt, 30, '255,230,200', 1000, 1500, 400, 800); TW.glow(c, 1830, 1100, 260, '120,180,255', .1 + .05 * Math.sin(lt * 2)); }];
-      S.D.front = [(c, lt) => { puff(c, 1760, FL - 400, lt, tBr, .9, 1.1, '235,225,210'); puff(c, 1900, FL - 380, lt, tBr + .15, .8, .8, '235,225,210'); }];
+      S.D.live = [(c, lt) => { TW.glow(c, 1300, 520, 700, '255,190,140', .14); dust(c, lt, 30, '255,230,200', 1000, 1500, 400, 800); TW.glow(c, 1280, 1100, 260, '120,180,255', .1 + .05 * Math.sin(lt * 2)); }];
+      S.D.front = [(c, lt) => { puff(c, 1210, FL - 400, lt, tBr, .9, 1.1, '235,225,210'); puff(c, 1350, FL - 380, lt, tBr + .15, .8, .8, '235,225,210'); }];
       S.D.over = [(c, lt) => meterIn(c, lt, tTr - .3, .95, .95, 0, 1),
         (c, lt) => { if (lt < tDo || lt > tDo + 1.4) return; TW.glow(c, 1720, 150, 170, '255,200,60', .25 * Math.sin((lt - tDo) * Math.PI / 1.4)); },
         (c, lt) => card(c, 'THE MOST TRUSTED VOICE IN TECH', lt, { at: tTr - .1, x: 640, y: 130, px: 46, rot: -2, bg: GOLD, until: tDi }),
@@ -167,7 +168,7 @@ window.SHOTS = [
           c.save(); c.translate(x, 400 + (lt > tBr + .3 ? -6 * Math.sin(lt * 3 + k) : 0)); c.scale(a, a * sy); c.fillStyle = 'rgba(0,0,0,.4)'; rr(c, -175, -115, 360, 240, 22); c.fill(); c.fillStyle = up ? '#fff' : '#2a2a3a'; c.strokeStyle = INK; c.lineWidth = 7; rr(c, -180, -120, 360, 240, 22); c.fill(); c.stroke();
           if (up) txt(c, w, 0, 6, k === 0 ? 120 : 140, k === 2 ? '#e2342e' : INK, 'center', 'Anton'); else txt(c, '?', 0, 6, 120, 'rgba(255,255,255,.3)', 'center', 'Anton'); c.restore(); }); },
         (c, lt) => card(c, 'THE SAME THREE WORDS', lt, { at: tSa, x: 960, y: 140, px: 40, rot: -1, bg: GOLD, until: tTr + .1 }),
-        (c, lt) => { if (lt < tBr + .15) return; LT.trustStamp(c, 1000, 700, 1.0, K.seg(lt, tBr + .15, tBr + .75)); },
+        (c, lt) => { if (lt < tBr + .15) return; LT.trustStamp(c, 960, 690, 1.9, K.seg(lt, tBr + .15, tBr + .75)); },
         (c, lt) => meterIn(c, lt, tAl, .95, .95, 0, 1)];
       S.D.sfx = [[.1, 'swell', .2], [tAl, 'whoosh', .25], [tTh, 'drum', .3], [tTr, 'hit', .4], [tMe, 'hit', .4], [tBr, 'hit', .45], [tBr + .2, 'stamp', .5]]; } },
 ];
