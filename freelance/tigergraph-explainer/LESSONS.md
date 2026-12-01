@@ -113,3 +113,5 @@ and Pushpam's notes in the Script 5 thread.
 7. **No hard cuts, ever.** The 0:36 jump was a STALE CHUNK: a scene's camera keys changed and only the later 12 s chunk was re-rendered. After any scene edit re-render EVERY chunk that station touches (or all of them). Check each 12 s boundary frame by frame before delivery.
 8. **Cursor on the button.** Check a still at the click frame; the camera zoom moves things, so do not trust the numbers.
 9. **3D tilt on close shots** (Pushpam, refs): pushed-in camera also rotates in Y/X about its focus point (about 12 deg Y, 7 deg X at full zoom), level on the full slate. Built into `camPath`; keep it subtle so text stays readable, and not on every scene (wide and end-slate shots stay flat).
+
+10. Captions go in the empty part of the frame (v3 review, 1 Dec 2026). "The path is the explanation" was centred under the graph; Pushpam wanted it bottom left, left aligned, where the space was. Do not centre a caption by default when the layout leaves a clear empty side.
