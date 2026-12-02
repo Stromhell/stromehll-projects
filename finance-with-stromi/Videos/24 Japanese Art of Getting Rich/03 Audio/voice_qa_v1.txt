@@ -1,0 +1,301 @@
+
+## voice_qa: audio/vo24/K01.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 11s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.3 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K02.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 14s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K03.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.1 syllables/s over 9s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 11.7 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K04.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.7 syllables/s over 22s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K07.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.1 syllables/s over 23s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.7 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K08.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 19s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 7.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K09.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 11s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 13.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K11.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.0 syllables/s over 16s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 24.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K12.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.7 syllables/s over 27s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K13.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~3.8 syllables/s over 11s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 24.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K15.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.0 syllables/s over 14s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.5 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K16.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 18s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.3 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K17.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 17s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 24.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K18.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 1 warble/crack spots, e.g. 0:09.88 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.3 syllables/s over 9s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K20.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 16s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K21.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 8s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 11.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K22.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 7s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 14.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K23.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 23s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.9 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K25.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 7s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K26.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 14s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.9 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K27.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 15s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K28.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 2 warble/crack spots, e.g. 0:13.18, 0:23.05 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.0 syllables/s over 19s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 24.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K30.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 9s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 13.6 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K31.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.0 syllables/s over 20s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K32.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 8s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 12.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K34.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~3.6 syllables/s over 10s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 24.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K35.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 29s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.6 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K36.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.1 syllables/s over 22s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K37.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 8s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.9 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K39.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 18s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K40.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 10s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 12.9 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K41.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 20s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K42.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 14s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.5 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K44.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 26s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 11.3 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K45.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 2 warble/crack spots, e.g. 0:12.52, 0:24.73 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.4 syllables/s over 25s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 13.5 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K46.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 23s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K48.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 19s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K49.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 1 warble/crack spots, e.g. 0:14.22 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.2 syllables/s over 12s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K50.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~3.6 syllables/s over 5s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.3 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K51.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~3.7 syllables/s over 8s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 24.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K52.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 1 warble/crack spots, e.g. 0:00.61 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.4 syllables/s over 11s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 18.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: audio/vo24/K54.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| FAIL | clipped word | 0:00.00 speech starts on the first frame (no lead-in, first sound likely cut) | regenerate or pad: keep 50-100 ms of room tone before the first word |
+| FAIL | clipped word | 0:01.00 speech runs into the last frame (last word likely cut) | keep 100-200 ms tail after the last word; 10 ms fade-out |
+
+Listen too: breaths, mouth clicks, wrong stress, mispronounced names, accent drift, emotion that fits the line.
