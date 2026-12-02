@@ -1,13 +1,15 @@
 {
  "channel": "finance",
  "video": "16 Minimalist Money Habits",
- "state": "making",
+ "state": "booked",
  "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8Nn98qH81gnR9Fz6ycY2JXi",
  "feedback": false,
  "queue_pos": 8,
- "booked_for": null,
+ "booked_for": "2026-12-13T16:00Z",
  "target_slot": "2026-12-13T16:00Z",
- "zernio_post": null,
- "updated": "2026-12-02T07:40Z",
- "note": "Storyboard pre-approved by Pushpam (2 Dec 05:26 UTC message, relayed 05:32). VO done (Kokoro, 9 voices, ~13:10). Acts rendering. Then mix, QA, full video + launch kit for OK."
+ "zernio_post": "6b0feea1e88ecf87da9cac9f",
+ "updated": "2026-12-02T10:11Z",
+ "note": "Booked after Pushpam's OK (2 Dec 10:06 UTC). HANDOVER.md in 05 Production.",
+ "full_video": "https://drive.google.com/file/d/1gvJohU3zh4Ffa9AjX4MRe1tOl-2SnmcD/view",
+ "launch_kit": "https://claude.ai/artifact/Cj8rdZP38XqUqCYchKGfM8"
 }
