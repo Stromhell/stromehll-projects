@@ -1,0 +1,886 @@
+{
+ "M01": {
+  "dur": 15.378,
+  "lines": [
+   {
+    "who": "DOT",
+    "t0": 0.45,
+    "t1": 5.031,
+    "text": "Uncle Gus, I've never seen one person eat in there."
+   },
+   {
+    "who": "GUS",
+    "t0": 5.413,
+    "t1": 8.644,
+    "text": "Me neither. Ten years. Never closes."
+   },
+   {
+    "who": "DOT",
+    "t0": 9.002,
+    "t1": 11.065,
+    "text": "So how does it pay the rent?"
+   },
+   {
+    "who": "GUS",
+    "t0": 11.477,
+    "t1": 14.828,
+    "text": "Very good question. Don't ask it out loud."
+   }
+  ]
+ },
+ "M02": {
+  "dur": 14.33,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 12.051,
+    "text": "In the late 2000s, at bank branches in Mexico, people brought in cash in boxes. Not any boxes. Boxes built to fit the exact size of the teller's window."
+   },
+   {
+    "who": "TELLER",
+    "t0": 12.339,
+    "t1": 13.78,
+    "text": "Next box, please."
+   }
+  ]
+ },
+ "M03": {
+  "dur": 31.483,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 20.198,
+    "text": "The bank was HSBC's Mexican arm, part of one of the biggest banks on Earth. US prosecutors said drug cartels moved at least eight hundred and eighty one million dollars through it. In 2012, HSBC agreed to pay about one point nine billion dollars to settle the case."
+   },
+   {
+    "who": "N",
+    "t0": 20.47,
+    "t1": 30.933,
+    "text": "That's money laundering. Making dirty money look clean. Criminals have invented trick after trick to do it. And every one of them has the same fatal flaw."
+   }
+  ]
+ },
+ "M04": {
+  "dur": 12.901,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 11.211,
+    "text": "Today we go through them, from the oldest trick to the newest. What each one is, in one sentence. And how each one gets caught. Because money always leaves footprints."
+   },
+   {
+    "who": "ADA",
+    "t0": 11.543,
+    "t1": 12.351,
+    "text": "Gotcha."
+   }
+  ]
+ },
+ "M05": {
+  "dur": 3.2,
+  "lines": [],
+  "card": "Every Money Laundering Technique Explained",
+  "sub": "and how every single one gets caught"
+ },
+ "M06": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "1. Too Much of the Wrong Money",
+  "sub": null
+ },
+ "M07": {
+  "dur": 29.934,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 12.392,
+    "text": "Why do criminals even need to launder money? Because crime has a strange problem. It can pay a lot. But in the wrong kind of money: piles of cash that nobody can explain."
+   },
+   {
+    "who": "N",
+    "t0": 12.817,
+    "t1": 29.384,
+    "text": "Pablo Escobar's brother Roberto kept the cartel's books. He later wrote that they spent about two and a half thousand dollars a month just on rubber bands. And they wrote off around ten percent of the cash every year, because rats chewed it and damp rotted it."
+   }
+  ]
+ },
+ "M08": {
+  "dur": 18.045,
+  "lines": [
+   {
+    "who": "ROBERTO",
+    "t0": 0.45,
+    "t1": 2.313,
+    "text": "Another ten percent gone."
+   },
+   {
+    "who": "ROBERTO",
+    "t0": 2.797,
+    "t1": 5.027,
+    "text": "The rats are richer than my cousins."
+   },
+   {
+    "who": "N",
+    "t0": 5.425,
+    "t1": 17.495,
+    "text": "When you have that much cash, you can't just walk into a shop and buy a mansion. Someone asks: where did this come from? Laundering has one job. Give dirty money a believable story."
+   }
+  ]
+ },
+ "M09": {
+  "dur": 35.757,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 18.211,
+    "text": "Experts describe it in three steps. One, placement: getting the money into the system. Two, layering: moving it around until nobody can tell where it started. Three, integration: bringing it back out looking like normal income. Wash, rinse, dry."
+   },
+   {
+    "who": "N",
+    "t0": 18.511,
+    "t1": 35.207,
+    "text": "And the name? Not from Al Capone owning laundromats. That's most likely a myth. The phrase caught on in 1973, during the Watergate scandal, when newspapers reported campaign money being washed through Mexico to hide where it came from."
+   }
+  ]
+ },
+ "M10": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "2. The Busy Empty Shop",
+  "sub": null
+ },
+ "M11": {
+  "dur": 20.878,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 14.927,
+    "text": "Technique one, the oldest of all: the cash business. A car wash, a restaurant, a laundromat. You mix dirty cash in with real takings and call it sales. You even pay tax on it, so it looks extra honest."
+   },
+   {
+    "who": "VINNIE",
+    "t0": 15.284,
+    "t1": 16.983,
+    "text": "Busy day. Two hundred cars."
+   },
+   {
+    "who": "CAR OWNER",
+    "t0": 17.373,
+    "t1": 18.687,
+    "text": "I'm the only car here."
+   },
+   {
+    "who": "VINNIE",
+    "t0": 19.058,
+    "t1": 20.328,
+    "text": "You're very popular."
+   }
+  ]
+ },
+ "M12": {
+  "dur": 20.282,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 19.732,
+    "text": "The weakness is plain physics. A car wash can only wash so many cars in a day. A pizza oven can only bake so many pizzas. Investigators compare a business with others like it. If one tiny cafe earns ten times more than every cafe on the street, that's a red flag."
+   }
+  ]
+ },
+ "M13": {
+  "dur": 17.104,
+  "lines": [
+   {
+    "who": "ADA",
+    "t0": 0.45,
+    "t1": 2.189,
+    "text": "Three thousand pizzas a day."
+   },
+   {
+    "who": "VINNIE",
+    "t0": 2.548,
+    "t1": 3.941,
+    "text": "People love my pizza."
+   },
+   {
+    "who": "ADA",
+    "t0": 4.319,
+    "t1": 5.784,
+    "text": "With flour for a hundred?"
+   },
+   {
+    "who": "VINNIE",
+    "t0": 6.291,
+    "t1": 7.596,
+    "text": "...Very thin crust."
+   },
+   {
+    "who": "N",
+    "t0": 8.005,
+    "t1": 16.554,
+    "text": "Investigators can even count what a business buys. Flour, boxes, soap, electricity. The real world leaves receipts."
+   }
+  ]
+ },
+ "M14": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "3. A Thousand Little Deposits",
+  "sub": null
+ },
+ "M15": {
+  "dur": 19.361,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 18.811,
+    "text": "Technique two has a funny name: smurfing. In the US, banks must report cash deposits over ten thousand dollars to the government. So instead of one big deposit, criminals use lots of helpers making lots of small ones, at different banks, on different days."
+   }
+  ]
+ },
+ "M16": {
+  "dur": 19.338,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 11.851,
+    "text": "The weakness: patterns. Banks run software that watches for exactly this, deposit after deposit landing just below the line, from people connected to each other."
+   },
+   {
+    "who": "PIP",
+    "t0": 12.256,
+    "t1": 16.777,
+    "text": "Ada, I've got forty people who all love the number nine thousand nine hundred."
+   },
+   {
+    "who": "ADA",
+    "t0": 17.261,
+    "t1": 18.788,
+    "text": "Funny. So do I."
+   }
+  ]
+ },
+ "M17": {
+  "dur": 19.073,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 18.523,
+    "text": "And here's the twist. In the US, splitting deposits on purpose to dodge that report is a crime all by itself. It's called structuring. It's illegal even if the money was perfectly clean to begin with. So the trick doesn't just fail. It creates a new crime."
+   }
+  ]
+ },
+ "M18": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "4. The Casino Story",
+  "sub": null
+ },
+ "M19": {
+  "dur": 16.886,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 9.321,
+    "text": "Technique three: the casino. The idea is to swap cash for chips, barely gamble, and walk out claiming the money was winnings."
+   },
+   {
+    "who": "DEALER",
+    "t0": 9.616,
+    "t1": 11.403,
+    "text": "Sir, you've played one hand."
+   },
+   {
+    "who": "VINNIE",
+    "t0": 11.799,
+    "t1": 13.269,
+    "text": "And I feel very lucky."
+   },
+   {
+    "who": "DEALER",
+    "t0": 13.721,
+    "t1": 14.706,
+    "text": "You lost."
+   },
+   {
+    "who": "VINNIE",
+    "t0": 15.178,
+    "t1": 16.336,
+    "text": "Lucky I stopped."
+   }
+  ]
+ },
+ "M20": {
+  "dur": 19.366,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 13.543,
+    "text": "The weakness: casinos are watching too. They have to report large cash transactions, and their cameras see everything. Someone who buys a fortune in chips and barely plays is not a gambler."
+   },
+   {
+    "who": "PIT",
+    "t0": 13.957,
+    "t1": 16.609,
+    "text": "He's tipped the waiter more than he's bet."
+   },
+   {
+    "who": "ADA",
+    "t0": 17.107,
+    "t1": 18.816,
+    "text": "Then he's not here to gamble."
+   }
+  ]
+ },
+ "M21": {
+  "dur": 25.494,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 24.944,
+    "text": "And sometimes it gets exposed in public. A government review in British Columbia, Canada, found that in July 2015, a single casino near Vancouver accepted about thirteen and a half million dollars in cash, almost all of it in twenty dollar bills. Some of it arrived in hockey bags. That review helped trigger a public inquiry and tougher rules."
+   }
+  ]
+ },
+ "M22": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "5. The Million-Dollar Pens",
+  "sub": null
+ },
+ "M23": {
+  "dur": 17.349,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 16.799,
+    "text": "Technique four hides money inside ordinary trade. The invoice says a box of cheap goods is worth far more, or far less, than it really is. The difference is the hidden money. It moves across borders dressed up as a business deal."
+   }
+  ]
+ },
+ "M24": {
+  "dur": 20.116,
+  "lines": [
+   {
+    "who": "CUSTOMS",
+    "t0": 0.45,
+    "t1": 2.613,
+    "text": "One hundred dollars a pen?"
+   },
+   {
+    "who": "VINNIE",
+    "t0": 2.968,
+    "t1": 4.447,
+    "text": "It's... a very good pen."
+   },
+   {
+    "who": "CUSTOMS",
+    "t0": 4.896,
+    "t1": 6.842,
+    "text": "Does it write by itself?"
+   },
+   {
+    "who": "VINNIE",
+    "t0": 7.303,
+    "t1": 8.164,
+    "text": "Not yet."
+   },
+   {
+    "who": "N",
+    "t0": 8.515,
+    "t1": 19.566,
+    "text": "The weakness: prices. Customs offices compare declared prices with normal market prices. A pen sold for a hundred dollars sticks out like a sore thumb."
+   }
+  ]
+ },
+ "M25": {
+  "dur": 25.484,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 24.934,
+    "text": "The most famous version had a name: the Black Market Peso Exchange. Drug dollars in the United States were swapped for pesos in Colombia, and the dollars bought goods that were shipped back south. US investigators once called it the largest known money laundering system in the Western Hemisphere. It's still targeted today with trade data that compares what was shipped with what was paid."
+   }
+  ]
+ },
+ "M26": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "6. Companies Inside Companies",
+  "sub": null
+ },
+ "M27": {
+  "dur": 28.303,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 18.294,
+    "text": "Technique five: the shell company. A company that exists only on paper. No office, no staff, no product. Just a name and a bank account. Put one inside another, inside another, each in a different country, and the real owner's name vanishes from view."
+   },
+   {
+    "who": "ADA",
+    "t0": 18.586,
+    "t1": 20.003,
+    "text": "Who owns this company?"
+   },
+   {
+    "who": "VINNIE",
+    "t0": 20.428,
+    "t1": 21.492,
+    "text": "That company."
+   },
+   {
+    "who": "ADA",
+    "t0": 21.849,
+    "t1": 23.258,
+    "text": "And who owns that one?"
+   },
+   {
+    "who": "VINNIE",
+    "t0": 23.767,
+    "t1": 24.595,
+    "text": "A trust."
+   },
+   {
+    "who": "ADA",
+    "t0": 25.091,
+    "t1": 26.056,
+    "text": "And the trust?"
+   },
+   {
+    "who": "VINNIE",
+    "t0": 26.495,
+    "t1": 27.753,
+    "text": "...My cousin's dog."
+   }
+  ]
+ },
+ "M28": {
+  "dur": 24.134,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 14.608,
+    "text": "In 2016, a leak called the Panama Papers exposed eleven and a half million documents from one law firm, Mossack Fonseca. They showed more than two hundred and fourteen thousand offshore companies."
+   },
+   {
+    "who": "N",
+    "t0": 14.922,
+    "t1": 23.584,
+    "text": "To be fair, many offshore companies are perfectly legal. But the leak showed how easily the system could hide who really owned what."
+   }
+  ]
+ },
+ "M29": {
+  "dur": 17.559,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 17.009,
+    "text": "The weakness: somebody always has to sign the papers. Leaks, whistleblowers and new registers of who really owns companies keep pulling the masks off. The US, the UK and the EU have all been tightening the rules on hidden ownership."
+   }
+  ]
+ },
+ "M30": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "7. Mansions, Monets and a Movie",
+  "sub": null
+ },
+ "M31": {
+  "dur": 20.133,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 19.583,
+    "text": "Technique six: buy something very expensive. A mansion. A yacht. Art. One big purchase can swallow a lot of money at once, and selling it later makes the money look like a normal profit. Art is especially slippery, because a painting is worth whatever someone agrees to pay."
+   }
+  ]
+ },
+ "M32": {
+  "dur": 32.987,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 19.119,
+    "text": "The biggest example is the 1MDB scandal. 1MDB was a Malaysian state fund, set up to help develop the country. US prosecutors say more than four and a half billion dollars was taken from it and moved through shell companies and banks around the world."
+   },
+   {
+    "who": "N",
+    "t0": 19.543,
+    "t1": 32.437,
+    "text": "And then it went shopping. Mansions, a superyacht, famous paintings. Some of it even helped fund a Hollywood film about financial fraud. A movie about fraud, paid for partly by fraud."
+   }
+  ]
+ },
+ "M33": {
+  "dur": 31.574,
+  "lines": [
+   {
+    "who": "GUEST",
+    "t0": 0.45,
+    "t1": 2.069,
+    "text": "Whose yacht is this, anyway?"
+   },
+   {
+    "who": "HOST",
+    "t0": 2.512,
+    "t1": 4.265,
+    "text": "Nobody's. Technically."
+   },
+   {
+    "who": "GUEST",
+    "t0": 4.764,
+    "t1": 6.327,
+    "text": "Nobody has great taste."
+   },
+   {
+    "who": "N",
+    "t0": 6.74,
+    "t1": 31.024,
+    "text": "The weakness: spending attracts attention. The flashier the purchase, the more people ask who paid. The US went to court to seize the assets. In 2019, the financier at the centre of the case, who denies wrongdoing, agreed to give up assets worth about seven hundred million dollars. And Malaysia's former prime minister was convicted and sent to prison."
+   }
+  ]
+ },
+ "M34": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "8. The Bank That Didn't Ask",
+  "sub": null
+ },
+ "M35": {
+  "dur": 32.202,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 19.594,
+    "text": "Almost every trick needs a bank at some point. So the easiest path is a bank that doesn't ask questions. Between 2007 and 2015, one small branch of Denmark's Danske Bank, in Estonia, handled about two hundred billion euros of payments for foreign customers."
+   },
+   {
+    "who": "N",
+    "t0": 19.945,
+    "t1": 31.652,
+    "text": "Many of those customers were shell companies with no real business at all. Two hundred billion euros, through one branch, in a country of about one point three million people."
+   }
+  ]
+ },
+ "M36": {
+  "dur": 25.807,
+  "lines": [
+   {
+    "who": "HOWARD",
+    "t0": 0.45,
+    "t1": 3.55,
+    "text": "This company moves hundreds of millions."
+   },
+   {
+    "who": "HOWARD",
+    "t0": 3.964,
+    "t1": 6.838,
+    "text": "And on paper, it owns... nothing."
+   },
+   {
+    "who": "N",
+    "t0": 7.206,
+    "t1": 25.257,
+    "text": "The weakness: people on the inside. In 2013, a British manager there, Howard Wilkinson, noticed exactly that, and blew the whistle inside the bank. Years later, his reports helped expose one of the biggest laundering scandals in European history."
+   }
+  ]
+ },
+ "M37": {
+  "dur": 16.821,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 16.271,
+    "text": "In 2022, Danske Bank pleaded guilty to fraud in the United States and agreed to pay about two billion dollars. Same lesson as the boxes in the teller window. When a bank looks the other way, the bank becomes the footprint."
+   }
+  ]
+ },
+ "M38": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "9. Money That Never Travels",
+  "sub": null
+ },
+ "M39": {
+  "dur": 31.118,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 16.757,
+    "text": "Technique eight is very old: informal value transfer, like hawala. One broker takes your money in one city, a partner pays out the same amount in another country, and the two settle up later. The money doesn't travel. Trust does."
+   },
+   {
+    "who": "N",
+    "t0": 17.094,
+    "t1": 30.568,
+    "text": "And let's be clear: most people who use these networks are simply sending money home to family, often where banks are scarce. The problem is that the paper trail is thin, so criminals use them too."
+   }
+  ]
+ },
+ "M40": {
+  "dur": 19.945,
+  "lines": [
+   {
+    "who": "BROKER",
+    "t0": 0.45,
+    "t1": 3.4,
+    "text": "Forty years. Every line balanced."
+   },
+   {
+    "who": "ADA",
+    "t0": 3.769,
+    "t1": 5.251,
+    "text": "Then you'll show me the lines."
+   },
+   {
+    "who": "N",
+    "t0": 5.566,
+    "t1": 19.395,
+    "text": "The weakness: the books still have to balance. Settling up leaves traces in trade, in bank transfers, and in the brokers' own records. That's why many countries now require these brokers to register and report."
+   }
+  ]
+ },
+ "M41": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "10. The Diary That Never Forgets",
+  "sub": null
+ },
+ "M42": {
+  "dur": 30.487,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 20.042,
+    "text": "Technique nine: crypto. Lots of people think it's the perfect laundering tool. No bank, no border, no names. In 2016, hackers stole about one hundred and twenty thousand Bitcoin from an exchange called Bitfinex. Back then it was worth around seventy one million dollars."
+   },
+   {
+    "who": "N",
+    "t0": 20.449,
+    "t1": 29.937,
+    "text": "For years, the coins were shuffled in small amounts through many accounts to hide the trail. Some ended up as gold coins and gift cards."
+   }
+  ]
+ },
+ "M43": {
+  "dur": 15.499,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 10.41,
+    "text": "Here's the problem. Bitcoin records every transaction forever, on a public ledger anyone can read. It's not a hiding place. It's a diary."
+   },
+   {
+    "who": "AGENT",
+    "t0": 10.678,
+    "t1": 12.71,
+    "text": "They moved it two thousand times."
+   },
+   {
+    "who": "ADA",
+    "t0": 13.059,
+    "t1": 14.949,
+    "text": "And wrote down every move for us."
+   }
+  ]
+ },
+ "M44": {
+  "dur": 24.291,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 23.741,
+    "text": "In 2022, a married couple in New York were arrested, and the US government seized about three point six billion dollars' worth of the stolen Bitcoin. The price had soared since the hack. It was the largest financial seizure the Justice Department had ever made. Both later pleaded guilty. Crypto didn't hide the money. It kept perfect notes."
+   }
+  ]
+ },
+ "M45": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "11. Follow the Money",
+  "sub": null
+ },
+ "M46": {
+  "dur": 29.101,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 22.358,
+    "text": "So which trick is the best? None of them. They all share the same flaw. Al Capone ran one of the most famous criminal empires in history. Prosecutors couldn't prove most of his crimes. So in 1931 they got him on something simpler: tax evasion. He lived like a millionaire with no legal income to explain it."
+   },
+   {
+    "who": "CAPONE",
+    "t0": 22.731,
+    "t1": 24.551,
+    "text": "You can't prove a thing."
+   },
+   {
+    "who": "ADA",
+    "t0": 24.941,
+    "t1": 26.132,
+    "text": "Your shirts can."
+   },
+   {
+    "who": "N",
+    "t0": 26.488,
+    "t1": 28.551,
+    "text": "He was sentenced to eleven years."
+   }
+  ]
+ },
+ "M47": {
+  "dur": 32.873,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 17.383,
+    "text": "That's still how it works. Investigators don't always need to see the crime. They follow the money. And there's a lot to follow. The UN estimates that two to five percent of the entire world economy is laundered each year. That's trillions of dollars."
+   },
+   {
+    "who": "N",
+    "t0": 17.728,
+    "t1": 32.323,
+    "text": "And Europe's police agency, Europol, once estimated that only about one percent of criminal profits in the EU actually get confiscated. So the footprints are there. The hard part is following all of them."
+   }
+  ]
+ },
+ "M48": {
+  "dur": 19.179,
+  "lines": [
+   {
+    "who": "N",
+    "t0": 0.45,
+    "t1": 18.629,
+    "text": "Why does it matter? Because laundering is what makes crime pay. Drugs, fraud, scams, corruption. Without a way to clean the money, all those profits are close to useless. Stuck in a basement. Food for rats. Every time a laundering route is shut, a crime stops paying."
+   }
+  ]
+ },
+ "M49": {
+  "dur": 3.0,
+  "lines": [],
+  "card": "Your Wallet",
+  "sub": null
+ },
+ "M50": {
+  "dur": 15.553,
+  "lines": [
+   {
+    "who": "STROMI",
+    "t0": 0.45,
+    "t1": 3.538,
+    "text": "So, what's this got to do with you? Quite a lot, actually."
+   },
+   {
+    "who": "STROMI",
+    "t0": 3.94,
+    "t1": 15.003,
+    "text": "One: those annoying bank questions. Proof of ID, where your money came from, why you're sending a big transfer. That's anti-laundering law. It's not personal. Keep your payslips and receipts handy and it goes fast."
+   }
+  ]
+ },
+ "M51": {
+  "dur": 21.815,
+  "lines": [
+   {
+    "who": "STROMI",
+    "t0": 0.45,
+    "t1": 9.279,
+    "text": "Two, and this is the big one: never let anyone move money through your account. Not a friend, not an online date, not a job that pays you to receive and forward payments."
+   },
+   {
+    "who": "STROMI",
+    "t0": 9.799,
+    "t1": 21.265,
+    "text": "That's called being a money mule. Criminals recruit students and job seekers for it. Mules can lose their bank accounts, get their credit wrecked, and face prosecution, even if they didn't know. If it sounds easy, it's a trap."
+   }
+  ]
+ },
+ "M52": {
+  "dur": 8.469,
+  "lines": [
+   {
+    "who": "STROMI",
+    "t0": 0.45,
+    "t1": 7.919,
+    "text": "Three: if someone already asked you, or you think you've been used, tell your bank straight away. They see this every day, and reporting early protects you."
+   }
+  ]
+ },
+ "M53": {
+  "dur": 26.371,
+  "lines": [
+   {
+    "who": "ADA",
+    "t0": 0.45,
+    "t1": 1.853,
+    "text": "One pizza, please."
+   },
+   {
+    "who": "VINNIE",
+    "t0": 2.228,
+    "t1": 3.495,
+    "text": "We're... out of flour."
+   },
+   {
+    "who": "ADA",
+    "t0": 3.909,
+    "t1": 6.87,
+    "text": "Funny. Your books say you sold three thousand today."
+   },
+   {
+    "who": "DOT",
+    "t0": 7.247,
+    "t1": 10.759,
+    "text": "Uncle Gus, someone finally went in!"
+   },
+   {
+    "who": "GUS",
+    "t0": 11.213,
+    "t1": 13.875,
+    "text": "Told you. Never ask out loud."
+   },
+   {
+    "who": "N",
+    "t0": 14.185,
+    "t1": 25.821,
+    "text": "So next time you walk past an empty shop that somehow never closes, maybe it just has very loyal customers. Or maybe, somewhere, somebody is following the footprints."
+   }
+  ]
+ },
+ "M54": {
+  "dur": 3.2,
+  "lines": [],
+  "card": "Watch next: the craziest financial scams",
+  "sub": "Educational content only, not legal or financial advice. This video explains how money laundering is detected and prosecuted; it does not teach how to do it. Cases and figures from court records, government reports and major news outlets; people named who were not convicted deny wrongdoing. Vinnie, Ada and Vinnie's Pizza are made up."
+ }
+}
