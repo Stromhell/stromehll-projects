@@ -1,0 +1,284 @@
+
+## voice_qa: I01.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.7 syllables/s over 12s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 15.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I02.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 21s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I03.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 1 warble/crack spots, e.g. 0:12.16 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.1 syllables/s over 9s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 26.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I04.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 15s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.7 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I07.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 28s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.6 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I08.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 1 warble/crack spots, e.g. 0:09.56 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.1 syllables/s over 12s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 26.6 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I09.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.1 syllables/s over 19s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 20.5 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I11.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.0 syllables/s over 9s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I12.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 2 warble/crack spots, e.g. 0:03.59, 0:11.81 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.4 syllables/s over 23s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I13.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 12s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 18.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I14.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pace jump | 0:12.91 2.8/s vs clip median 4.8/s | re-generate that sentence or match speed |
+| PASS | pace | ~4.1 syllables/s over 18s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I15.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 19s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 12.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I16.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 10s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.5 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I18.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 2 warble/crack spots, e.g. 0:25.40, 0:26.73 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~3.8 syllables/s over 25s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 24.7 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I19.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 21s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I20.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 24s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I21.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 10s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 27.0 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I23.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 29s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.7 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I24.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.7 syllables/s over 5s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 26.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I25.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 2 warble/crack spots, e.g. 0:03.91, 0:19.18 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.3 syllables/s over 25s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 13.9 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I26.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 27s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I27.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 16s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 15.9 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I28.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 12s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.5 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I30.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.7 syllables/s over 7s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I31.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.1 syllables/s over 22s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.4 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I32.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 25s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.6 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I33.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 23s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I35.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.1 syllables/s over 31s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.5 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I36.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.5 syllables/s over 20s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I37.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 28s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.8 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I38.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.2 syllables/s over 22s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 11.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I39.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 26s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I40.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 23s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 11.9 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I42.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 3 warble/crack spots, e.g. 0:17.50, 0:17.57, 0:21.31 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~4.4 syllables/s over 29s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.1 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I43.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.4 syllables/s over 29s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 26.3 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I44.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.6 syllables/s over 31s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 10.2 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I46.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | pitch glitches | 2 warble/crack spots, e.g. 0:05.37, 0:06.70 | listen there: voice crack/warble/octave flip -> re-generate the line (lower speed or different seed) |
+| PASS | pace | ~3.9 syllables/s over 24s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 25.7 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I47.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| WARN | noise in pauses | floor -58 dBFS, 27% above 5 kHz (hiss) | arnndn sh.rnnn + afftdn nr=14 (trim 1680-sample delay), then a gate at -55 dBFS |
+| PASS | pace | ~4.1 syllables/s over 28s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 25.7 semitones (natural narration ~3-8) |  |
+
+## voice_qa: I48.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.7 syllables/s over 30s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 15.4 semitones (natural narration ~3-8) |  |
+
+Listen too: breaths, mouth clicks, wrong stress, mispronounced names, accent drift, emotion that fits the line.

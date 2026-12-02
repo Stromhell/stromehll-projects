@@ -7,7 +7,9 @@
  "queue_pos": 10,
  "booked_for": null,
  "zernio_post": null,
- "updated": "2026-12-02T05:50Z",
- "note": "Script v1 (01 Script/shots18.py) + storyboard v1 https://claude.ai/artifact/83NtLqkQkCs3cT9qy3tSSA shared for OK. Part of Pushpam 2 Dec parallel start of 16-21.",
- "target_slot": "2026-12-17T16:00Z"
+ "updated": "2026-12-02T11:00Z",
+ "note": "Full video v2 (17:34) + launch kit v2 shared for Pushpam's OK 2 Dec. Not booked. Target 17 Dec 16:00 UTC.",
+ "target_slot": "2026-12-17T16:00Z",
+ "full_video": "https://drive.google.com/file/d/1souaDy7RAoBcr2Z903cNafVsjSznkzc0/view",
+ "launch_kit": "https://claude.ai/artifact/FKsWKcJqUG2xGewroYcRsX"
 }
