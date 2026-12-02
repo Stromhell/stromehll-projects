@@ -1,13 +1,15 @@
 {
- "channel": "finance",
- "video": "20 Money Laundering Explained",
- "state": "waiting_approval",
- "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8R3nH3Yv8JVCvXPS5dFxsho",
- "feedback": false,
- "queue_pos": 12,
- "booked_for": null,
- "target_slot": "2026-12-21T16:00Z",
- "zernio_post": null,
- "updated": "2026-12-02T05:50Z",
- "note": "Pushpam 2 Dec 05:26 UTC: start 16-21 in parallel (exception to one-at-a-time). Script v1 + storyboard v1 shared https://claude.ai/artifact/XdqAG99GKrm8UZB7emNZes; waiting for OK before VO/animation."
+  "channel": "finance",
+  "video": "20 Money Laundering Explained",
+  "state": "booked",
+  "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8R3nH3Yv8JVCvXPS5dFxsho",
+  "feedback": false,
+  "queue_pos": 12,
+  "booked_for": "2026-12-21T16:00Z",
+  "target_slot": "2026-12-21T16:00Z",
+  "zernio_post": "6b0fee6ae88ecf87da9cab52",
+  "updated": "2026-12-02T10:15Z",
+  "note": "Booked after Pushpam OK 2 Dec 10:06 UTC. Handover in 05 Production.",
+  "full_video": "https://drive.google.com/file/d/1EobaFrMm6Iy_LVxEvCHKDGgmMlu6X8rR/view",
+  "launch_kit": "https://claude.ai/artifact/88YFyQYrCopJSofWC5RXtD"
 }
