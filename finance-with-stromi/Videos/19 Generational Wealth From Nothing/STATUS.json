@@ -1,12 +1,14 @@
 {
  "channel": "finance",
  "video": "19 Generational Wealth From Nothing",
- "state": "making",
+ "state": "awaiting_ok",
  "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ84KJ78ne9KzfQj6jWvwLG5f",
  "feedback": false,
  "queue_pos": 11,
  "booked_for": "2026-12-19T16:00Z",
  "zernio_post": null,
- "updated": "2026-12-02T05:36Z",
- "note": "Script v1 + storyboard v1 (https://claude.ai/artifact/VExSpKiC21BPvux3cbChRd) done 2 Dec; storyboard pre-OKd by Pushpam 2 Dec 05:26 UTC (6-video parallel batch 16-21, exception to one-at-a-time). Now VO + animation."
+ "updated": "2026-12-02T12:00Z",
+ "note": "Full video v3 (15:07, -14 LUFS, TP -1.6) + launch kit shared 2 Dec for Pushpam's OK; book 19 Dec 16:00 UTC after OK. Thumb in-house (ElevenLabs out of credits).",
+ "full_video": "https://drive.google.com/file/d/1NYKNBAFd22lNZw4olTvzFOAe8t5SM17K/view",
+ "launch_kit": "https://claude.ai/artifact/WiwJ8EgBYfQbhQ9UJaTF8E"
 }
