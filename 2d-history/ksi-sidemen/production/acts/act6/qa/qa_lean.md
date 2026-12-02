@@ -1,6 +1,6 @@
-# Lean QA: act6.mp4 (act, 61s)
+# Lean QA: act6.mp4 (act, 60s)
 
-qa_auto Result: **FAIL** - 1 fail, 4 warn, 21 to eyeball
+qa_auto Result: **FAIL** - 1 fail, 3 warn, 20 to eyeball
 VO vs script: 0 missing/cut lines
 Qwen: 0 flagged (NOT RUN: bash /mnt/project-files/tools/transformers/setup.sh --qwen)
 Review pack: 4 images, ~4782 Claude tokens to read.
@@ -11,7 +11,7 @@ Review pack: 4 images, ~4782 Claude tokens to read.
 - /home/user/stromehll-projects/2d-history/ksi-sidemen/production/acts/act6/qa/lean/motion.jpg
 - /home/user/stromehll-projects/2d-history/ksi-sidemen/production/acts/act6/qa/lean/shots_01.jpg
 
-## Flagged timestamps (20)
+## Flagged timestamps (19)
 - 0:00.2 [auto+auto] WARN: cine: cut rhythm / possible pop-in
 - 0:01.7 [auto] CHECK: possible pop-in
 - 0:06.7 [auto+auto] CHECK: local glitch/flicker / local glitch/flicker
@@ -19,25 +19,27 @@ Review pack: 4 images, ~4782 Claude tokens to read.
 - 0:12.0 [auto] CHECK: possible pop-in
 - 0:14.7 [auto] CHECK: possible pop-in
 - 0:20.7 [auto+auto] CHECK: local glitch/flicker / possible pop-in
-- 0:24.4 [auto] CHECK: possible pop-in
-- 0:27.2 [auto] CHECK: possible pop-in
 - 0:28.7 [auto] CHECK: local glitch/flicker
-- 0:32.4 [auto] CHECK: possible pop-in
-- 0:35.4 [auto] CHECK: possible pop-in
-- 0:37.0 [auto] CHECK: possible pop-in
-- 0:38.0 [auto+auto] CHECK: possible pop-in / cine: slideshow (camera frozen)
-- 0:39.0 [auto+auto] CHECK: possible pop-in / possible pop-in
-- 0:40.4 [auto] CHECK: possible pop-in
-- 0:50.2 [auto] CHECK: possible pop-in
-- 0:57.7 [auto] WARN: cine: slideshow (camera frozen)
-- 0:59.1 [auto] FAIL: dead air
-- 1:00.3 [auto] FAIL: dead air
+- 0:32.2 [auto] CHECK: possible pop-in
+- 0:35.2 [auto+auto] CHECK: local glitch/flicker / possible pop-in
+- 0:36.4 [auto+auto] CHECK: local glitch/flicker / possible pop-in
+- 0:38.0 [auto] CHECK: possible pop-in
+- 0:39.0 [auto+auto] CHECK: local glitch/flicker / possible pop-in
+- 0:48.4 [auto] CHECK: possible pop-in
+- 0:55.8 [voice] L32: long gap mid-clip (listen)
+- 0:56.4 [auto] WARN: cine: slideshow (camera frozen)
+- 0:57.5 [voice] L32: long gap mid-clip (listen)
+- 0:57.8 [auto] FAIL: dead air
+- 0:59.0 [auto] FAIL: dead air
 
 ## Cuts: 0 found, 0 with an audio jump (L34). cuts.jpg = 6 sample cuts at 8 fps: is each one smooth?
 motion.jpg = 8 fps strips at the first motion flags (L33): does anything flicker, pop or jump?
 
+## Voice (L32) - listen at these times
+- WARN long gap mid-clip: 0:55.76-0:57.48 (1.7s)
+
 ## Whole-file items
-- WARN loudness: -16.3 LUFS (target -14)
+- WARN loudness: -16.4 LUFS (target -14)
 
 ## Pushpam's past notes - check the overview for each (FEEDBACK-LESSONS.md)
 - L01: a character standing or walking ON a wall, roof, table, car or other object instead of the floor/road

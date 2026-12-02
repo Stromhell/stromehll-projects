@@ -1,6 +1,6 @@
-# Lean QA: act2.mp4 (act, 66s)
+# Lean QA: act2.mp4 (act, 67s)
 
-qa_auto Result: **FAIL** - 1 fail, 2 warn, 12 to eyeball
+qa_auto Result: **FAIL** - 1 fail, 1 warn, 10 to eyeball
 VO vs script: 0 missing/cut lines
 Qwen: 0 flagged (NOT RUN: bash /mnt/project-files/tools/transformers/setup.sh --qwen)
 Review pack: 3 images, ~3246 Claude tokens to read.
@@ -15,16 +15,13 @@ Review pack: 3 images, ~3246 Claude tokens to read.
 - 0:05.2 [auto+auto+auto] CHECK: z-fighting / shimmer / local glitch/flicker / possible pop-in
 - 0:07.2 [auto] CHECK: z-fighting / shimmer
 - 0:08.4 [auto+auto] CHECK: local glitch/flicker / possible pop-in
-- 0:27.2 [auto+auto+auto+auto+auto] CHECK: local glitch/flicker / possible pop-in / possible pop-in / cine: cut leak (old scene still on screen) / possible pop-in
-- 0:50.2 [auto] CHECK: local glitch/flicker
-- 0:53.4 [auto] CHECK: possible pop-in
-- 1:00.2 [auto] CHECK: possible pop-in
+- 0:28.0 [auto+auto+auto] CHECK: local glitch/flicker / possible pop-in / cine: cut leak (old scene still on screen)
+- 0:51.4 [auto] CHECK: local glitch/flicker
+- 0:54.7 [auto] CHECK: possible pop-in
+- 1:01.2 [auto] CHECK: possible pop-in
 
 ## Cuts: 0 found, 0 with an audio jump (L34). cuts.jpg = 6 sample cuts at 8 fps: is each one smooth?
 motion.jpg = 8 fps strips at the first motion flags (L33): does anything flicker, pop or jump?
-
-## Whole-file items
-- WARN loudness: -16.2 LUFS (target -14)
 
 ## Pushpam's past notes - check the overview for each (FEEDBACK-LESSONS.md)
 - L01: a character standing or walking ON a wall, roof, table, car or other object instead of the floor/road

@@ -1,17 +1,16 @@
-frames 150/1842  53 ms/frame
-frames 300/1842  48 ms/frame
-frames 450/1842  45 ms/frame
-frames 600/1842  44 ms/frame
-frames 750/1842  44 ms/frame
-frames 900/1842  43 ms/frame
-frames 1050/1842  41 ms/frame
-frames 1200/1842  39 ms/frame
-frames 1350/1842  48 ms/frame
-frames 1500/1842  56 ms/frame
-frames 1650/1842  54 ms/frame
-frames 1800/1842  52 ms/frame
-DONE 1842 frames 61.39s
+frames 150/1799  76 ms/frame
+frames 300/1799  62 ms/frame
+frames 450/1799  57 ms/frame
+frames 600/1799  55 ms/frame
+frames 750/1799  55 ms/frame
+frames 900/1799  54 ms/frame
+frames 1050/1799  51 ms/frame
+frames 1200/1799  49 ms/frame
+frames 1350/1799  65 ms/frame
+frames 1500/1799  72 ms/frame
+frames 1650/1799  70 ms/frame
+DONE 1799 frames 59.98s
 /home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
   sr, x = wavfile.read(p); x = x.astype(np.float32)
-mixed ksi-sidemen/production/acts/act6/mix.wav 61.39s
+mixed ksi-sidemen/production/acts/act6/mix.wav 59.98s
 WROTE ksi-sidemen/production/acts/act6/act6.mp4

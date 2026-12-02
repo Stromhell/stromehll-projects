@@ -4,15 +4,8 @@
   {
    "level": "WARN",
    "check": "slideshow (camera frozen)",
-   "t": 37.83,
-   "at": "0:37.8",
-   "detail": "camera still for 3.3 s"
-  },
-  {
-   "level": "WARN",
-   "check": "slideshow (camera frozen)",
-   "t": 57.5,
-   "at": "0:57.5",
+   "t": 56.17,
+   "at": "0:56.2",
    "detail": "camera still for 3.7 s"
   },
   {
@@ -20,10 +13,10 @@
    "check": "cut rhythm",
    "t": 0,
    "at": "0:00.0",
-   "detail": "50% of shots are longer than 8 s (median 30.7 s)"
+   "detail": "50% of shots are longer than 8 s (median 30.0 s)"
   }
  ],
- "still_share": 0.147,
+ "still_share": 0.128,
  "shots": 2,
- "median_shot_s": 30.67
+ "median_shot_s": 30.0
 }

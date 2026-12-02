@@ -1,4 +1,4 @@
-# Lean QA: act3.mp4 (act, 69s)
+# Lean QA: act3.mp4 (act, 67s)
 
 qa_auto Result: **PASS (machine checks)** - 0 fail, 2 warn, 26 to eyeball
 VO vs script: 0 missing/cut lines
@@ -16,19 +16,19 @@ Review pack: 4 images, ~4782 Claude tokens to read.
 - 0:08.0 [auto+auto] CHECK: possible pop-in / possible pop-in
 - 0:10.4 [auto] CHECK: possible pop-in
 - 0:12.0 [auto] CHECK: possible pop-in
-- 0:15.2 [auto+auto+auto] CHECK: possible pop-in / local glitch/flicker / possible pop-in
-- 0:26.7 [auto] CHECK: possible pop-in
-- 0:28.2 [auto+auto+auto+auto] CHECK: local glitch/flicker / local glitch/flicker / local glitch/flicker / possible pop-in
-- 0:35.4 [auto] CHECK: possible pop-in
-- 0:39.0 [auto] CHECK: possible pop-in
-- 0:40.7 [auto+auto] CHECK: possible pop-in / possible pop-in
-- 0:44.2 [auto] CHECK: possible pop-in
-- 0:46.4 [auto+auto] CHECK: local glitch/flicker / possible pop-in
-- 0:49.7 [auto+auto] CHECK: local glitch/flicker / possible pop-in
-- 1:01.2 [auto] CHECK: possible pop-in
-- 1:03.4 [auto] CHECK: local glitch/flicker
-- 1:06.2 [auto+auto] CHECK: possible pop-in / possible pop-in
-- 1:07.2 [auto] CHECK: more local changes
+- 0:15.0 [auto+auto] CHECK: possible pop-in / possible pop-in
+- 0:18.4 [auto] CHECK: local glitch/flicker
+- 0:27.0 [auto+auto+auto+auto+auto+auto] CHECK: local glitch/flicker / local glitch/flicker / possible pop-in / local glitch/flicker / possible pop-in / possible pop-in
+- 0:33.7 [auto] CHECK: possible pop-in
+- 0:37.0 [auto] CHECK: possible pop-in
+- 0:38.7 [auto+auto] CHECK: possible pop-in / possible pop-in
+- 0:42.2 [auto] CHECK: possible pop-in
+- 0:44.4 [auto] CHECK: local glitch/flicker
+- 0:47.4 [auto+auto+auto] CHECK: local glitch/flicker / local glitch/flicker / possible pop-in
+- 0:57.2 [auto] CHECK: possible pop-in
+- 0:59.2 [auto] CHECK: possible pop-in
+- 1:01.4 [auto] CHECK: possible pop-in
+- 1:04.2 [auto] CHECK: more local changes
 
 ## Cuts: 0 found, 0 with an audio jump (L34). cuts.jpg = 6 sample cuts at 8 fps: is each one smooth?
 motion.jpg = 8 fps strips at the first motion flags (L33): does anything flicker, pop or jump?
