@@ -1,0 +1,19 @@
+
+## voice_qa: audio/vo_v3/G12.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| FAIL | clipped word | ~0:11.19 word stops dead (40 dB drop in 10-20 ms at full level) | re-trim with 30-60 ms handles + 10 ms fades; never cut on a phoneme; re-generate if the TTS truncated the word |
+| PASS | pace | ~4.8 syllables/s over 21s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 9.2 semitones (natural narration ~3-8) |  |
+
+Listen too: breaths, mouth clicks, wrong stress, mispronounced names, accent drift, emotion that fits the line.
+
+## voice_qa: audio/vo_v3/G19.wav
+
+| level | check | detail | fix |
+|---|---|---|---|
+| PASS | pace | ~4.3 syllables/s over 24s of speech (natural 3-5.5) |  |
+| PASS | intonation | pitch spread 8.3 semitones (natural narration ~3-8) |  |
+
+Listen too: breaths, mouth clicks, wrong stress, mispronounced names, accent drift, emotion that fits the line.
