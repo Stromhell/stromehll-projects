@@ -1,0 +1,48 @@
+<title>Rulebook Storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Archivo+Narrow:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: editing-bay contact sheet; chapter rows of shot slates. Single dark chiaroscuro look on purpose, matching the channel's earlier storyboards. */
+:root{--bg:#131110;--panel:#1d1916;--line:#3a312a;--fg:#efe4cf;--muted:#a8998a;--gold:#e0a33a;--green:#6fae7b;--red:#d2553f;
+--display:"Permanent Marker","Comic Sans MS",cursive;--body:"Archivo Narrow","Arial Narrow",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.45}
+.wrap{max-width:1280px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:12px;border-bottom:1px solid var(--line);padding-bottom:22px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,5.5vw,58px);line-height:1.05;margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:72ch;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.facts div{background:var(--panel);border:1px solid var(--line);padding:12px 14px;min-width:0}
+.facts h3{margin:0 0 6px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.facts ul{margin:0;padding-left:18px;color:var(--fg)} .facts li{margin:2px 0}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{font-family:var(--mono);font-size:12px;color:var(--fg);text-decoration:none;border:1px solid var(--line);padding:4px 9px;border-radius:3px}
+nav a:hover,nav a:focus-visible{border-color:var(--gold);color:var(--gold);outline:none}
+section{margin-top:40px} section h2{font-family:var(--display);font-weight:400;font-size:28px;margin:0;color:var(--gold)}
+.ct{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.shot{background:var(--panel);border:1px solid var(--line);padding:12px 14px 14px;display:grid;gap:8px;align-content:start;min-width:0}
+.top{display:flex;gap:10px;align-items:baseline;font-family:var(--mono);font-size:12px;flex-wrap:wrap}
+.id{color:var(--gold);font-weight:600}.set{color:var(--green)}.tm{margin-left:auto;color:var(--muted)}
+.vis{margin:0;color:var(--fg);font-weight:600}
+.vo{display:grid;gap:6px;border-top:1px dashed var(--line);padding-top:8px}
+.ln{margin:0;color:var(--muted);font-size:15px}.ln b{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin-right:6px}
+.ln.sk b{color:var(--red)}
+.card{background:#0a0807;place-items:center;text-align:center}.cardt{font-family:var(--display);font-size:30px;padding:18px 0 4px}
+.note{margin:0;color:var(--muted);font-size:14px}
+</style>
+<div class="wrap">
+<header>
+<div class="eyebrow">Finance with Stromi · video 21 · storyboard v1 · %N% shots · ~%LEN% est.</div>
+<h1>The Rulebook</h1>
+<p class="lede">An original Stromi script for Finance video 21, "The Biggest Myths in Personal Finance" (your exact title). The transcript was research only: every line, skit and example is new; its host name, firm and course plug are gone. The spine is the Rulebook: on Pip's first payday, Uncle Wendell drops a giant leather book, "The Ten Rules of Money". Each chapter puts one rule on trial against real data, and a busted rule gets a red IT DEPENDS stamp. Skit lines sit between narration like Two Thursdays and Frozen Market. Your Wallet with Stromi gives five rules that survive. Circular ending: years later Pip hands Dot the same book, now thin, with one rule in his handwriting: "Ask why."</p>
+<div class="facts">
+<div><h3>Cast (rubber-hose regulars)</h3><ul><li><b>Pip</b>: 22, first job, eager, ends as the wise uncle</li><li><b>Uncle Wendell</b>: top hat, loves rules, owns a house (mostly), polishes gold</li><li><b>Mabel</b>: Pip's sharp landlady, runs the diner chalkboard</li><li><b>Gus</b>: loud trader who buys the news and hides from crashes</li><li><b>June</b>: deadpan bank teller (new extra)</li><li><b>Dot</b>: Pip's niece in the ending; <b>Stromi</b> hosts Your Wallet</li><li>Buffett and Modigliani appear only as letters and quote cards, never acted</li></ul></div>
+<div><h3>Look and sound</h3><ul><li>Locked rubber-hose 2D/3D look on the Finance engine (from video 15 build)</li><li>Sets: Pip's flat (cold open, rules 1, 4, 10, ending), suburban street, old bank lobby, gold vault with ageing calendar, diner, trading floor, racetrack, Wendell's study, Stromi desk, end screen</li><li>Running gag: the red IT DEPENDS stamp on each rule page; numbers pop as tags beside (never over) characters</li><li>Chapter cards only, disclaimer card, clean last 5 s end screen; free Kokoro voices, code SFX and music</li></ul></div>
+<div><h3>Facts checked (2 Dec 2026)</h3><ul><li>Credit card APR ~22% for accounts charged interest (Fed G.19, 2026)</li><li>US Aggregate bond index about -13% in 2022, worst year on record</li><li>Gold ~$850 (Jan 1980) to ~$255 (2001); passed its inflation-adjusted 1980 peak in Sept 2025; roughly flat in 2022</li><li>Buffett bet 2008-2017: index 7.1%/yr vs hedge funds 2.2%/yr, ~$2.2M to Girls Inc. of Omaha; 2013 letter 90/10 instruction</li><li>Faster GDP growth did not mean better stock returns across countries (Dimson, Marsh, Staunton); China since 1993</li><li>SPIVA: ~9 in 10 active US funds behind over 15-20 years; few top funds stay on top</li><li>J.P. Morgan: missing 10 best days in 20 years nearly halves the yearly return; most best days within 2 weeks of worst</li><li>Moving numbers marked [CHECK AT RECORD], refreshed on VO day. Dropped from source: borrow-to-invest and 100%-stocks advice</li></ul></div>
+</div>
+<nav>%NAV%</nav>
+</header>
+</header>
+%BODY%
+</div>
