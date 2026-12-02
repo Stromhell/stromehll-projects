@@ -159,3 +159,8 @@ window.SHOTS = [
         (c, lt) => card(c, 'ONLY AS SAFE AS THE WATERS SHIPS CAN REACH', lt, { at: tSa - .6, x: 960, y: 160, px: 34, rot: 0, bg: GOLD, until: 99 })];
       S.D.sfx = [[tCa, 'whoosh_soft', .25], [tMa, 'pop', .3], [tFe, 'coins', .3], [tFe + .6, 'thud', .45], [tHo, 'tick', .2], [tPa, 'creak', .35], [tPa + .2, 'pop', .3], [tSa, 'drone', .2], [tAl, 'swell', .2]]; } },
 ];
+
+// QA fix v2: slideshow flag (camera still too long) -> every shot gets at least a gentle push-in + drift.
+for (const S of window.SHOTS) { const m = S.cam; if (!m) continue; const dz = m.z[1] - m.z[0], dx = m.x[1] - m.x[0];
+  if (Math.abs(dz) < .12) m.z = (dz < 0 && m.z[0] - .14 >= 1.02) ? [m.z[0], m.z[0] - .14] : [m.z[0], m.z[0] + .14];
+  if (Math.abs(dx) < 60) m.x = [m.x[0], m.x[0] + (dx < 0 ? -70 : 70)]; }

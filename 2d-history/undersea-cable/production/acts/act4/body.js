@@ -1,3 +1,5 @@
+// QA fix v2: Finnish judges wear no wig (Helsinki District Court).
+const FIJUDGE = () => { const o = UC.JUDGE(); o.look = Object.assign({}, o.look, { uc: Object.assign({}, o.look.uc, { wig: false }) }); return o; };
 // UC act 4 - You Cut It: OTDR finds you, rerouting, Red Sea 2025, 1929 avalanche, Tonga 2022 (x2), Shetland 2022, Eagle S 2024, Fitburg verdict 2026, Perth 2026, ~200 faults a year.
 // Plates: control_room, worldmap (x3: SW England tight, Red Sea push/pull, full world), seabed, ocean_day, tonga_street, harbour (stand-in: landing_station), ocean_night (x2: wide tanker, tight on the city for fireworks), courtroom, perth_coast.
 const HB = 'harbour';
@@ -239,7 +241,7 @@ window.SHOTS = [
           txt(c, 'FITBURG', sx - 40, 1100, 30, '#fff', 'center', 'Anton'); fall(c, lt, 60, '240,245,255', 0, 2560, 0, 1440, 90, 3); };
       S.D.figs = [{ x: 1000, y: FL, s: 1.55, ...UC.CAPTAIN2(), facing: 1, mood: 'neutral', walk: { x0: -400, x1: 1000, t0: tCt + .2, dur: 2.6 }, anim: (o, lt) => { if (o.pose === 'walk') return; o.lean = Math.sin(lt * 1.2) * 2; if (lt > tCo) o.mood = 'sad'; if (lt > tAp - .3) { o.pose = 'point'; o.mood = 'angry'; } } },
         { x: 1560, y: FL, s: 1.5, ...UC.LOCAL(4), facing: -1, mood: 'neutral', walk: { x0: 2900, x1: 1560, t0: tCt + .4, dur: 2.8 }, anim: (o, lt) => { if (o.pose === 'walk') return; o.lean = Math.sin(lt * 1.1 + 1) * 2; if (lt > tCo) { o.mood = 'sad'; o.pose = 'shrug'; } } },
-        { x: 1280, y: 770, s: .85, ...UC.JUDGE(), facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * .9) * 1.5; if (lt > tCo - .2 && lt < tCo + 1.2) o.pose = 'point'; } }];
+        { x: 1280, y: 770, s: .85, ...FIJUDGE(), facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * .9) * 1.5; if (lt > tCo - .2 && lt < tCo + 1.2) o.pose = 'point'; } }];
       S.D.live = [(c, lt) => { // neutral court: cover flags with Finnish flags, seal with a plain scales disc
           for (const fx of [1020, 1540]) { c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(fx, 335, 128, 150); c.strokeRect(fx, 335, 128, 150); c.fillStyle = '#1e4aa0'; c.fillRect(fx, 395, 128, 26); c.fillRect(fx + 36, 335, 26, 150); }
           c.fillStyle = '#c8a040'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.arc(1280, 212, 64, 0, 7); c.fill(); c.stroke(); c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(1280, 170); c.lineTo(1280, 250); c.moveTo(1240, 190); c.lineTo(1320, 190); c.stroke(); for (const s of [-1, 1]) { c.beginPath(); c.arc(1280 + s * 40, 210, 16, 0, Math.PI); c.stroke(); }

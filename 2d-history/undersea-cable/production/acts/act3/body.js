@@ -136,3 +136,8 @@ window.SHOTS = [
         (c, lt) => { const a = K.seg(lt, tWh - 1.2, tWh - .6); if (a > 0) UC.snipHUD(c, K.seg(lt, snip + .3, snip + 1.1), lt, { a }); }];
       S.D.sfx = [[tSa, 'whoosh_soft', .25], [tRe, 'pop', .25], [tNo, 'pop', .25], [tWh - .8, 'whoosh', .3], [snip - .3, 'tension', .2], [snip, 'scrape', .5], [snip + .02, 'hit', .5], [snip + .1, 'pop', .45], [snip + .2, 'swell', .3], [snip + .5, 'chime', .3], [snip + .9, 'thud', .45]]; } },
 ];
+
+// QA fix v2: slideshow flag (camera still too long) -> every shot gets at least a gentle push-in + drift.
+for (const S of window.SHOTS) { const m = S.cam; if (!m) continue; const dz = m.z[1] - m.z[0], dx = m.x[1] - m.x[0];
+  if (Math.abs(dz) < .12) m.z = (dz < 0 && m.z[0] - .14 >= 1.02) ? [m.z[0], m.z[0] - .14] : [m.z[0], m.z[0] + .14];
+  if (Math.abs(dx) < 60) m.x = [m.x[0], m.x[0] + (dx < 0 ? -70 : 70)]; }

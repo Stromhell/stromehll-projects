@@ -1,3 +1,5 @@
+// QA fix v2: Finnish judges wear no wig (Helsinki District Court).
+const FIJUDGE = () => { const o = UC.JUDGE(); o.look = Object.assign({}, o.look, { uc: Object.assign({}, o.look.uc, { wig: false }) }); return o; };
 // UC act 0 - Cold open: the internet is a hose on the seabed; you swim down with bolt-cutters; a Finnish court jailed a captain for this; who finds you?; title.
 // Plates: underwater (x2, different framing), courtroom (flags repainted Finnish), title.
 for (const n of ['underwater', 'courtroom', 'title']) K.load(n, PL + n + '.jpg');
@@ -67,7 +69,7 @@ window.SHOTS = [
           c.fillStyle = '#4a3020'; c.fillRect(1010, 325, 150, 170); c.fillRect(1525, 325, 150, 170); c.fillStyle = '#c9a54a'; c.fillRect(1018, 330, 6, 330); c.fillRect(1533, 330, 6, 330);
           fin(c, 1026, 340, lt, 0); fin(c, 1541, 340, lt, 2);
           const sl = K.seg(lt, tPr - .45, tPr), raise = lt < tPr - .45 ? K.seg(lt, tFi, tFi + .6) : 1 - E.back(sl);
-          A.figure(c, { x: 1280, y: 905, s: 1.5, ...UC.JUDGE(), facing: -1, mood: lt > tPr ? 'angry' : 'neutral', shadowAlpha: 0,
+          A.figure(c, { x: 1280, y: 905, s: 1.5, ...FIJUDGE(), facing: -1, mood: lt > tPr ? 'angry' : 'neutral', shadowAlpha: 0,
             hold: { near: cc => { cc.save(); unscale(cc); cc.fillStyle = '#6a3e1e'; cc.strokeStyle = INK; cc.lineWidth = 3; rr(cc, -6, -8, 64, 14, 5); cc.fill(); cc.stroke(); rr(cc, 52, -26, 26, 50, 6); cc.fill(); cc.stroke(); cc.restore(); } },
             arms: () => ({ shR: 40 + 70 * raise, elR: -60 - 30 * raise, shL: 20, elL: -70 }), anim: (o, tt) => { o.lean = Math.sin(tt * 1.2) * 2; } }, lt, u, S);
           c.drawImage(K.imgs.courtroom, BENCH[0], BENCH[1], BENCH[2], BENCH[3], BENCH[0], BENCH[1], BENCH[2], BENCH[3]);

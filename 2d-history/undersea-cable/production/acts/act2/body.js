@@ -101,10 +101,10 @@ window.SHOTS = [
       S.D.sfx = [[.3, 'footsteps', .3], [tTo, 'tick', .4], [tTo + .05, 'pop', .2], [tSp, 'whoosh_soft', .3], [tFa, 'swell', .15]]; } },
 
   // 2.05 kitchen at night, close on the table: a straw in a glass of water 'breaks' at the waterline; a light arrow bends as it enters the water
-  { draw: (c, lt, u) => { c.save(); const k = 1 + .05 * u; c.translate(960, 540); c.scale(k, k); c.translate(-960, -540); backdrop('kitchen_night', .55, 10)(c); c.restore(); }, bed: [['night_loop', .1], ['hum_loop', .06]], inSfx: 'whoosh_soft',
+  { draw: (c, lt, u) => { c.save(); const k = 1 + .16 * u; c.translate(960 - 60 * u, 540); c.scale(k, k); c.translate(-960, -540); backdrop('kitchen_night', .55, 10)(c); c.restore(); }, bed: [['night_loop', .1], ['hum_loop', .06]], inSfx: 'whoosh_soft',
     init: S => { const tLi = at(S, 'light'), tSp = at(S, 'speed'), tWh = at(S, 'what'), tSt = at(S, 'straw'), tBe = at(S, 'bent'), tWa = at(S, 'water.');
       const GX = 860, GT = 330, GB = 800, WL = 500;
-      S.D.over = [(c, lt, u) => { const k = 1 + .06 * u; c.save(); c.translate(960, 600); c.scale(k, k); c.translate(-960, -600);
+      S.D.over = [(c, lt, u) => { const k = 1 + .14 * u; c.save(); c.translate(960 - 50 * u, 600); c.scale(k, k); c.translate(-960, -600);
           // table top
           const g = c.createLinearGradient(0, 760, 0, 1080); g.addColorStop(0, '#7a5434'); g.addColorStop(1, '#3a2414'); c.fillStyle = g; c.fillRect(-100, 770, 2120, 400); c.strokeStyle = 'rgba(0,0,0,.25)'; c.lineWidth = 3; for (let k2 = 0; k2 < 6; k2++) { c.beginPath(); c.moveTo(-100, 800 + k2 * 40); c.lineTo(2020, 800 + k2 * 40 + 8); c.stroke(); }
           WN.shadow(c, GX, GB, 220, .5);
@@ -155,3 +155,8 @@ window.SHOTS = [
         (c, lt) => ntag(c, 'NO PLUGS DOWN HERE', 1400, 300, lt, tPl, { px: 32, bg: '#5a5e68', col: '#fff', until: tPo }), (c, lt) => ntag(c, 'COPPER CARRIES THE POWER', 1360, 300, lt, tPo, { px: 32, bg: '#c87a3a', col: '#fff' })];
       S.D.sfx = [[tWe, 'swell', .15], [tEi, 'tick', .3], [tAm - .4, 'chime', .3], [tAm + .5, 'chime', .3], [tAm + 1.4, 'chime', .3], [tBo, 'riser', .2], [tPl, 'pop', .25], [tCo - .3, 'drone', .25], [tPo, 'pop', .3]]; } },
 ];
+
+// QA fix v2: slideshow flag (camera still too long) -> every shot gets at least a gentle push-in + drift.
+for (const S of window.SHOTS) { const m = S.cam; if (!m) continue; const dz = m.z[1] - m.z[0], dx = m.x[1] - m.x[0];
+  if (Math.abs(dz) < .12) m.z = (dz < 0 && m.z[0] - .14 >= 1.02) ? [m.z[0], m.z[0] - .14] : [m.z[0], m.z[0] + .14];
+  if (Math.abs(dx) < 60) m.x = [m.x[0], m.x[0] + (dx < 0 ? -70 : 70)]; }
