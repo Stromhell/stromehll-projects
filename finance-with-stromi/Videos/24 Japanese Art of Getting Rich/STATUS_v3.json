@@ -1,0 +1,17 @@
+{
+  "channel": "finance",
+  "video": "24 Japanese Art of Getting Rich",
+  "state": "waiting_approval",
+  "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8RLug4WaeBbWfTbSEHzSn96",
+  "feedback": false,
+  "queue_pos": 16,
+  "booked_for": null,
+  "zernio_post": null,
+  "updated": "2026-12-02T16:20Z",
+  "note": "Started 2 Dec under Pushpam batch OK (parallel start of remaining queue, storyboards pre-OKd). Script v1 in progress.",
+  "target_slot": "2026-12-29T16:00Z",
+  "full_video": "Drive id 1QoxirOmhnlqiCTJg6yQxwU8x9HTHk_aT (24-Kakeibo-full_v4.mp4, 661 MB, 14:28)",
+  "launch_kit": "https://claude.ai/artifact/WWppvhqG2JaP4hoGfPCCG9",
+  "storyboard": "https://claude.ai/artifact/Mpx754QZwyYPaF3H8GTKVF",
+  "next": "Book Zernio after Pushpam's OK, then HANDOVER.md"
+}
