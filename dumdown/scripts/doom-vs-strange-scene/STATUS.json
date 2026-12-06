@@ -1,7 +1,7 @@
 {
   "channel": "dumdown",
   "video": "doom-vs-strange-scene",
-  "state": "waiting_approval",
+  "state": "making",
   "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ81dapy3EK1ArcKzLLe1CAmV",
   "feedback": false,
   "queue_pos": null,
@@ -9,7 +9,8 @@
   "zernio_post": null,
   "proposed_slot": "2026-12-15T16:00Z",
   "source": "https://youtu.be/u3STtm5N67s (The Canadian Lad, 'DOCTOR STRANGE Vs DOCTOR DOOM Avengers: Doomsday NEW SCENE Breakdown', 11:52, 417k views, 4 Dec 2026; research only)",
-  "updated": "2026-12-06T20:55Z",
-  "note": "script v1 shared, waiting OK before storyboard",
-  "script": "01-script/doom-vs-strange-script-v1.md"
+  "updated": "2026-12-06T20:35Z",
+  "note": "storyboard v1 shared; building acts",
+  "script": "01-script/doom-vs-strange-script-v1.md",
+  "storyboard": "https://claude.ai/artifact/C1CSyavc2MyzxULGRDkTmj"
 }
