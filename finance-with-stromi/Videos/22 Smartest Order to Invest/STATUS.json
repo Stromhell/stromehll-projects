@@ -1,13 +1,13 @@
 {
  "channel": "finance",
  "video": "22 Smartest Order to Invest",
- "state": "waiting_approval",
+ "state": "booked",
  "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ845g5t8pNxReSZf51NMMSzw",
  "feedback": false,
  "queue_pos": 14,
- "booked_for": null,
- "zernio_post": null,
- "updated": "2026-12-02T13:50Z",
- "note": "Full v1 (12:05) Drive https://drive.google.com/file/d/1LWQuiFQhk10CuAvXvXGhxIEWjWrheyVW/view + launch kit https://claude.ai/artifact/8BVMEsFRMeRu7aiWxWbY69 shared for OK. Book 25 Dec 16:00 UTC after OK. Storyboard https://claude.ai/artifact/DK76atNZ6tiVVTkkrEsCam.",
+ "booked_for": "2026-12-25T16:00Z",
+ "zernio_post": "6b14e16ac3a29546a56ddb51",
+ "updated": "2026-12-06T04:30Z",
+ "note": "BOOKED 25 Dec 16:00 UTC after Pushpam's OK 6 Dec. Handover in 05 Production.",
  "target_slot": "2026-12-25T16:00Z"
 }
