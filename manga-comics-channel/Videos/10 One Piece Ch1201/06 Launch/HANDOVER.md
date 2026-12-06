@@ -7,3 +7,7 @@
 - Anime shift: GED Ep1-7 moved +48 h to 11, 13, 15, 17, 19, 21, 23 Dec 23:00 UTC (zernio_ged_shift_plus48h.json). Next free anime slot 25 Dec.
 - Drive: refresh token expired 6 Dec; NOT uploaded yet. Empty Drive folder "Stormi Knows Anime/10 One Piece Ch1201" (id 1dn0HzhM2wjqUFr3M_ToFfnMtU4Te-Vap). Upload once token renewed.
 - state.json one-piece last_done=1201. Next: 1202 via daily VIZ check (trig_01Xpt8EVzJETodSAyT6gZGtA).
+
+## Update 6 Dec 20:20 UTC (Pushpam: "make sure recent chapter video go first")
+- 1201 moved to Mon 7 Dec 23:00 UTC (earliest anime slot, 48 h after BC P2 live 5 Dec); Black Clover P3 (6b01cc86808cd1b68adf1573) moved to 9 Dec 23:00 UTC. GED Ep1-7 stay 11-23 Dec.
+- STANDING RULE: each new One Piece chapter video books at the EARLIEST anime 23:00 UTC slot (48 h after the last live anime video), ahead of every queued not-yet-live anime video; those move back.
