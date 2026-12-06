@@ -1,0 +1,9 @@
+# One Piece 1201 "Shuri" handover (6 Dec 2026)
+
+- BOOKED Wed 9 Dec 2026 23:00 UTC on YouTube @StormiKnowsAnime, Zernio post 6b15c22bcb45d7337295c167 (Pushpam OK 6 Dec 20:13 UTC). zernio_booked.json.
+- Video: Renders/OP1201_ES_v2.mp4 (8:28). v1 had edge strips at 5:52 + 7:35 and true peak -0.6 dBTP; v2 = script v2 (aura bg on full-width Imu panel) + alimiter, peak -1.5 dBTP. Remaining qa_auto flags are cut leaks from the manga-page style (ignored).
+- Kit https://claude.ai/artifact/FErEX7CagUojqu5XAw6AwN. Thumb thumb/OP1201_thumb_ES_v4_adobe.jpg (thumb_v1.py env + Adobe Photoshop auto tone).
+- Pipeline: 04 Build Files/build_op1201.py (script_op1201_es_v2.txt), mangacut_v5, mix.py + alimiter. Music 05 Production/OP1201_music_v1.wav: Darkest Child, Five Armies, Unholy Knight (Kevin MacLeod CC BY). GIFs used: crowd-yelling, punch-himself, monkey, heartbreak, what-the, princess-crying, army-charge (use different ones for 1202). Art: masked_princess, shadow_ship, giant_king.
+- Anime shift: GED Ep1-7 moved +48 h to 11, 13, 15, 17, 19, 21, 23 Dec 23:00 UTC (zernio_ged_shift_plus48h.json). Next free anime slot 25 Dec.
+- Drive: refresh token expired 6 Dec; NOT uploaded yet. Empty Drive folder "Stormi Knows Anime/10 One Piece Ch1201" (id 1dn0HzhM2wjqUFr3M_ToFfnMtU4Te-Vap). Upload once token renewed.
+- state.json one-piece last_done=1201. Next: 1202 via daily VIZ check (trig_01Xpt8EVzJETodSAyT6gZGtA).
