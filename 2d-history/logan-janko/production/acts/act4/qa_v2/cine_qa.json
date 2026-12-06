@@ -1,0 +1,22 @@
+{
+ "video": "/root/repo/2d-history/logan-janko/production/acts/act4/act4.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 25.67,
+   "at": "0:25.7",
+   "detail": "camera still for 4.7 s"
+  },
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "80% of shots are longer than 8 s (median 11.2 s)"
+  }
+ ],
+ "still_share": 0.271,
+ "shots": 5,
+ "median_shot_s": 11.17
+}

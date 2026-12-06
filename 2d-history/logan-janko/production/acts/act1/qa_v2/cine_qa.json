@@ -1,0 +1,36 @@
+{
+ "video": "/root/repo/2d-history/logan-janko/production/acts/act1/act1.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 13.5,
+   "at": "0:13.5",
+   "detail": "camera still for 3.8 s"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 41.5,
+   "at": "0:41.5",
+   "detail": "28% of the frame unchanged across the cut while 47% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 43.0,
+   "at": "0:43.0",
+   "detail": "28% of the frame unchanged across the cut while 50% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 45.5,
+   "at": "0:45.5",
+   "detail": "28% of the frame unchanged across the cut while 50% changed"
+  }
+ ],
+ "still_share": 0.327,
+ "shots": 20,
+ "median_shot_s": 1.92
+}

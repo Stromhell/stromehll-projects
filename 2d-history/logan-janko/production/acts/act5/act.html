@@ -7,6 +7,7 @@
 <script src="timing.js"></script>
 <script>
 const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // LJ: short dissolves (long ones double-expose characters)
 const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
 const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
 const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
@@ -79,68 +80,68 @@ window.SHOTS = [
           // banner swings in
           const bu = E.back(K.seg(lt, tCr - .3, tCr + .3)); if (bu > 0) { c.save(); c.translate(1280, 150); c.rotate(Math.sin(lt * 2) * .03 * bu + (1 - bu) * -.6); c.globalAlpha = Math.min(1, bu); c.strokeStyle = '#ccc'; c.lineWidth = 4; c.beginPath(); c.moveTo(-280, -150); c.lineTo(-260, 0); c.moveTo(280, -150); c.lineTo(260, 0); c.stroke(); c.fillStyle = '#1a1a2e'; c.strokeStyle = GOLD; c.lineWidth = 8; rr(c, -330, 0, 660, 120, 14); c.fill(); c.stroke(); txt(c, 'CRYPTOZOO', 0, 62, 84, GOLD, 'center', 'Anton'); c.restore(); }
           for (let k = 0; k < 40; k++) { const u = K.seg(lt, tHa + (k % 8) * .1, tHa + 3 + (k % 8) * .1); if (u <= 0 || u >= 1) continue; c.fillStyle = ['#f2c14a', '#e2342e', '#5ac8ff', '#9aea6a'][k % 4]; c.save(); c.translate(300 + (k * 197) % 2000, 100 + u * 900); c.rotate(lt * 4 + k); c.fillRect(-8, -4, 16, 8); c.restore(); } }];
-      S.D.figs = [{ x: 1480, y: FL, s: 2.1, ...LJ.LOGAN(), pose: 'stand', facing: -1, mood: 'happy', hold: MIC(1.6), walk: { x0: 2500, x1: 1480, t0: .1, dur: Math.max(.8, tLa - .3) }, anim: (o, lt) => { if (o.pose === 'walk') return; o.arms = () => ({ shR: 60, elR: -110 }); o.lean = Math.sin(lt * 1.6) * 2; if (lt > tHa) { o.pose = 'present'; o.arms = null; } if (lt > tCa) { o.pose = 'stand'; o.arms = () => ({ shR: 60, elR: -110 }); o.mood = 'smug'; } } }];
+      S.D.figs = [{ x: 1360, y: FL, s: 2.1, ...LJ.LOGAN(), pose: 'stand', facing: 1, mood: 'happy', hold: MIC(1.6), walk: { x0: -200, x1: 1360, t0: .1, dur: Math.max(.8, tLa - .3) }, anim: (o, lt) => { if (o.pose === 'walk') return; o.facing = -1; o.arms = () => ({ shR: 60, elR: -110 }); o.lean = Math.sin(lt * 1.6) * 2; if (lt > tHa) { o.pose = 'present'; o.arms = null; } if (lt > tCa) { o.pose = 'stand'; o.arms = () => ({ shR: 60, elR: -110 }); o.mood = 'smug'; } } }];
       S.D.front = [(c, lt) => { crowdHeads(c, lt, 1440, 22, 1.5); for (let k = 0; k < 6; k++) TW.glow(c, 200 + k * 440, 1250, 60, '255,255,255', .25 + .2 * Math.sin(lt * 6 + k)); }];
       S.D.over = [bill(B5(null), { alpha: .85 }), (c, lt) => dateTag(c, '2021', 200, 110, lt, tTw, 48),
         (c, lt) => card(c, 'BUY EGGS -> HATCH ANIMALS', lt, { at: tEg, x: 560, y: 220, px: 34, rot: -2, until: tCa }),
-        (c, lt) => { const a = E.out(K.seg(lt, tCa, tCa + .4)); if (a <= 0) return; c.save(); c.globalAlpha = a; LT.quote(c, 620, 330, .72, 'A REALLY FUN GAME THAT MAKES YOU MONEY', 'LOGAN PAUL'); c.restore(); }];
+        (c, lt) => { const a = E.out(K.seg(lt, tCa, tCa + .4)); if (a <= 0) return; c.save(); c.globalAlpha = a; LT.quote(c, 470, 400, .72, 'A REALLY FUN GAME THAT MAKES YOU MONEY', 'LOGAN PAUL'); c.restore(); }];
       S.D.sfx = [[tSt, 'tension', .2], [.1, 'footsteps', .2], [tTw, 'pop', .2], [tLa, 'crowd_cheer', .3], [tCr - .3, 'whoosh', .35], [tEg, 'pop', .2], [tHa, 'pop', .3], [tHa + .3, 'pop', .25], [tHa + .6, 'crowd_cheer', .3], [tCa, 'chime', .2], [tFu, 'coins', .3]]; } },
 
   // 5.01 investigator's desk: Coffeezilla, corkboard strings tighten; the $1.7M pledge lands and splits NFT vs TOKEN
-  { plate: 'law_office', cam: { z: [1.18, 1.34], x: [1200, 1300], y: [760, 780] }, bed: [['night_loop', .08], ['hum_loop', .06]], light: { dir: -1, key: 'rgba(255,220,160,.14)' },
+  { plate: 'law_office', cam: { z: [1.78, 1.94], x: [1220, 1300], y: [890, 900] }, bed: [['night_loop', .08], ['hum_loop', .06]], light: { dir: -1, key: 'rgba(255,220,160,.14)' },
     init: S => { const tNe = at(S, 'never'), tCo = at(S, 'Coffeezilla'), tIn = at(S, 'investigated'), tRe = at(S, 'refunds.'), tJa = at(S, 'January'), tPl = at(S, 'pledged'), tNf = at(S, 'NFT'), tTo = at(S, 'tokens'), FL = 1240, SY = 1030;
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(10,10,20,.35)'; c.fillRect(0, 0, 2560, 1440); cork5(c, 820, 230, 760, 400, lt, E.io(K.seg(lt, tIn - .3, tIn + .8))); dust(c, lt, 30, '255,230,180', 400, 1800, 200, 900); }];
       S.D.figs = [{ x: 1270, y: SY, s: 1.3, ...LJ.COFFEE(), pose: 'sit', facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 2 + 6; if (lt > tIn) o.mood = 'worried'; if (lt > tTo) { o.mood = 'angry'; o.facing = -1; } } }];
-      S.D.front = [(c, lt) => { desk5(c, 900, 1700, 1050, FL); lamp5(c, 1600, 1050, lt); c.fillStyle = '#fbf6e8'; c.strokeStyle = INK; c.lineWidth = 3; for (let k = 0; k < 3; k++) { c.fillRect(980 + k * 12, 1036 - k * 8, 160, 10); c.strokeRect(980 + k * 12, 1036 - k * 8, 160, 10); } }, (c, lt) => ntag(c, 1270, 560, 'COFFEEZILLA', nameOn(lt, tCo, 3.4), { px: 32 })];
+      S.D.front = [(c, lt) => { desk5(c, 900, 1700, 1050, FL); lamp5(c, 1600, 1050, lt); c.fillStyle = '#fbf6e8'; c.strokeStyle = INK; c.lineWidth = 3; for (let k = 0; k < 3; k++) { c.fillRect(980 + k * 12, 1036 - k * 8, 160, 10); c.strokeRect(980 + k * 12, 1036 - k * 8, 160, 10); } }, (c, lt) => ntag(c, 1270, 690, 'COFFEEZILLA', nameOn(lt, tCo, 3.4), { px: 32 })];
       S.D.over = [title(S, 'THE PLEDGE'), bill(B5(null), { alpha: .85 }), (c, lt) => card(c, 'THE GAME NEVER REALLY ARRIVED', lt, { at: tNe, x: 560, y: 260, px: 34, rot: -2, until: tCo + .6 }),
         (c, lt) => card(c, 'INVESTIGATED', lt, { at: tIn, x: 420, y: 260, px: 40, rot: 2, bg: '#e2342e', color: '#fff', until: tPl - .2 }),
         (c, lt) => dateTag(c, 'JAN 2023', 260, 110, lt, tJa, 42), (c, lt) => pledge5(c, 560, 420, .85, lt, tPl, tNf)];
       S.D.sfx = [[tNe, 'tension', .2], [tCo, 'pop', .2], [tIn - .3, 'scrape', .3], [tIn + .3, 'typing', .2], [tRe, 'paper', .2], [tJa, 'pop', .2], [tPl, 'thud', .35], [tPl + .1, 'coins', .25], [tNf - .2, 'paper_tear', .4], [tTo, 'alarm', .08]]; } },
 
   // 5.02 card shop: Logan cuts open the sealed case, generic cards spill; FRAUD stamp; calendar flips; $3.5M slides back
-  { plate: 'card_shop', cam: { z: [1.2, 1.36], x: [1240, 1320], y: [800, 820] }, bed: [['hum_loop', .08], ['city_loop', .04]], light: { dir: 1, key: 'rgba(255,220,170,.16)' },
+  { plate: 'card_shop', cam: { z: [1.46, 1.62], x: [1300, 1380], y: [880, 890] }, bed: [['hum_loop', .08], ['city_loop', .04]], light: { dir: 1, key: 'rgba(255,220,170,.16)' },
     init: S => { const tSo = at(S, 'sold'), tPa = at(S, 'paid'), tHa = at(S, 'half'), tOp = at(S, 'opened'), tFa = at(S, 'fake.'), tFr = at(S, 'fraud.'), tRf = at(S, 'refund'), tDa = at(S, 'days.'), FL = 1250;
       S.D.live = [(c, lt) => { for (let k = 0; k < 4; k++) TW.glow(c, 480 + k * 520, 330, 200, '255,220,150', .2 + .04 * Math.sin(lt * 3 + k)); dust(c, lt, 30, '255,230,190', 200, 2100, 300, 900);
           c.fillStyle = '#5a3a22'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, 1380, 1000, 520, 34, 6); c.fill(); c.stroke(); c.fillRect(1410, 1034, 26, FL - 1034); c.fillRect(1844, 1034, 26, FL - 1034);
           caseBox5(c, 1640, 1000, lt, E.out(K.seg(lt, tOp - .2, tOp + .3)), K.seg(lt, tOp + .2, tFa + .4)); }];
-      S.D.figs = [{ x: 1150, y: FL, s: 1.45, ...LJ.LOGAN(), pose: 'stand', facing: 1, mood: 'happy', anim: (o, lt) => { o.lean = Math.sin(lt * 1.4) * 2; if (lt > tOp - .4) { o.pose = 'reach'; } if (lt > tFa) { o.pose = 'shrug'; o.mood = 'shocked'; } if (lt > tFr) { o.pose = 'point'; o.mood = 'angry'; } if (lt > tRf) { o.pose = 'cheer'; o.mood = 'happy'; } } }];
+      S.D.figs = [{ x: 1180, y: FL, s: 2.2, ...LJ.LOGAN(), pose: 'stand', facing: 1, mood: 'happy', anim: (o, lt) => { o.lean = Math.sin(lt * 1.4) * 2; if (lt > tOp - .4) { o.pose = 'reach'; } if (lt > tFa) { o.pose = 'shrug'; o.mood = 'shocked'; } if (lt > tFr) { o.pose = 'point'; o.mood = 'angry'; } if (lt > tRf) { o.pose = 'cheer'; o.mood = 'happy'; } } }];
       S.D.over = [title(S, 'WHEN LOGAN WAS THE BUYER'), bill(B5(null), { alpha: .85 }),
-        (c, lt) => { const a = pop(lt, tPa, .4); if (a <= 0 || lt > tOp + .2) return; c.save(); c.translate(520, 300); c.scale(a, a); counter(c, 0, 0, 70, 3.5e6 * E.out(K.seg(lt, tPa, tHa + .4))); txt(c, 'SEALED 1st-EDITION BOX', 0, 66, 30, '#fff', 'center', 'Anton'); c.restore(); },
-        (c, lt) => { if (lt > tRf - .1) return; JD.stamp(c, 560, 300, .8, 'FRAUD', K.seg(lt, tFr - .1, tFr + .4)); }, (c, lt) => { if (lt < tRf - .1) claim(c, 560, 420, .8, 'LOGAN', lt, tFr + .2); },
-        (c, lt) => { if (lt < tRf - .2) return; const d = 1 + Math.min(2, Math.floor((lt - tRf + .2) * 3)); cal5(c, 380, 330, .9, 'DAY ' + d, 'REFUND'); },
-        (c, lt) => { const u = E.out(K.seg(lt, tRf, tDa)); if (u <= 0) return; c.save(); c.translate(-400 + 1100 * u, 330); c.fillStyle = '#7ab86a'; c.strokeStyle = '#1e4a1e'; c.lineWidth = 4; rr(c, -170, -60, 340, 120, 8); c.fill(); c.stroke(); txt(c, '$3,500,000', 0, -8, 50, '#1e4a1e', 'center', 'Anton'); txt(c, 'REFUNDED', 0, 36, 26, '#1e4a1e', 'center', 'Anton'); c.restore(); }];
+        (c, lt) => { const a = pop(lt, tPa, .4); if (a <= 0 || lt > tOp + .2) return; c.save(); c.translate(1300, 300); c.scale(a, a); counter(c, 0, 0, 70, 3.5e6 * E.out(K.seg(lt, tPa, tHa + .4))); txt(c, 'SEALED 1st-EDITION BOX', 0, 66, 30, '#fff', 'center', 'Anton'); c.restore(); },
+        (c, lt) => { if (lt > tRf - .1) return; JD.stamp(c, 1300, 300, .8, 'FRAUD', K.seg(lt, tFr - .1, tFr + .4)); }, (c, lt) => { if (lt < tRf - .1) claim(c, 1300, 420, .8, 'LOGAN', lt, tFr + .2); },
+        (c, lt) => { if (lt < tRf - .2) return; const d = 1 + Math.min(2, Math.floor((lt - tRf + .2) * 3)); cal5(c, 1300, 480, .9, 'DAY ' + d, 'REFUND'); },
+        (c, lt) => { const u = E.out(K.seg(lt, tRf, tDa)); if (u <= 0) return; c.save(); c.translate(-400 + 1700 * u, 270); c.fillStyle = '#7ab86a'; c.strokeStyle = '#1e4a1e'; c.lineWidth = 4; rr(c, -170, -60, 340, 120, 8); c.fill(); c.stroke(); txt(c, '$3,500,000', 0, -8, 50, '#1e4a1e', 'center', 'Anton'); txt(c, 'REFUNDED', 0, 36, 26, '#1e4a1e', 'center', 'Anton'); c.restore(); }];
       S.D.sfx = [[tSo, 'pop', .2], [tPa, 'coins_cascade', .3], [tOp - .2, 'paper_tear', .45], [tOp + .3, 'paper', .35], [tFa, 'drum', .3], [tFr - .1, 'stamp', .55], [tRf - .2, 'tick', .3], [tRf + .1, 'tick', .3], [tRf + .4, 'tick', .3], [tRf + .6, 'whoosh', .35], [tDa, 'coins', .3]]; } },
 
   // 5.03 the buyback form scrolls up with the highlighted line and a hovering pen; calendar JAN -> JUN 2024; the lawsuit folder slaps onto Coffeezilla's desk
-  { plate: 'law_office', cam: { z: [1.3, 1.44], x: [1420, 1340], y: [780, 800] }, bed: [['office_loop', .07], ['tension', .05]], light: { dir: 1, key: 'rgba(255,220,180,.14)' },
+  { plate: 'law_office', cam: { z: [1.74, 1.9], x: [1380, 1300], y: [890, 900] }, bed: [['office_loop', .07], ['tension', .05]], light: { dir: 1, key: 'rgba(255,220,180,.14)' },
     init: S => { const tBu = at(S, 'buyback'), tJa = at(S, 'January'), tSi = at(S, 'sign'), tSu = at(S, 'sue.'), tFi = at(S, 'Five'), tSd = at(S, 'sued'), tDe = at(S, 'defamation.'), FL = 1240, SY = 1030;
       const fy = lt => 1036 - 700 * (1 - E.inn(K.seg(lt, tSd - .4, tSd)));
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(10,10,20,.3)'; c.fillRect(0, 0, 2560, 1440); cork5(c, 820, 230, 760, 400, lt, 1); TW.glow(c, 1600, 900, 400, '255,220,150', .15); }];
       S.D.figs = [{ x: 1350, y: SY, s: 1.3, ...LJ.COFFEE(), pose: 'sit', facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 2 + 4; if (lt > tSu) o.mood = 'worried'; if (lt > tSd) { o.mood = 'shocked'; o.lean = -6; } } }];
       S.D.front = [(c, lt) => { desk5(c, 980, 1780, 1050, FL); lamp5(c, 1700, 1050, lt); if (lt > tSd - .4) lawsuit5(c, 1330, fy(lt) - 20, .9, -.05); }];
       S.D.over = [title(S, 'THE BUYBACK'), bill(B5(null), { alpha: .85 }), (c, lt) => { if (lt < tFi + .6) form5(c, 470, 520, .82, lt, tBu, tSi); },
-        (c, lt) => { const a = pop(lt, tJa, .35); if (a <= 0) return; c.save(); c.translate(980, 240); c.scale(a, a); cal5(c, 0, 0, .8, lt > tFi + .5 ? 'JUN' : 'JAN', '2024'); c.restore(); },
-        (c, lt) => card(c, 'A YEAR AFTER THE PLEDGE', lt, { at: tJa + .3, x: 980, y: 380, px: 30, rot: 2, until: tSi }),
+        (c, lt) => { const a = pop(lt, tJa, .35); if (a <= 0) return; c.save(); c.translate(1400, 230); c.scale(a, a); cal5(c, 0, 0, .8, lt > tFi + .5 ? 'JUN' : 'JAN', '2024'); c.restore(); },
+        (c, lt) => card(c, 'A YEAR AFTER THE PLEDGE', lt, { at: tJa + .3, x: 1360, y: 370, px: 30, rot: 2, until: tSi }),
         (c, lt) => card(c, '5 MONTHS LATER', lt, { at: tFi, x: 560, y: 260, px: 40, rot: -2, bg: GOLD, until: 99 }),
         (c, lt) => card(c, 'LOGAN SUED COFFEEZILLA', lt, { at: tSd + .2, x: 560, y: 370, px: 38, rot: 1.5, bg: '#e2342e', color: '#fff', until: 99 })];
       S.D.sfx = [[tBu - .3, 'whoosh', .35], [tBu, 'paper', .3], [tJa, 'pop', .2], [tSi - .3, 'scrape', .2], [tSu, 'alarm', .08], [tFi, 'tick', .3], [tFi + .5, 'paper', .3], [tSd - .3, 'whoosh', .3], [tSd, 'thud', .55], [tDe, 'drum', .2]]; } },
 
   // 5.04 courtroom: judge at the bench, gavel; buyers deflate; PUFFERY dictionary card; the bill prints BUYERS: NOTHING
-  { plate: 'courtroom', cam: { z: [1.12, 1.28], x: [1280, 1220], y: [760, 780] }, bed: [['hum_loop', .08], ['crowd_loop', .05]], light: { dir: -1, key: 'rgba(255,230,190,.14)' },
+  { plate: 'courtroom', cam: { z: [1.3, 1.46], x: [1150, 1080], y: [890, 900] }, bed: [['hum_loop', .08], ['crowd_loop', .05]], light: { dir: -1, key: 'rgba(255,230,190,.14)' },
     init: S => { const tCo = at(S, 'court.'), tTw = at(S, 'twenty-five'), tJu = at(S, 'judge'), tTh = at(S, 'threw'), tOu = at(S, 'out.'), tPu = at(S, 'puffery.'), tBo = at(S, 'boasting'), tRe = at(S, 'rely'), FL = 1290, BY = 900;
       const bang = lt => [tOu - .1, tPu].reduce((m, t) => Math.max(m, 1 - Math.abs(lt - t) / .2), 0);
       S.D.live = [(c, lt) => { TW.glow(c, 1280, 500, 700, '255,230,190', .12 + .03 * Math.sin(lt)); dust(c, lt, 30, '255,230,200', 300, 2000, 200, 1000); }];
       S.D.figs = [{ x: 1280, y: BY + 10, s: 1.7, ...LJ.JUDGE(), pose: 'sit', facing: 1, mood: 'neutral', anim: (o, lt) => { const b = bang(lt); o.hold = GAVEL(1.5); o.arms = () => ({ shR: 40 + 60 * (1 - b), elR: -90 + 50 * b }); if (lt > tPu) o.mood = 'smug'; } },
-        ...[0, 1, 2].map(k => ({ x: 360 + k * 230, y: FL, s: 1.45, ...LJ.BUYER(k), pose: 'stand', facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.3 + k) * 2; if (lt > tOu) { o.mood = 'sad'; o.lean = 10 + k * 3; o.y = FL; } if (lt > tPu) o.pose = 'shrug'; if (lt > tBo) { o.pose = 'stand'; o.mood = 'sad'; } } }))];
+        ...[0, 1, 2].map(k => ({ x: 330 + k * 260, y: FL, s: 1.9, ...LJ.BUYER(k), pose: 'stand', facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.3 + k) * 2; if (lt > tOu) { o.mood = 'sad'; o.lean = 10 + k * 3; o.y = FL; } if (lt > tPu) o.pose = 'shrug'; if (lt > tBo) { o.pose = 'stand'; o.mood = 'sad'; } } }))];
       S.D.front = [(c, lt) => { c.fillStyle = '#6a4226'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, 1020, BY - 140, 520, 200, 8); c.fill(); c.stroke(); c.fillStyle = '#7a5030'; c.fillRect(1030, BY - 140, 500, 26); TW.txt(c, 'U.S. DISTRICT COURT', 1280, BY - 40, 30, '#f2d890', 'center', 'Anton'); if (bang(lt) > .6) TW.sparkle(c, 1360, BY - 150, lt * 3, .8); },
         (c, lt) => ntag(c, 1280, 1010, 'FEDERAL JUDGE · TEXAS', nameOn(lt, tJu, 3), { px: 30 })];
       S.D.over = [title(S, 'THE RULING'), bill(B5(tRe)), (c, lt) => dateTag(c, '2025', 200, 110, lt, tTw, 48),
-        (c, lt) => card(c, 'BUYERS v. LOGAN PAUL', lt, { at: .4, x: 560, y: 260, px: 36, rot: -2, until: tTh }), (c, lt) => card(c, 'CASE THROWN OUT', lt, { at: tTh, x: 560, y: 260, px: 42, rot: 2, bg: '#e2342e', color: '#fff', until: tPu - .2 }),
-        (c, lt) => { const u = E.out(K.seg(lt, tPu - .3, tPu + .4)); if (u <= 0) return; c.save(); c.translate(560, 330); c.scale(1, u); c.fillStyle = '#fbf6e8'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -330, -110, 660, 220, 10); c.fill(); c.stroke(); txt(c, 'PUFFERY (n.)', -300, -60, 46, INK, 'left', 'Anton'); txt(c, 'HYPE, NOT A PROMISE.', -300, 6, 34, '#b0201a', 'left', 'Anton'); txt(c, 'no reasonable buyer should rely on it', -300, 60, 26, '#555', 'left', 'Oswald'); c.restore(); PR.tag(c, 790, 230, .6, 'court', tPu + .3, lt); }];
+        (c, lt) => card(c, 'BUYERS v. LOGAN PAUL', lt, { at: .4, x: 560, y: 220, px: 36, rot: -2, until: tTh }), (c, lt) => card(c, 'CASE THROWN OUT', lt, { at: tTh, x: 560, y: 220, px: 42, rot: 2, bg: '#e2342e', color: '#fff', until: tPu - .2 }),
+        (c, lt) => { const u = E.out(K.seg(lt, tPu - .3, tPu + .4)); if (u <= 0) return; c.save(); c.translate(560, 240); c.scale(1, u); c.fillStyle = '#fbf6e8'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -330, -110, 660, 220, 10); c.fill(); c.stroke(); txt(c, 'PUFFERY (n.)', -300, -60, 46, INK, 'left', 'Anton'); txt(c, 'HYPE, NOT A PROMISE.', -300, 6, 34, '#b0201a', 'left', 'Anton'); txt(c, 'no reasonable buyer should rely on it', -300, 60, 26, '#555', 'left', 'Oswald'); c.restore(); PR.tag(c, 790, 140, .6, 'court', tPu + .3, lt); }];
       S.D.sfx = [[tCo, 'creak', .2], [tTw, 'pop', .2], [tJu, 'pop', .15], [tOu - .1, 'thud', .55], [tOu + .1, 'crowd_loop', .2], [tPu - .3, 'paper', .35], [tPu, 'thud', .45], [tBo, 'breath', .25], [tRe, 'paper', .35], [tRe + .2, 'stamp', .3]]; } },
 
   // 5.05 vlog room: Logan reads the ruling off his phone, laughing; gold FAVOURITE QUOTE stars pop; ring light pulses
-  { plate: 'creator_room', cam: { z: [1.16, 1.34], x: [1360, 1300], y: [780, 790] }, bed: [['hum_loop', .1]], light: { dir: 1, key: 'rgba(220,170,255,.16)' },
+  { plate: 'creator_room', cam: { z: [1.74, 1.9], x: [1360, 1300], y: [850, 860] }, bed: [['hum_loop', .1]], light: { dir: 1, key: 'rgba(220,170,255,.16)' },
     init: S => { const tRu = at(S, 'ruling'), tVl = at(S, 'vlog.'), tFa = at(S, 'favourite'), tAr = at(S, 'argument'), tNo = at(S, 'nobody'), tLo = at(S, 'loved'), FL = 1200, SY = 1000;
       S.D.live = [(c, lt) => { TW.glow(c, 2300, 500, 400, '255,255,255', .18 + .14 * Math.max(0, Math.sin(lt * 2.5))); TW.glow(c, 1300, 500, 900, '170,90,255', .1); dust(c, lt, 30, '230,200,255', 600, 1600, 200, 900); chair5(c, 1300, SY, FL, 1, 1); }];
       S.D.figs = [{ x: 1300, y: SY, s: 1.4, ...LJ.LOGAN(), pose: 'sit', facing: 1, mood: 'happy', hold: HPHONE(1.1), anim: (o, lt) => { o.arms = () => ({ shR: 60, elR: -110 }); const l = lt > tFa ? Math.sin(lt * 14) * 3 : 0; o.lean = Math.sin(lt * 1.3) * 2 + l; if (lt > tFa) o.mood = 'happy'; if (lt > tLo) { o.pose = 'sit'; o.arms = () => ({ shR: 60, elR: -110, shL: -100, elL: -40 }); } } }];
@@ -150,6 +151,8 @@ window.SHOTS = [
         (c, lt) => { const a = E.out(K.seg(lt, tAr - .2, tAr + .3)); if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(40,40,48,.85)'; rr(c, 560, 780, 800, 70, 12); c.fill(); txt(c, "WINNING ARGUMENT: DON'T BELIEVE HIM", 960, 816, 36, '#e8e8ee', 'center', 'Anton'); c.restore(); }];
       S.D.sfx = [[tRu, 'paper', .2], [tVl, 'camera_shutter', .25], ...[0, 1, 2, 3, 4, 5].map(k => [tFa + k * .35, 'pop', .2]), [tFa + .2, 'chime', .2], [tAr, 'tension', .2], [tNo, 'pop', .15], [tLo, 'swell', .25]]; } }
 ];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
 const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
 A.build(); K.boot();
 </script></body></html>

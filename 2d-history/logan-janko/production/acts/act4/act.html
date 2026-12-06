@@ -7,12 +7,13 @@
 <script src="timing.js"></script>
 <script>
 const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // LJ: short dissolves (long ones double-expose characters)
 const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
 const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
 const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
 const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.shots.length - 1]; T.shots.push({ i: T.shots.length, start: last.end, end: last.end + secs, vo_start: last.end, vo_end: last.end, text: '' }); T.dur = last.end + secs; };
 // LJ act 4 - The Closet: Mark Dohner's closet + $1,000, the gym screenshot, the $60-70M group chat, the $100M exit that wasn't, blame. Plates: bedroom (TODO plate closet), studio (TODO plate gym), chart, boardroom.
-for (const n of ['closet', 'gym', 'chart', 'boardroom']) K.load(n, PL + n + '.jpg');
+for (const n of ['closet', 'gym', 'chart', 'boardroom', 'kitchen_night']) K.load(n, PL + n + '.jpg');
 // ---- shared helpers copied from jack-doherty/production/acts/_helpers/helpers.js ----
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
@@ -75,31 +76,42 @@ const chair4 = (c, x, seatY, FL, s = 1, f = 1) => { c.fillStyle = '#18181e'; c.s
 const folder4 = (c, x, y, s, rot, txt1) => { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.fillStyle = '#d8b060'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -150, -95, 300, 190, 6); c.fill(); c.stroke(); c.fillStyle = '#c89a48'; rr(c, -150, -115, 110, 26, 6); c.fill(); c.stroke(); txt(c, 'DEAL', 0, -40, 30, '#5a3a12', 'center', 'Anton'); txt(c, txt1, 0, 20, 38, INK, 'center', 'Anton'); c.restore(); };
 const partners4 = (c, lt, x0, FL, push) => { for (let k = 0; k < 3; k++) { const x = x0 + k * 170, b = Math.sin(lt * 1.6 + k) * 4; c.fillStyle = `rgba(14,14,22,${.88})`; c.beginPath(); c.arc(x, FL - 470 + b, 60, 0, 7); c.fill(); c.beginPath(); c.moveTo(x - 110, FL); c.lineTo(x - 100, FL - 380 + b); c.quadraticCurveTo(x, FL - 430 + b, x + 100, FL - 380 + b); c.lineTo(x + 110, FL); c.fill(); if (k === 0) { c.strokeStyle = 'rgba(14,14,22,.88)'; c.lineWidth = 34; c.lineCap = 'round'; c.beginPath(); c.moveTo(x - 80, FL - 340); c.lineTo(x - 160 - 120 * push, FL - 330); c.stroke(); } c.fillStyle = 'rgba(255,255,255,.75)'; c.beginPath(); c.arc(x - 20, FL - 476 + b, 6, 0, 7); c.arc(x + 20, FL - 476 + b, 6, 0, 7); c.fill(); } };
 
+// group-chat phone (screen space) + bokeh for 4.02
+const bokeh4 = (c, lt) => { for (let k = 0; k < 18; k++) { const x = (k * 397) % 2560, y = 250 + (k * 211) % 700, r = 30 + (k * 37) % 50, col = ['255,190,120', '120,180,255', '255,120,200'][k % 3]; c.fillStyle = `rgba(${col},${.08 + .05 * Math.sin(lt * 1.3 + k)})`; c.beginPath(); c.arc(x + Math.sin(lt * .3 + k) * 20, y, r, 0, 7); c.fill(); } };
+const chatPhone4 = (c, x, y, lt, T) => { const W = 440, H = 720; c.save(); c.translate(x, y); c.fillStyle = 'rgba(0,0,0,.4)'; rr(c, -W / 2 + 10, -H / 2 + 14, W, H, 46); c.fill(); c.fillStyle = '#16161c'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, -W / 2, -H / 2, W, H, 46); c.fill(); c.stroke(); c.fillStyle = '#f1f1f6'; rr(c, -W / 2 + 16, -H / 2 + 16, W - 32, H - 32, 34); c.fill();
+  c.fillStyle = '#dfe0ea'; rr(c, -W / 2 + 16, -H / 2 + 16, W - 32, 104, 34); c.fill(); c.fillRect(-W / 2 + 16, -H / 2 + 80, W - 32, 40); [-34, 0, 34].forEach((d, i) => { c.fillStyle = ['#7a5af0', '#e2a030', '#3ab05a'][i]; c.beginPath(); c.arc(d, -H / 2 + 54, 18, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 3; c.stroke(); }); txt(c, 'THE BOYS (GROUP)', 0, -H / 2 + 98, 26, INK, 'center', 'Anton');
+  let yy = -H / 2 + 150; const pop4 = t => E.back(K.seg(lt, t, t + .3));
+  const msg = (t, text, px = 32) => { const a = pop4(t); if (a <= 0) { return; } c.save(); c.translate(-W / 2 + 34, yy); c.scale(a, a); txt(c, 'LOGAN', 6, 0, 20, '#7a5af0', 'left', 'Anton'); c.font = `${px}px Anton`; const w = c.measureText(text).width + 36; c.fillStyle = '#fff'; c.strokeStyle = '#c8c8d4'; c.lineWidth = 2; rr(c, 0, 14, w, px + 24, 20); c.fill(); c.stroke(); txt(c, text, 18, 14 + (px + 24) / 2 + 2, px, INK, 'left', 'Anton'); c.restore(); yy += px + 60; };
+  msg(T[0], 'look at this');
+  { const a = pop4(T[1]); if (a > 0) { c.save(); c.translate(-W / 2 + 34, yy); c.scale(a, a); c.fillStyle = '#0e2a1a'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, 0, 0, 330, 170, 18); c.fill(); c.stroke(); c.strokeStyle = '#4ad86a'; c.lineWidth = 5; c.beginPath(); for (let i = 0; i <= 10; i++) { const px = 20 + i * 29, py = 150 - i * 9 - Math.sin(i * 1.7) * 10; i ? c.lineTo(px, py) : c.moveTo(px, py); } c.stroke(); txt(c, '$60-70M', 165, 60, 58, '#fff', 'center', 'Anton'); txt(c, '· ONE MONTH ·', 165, 116, 30, '#7cf0a0', 'center', 'Anton'); c.restore(); yy += 196; } }
+  msg(T[2], 'PRIME. ONE MONTH.', 34);
+  { const a = pop4(T[3]); if (a > 0) { c.save(); c.globalAlpha = Math.min(1, a); c.translate(W / 2 - 34, yy + 6); c.font = '24px Oswald'; const w = c.measureText('George: $5k/mo').width + 28; c.fillStyle = '#c4c4cc'; rr(c, -w, 0, w, 40, 16); c.fill(); txt(c, 'George: $5k/mo', -w / 2, 21, 24, '#55555f', 'center', 'Oswald'); c.restore(); } }
+  c.restore(); TW.glow(c, x, y, 300, '200,220,255', .08); };
 window.SHOTS = [
   // 4.00 closet (stand-in bedroom): the closet doors slide open, Mark sits on an air mattress among hanging clothes
-  { plate: 'closet', cam: { z: [1.2, 1.36], x: [1240, 1320], y: [820, 850] }, bed: [['night_loop', .1], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,226,180,.16)' },
+  { plate: 'closet', cam: { z: [1.62, 1.78], x: [1240, 1320], y: [930, 950] }, bed: [['night_loop', .1], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,226,180,.16)' },
     init: S => { const tFi = at(S, 'first.'), tMa = at(S, 'Mark'), tTh = at(S, 'thousand'), tRe = at(S, 'rent'), tBe = at(S, 'bedroom'), tAi = at(S, 'mattress'), tCl = at(S, 'closet.'), FL = 1250;
       const open = lt => E.io(K.seg(lt, tFi - .4, tMa - .1)), sq = lt => Math.max(0, Math.sin((lt - tAi) * 14)) * Math.exp(-Math.max(0, lt - tAi) * 3) * (lt > tAi ? 1 : 0);
       S.D.live = [(c, lt) => { dust(c, lt, 26, '255,230,190', 600, 1400, 300, 900);
-          mattress4(c, 960, 1640, FL, lt, sq(lt));
+          c.fillStyle='rgba(0,0,0,.35)';c.beginPath();c.ellipse(1300,FL+4,380,22,0,0,7);c.fill(); mattress4(c, 960, 1640, FL, lt, sq(lt)); c.fillStyle='rgba(0,0,0,.18)'; rr(c,965,FL-30,670,26,14); c.fill();
           // phone charging on the floor
           c.strokeStyle = '#eee'; c.lineWidth = 3; c.beginPath(); c.moveTo(1800, 1180); c.quadraticCurveTo(1760, FL, 1700, FL - 8); c.stroke(); c.fillStyle = '#16161c'; c.fillRect(1650, FL - 14, 60, 12); c.fillStyle = `rgba(80,255,120,${.5 + .5 * Math.sin(lt * 4)})`; c.fillRect(1700, FL - 12, 6, 6); }];
       S.D.figs = [{ x: 1290, y: FL - 30, low: 0, s: 2.1, ...LJ.MARK(), pose: 'sit', facing: 1, mood: 'neutral', anim: (o, lt) => { o.low = 70; o.y = FL - 30 + sq(lt) * 8; o.lean = Math.sin(lt * 1.2) * 2; if (lt > tMa) o.mood = 'happy'; if (lt > tBe) { o.mood = 'neutral'; o.facing = -1; } if (lt > tCl) o.mood = 'sad'; o.arms = () => ({ shL: 30, elL: -70, shR: 34, elR: -70 }); } }];
       // the doors slide in front of the figure so he is revealed (no pop-in)
       S.D.front = [(c, lt) => { const u = open(lt); if (u >= 1) return; const X0 = 760, X1 = 1840, dw = (X1 - X0) / 2; for (const s of [-1, 1]) { const x = s < 0 ? X0 - dw * u : X0 + dw + dw * u; c.save(); c.beginPath(); c.rect(X0, 200, X1 - X0, 1050); c.clip(); c.fillStyle = '#d8d0c0'; c.strokeStyle = INK; c.lineWidth = 6; c.fillRect(x, 200, dw, 1050); c.strokeRect(x, 200, dw, 1050); c.fillStyle = '#9a8a6a'; c.fillRect(s < 0 ? x + dw - 40 : x + 24, 760, 16, 90); c.restore(); } },
-        (c, lt) => ntag(c, 1290, 560, 'MARK DOHNER', nameOn(lt, tMa, 3.6), { px: 34 })];
+        (c, lt) => ntag(c, 1290, 700, 'MARK DOHNER', nameOn(lt, tMa, 3.6), { px: 34 })];
       S.D.over = [title(S, 'THE CLOSET'), bill(B4(tTh)),
         (c, lt) => { const a = pop(lt, tTh - .3, .35); if (a <= 0 || lt > tBe + .2) return; c.save(); c.translate(380, 330); c.scale(a, a); c.fillStyle = '#fbf6e8'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -230, -80, 460, 160, 14); c.fill(); c.stroke(); counter(c, 0, -14, 64, 1000 * E.out(K.seg(lt, tTh - .3, tTh + .6))); txt(c, 'A MONTH', 0, 50, 30, '#555', 'center', 'Anton'); c.restore(); claim(c, 380, 450, .8, 'MARK', lt, tTh + .2); },
         (c, lt) => card(c, 'RENT: COVERED', lt, { at: tRe, x: 380, y: 560, px: 36, rot: 2, until: tBe + .2 }),
-        (c, lt) => card(c, 'BEDROOM: AN AIR MATTRESS IN A CLOSET', lt, { at: tAi - .2, x: 760, y: 270, px: 36, rot: -1.5, bg: '#e2342e', color: '#fff', until: 99 }),
-        (c, lt) => claim(c, 760, 360, .8, 'MARK', lt, tAi + .1)];
+        (c, lt) => card(c, 'BEDROOM: AN AIR MATTRESS IN A CLOSET', lt, { at: tAi - .2, x: 560, y: 150, px: 36, rot: -1.5, bg: '#e2342e', color: '#fff', until: 99 }),
+        (c, lt) => claim(c, 560, 230, .8, 'MARK', lt, tAi + .1)];
       S.D.sfx = [[tFi - .4, 'scrape', .4], [tMa, 'pop', .2], [tTh - .3, 'coins', .3], [tTh + .3, 'paper', .2], [tRe, 'pop', .2], [tAi - .1, 'creak', .45], [tAi + .2, 'creak', .3], [tCl, 'thud', .2]]; } },
 
   // 4.01 gym (stand-in studio): Logan tilts a phone toward Mark between sets; sales bars spike; 'I'M THE REASON YOU'RE HERE'
   { plate: 'gym', cam: { z: [1.2, 1.36], x: [1260, 1340], y: [840, 860] }, bed: [['hum_loop', .08], ['office_loop', .05]], light: { dir: 1, key: 'rgba(255,240,210,.16)' },
     init: S => { const tSh = at(S, 'showed'), tGy = at(S, 'gym.'), tMi = at(S, 'million'), tTh = at(S, 'three'), tRe = at(S, 'reminded'), tRs = at(S, 'reason'), FL = 1250;
       S.D.live = [(c, lt) => { dust(c, lt, 30, '255,240,210', 0, 2560, 300, 1000); TW.glow(c, 1380, 520, 380, '255,250,220', .18 + .04 * Math.sin(lt * 1.3)); }];
-      S.D.figs = [{ x: 960, y: FL, s: 2.3, ...LJ.MARK(), pose: 'stand', facing: 1, mood: 'neutral', hold: DUMB(2.2), anim: (o, lt) => { const rep = lt < tSh ? Math.sin(lt * 4) : 0; o.arms = () => ({ shR: 20 + rep * 10, elR: -60 - rep * 60 }); o.lean = Math.sin(lt * 1.3) * 2; if (lt > tMi) o.mood = 'shocked'; if (lt > tRe) { o.mood = 'worried'; o.lean = -4; } } },
+      S.D.figs = [{ x: 960, y: FL, s: 2.3, ...LJ.MARK(), pose: 'stand', facing: 1, mood: 'neutral', hold: DUMB(1.5), anim: (o, lt) => { const rep = lt < tSh ? Math.sin(lt * 4) : 0; o.arms = () => ({ shR: 20 + rep * 10, elR: -60 - rep * 60 }); o.lean = Math.sin(lt * 1.3) * 2; if (lt > tMi) o.mood = 'shocked'; if (lt > tRe) { o.mood = 'worried'; o.lean = -4; } } },
         { x: 1600, y: FL, s: 2.4, ...LJ.LOGAN('young'), pose: 'stand', facing: -1, mood: 'smug', hold: HPHONE(1.4, '#3ae87a'), walk: { x0: 2400, x1: 1600, t0: .1, dur: Math.max(.8, tSh - .3) }, anim: (o, lt) => { if (o.pose === 'walk') return; const u = E.io(K.seg(lt, tSh, tSh + .5)); o.arms = () => ({ shR: 30 + 60 * u, elR: -80 + 60 * u }); o.lean = -4 * u + Math.sin(lt * 1.5) * 1.5; if (lt > tRe) { o.pose = 'point'; o.mood = 'smug'; o.arms = null; } } }];
       S.D.over = [title(S, 'THE GYM'), bill(B4(null), { alpha: .85 }), (c, lt) => dateTag(c, 'VLOGGING DAYS', 260, 100, lt, .4, 36, tMi),
         (c, lt) => { if (lt > tRe - .2) return; salesPhone4(c, 960, 180, .95, lt, tGy - .3, tTh); },
@@ -109,25 +121,27 @@ window.SHOTS = [
       S.D.sfx = [[.1, 'footsteps', .3], [.6, 'thud', .3], [1.4, 'thud', .25], [tSh, 'whoosh_soft', .3], [tGy - .3, 'pop', .25], [tMi, 'coins', .3], [tTh, 'chime', .2], [tTh + .3, 'chime', .2], [tTh + .6, 'chime', .25], [tRe, 'thud', .3], [tRs - .3, 'pop', .3]]; } },
 
   // 4.02 group chat: Logan's screenshot bubble $60-70M ONE MONTH vs George's grey $5k/mo bubble; the gap stretches
-  { plate: 'chart', cam: { z: [1.06, 1.22], x: [1240, 1320], y: [720, 740] }, bed: [['hum_loop', .1], ['typing', .05]], light: { dir: 1, key: 'rgba(120,180,255,.12)' },
+  { plate: 'kitchen_night', cam: { z: [1.06, 1.22], x: [1240, 1320], y: [720, 740] }, bed: [['hum_loop', .1], ['typing', .05]], light: { dir: 1, key: 'rgba(120,180,255,.12)' },
     init: S => { const tYe = at(S, 'Years'), tDr = at(S, 'dropped'), tGr = at(S, 'group'), tPr = at(S, 'Prime'), tSi = at(S, 'sixty'), tSe = at(S, 'seventy'), tMo = at(S, 'month.'), tPd = at(S, 'proud'), tGe = at(S, 'George'), tFv = at(S, 'five');
-      S.D.live = [(c, lt) => { dust(c, lt, 50, '140,200,255', 0, 2560, 100, 1300); TW.glow(c, 1280, 700, 1100, '90,150,255', .16 + .04 * Math.sin(lt * 1.5)); c.strokeStyle = 'rgba(120,190,255,.25)'; c.lineWidth = 3; for (let k = 0; k < 6; k++) { c.beginPath(); for (let x = 0; x <= 2560; x += 80) { const y = 300 + k * 160 + Math.sin(x * .004 + lt * .8 + k) * 40; x ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); } }];
+      S.D.live = [(c, lt) => { c.save(); c.filter = 'blur(5px) brightness(.6)'; c.drawImage(K.imgs.kitchen_night, 0, 0, 2560, 1440); c.restore(); c.fillStyle = 'rgba(10,16,40,.35)'; c.fillRect(0, 0, 2560, 1440); bokeh4(c, lt); dust(c, lt, 30, '140,200,255', 0, 2560, 100, 1300); TW.glow(c, 1280, 700, 1100, '90,150,255', .16 + .04 * Math.sin(lt * 1.5)); c.strokeStyle = 'rgba(120,190,255,.25)'; c.lineWidth = 3; for (let k = 0; k < 6; k++) { c.beginPath(); for (let x = 0; x <= 2560; x += 80) { const y = 300 + k * 160 + Math.sin(x * .004 + lt * .8 + k) * 40; x ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); } }];
+      S.D.figs = [{ x: 1760, y: 1100, s: 1.8, ...LJ.GEORGE(), pose: 'stand', facing: -1, mood: 'happy', hold: HPHONE(1.3, '#9ad8ff'), anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; o.arms = () => ({ shR: 40, elR: -95 + Math.sin(lt * 6) * 4 }); if (lt > tSi) o.mood = 'shocked'; if (lt > tGe) { o.mood = 'sad'; o.lean = 6; } } }];
+      S.D.live.push((c, lt) => { c.fillStyle = 'rgba(0,0,0,.4)'; c.beginPath(); c.ellipse(1760, 1104, 150, 16, 0, 0, 7); c.fill(); TW.glow(c, 1700, 820, 160, '150,210,255', .25 + .1 * Math.sin(lt * 5)); });
       S.D.over = [title(S, 'THE GROUP CHAT'), bill(B4(null), { alpha: .85 }), (c, lt) => dateTag(c, 'YEARS LATER', 230, 110, lt, tYe, 38),
-        (c, lt) => { const a = E.out(K.seg(lt, tYe - .2, tYe + .4)); if (a <= 0) return; c.save(); c.translate(0, (1 - a) * 700); KS.phone(c, 470, 520, .92, [{ from: 'LOGAN', text: 'look at this', t: tDr }, { from: 'LOGAN', text: '[screenshot]', t: tGr }, { from: 'LOGAN', text: 'ONE MONTH', t: tPr + .3 }, { from: 'GEORGE', side: 'r', text: 'congrats bro', t: tPd + .4 }], lt, { title: 'THE BOYS' }); c.restore(); },
-        (c, lt) => { const a = E.back(K.seg(lt, tGr, tGr + .45)); shotCard4(c, 1060, 330, .95, a, lt); },
-        (c, lt) => { if (lt < tSi - .2) return; c.save(); c.globalAlpha = K.seg(lt, tSi - .2, tSi); const v = 60e6 + 10e6 * E.out(K.seg(lt, tSe - .2, tMo)); counter(c, 1060, 560, 70, v * E.out(K.seg(lt, tSi - .2, tSi + .6))); c.restore(); },
-        (c, lt) => card(c, 'PROUD OF THE BUSINESS', lt, { at: tPd - .1, x: 1060, y: 660, px: 34, rot: -2, bg: GOLD, until: tGe + .1 }),
+        (c, lt) => { const a = E.out(K.seg(lt, tYe - .2, tYe + .4)); if (a <= 0) return; c.save(); c.translate(0, (1 - a) * 700); chatPhone4(c, 330, 505, lt, [tDr, tGr, tPr + .3, tGe]); c.restore(); },
+        (c, lt) => { const a = E.back(K.seg(lt, tGr, tGr + .45)); shotCard4(c, 860, 330, .95, a, lt); },
+        (c, lt) => { if (lt < tSi - .2) return; c.save(); c.globalAlpha = K.seg(lt, tSi - .2, tSi); const v = 60e6 + 10e6 * E.out(K.seg(lt, tSe - .2, tMo)); counter(c, 860, 560, 70, v * E.out(K.seg(lt, tSi - .2, tSi + .6))); c.restore(); },
+        (c, lt) => card(c, 'PROUD OF THE BUSINESS', lt, { at: tPd - .1, x: 860, y: 660, px: 34, rot: -2, bg: GOLD, until: tGe + .1 }),
         (c, lt) => { // George's small grey bubble, pushed down as the gap stretches
-          const a = E.back(K.seg(lt, tGe - .2, tGe + .2)); if (a <= 0) return; const gap = 80 + 170 * E.io(K.seg(lt, tFv, tFv + 1.2)); const y = 560 + gap; c.save(); c.translate(1060, y); c.scale(a, a); c.fillStyle = '#d4d4dc'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, -140, -32, 280, 64, 22); c.fill(); c.stroke(); txt(c, 'George: $5k/mo', 0, 2, 30, '#3a3a44', 'center', 'Oswald'); c.restore();
-          c.strokeStyle = '#e2342e'; c.lineWidth = 5; c.beginPath(); c.moveTo(1300, 600); c.lineTo(1300, y); c.stroke(); for (const yy of [600, y]) { c.beginPath(); c.moveTo(1280, yy); c.lineTo(1320, yy); c.stroke(); } claim(c, 1500, y, .7, 'GEORGE', lt, tFv); }];
+          const a = E.back(K.seg(lt, tGe - .2, tGe + .2)); if (a <= 0) return; const gap = 80 + 170 * E.io(K.seg(lt, tFv, tFv + 1.2)); const y = 560 + gap; c.save(); c.translate(860, y); c.scale(a, a); c.fillStyle = '#d4d4dc'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, -140, -32, 280, 64, 22); c.fill(); c.stroke(); txt(c, 'George: $5k/mo', 0, 2, 30, '#3a3a44', 'center', 'Oswald'); c.restore();
+          c.strokeStyle = '#e2342e'; c.lineWidth = 5; c.beginPath(); c.moveTo(1100, 600); c.lineTo(1100, y); c.stroke(); for (const yy of [600, y]) { c.beginPath(); c.moveTo(1080, yy); c.lineTo(1120, yy); c.stroke(); } claim(c, 860, y + 64, .7, 'GEORGE', lt, tFv); }];
       S.D.sfx = [[tYe, 'whoosh_soft', .3], [tDr, 'pop', .25], [tGr, 'camera_shutter', .3], [tPr + .3, 'pop', .2], [tSi - .2, 'coins_cascade', .3], [tMo, 'chime', .25], [tPd, 'pop', .2], [tPd + .4, 'pop', .15], [tGe - .2, 'pop', .2], [tFv, 'scrape', .3]]; } },
 
   // 4.03 boardroom: Logan and KSI at the end of the long table; a $100,000,000+ deal folder slides across and shadowy partners push it back
-  { plate: 'boardroom', cam: { z: [1.18, 1.34], x: [1180, 1300], y: [880, 900] }, bed: [['office_loop', .08], ['city_loop', .05]], light: { dir: 1, key: 'rgba(200,210,255,.14)' },
+  { plate: 'boardroom', cam: { z: [1.74, 1.9], x: [960, 1080], y: [1010, 1030] }, bed: [['office_loop', .08], ['city_loop', .05]], light: { dir: 1, key: 'rgba(200,210,255,.14)' },
     init: S => { const tIt = at(S, 'itself'), tTw = at(S, 'twenty-six'), tKs = at(S, 'KSI'), tPa = at(S, 'passed'), tHu = at(S, 'hundred'), tPt = at(S, 'partners'), tSe = at(S, 'sell.'), tTr = at(S, 'trusted'), tPr = at(S, 'price.'), FL = 1340, SY = 1130;
-      const fx = lt => { const inn = E.io(K.seg(lt, tPa - .3, tHu)), back = E.io(K.seg(lt, tSe - .4, tSe + .5)); return 2150 - 600 * inn + 900 * back; };
+      const fx = lt => { const inn = E.io(K.seg(lt, tPa - .3, tHu)), back = E.io(K.seg(lt, tSe - .4, tSe + .5)); return 2050 - 650 * inn + 700 * back; };
       S.D.live = [(c, lt) => { TW.glow(c, 1280, 600, 900, '170,180,255', .1 + .03 * Math.sin(lt)); for (let k = 0; k < 18; k++) { const a = .3 + .3 * Math.sin(lt * 2 + k * 1.3); TW.glow(c, 200 + (k * 173) % 2200, 420 + (k * 97) % 300, 16, '255,230,150', a * .5); }
-          chair4(c, 760, SY, FL, 1, 1); chair4(c, 1060, SY, FL, 1, 1); partners4(c, lt, 1950, FL, E.io(K.seg(lt, tSe - .4, tSe + .2)) - E.io(K.seg(lt, tSe + .4, tSe + 1)));
+          chair4(c, 760, SY, FL, 1, 1); chair4(c, 1060, SY, FL, 1, 1); partners4(c, lt, 1560, FL, E.io(K.seg(lt, tSe - .4, tSe + .2)) - E.io(K.seg(lt, tSe + .4, tSe + 1)));
           // our own long table front edge over the plate table
           c.fillStyle = '#3a2618'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(1180, 1000); c.lineTo(2500, 1000); c.lineTo(2500, 1040); c.lineTo(1180, 1040); c.closePath(); c.fill(); c.stroke(); c.fillRect(1220, 1040, 30, FL - 1040); c.fillRect(2420, 1040, 30, FL - 1040);
           if (lt > tPa - .4) folder4(c, fx(lt), 990, .9, Math.sin(lt * 3) * .02, '$100,000,000+'); }];
@@ -135,22 +149,24 @@ window.SHOTS = [
         { x: 1060, y: SY, s: 1.45, ...LJ.KSI(), pose: 'sit', facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.4 + 1) * 2; if (lt > tHu) o.mood = 'happy'; if (lt > tSe) o.mood = 'worried'; if (lt > tPr) o.mood = 'sad'; } }];
       S.D.front = [(c, lt) => ntag(c, 1060, 640, 'KSI', nameOn(lt, tKs, 2.6), { px: 30 })];
       S.D.over = [title(S, "THE EXIT THAT WASN'T"), bill(B4(null), { alpha: .85 }), (c, lt) => dateTag(c, '2026', 240, 110, lt, tTw, 44),
-        (c, lt) => { const a = pop(lt, tHu - .3, .4); if (a <= 0 || lt > tSe + .6) return; c.save(); c.translate(1100, 300); c.scale(a, a); const v = 1e8 * E.out(K.seg(lt, tHu - .3, tHu + .8)) * (1 - .9 * E.io(K.seg(lt, tSe - .2, tSe + .5))); counter(c, 0, 0, 74, v); c.restore(); },
-        (c, lt) => card(c, "'MINIMUM $100 MILLION'", lt, { at: tHu + .4, x: 1100, y: 410, px: 38, rot: -2, bg: GOLD, until: tTr - .2 }), (c, lt) => { if (lt < tTr - .2) claim(c, 1100, 500, .75, 'LOGAN', lt, tHu + .6); },
-        (c, lt) => card(c, "PARTNERS: 'NO SALE'", lt, { at: tPt, x: 1420, y: 610, px: 34, rot: 2, until: tTr }),
-        (c, lt) => { const a = E.out(K.seg(lt, tTr - .3, tTr + .2)); if (a <= 0) return; c.save(); c.globalAlpha = a; LT.quote(c, 1250, 330, .72, 'WE TRUSTED THEM ... AND WE PAID THE PRICE', 'LOGAN PAUL'); c.restore(); claim(c, 1250, 490, .75, 'LOGAN', lt, tTr + .2); }];
+        (c, lt) => { const a = pop(lt, tHu - .3, .4); if (a <= 0 || lt > tSe + .6) return; c.save(); c.translate(1480, 520); c.scale(a, a); const v = 1e8 * E.out(K.seg(lt, tHu - .3, tHu + .8)) * (1 - .9 * E.io(K.seg(lt, tSe - .2, tSe + .5))); counter(c, 0, 0, 74, v); c.restore(); },
+        (c, lt) => card(c, "'MINIMUM $100 MILLION'", lt, { at: tHu + .4, x: 1480, y: 630, px: 38, rot: -2, bg: GOLD, until: tTr - .2 }), (c, lt) => { if (lt < tTr - .2) claim(c, 1480, 710, .75, 'LOGAN', lt, tHu + .6); },
+        (c, lt) => card(c, "PARTNERS: 'NO SALE'", lt, { at: tPt, x: 900, y: 140, px: 34, rot: 2, until: tTr }),
+        (c, lt) => { const a = E.out(K.seg(lt, tTr - .3, tTr + .2)); if (a <= 0) return; c.save(); c.globalAlpha = a; LT.quote(c, 1380, 600, .72, 'WE TRUSTED THEM ... AND WE PAID THE PRICE', 'LOGAN PAUL'); c.restore(); claim(c, 1380, 750, .75, 'LOGAN', lt, tTr + .2); }];
       S.D.sfx = [[tIt, 'whoosh_soft', .2], [tTw, 'pop', .2], [tPa - .3, 'scrape', .35], [tHu - .3, 'coins_cascade', .3], [tHu + .4, 'pop', .2], [tPt, 'tension', .2], [tSe - .4, 'scrape', .4], [tSe + .3, 'thud', .3], [tTr - .3, 'paper', .2], [tPr, 'drum', .25]]; } },
 
   // 4.04 boardroom closer: Logan stands and points to the side; a red arrow 'THEIR MISTAKE' zips off; the bill prints the charge
-  { plate: 'boardroom', cam: { z: [1.38, 1.54], x: [1560, 1470], y: [880, 900] }, bed: [['office_loop', .08]], light: { dir: -1, key: 'rgba(255,200,190,.14)' },
+  { plate: 'boardroom', cam: { z: [1.9, 2.06], x: [1360, 1280], y: [1160, 1170] }, bed: [['office_loop', .08]], light: { dir: -1, key: 'rgba(255,200,190,.14)' },
     init: S => { const tVe = at(S, 'version'), tPa = at(S, "partners'"), tFa = at(S, 'fault.'), FL = 1340;
-      S.D.live = [(c, lt) => { c.fillStyle = 'rgba(40,10,10,.18)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1300, 800, 700, '255,120,100', .1 + .04 * Math.sin(lt * 3)); partners4(c, lt, 2050, FL, 0); }];
+      S.D.live = [(c, lt) => { c.fillStyle = 'rgba(40,10,10,.18)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1300, 800, 700, '255,120,100', .1 + .04 * Math.sin(lt * 3)); partners4(c, lt, 1700, FL, 0); }];
       S.D.figs = [{ x: 1250, y: FL, s: 1.5, ...LJ.LOGAN(), pose: 'stand', facing: 1, mood: 'smug', anim: (o, lt) => { o.lean = Math.sin(lt * 1.5) * 2; if (lt > tVe - .4) o.pose = 'point'; if (lt > tFa) o.mood = 'happy'; } }];
-      S.D.front = [(c, lt) => { const u = K.seg(lt, tPa - .2, tPa + .7); if (u <= 0) return; const x = 1480 + 1300 * E.inn(u), y = 760; c.save(); c.translate(x, y); c.fillStyle = '#e2342e'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(-260, -36); c.lineTo(40, -36); c.lineTo(40, -76); c.lineTo(140, 0); c.lineTo(40, 76); c.lineTo(40, 36); c.lineTo(-260, 36); c.closePath(); c.fill(); c.stroke(); txt(c, 'THEIR MISTAKE', -100, 2, 34, '#fff', 'center', 'Anton'); c.restore(); }];
-      S.D.over = [title(S, 'BLAME'), bill(B4(null, [{ text: 'LOGAN: $100M -> CHARGED TO PARTNERS', t: tFa - .2, red: true }])), (c, lt) => claim(c, 560, 300, .9, 'LOGAN', lt, tVe),
-        (c, lt) => card(c, "'THEIR MISTAKE'", lt, { at: tPa, x: 560, y: 420, px: 44, rot: -2, bg: GOLD, until: 99 })];
+      S.D.front = [(c, lt) => { const u = K.seg(lt, tPa - .2, tPa + .7); if (u <= 0) return; const x = 1460 + 900 * E.inn(u), y = 1110; c.save(); c.translate(x, y); c.fillStyle = '#e2342e'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(-260, -36); c.lineTo(40, -36); c.lineTo(40, -76); c.lineTo(140, 0); c.lineTo(40, 76); c.lineTo(40, 36); c.lineTo(-260, 36); c.closePath(); c.fill(); c.stroke(); txt(c, 'THEIR MISTAKE', -100, 2, 34, '#fff', 'center', 'Anton'); c.restore(); }];
+      S.D.over = [title(S, 'BLAME'), bill(B4(null, [{ text: 'LOGAN: $100M -> CHARGED TO PARTNERS', t: tFa - .2, red: true }])), (c, lt) => claim(c, 360, 300, .9, 'LOGAN', lt, tVe),
+        (c, lt) => card(c, "'THEIR MISTAKE'", lt, { at: tPa, x: 360, y: 420, px: 44, rot: -2, bg: GOLD, until: 99 })];
       S.D.sfx = [[tVe - .4, 'whoosh_soft', .3], [tPa - .2, 'arrow', .45], [tPa + .5, 'arrow_hit', .3], [tFa - .2, 'paper', .35], [tFa, 'stamp', .3]]; } }
 ];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
 const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
 A.build(); K.boot();
 </script></body></html>

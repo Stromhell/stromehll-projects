@@ -7,6 +7,7 @@
 <script src="timing.js"></script>
 <script>
 const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // LJ: short dissolves (long ones double-expose characters)
 const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
 const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
 const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
@@ -74,11 +75,13 @@ const ribbon2 = (c, x0, y0, x1, y1, u, lt) => { if (u <= 0) return; const e = E.
 const ticket2 = (c, x, y, s, u, lt) => { if (u <= 0) return; const f = Math.cos(Math.PI * (1 - E.io(K.clamp(u)))); c.save(); c.translate(x, y); c.rotate(-.04); c.scale(s * Math.abs(f) + .01, s); const back = f < 0; c.fillStyle = back ? '#c8a060' : '#fbe7b8'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -230, -90, 460, 180, 16); c.fill(); c.stroke();
   if (!back) { c.setLineDash([10, 8]); c.beginPath(); c.moveTo(120, -90); c.lineTo(120, 90); c.stroke(); c.setLineDash([]); txt(c, '✈ BOARDING PASS', -50, -54, 22, '#8a5a1a', 'center', 'Oswald'); txt(c, 'OPEN MY SHOW', -50, 4, 46, '#b0201a', 'center', 'Anton'); txt(c, 'FROM: BOBBY', -50, 54, 22, INK, 'center', 'Oswald'); txt(c, 'ADMIT', 175, -14, 24, INK, 'center', 'Anton'); txt(c, 'ONE', 175, 20, 24, INK, 'center', 'Anton'); } c.restore(); };
 
+const tint = (c, col, a = .22) => { c.fillStyle = `rgba(${col},${a})`; c.fillRect(0, 0, 2560, 1440); };
+const monitor = (c, x, y, lt, label, col) => { c.save(); c.fillStyle = '#111'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, x - 150, y - 90, 300, 180, 10); c.fill(); c.stroke(); c.fillStyle = `rgba(${col},.35)`; c.fillRect(x - 135, y - 75, 270, 150); for (let j = 0; j < 5; j++) { c.fillStyle = 'rgba(255,255,255,.5)'; c.fillRect(x - 120, y - 60 + ((j * 30 + lt * 40) % 130), 70 + (j * 47) % 140, 8); } txt(c, label, x, y, 40, '#fff', 'center', 'Anton'); c.fillStyle = '#222'; c.fillRect(x - 10, y + 90, 20, 60); c.restore(); TW.glow(c, x, y, 200, col, .15); };
 window.SHOTS = [
   // 2.00 podcast, wide: four chairs; Bobby gestures wildly; George stands, drops his headphones and walks out left; his empty chair spins
-  { plate: 'podcast', cam: { z: [1.14, 1.3], x: [1300, 1200], y: [880, 900] }, bed: [['hum_loop', .1], ['crowd_loop', .03]], light: { dir: 1, key: 'rgba(255,140,230,.12)' },
+  { plate: 'podcast', cam: { z: [1.55, 1.75], x: [1420, 1360], y: [940, 955] }, bed: [['hum_loop', .1], ['crowd_loop', .03]], light: { dir: 1, key: 'rgba(255,140,230,.12)' },
     init: S => { const tNo = at(S, 'November'), tBo = at(S, 'Bobby'), tPa = at(S, 'Partway'), tSt = at(S, 'stood'), tWa = at(S, 'walked'), GX = 820;
-      S.D.live = [(c, lt) => { podDress(c, lt); mic(c, 1000, 905, lt); mic(c, 1350, 905, lt, 2); mic(c, 1700, 905, lt, 4);
+      S.D.live = [(c, lt) => { podDress(c, lt); c.save(); c.translate(1640, 720); c.scale(.6, .6); monitor(c, 0, 0, lt, 'LIVE', '255,80,80'); c.restore(); mic(c, 1000, 905, lt); mic(c, 1350, 905, lt, 2); mic(c, 1700, 905, lt, 4);
           chair(c, GX, SEAT2, FL2, lt > tSt + .2 ? (lt - tSt - .2) * 7 * Math.max(0, 1 - (lt - tSt - .2) / 6) : 0); chair(c, 1170, SEAT2, FL2); chair(c, 1520, SEAT2, FL2); chair(c, 1870, SEAT2, FL2); }];
       S.D.figs = [
         { x: GX, y: FL2, s: 1.42, ...LJ.GEORGE(), pose: 'sit', facing: 1, mood: 'neutral', walk: { x0: GX, x1: -420, t0: tSt + .7, dur: 2.6 }, anim: (o, lt) => { if (lt < tSt) { o.pose = 'sit'; o.y = SEAT2; o.lean = Math.sin(lt * 1.2) * 2; o.mood = lt > tPa ? 'worried' : 'neutral'; } else if (lt < tSt + .7) { o.pose = 'stand'; o.y = SEAT2 + (FL2 - SEAT2) * E.io(K.seg(lt, tSt, tSt + .5)); o.mood = 'sad'; } else o.mood = 'sad'; } },
@@ -88,22 +91,22 @@ window.SHOTS = [
       S.D.front = [(c, lt) => { // headphones: in George's lap, then dropped to the floor
           const u = K.seg(lt, tSt, tSt + .45), x = GX + 70 - 60 * u, y = SEAT2 - 20 + (FL2 - 22 - SEAT2 + 20) * E.inn(u); c.save(); c.translate(x, y); c.rotate(u * 2.4); c.strokeStyle = '#1a1a20'; c.lineWidth = 10; c.beginPath(); c.arc(0, 0, 34, Math.PI, 0); c.stroke(); c.fillStyle = '#2a2a34'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, -46, -6, 22, 34, 8); c.fill(); c.stroke(); rr(c, 24, -6, 22, 34, 8); c.fill(); c.stroke(); c.restore(); },
         (c, lt) => ntag(c, 1170, 640, 'BOBBY LEE', nameOn(lt, tBo, 3.2), { px: 32 })];
-      S.D.over = [BILL(ACT0_BILL(), { alpha: .8 }), (c, lt) => dateTag(c, 'NOV 2022', 220, 100, lt, tNo, 42), (c, lt) => card(c, 'THE WALK-OFF', lt, { at: tSt - .1, x: 600, y: 210, px: 48, rot: -2, bg: '#e2342e', color: '#fff', until: 99 })];
+      S.D.over = [BILL(ACT0_BILL(), { alpha: .5 }), (c, lt) => dateTag(c, 'NOV 2022', 220, 100, lt, tNo, 42), (c, lt) => card(c, 'THE WALK-OFF', lt, { at: tSt - .1, x: 600, y: 210, px: 48, rot: -2, bg: '#e2342e', color: '#fff', until: 99 })];
       S.D.sfx = [[.2, 'crowd_cheer', .08], [tNo, 'pop', .22], [tBo, 'drum', .2], [tBo + 1, 'crowd_cheer', .1], [tSt, 'creak', .35], [tSt + .45, 'thud', .35], [tSt + .1, 'whoosh', .25], [tSt + .7, 'footsteps', .4], [tSt + .3, 'scrape', .2]]; } },
 
   // 2.01 podcast, closer: hand icon + red '!' badge hovers near George (no contact); Logan and Mike laugh and clap; then the edit timeline + 'I DON'T CARE HOW YOU LOOK'
-  { plate: 'podcast', cam: { z: [1.36, 1.52], x: [1180, 1260], y: [860, 870] }, bed: [['hum_loop', .1]], light: { dir: -1, key: 'rgba(200,140,255,.12)' },
+  { plate: 'podcast', cam: { z: [2.0, 2.2], x: [900, 1200], y: [970, 980] }, bed: [['hum_loop', .1]], light: { dir: -1, key: 'rgba(200,140,255,.12)' },
     init: S => { const tEx = at(S, 'explained'), tSa = at(S, 'says'), tGr = at(S, 'grabbing'), tWh = at(S, 'while'), tMi = at(S, 'Mike'), tEg = at(S, 'egged'), tWo = at(S, 'worried'), tEd = at(S, 'edit'), tTo = at(S, 'told'), tCa = at(S, 'care.');
-      S.D.live = [(c, lt) => { podDress(c, lt, { sx: 1180, sy: 440 }); mic(c, 900, 905, lt); mic(c, 1250, 905, lt, 2); mic(c, 1600, 905, lt, 4); chair(c, 760, SEAT2, FL2); chair(c, 1060, SEAT2, FL2); chair(c, 1420, SEAT2, FL2); chair(c, 1760, SEAT2, FL2); }];
+      S.D.live = [(c, lt) => { podDress(c, lt, { sx: 1180, sy: 440 }); tint(c, '20,40,140'); monitor(c, 420, 720, lt, 'CHAT', '80,200,255'); mic(c, 900, 905, lt); mic(c, 1250, 905, lt, 2); mic(c, 1600, 905, lt, 4); chair(c, 760, SEAT2, FL2); chair(c, 1060, SEAT2, FL2); chair(c, 1420, SEAT2, FL2); chair(c, 1760, SEAT2, FL2); }];
       S.D.figs = [
         { x: 760, y: SEAT2, s: 1.42, ...LJ.GEORGE(), pose: 'sit', facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = -4 + Math.sin(lt * 1.3) * 2; if (lt > tGr) { o.mood = 'worried'; o.lean = -10 + Math.sin(lt * 2) * 2; } if (lt > tWo) o.mood = 'sad'; } },
         { x: 1060, y: SEAT2, s: 1.36, ...LJ.BOBBY(), pose: 'sit', facing: -1, mood: 'happy', anim: (o, lt) => { o.arms = () => gest2(lt, 2); o.lean = Math.sin(lt * 4) * 5; } },
         { x: 1420, y: SEAT2, s: 1.44, ...LJ.MIKE(), pose: 'sit', facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 2) * 3; if (lt > tWh) { o.mood = 'happy'; o.arms = () => clap2(lt, 1); o.lean = Math.sin(lt * 8) * 6; } } },
         { x: 1760, y: SEAT2, s: 1.42, ...LJ.LOGAN(), pose: 'sit', facing: -1, mood: 'neutral', talk: [tTo - .5, tCa + .3], anim: (o, lt) => { o.lean = Math.sin(lt * 2.4) * 3; if (lt > tWh) { o.mood = 'happy'; o.arms = () => clap2(lt); o.lean = Math.sin(lt * 9) * 6; } if (lt > tWo) { o.arms = null; o.mood = 'smug'; o.lean = 4; } } }];
-      S.D.front = [(c, lt) => { const a = pop(lt, tGr - .3, .4) * (1 - K.seg(lt, tWo - .3, tWo)); if (a <= 0) return; c.save(); c.globalAlpha = a; handIcon2(c, 905, 720, .9, lt); c.restore(); },
+      S.D.front = [(c, lt) => { const a = pop(lt, tGr - .3, .4) * (1 - K.seg(lt, tWo - .3, tWo)); if (a <= 0) return; c.save(); c.globalAlpha = a; handIcon2(c, 905, 880, .9, lt); c.restore(); },
         (c, lt) => ntag(c, 1420, 640, 'MIKE MAJLAK', nameOn(lt, tMi, 3), { px: 30 })];
-      S.D.over = [BILL(ACT0_BILL(), { alpha: .8 }), (c, lt) => { if (lt < tWo - .3) claim(c, 430, 170, .9, 'GEORGE', lt, tSa); },
-        (c, lt) => card(c, 'NO CONTACT SHOWN · RECREATION', lt, { at: tGr, x: 470, y: 250, px: 26, rot: 0, until: tWo - .3 }),
+      S.D.over = [BILL(ACT0_BILL(), { alpha: .8 }), (c, lt) => { if (lt < tWo - .3) claim(c, 300, 600, .9, 'GEORGE', lt, tSa); },
+        (c, lt) => card(c, 'NO CONTACT SHOWN · RECREATION', lt, { at: tGr, x: 330, y: 680, px: 26, rot: 0, until: tWo - .3 }),
         (c, lt) => { const a = E.out(K.seg(lt, tEg, tEg + .3)) * (1 - K.seg(lt, tWo - .3, tWo)); laughMeter(c, 1820, 700, E.out(K.seg(lt, tEg, tEg + 1.6)), lt, a); },
         (c, lt) => timeline2(c, 820, 720, E.out(K.seg(lt, tWo - .2, tWo + .2)), lt, K.clamp(.2 + .5 * K.seg(lt, tWo, tCa))),
         (c, lt) => card(c, 'GEORGE: "HOW WILL THE EDIT MAKE ME LOOK?"', lt, { at: tWo, x: 760, y: 200, px: 30, rot: -1, until: tTo - .1 }),
@@ -111,18 +114,18 @@ window.SHOTS = [
       S.D.sfx = [[tEx, 'pop', .2], [tSa, 'pop', .2], [tGr - .3, 'alarm', .07], [tGr, 'tension', .25], [tEg, 'crowd_cheer', .25], [tEg + .4, 'crowd_cheer', .15], [tMi, 'pop', .15], [tWo - .2, 'whoosh', .3], [tWo + .2, 'typing', .2], [tEd, 'tick', .2], [tEd + .5, 'tick', .2], [tTo - .1, 'pop', .3], [tCa, 'thud', .3]]; } },
 
   // 2.02 podcast, right side: Logan stands, hand on heart, bows to a grinning Bobby; SORRY ribbon flies to Bobby; George's empty chair in shadow at the edge
-  { plate: 'podcast', cam: { z: [1.3, 1.46], x: [1300, 1380], y: [880, 890] }, bed: [['hum_loop', .1]], light: { dir: 1, key: 'rgba(255,200,230,.12)' },
+  { plate: 'podcast', cam: { z: [2.1, 2.3], x: [1400, 1480], y: [980, 990] }, bed: [['hum_loop', .1]], light: { dir: 1, key: 'rgba(255,200,230,.12)' },
     init: S => { const tSh = at(S, 'show'), tAp = at(S, 'apology'), tGu = at(S, 'guest.');
-      S.D.live = [(c, lt) => { podDress(c, lt, { sx: 1400, sy: 440 }); mic(c, 1500, 905, lt); chair(c, 640, SEAT2, FL2, 0, .55); chair(c, 1700, SEAT2, FL2); TW.glow(c, 1700, 860, 330, '255,240,200', .25 * K.seg(lt, tAp - .4, tAp) + .05); }];
+      S.D.live = [(c, lt) => { podDress(c, lt, { sx: 1400, sy: 440 }); tint(c, '130,70,0', .2); monitor(c, 1960, 700, lt, 'SORRY', '255,200,90'); mic(c, 1500, 905, lt); chair(c, 920, SEAT2, FL2, 0, .55); chair(c, 1700, SEAT2, FL2); TW.glow(c, 1700, 860, 330, '255,240,200', .25 * K.seg(lt, tAp - .4, tAp) + .05); }];
       S.D.figs = [
         { x: 1150, y: FL2, s: 1.42, ...LJ.LOGAN(), pose: 'stand', facing: 1, mood: 'neutral', talk: [tSh, tGu], anim: (o, lt) => { const b = K.seg(lt, tAp - .3, tAp + .3); o.arms = () => ({ shR: 40, elR: -125, shL: 10, elL: -20 }); o.lean = 18 * E.io(b) + Math.sin(lt * 2) * 1.5; o.mood = b > .5 ? 'sad' : 'neutral'; } },
         { x: 1700, y: SEAT2, s: 1.36, ...LJ.BOBBY(), pose: 'sit', facing: -1, mood: 'happy', anim: (o, lt) => { o.lean = Math.sin(lt * 3) * 3; if (lt > tGu - .2) o.arms = () => ({ shR: 150, elR: -20, shL: 20, elL: -30 }); } }];
       S.D.front = [(c, lt) => ribbon2(c, 1220, 760, 1640, 600, K.seg(lt, tAp - .2, tGu + .2), lt)];
-      S.D.over = [BILL(ACT0_BILL(), { alpha: .5 }), (c, lt) => card(c, 'SORRY... TO THE GUEST', lt, { at: tAp, x: 620, y: 220, px: 46, rot: -2, bg: '#ff7ab8', color: '#fff', until: 99 }), (c, lt) => { const a = pop(lt, .3, .4); if (a > 0) { c.save(); c.globalAlpha = a * .9; txt(c, "GEORGE'S CHAIR", 300, 400, 28, '#cfc8e0', 'center', 'Anton'); c.restore(); } }];
+      S.D.over = [BILL(ACT0_BILL(), { alpha: .5 }), (c, lt) => card(c, 'SORRY... TO THE GUEST', lt, { at: tAp, x: 620, y: 220, px: 46, rot: -2, bg: '#ff7ab8', color: '#fff', until: 99 }), (c, lt) => { const a = pop(lt, .3, .4); if (a > 0) { c.save(); c.globalAlpha = a * .9; txt(c, "GEORGE'S CHAIR", 200, 560, 28, '#cfc8e0', 'center', 'Anton'); c.restore(); } }];
       S.D.sfx = [[.1, 'whoosh_soft', .2], [tAp - .2, 'whoosh', .3], [tAp, 'chime', .25], [tGu, 'crowd_cheer', .15]]; } },
 
   // 2.03 comedy club stage (stage_blue dressed with a red curtain + deck): George and Bobby walk in, sit and talk, then stand and shake hands; OPEN MY SHOW ticket flips
-  { plate: 'stage_blue', cam: { z: [1.18, 1.34], x: [1240, 1300], y: [860, 880] }, bed: [['hum_loop', .08], ['crowd_loop', .05]], light: { dir: 1, key: 'rgba(255,200,150,.16)' },
+  { plate: 'stage_blue', cam: { z: [2.0, 2.2], x: [1250, 1300], y: [1000, 1010] }, bed: [['hum_loop', .08], ['crowd_loop', .05]], light: { dir: 1, key: 'rgba(255,200,150,.16)' },
     init: S => { const tMo = at(S, 'Months'), tSa = at(S, 'sat'), tRe = at(S, 'remember'), tAp = at(S, 'apologised'), tOf = at(S, 'offered'), tFl = at(S, 'fly'), tCo = at(S, 'comedy'), FL = 1240, SY = 1095;
       const sitT = tSa + .1, upT = tOf - .4;
       S.D.live = [(c, lt) => { // red curtain over the painted screen, stage deck, warm spotlight, mic stand
@@ -139,28 +142,30 @@ window.SHOTS = [
       S.D.figs = [
         { x: -300, y: FL, s: 1.42, ...LJ.GEORGE(), facing: 1, mood: 'neutral', walk: { x0: -300, x1: 1110, t0: .1, dur: Math.max(1, sitT - .7) }, anim: (o, lt) => { sitter(-300, 1110, 1150, 1, sitT - .55)(o, lt); if (lt > tAp) o.mood = 'happy'; } },
         { x: 2800, y: FL, s: 1.34, ...LJ.BOBBY(), facing: -1, mood: 'worried', walk: { x0: 2800, x1: 1450, t0: .3, dur: Math.max(1, sitT - .9) }, talk: [tRe - .3, tCo + .4], anim: (o, lt) => { sitter(2800, 1450, 1390, -1, sitT - .55)(o, lt); if (lt > tAp && lt < tOf) o.lean = 14; if (lt > tOf) o.mood = 'happy'; } }];
-      S.D.front = [(c, lt) => ntag(c, 1450, 600, 'BOBBY LEE', nameOn(lt, tSa, 2.6), { px: 30 }), (c, lt) => { const u = K.seg(lt, tOf + .4, tOf + .7); if (u > 0 && u < 1) TW.sparkle(c, 1270, 900, lt * 3, 1); }];
+      S.D.front = [(c, lt) => ntag(c, 1450, 1060, 'BOBBY LEE', nameOn(lt, tSa, 2.6), { px: 30 }), (c, lt) => { const u = K.seg(lt, tOf + .4, tOf + .7); if (u > 0 && u < 1) TW.sparkle(c, 1270, 900, lt * 3, 1); }];
       S.D.over = [BILL(ACT0_BILL(), { alpha: .8 }), (c, lt) => dateTag(c, 'MONTHS LATER', 240, 100, lt, tMo, 40),
-        (c, lt) => bubble(c, "\"I DON'T REMEMBER IT...\nBUT I'M SORRY.\"", 1180, 330, lt, tRe - .2, tOf, 34, 1330, 520),
-        (c, lt) => { const u = K.seg(lt, tFl - .2, tFl + .5); ticket2(c, 760, 300, .9, u, lt); },
-        (c, lt) => card(c, 'THE GUEST SAID SORRY', lt, { at: tAp, x: 520, y: 520, px: 40, rot: -2, bg: GOLD, until: tFl - .2 })];
+        (c, lt) => bubble(c, "\"I DON'T REMEMBER IT...\nBUT I'M SORRY.\"", 960, 170, lt, tRe - .2, tOf, 34, 1230, 330),
+        (c, lt) => { const u = K.seg(lt, tFl - .2, tFl + .5); ticket2(c, 380, 300, .9, u, lt); },
+        (c, lt) => card(c, 'THE GUEST SAID SORRY', lt, { at: tAp, x: 400, y: 560, px: 40, rot: -2, bg: GOLD, until: tFl - .2 })];
       S.D.sfx = [[.1, 'footsteps', .35], [.3, 'footsteps', .25], [tMo, 'pop', .2], [sitT - .3, 'creak', .25], [tRe - .2, 'pop', .2], [tAp, 'chime', .25], [upT, 'creak', .25], [tOf + .5, 'hit', .2], [tFl - .2, 'whoosh', .35], [tFl + .2, 'paper', .3], [tCo, 'crowd_cheer', .2]]; } },
 
   // 2.04 back on the podcast: Logan and Mike point at George's empty chair and laugh; the laugh meter maxes out; THE BILL flashes WALK-OFF: PUNCHLINE; slow push on the empty chair
-  { plate: 'podcast', cam: { z: [1.2, 1.5], x: [1320, 1080], y: [880, 920] }, bed: [['hum_loop', .1], ['crowd_loop', .05]], light: { dir: -1, key: 'rgba(255,120,220,.14)' },
+  { plate: 'podcast', cam: { z: [1.55, 1.7], x: [1260, 1330], y: [960, 980] }, bed: [['hum_loop', .1], ['crowd_loop', .05]], light: { dir: -1, key: 'rgba(255,120,220,.14)' },
     init: S => { const tFi = at(S, 'fixed'), tBa = at(S, 'Back'), tIm = at(S, 'Impaulsive'), tWa = at(S, 'walk-off'), tPu = at(S, 'punchline.');
-      S.D.live = [(c, lt) => { podDress(c, lt); mic(c, 1350, 905, lt); mic(c, 1700, 905, lt, 4); const sp = .2 + .25 * K.seg(lt, tBa, tWa); chair(c, 820, SEAT2, FL2, 0, .15); TW.glow(c, 820, 950, 260, '255,240,200', sp); chair(c, 1520, SEAT2, FL2); chair(c, 1870, SEAT2, FL2); }];
+      S.D.live = [(c, lt) => { podDress(c, lt); tint(c, '140,0,30', .2); mic(c, 1250, 905, lt); mic(c, 1550, 905, lt, 4); const sp = .2 + .25 * K.seg(lt, tBa, tWa); chair(c, 820, SEAT2, FL2, 0, .15); TW.glow(c, 820, 950, 260, '255,240,200', sp); chair(c, 1400, SEAT2, FL2); chair(c, 1700, SEAT2, FL2); }];
       const laugh = k => (o, lt) => { if (lt > tBa) { o.pose = 'sit'; o.arms = () => ({ shR: 95, elR: -5, shL: 40, elL: -110 + 20 * Math.abs(Math.sin(lt * 9 + k)) }); o.mood = 'happy'; o.lean = Math.sin(lt * 10 + k) * 7; } else { o.lean = Math.sin(lt * 2 + k) * 3; } };
       S.D.figs = [
-        { x: 1520, y: SEAT2, s: 1.44, ...LJ.MIKE(), pose: 'sit', facing: -1, mood: 'neutral', anim: laugh(0) },
-        { x: 1870, y: SEAT2, s: 1.42, ...LJ.LOGAN(), pose: 'sit', facing: -1, mood: 'neutral', anim: laugh(1.4) }];
+        { x: 1400, y: SEAT2, s: 1.44, ...LJ.MIKE(), pose: 'sit', facing: -1, mood: 'neutral', anim: laugh(0) },
+        { x: 1700, y: SEAT2, s: 1.42, ...LJ.LOGAN(), pose: 'sit', facing: -1, mood: 'neutral', anim: laugh(1.4) }];
       S.D.front = [(c, lt) => { const a = pop(lt, tWa - .3, .4); if (a <= 0) return; c.save(); c.globalAlpha = a; txt(c, '(EMPTY)', 820, 1040, 34, '#ffd0f0', 'center', 'Anton'); c.restore(); }];
       const L = ACT0_BILL(); L[2] = Object.assign({}, L[2], { flash: tWa, red: true });
       S.D.over = [BILL(L, { alpha: .9 }), (c, lt) => card(c, 'ONE CONVERSATION', lt, { at: tFi, x: 520, y: 200, px: 42, rot: -2, bg: GOLD, until: tBa + .3 }),
         (c, lt) => card(c, 'STILL A PUNCHLINE', lt, { at: tWa, x: 560, y: 220, px: 48, rot: 2, bg: '#e2342e', color: '#fff', until: 99 }),
-        (c, lt) => laughMeter(c, 760, 640, E.out(K.seg(lt, tBa, tPu)), lt, E.out(K.seg(lt, tBa - .3, tBa)))];
+        (c, lt) => laughMeter(c, 1820, 700, E.out(K.seg(lt, tBa, tPu)), lt, E.out(K.seg(lt, tBa - .3, tBa)))];
       S.D.sfx = [[tFi, 'chime', .2], [tBa, 'crowd_cheer', .3], [tIm, 'crowd_cheer', .2], [tWa, 'alarm', .06], [tWa + .1, 'paper', .3], [tPu, 'drum', .3], [tPu + .2, 'crowd_cheer', .3]]; } }
 ];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
 const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
 A.build(); K.boot();
 </script></body></html>
