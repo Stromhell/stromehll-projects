@@ -40,6 +40,8 @@ WORDS = [
  (r"\bSunni\b", 'Soo-nee'), (r"\bRiyadh\b", 'Ree-yahd'), (r"\bbin Salman\b", 'bin Sal-mahn'), (r"\bRitz-Carlton\b", 'Ritz Carlton'), (r"\bOmanis\b", 'Oh-mah-nees'),
  (r"\bOman's\b", 'Oh-mahn\'s'), (r"\bOman\b", 'Oh-mahn'), (r"\bQatar's\b", 'Kat-ar\'s'), (r"\bQatar\b", 'Kat-ar'), (r"\bRAF\b", 'R A F'), (r"\bKSI's\b", "K S I's"), (r"\bKSI\b", 'K S I'), (r"\bOlajide Olatunji\b", 'Oh-lah-jee-day Oh-lah-toon-jee'), (r"\bBerkhamsted\b", 'Berk-um-sted'),
  (r"\bDeji\b", 'Deh-jee'), (r"\bDagenham\b", 'Dag-en-um'), (r"\bGTA\b", 'G T A'), (r"\bFIFA\b", 'Fee-fa'),
+ (r"\bMajlak\b", 'My-lack'), (r"\bDohner\b", 'Doe-ner'), (r"\bImpaulsive\b", 'Im-paul-sive'), (r"\bCoffeezilla\b", 'Coffee-zilla'),
+ (r"\bCryptoZoo\b", 'Crypto Zoo'), (r"\bPokémon\b", 'Poke-ay-mon'), (r"\bNFT\b", 'N F T'), (r"\bJanko\b", 'Jan-ko'),
  (r"\bLA\b", 'L A'), (r"\bface-cam\b", 'face cam'), (r"\bbust-up\b", 'bust up'),
  (r"\bAbdul Karim\b", 'Abdul Ka-reem'),
  (r"\bN3on's\b", 'Neon\'s'), (r"\bN3on\b", 'Neon'), (r"\bArlovski\b", 'Ar-lov-ski'), (r"\bDexerto\b", 'Dex-erto'), (r"\bIBTimes\b", 'I B Times'), (r"\bUFC\b", 'U F C'),
