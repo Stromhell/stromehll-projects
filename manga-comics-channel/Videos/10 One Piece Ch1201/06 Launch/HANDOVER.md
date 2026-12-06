@@ -15,3 +15,7 @@
 ## Update 6 Dec 21:10 UTC (anime growth thread)
 - Growth thread moved 1201 to Sun 6 Dec 23:30 UTC (post 6b15c22bcb45d7337295c167, verified on Zernio) and retitled it "ONE PIECE 1201 | ¡GUNKO es la PRINCESA SHURI! Imu la descubre y Harald fue ESCLAVO". Live 1199/1200 retitled the same way.
 - For 1202 on: title starts "ONE PIECE NNNN |"; book as soon as QA passes (same day if possible), no 48 h gap for chapter videos, other anime move back; avoid the Shorts minutes 15:00, 20:00, 01:00 UTC (29 Shorts 7-16 Dec).
+
+## Update 6 Dec 21:55 UTC (quality gate v3)
+- Gate v2 = 83 (draft). v3 = script_op1201_es_v3.txt (Shuri face 0:00, open loop to Predicciones 1202 at 0:13, 13 s recap, 2:23 analysis block, Predicciones 1202 replaces Lo que viene), music OP1201_music_v2.wav (+ Impact Prelude), loudnorm -14 -> Renders/OP1201_ES_v3.mp4 10:41, I=-14.8, TP -1.2.
+- GATE_OP1201_v3.json = 89/100 POST. Same Zernio post 6b15c22bcb45d7337295c167 back to scheduled Sun 6 Dec 23:30 UTC with v3 video, thumb v4_adobe, launch v2 text (zernio_booked_v3.json).
