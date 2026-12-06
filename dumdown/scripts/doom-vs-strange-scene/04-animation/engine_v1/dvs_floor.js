@@ -1,0 +1,2 @@
+// Doom vs Strange plates: authored sizes (est), feet checked by frame review. ds_office keeps its measured model from ds_floor_v2.js
+window.FLOOR_MODEL = Object.assign(window.FLOOR_MODEL || {}, { dvs_undercroft: { est: 1 }, dvs_mirrorworld: { est: 1 }, dvs_sanctum_hall: { est: 1 }, dvs_bunker: { est: 1 }, dvs_maproom: { est: 1 }, dvs_bathroom: { est: 1 }, dvs_retro_office: { est: 1 }, dvs_kitchen: { est: 1 } });

@@ -1,0 +1,30 @@
+// ACT 2 PURPLE, PANTING AND BLAMED + GAG 4 NOT PURPLE + GAG 5 THE LIBRARIAN'S FILE
+const U = 'dvs_undercroft', OF = 'ds_office', SH = 'dvs_sanctum_hall', BK = 'dvs_bunker', GR = ['#1a1030', .25, 'multiply'];
+const P4 = GP('GAG 4'), D4 = () => DUR(P4), G4 = i => GS('GAG 4', i), P5 = GP('GAG 5'), D5 = () => DUR(P5), G5 = i => GS('GAG 5', i);
+const MIR = (x, extra = {}) => Object.assign({ k: 'mirror', x, y: 1330, s: 1.0 }, extra);
+window.ACT = { timing: window.TIMING, shots: [
+ { p: 0, plate: U, grade: GR, title: ['PART 2', 'PURPLE, PANTING AND BLAMED'], cam: { frame: 'full', on: 0, push: [1, 1.06], shake: 3 }, chars: [{ c: 'strangeP', x: [1280, 1180], y: 1320, s: 1.4, view: 'front', expr: 'angry', t0: .5, acts: [{ a: 'dive', w: 'smashes' }, { a: 'kneelHold', w: 'jumps' }] }],
+   props: [MIR(1280, { crack: .3, s: 1.1 }), { k: 'shatter', x: 1280, y: 900, s: 1.2, t0: .5 }, { k: 'sparkle', x: 1230, y: 900, s: 1.2, col: '170,100,255', t0: .6 }] },
+ { p: 1, plate: OF, cam: { frame: 'two', on: 0, on2: 1, push: [1, 1.06] }, chars: [{ c: 'dum', x: 950, y: 1300, s: 1.3, view: 'threequarter', dir: 1, expr: 'deadpan', acts: [{ a: 'point', w: 'purple' }] }, { c: 'down', x: 1500, y: 1300, s: 1.3, view: 'threequarter', dir: -1, expr: 'excited', acts: [{ a: 'raise', w: 'Pin' }] }],
+   props: [{ k: 'stickyNote', x: 1980, y: 760, s: .7, tw: 'Pin', layer: 'front' }, { k: 'stringWall', x: 2000, y: 820, s: .62 }], pops: [{ t: 'NOT GOLD. NOT ORANGE.', w: 'gold', dur: 1.8 }, { t: 'PURPLE', w: 'purple', dur: 2, x: 640, y: 320 }] },
+ // GAG 4 NOT PURPLE
+ { p: P4, plate: OF, cam: { frame: 'two', on: 0, on2: 1, push: [1, 1.05] }, chars: [{ c: 'down', x: 1000, y: 1300, s: 1.35, view: 'front', expr: 'excited', talk: TK('GAG 4', [0, 2]), acts: [{ a: 'holdUp2', at: .1 }] }, { c: 'dum', x: 1560, y: 1300, s: 1.35, view: 'front', expr: 'deadpan', talk: TK('GAG 4', [1, 3]), acts: [{ a: 'holdUp1', at: G4(1) - .3 }] }],
+   props: [{ k: 'swatch', on: 0, side: 'L', s: .6, col: '#ff8a2a', label: 'ORANGE' }, { k: 'swatch', on: 0, side: 'R', s: .6, col: '#9a5aff', label: 'PURPLE' }, { k: 'swatch', on: 1, side: 'R', s: .6, col: '#c8a2e8', label: 'LILAC', t0: G4(1) - .3 }] },
+ { p: 3, plate: U, grade: GR, cam: { frame: 'two', on: 0, on2: 1, push: [1, 1.05] }, chars: [{ c: 'librarian', x: 1000, y: 1320, s: 1.4, view: 'threequarter', dir: 1, expr: 'shock', acts: [{ a: 'raise', w: 'earth' }] }, { c: 'strangeP', x: 1550, y: 1320, s: 1.4, view: 'threequarter', dir: -1, expr: 'sad', acts: [{ a: 'kneelHold', at: 0 }] }] },
+ { p: 3, f: .6, plate: U, grade: GR, cam: { frame: 'two', on: 0, on2: 1, push: [1, 1.05] }, chars: [{ c: 'librarian', x: 1150, y: 1320, s: 1.4, view: 'threequarter', dir: 1, expr: 'nervous', acts: [{ a: 'grab', at: .2 }] }, { c: 'strangeP', x: 1500, y: 1320, s: 1.4, view: 'threequarter', dir: -1, expr: 'sad' }] },
+ { p: 4, plate: U, grade: GR, cam: { frame: 'mcu', on: 0, push: [1, 1.1] }, chars: [{ c: 'strangeP', x: 1280, y: 1320, s: 1.45, view: 'front', expr: 'nervous', acts: [{ a: 'slump', w: 'breath' }] }], pops: [{ t: 'MARATHON. IN A MIRROR.', w: 'marathon', dur: 2.4, x: 1500, y: 250 }] },
+ { p: 5, plate: U, grade: ['#100820', .35, 'multiply'], cam: { frame: 'mcu', on: 0, push: [1, 1.12] }, chars: [{ c: 'strangeP', x: 1280, y: 1320, s: 1.45, view: 'front', expr: 'angry', acts: [{ a: 'pointHold', w: 'collapsing' }] }] },
+ { p: 6, plate: BK, cam: { frame: 'two', on: 0, on2: 1, push: [1, 1.05] }, chars: [{ c: 'bruce', x: 1000, y: 1320, s: 1.35, view: 'threequarter', dir: 1, expr: 'shock' }, { c: 'doomH', x: 1550, y: 1320, s: 1.45, view: 'threequarter', dir: -1, expr: 'deadpan', t0: .6 }],
+   grade: ['#c8a878', .2, 'soft-light'], props: [{ k: 'smoke', x: 1550, y: 1250, s: 1.2 }], pops: [{ t: 'SAME WARNING AS ENDGAME ENCORE', w: 'warning', dur: 2.6 }] },
+ { p: 7, plate: U, grade: GR, cam: { frame: 'med', on: 0, push: [1, 1.08] }, chars: [{ c: 'librarian', x: 1280, y: 1320, s: 1.45, view: 'front', expr: 'deadpan', acts: [{ a: 'pointHold', w: 'you' }] }] },
+ // GAG 5 THE LIBRARIAN'S FILE
+ { p: P5, plate: SH, cam: { frame: 'full', on: 0, push: [1, 1.04] }, chars: [{ c: 'librarian', x: 900, y: 1320, s: 1.4, view: 'threequarter', dir: 1, expr: 'deadpan', acts: [{ a: 'grab', at: .2 }] }],
+   props: [{ k: 'drawer', x: [1150, 1650], y: 1220, s: .9, mv: [.3, 1.5] }, { k: 'sign', x: [1150, 1650], y: 1080, mv: [.3, 1.5], s: .5, w: 900, h: 120, sz: 50, text: 'THINGS THE WIZARD BROKE' }] },
+ { p: P5, f: (G5(0) - .5) / D5(), plate: SH, cam: { frame: 'med', on: 0, push: [1, 1.06] }, chars: [{ c: 'librarian', x: 1100, y: 1320, s: 1.45, view: 'threequarter', dir: 1, expr: 'smug', talk: TK('GAG 5', [0, 1], G5(0) - .5), acts: [{ a: 'smash', at: .2 }] }],
+   props: [{ k: 'papers', x: 1700, y: 700, s: 1.1, t0: 1.2 }, { k: 'sign', x: 1650, y: 600, s: .55, w: 700, h: 150, sz: 64, col: '#e23a3a', tc: '#fff', text: 'OVERDUE', t0: .45 }] },
+ { p: 9, plate: U, grade: GR, cam: { frame: 'mcu', on: 0, push: [1, 1.08] }, chars: [{ c: 'strangeP', x: 1280, y: 1320, s: 1.45, view: 'front', expr: 'shock', acts: [{ a: 'raise', w: 'Me' }] }] },
+ { p: 10, plate: SH, cam: { frame: 'two', on: 0, on2: 1, push: [1, 1.05] }, chars: [{ c: 'librarian', x: 1000, y: 1320, s: 1.4, view: 'threequarter', dir: 1, expr: 'deadpan', acts: [{ a: 'holdUp1', w: 'library' }] }, { c: 'strange', x: 1550, y: 1320, s: 1.4, view: 'threequarter', dir: -1, expr: 'nervous' }],
+   props: [{ k: 'libcard', on: 0, side: 'R', s: .8 }], pops: [{ t: 'LIBRARY CARD: WARNING LABEL', w: 'warning', dur: 2.4 }] },
+ { p: 11, plate: U, grade: GR, cam: { frame: 'two', on: 0, on2: 1, push: [1, 1.05] }, chars: [{ c: 'librarian', x: 1050, y: 1320, s: 1.4, view: 'threequarter', dir: 1, expr: 'smug', acts: [{ a: 'shrug', w: 'hiding' }] }, { c: 'strangeP', x: 1520, y: 1320, s: 1.4, view: 'threequarter', dir: -1, expr: 'sad', acts: [{ a: 'block', w: 'no' }] }] },
+ { p: 12, plate: U, grade: ['#100820', .35, 'multiply'], cam: { frame: 'mcu', on: 0, push: [1, 1.14] }, chars: [{ c: 'strangeP', x: 1280, y: 1320, s: 1.45, view: 'front', expr: 'angry', acts: [{ a: 'grab', w: 'running' }] }], pops: [{ t: "NOT HIDING. RUNNING.", w: 'running', dur: 2.4 }] },
+] };
