@@ -1,12 +1,12 @@
 {
  "channel": "finance",
  "video": "17 Craziest Financial Scams",
- "state": "waiting_approval",
+ "state": "booked",
  "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8AcyCJZYEamJmScMbrEeNvA",
  "feedback": false,
  "queue_pos": 9,
- "booked_for": null,
- "zernio_post": null,
- "updated": "2026-12-02T12:15Z",
- "note": "Full v4 (18:36) + launch kit https://claude.ai/artifact/DcRLw6Nq82vt3vns3Z1Sik shared for Pushpam's OK. Drive full id 1g6VxFogeZwvsYWIwxwcNVvPtTES8GbaQ. Proposed slot Tue 15 Dec 16:00 UTC, books after OK."
+ "booked_for": "2026-12-15T16:00:00Z",
+ "zernio_post": "6b14e16b8d3d51f978b8a52f",
+ "updated": "2026-12-06T04:25Z",
+ "note": "Booked after Pushpam's OK 6 Dec. Handover in 05 Production."
 }
