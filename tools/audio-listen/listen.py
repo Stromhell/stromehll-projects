@@ -18,7 +18,7 @@ Then give: scores out of 10 (vocal naturalness, pitch, clarity, emotion, mix, ov
 }
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("file"); ap.add_argument("--ask", default="")
-    ap.add_argument("--mode", default="song", choices=PROMPTS); ap.add_argument("--model", default="gemini-3.5-flash-lite")
+    ap.add_argument("--mode", default="song", choices=PROMPTS); ap.add_argument("--model", default="gemini-3.5-flash")
     ap.add_argument("--out"); a = ap.parse_args()
     key = os.environ.get("GEMINI_API_KEY") or sys.exit("GEMINI_API_KEY not set")
     src = a.file
@@ -29,7 +29,7 @@ def main():
     data = base64.b64encode(open(src,"rb").read()).decode()
     prompt = PROMPTS[a.mode] + ("\n\nAlso answer: " + a.ask if a.ask else "")
     body = {"contents":[{"parts":[{"inline_data":{"mime_type":mime,"data":data}},{"text":prompt}]}]}
-    for model in [a.model, "gemini-flash-lite-latest", "gemini-flash-latest"]:
+    for model in [a.model, "gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]:
         req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
             data=json.dumps(body).encode(), headers={"Content-Type":"application/json","x-goog-api-key":key})
         try:
