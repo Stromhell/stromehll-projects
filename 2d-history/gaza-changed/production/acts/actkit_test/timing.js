@@ -1,0 +1,1 @@
+window.TIMING={"dur":20,"words":[],"shots":[{"i":0,"start":0,"end":5,"vo_start":0,"vo_end":5,"text":""},{"i":1,"start":5,"end":10,"vo_start":5,"vo_end":10,"text":""},{"i":2,"start":10,"end":15,"vo_start":10,"vo_end":15,"text":""},{"i":3,"start":15,"end":20,"vo_start":15,"vo_end":20,"text":""}]};
