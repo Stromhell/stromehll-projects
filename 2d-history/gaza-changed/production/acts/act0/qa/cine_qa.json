@@ -1,0 +1,15 @@
+{
+ "video": "/home/user/repo/2d-history/gaza-changed/production/acts/act0/act0.mp4",
+ "findings": [
+  {
+   "level": "FAIL",
+   "check": "slideshow (camera frozen)",
+   "t": 39.0,
+   "at": "0:39.0",
+   "detail": "camera does not move for 5.3 s: add a push-in, truck, arc or cut to new coverage"
+  }
+ ],
+ "still_share": 0.135,
+ "shots": 7,
+ "median_shot_s": 6.33
+}

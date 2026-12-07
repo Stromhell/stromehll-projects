@@ -1,0 +1,36 @@
+{
+ "video": "/home/user/repo/2d-history/gaza-changed/production/acts/act6/act6.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 30.83,
+   "at": "0:30.8",
+   "detail": "camera still for 4.0 s"
+  },
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 75.0,
+   "at": "1:15.0",
+   "detail": "camera still for 4.8 s"
+  },
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 92.83,
+   "at": "1:32.8",
+   "detail": "camera still for 4.7 s"
+  },
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "31% of shots are longer than 8 s (median 6.8 s)"
+  }
+ ],
+ "still_share": 0.321,
+ "shots": 13,
+ "median_shot_s": 6.83
+}

@@ -1,0 +1,22 @@
+{
+ "video": "/home/user/repo/2d-history/gaza-changed/production/acts/act1/act1.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 33.17,
+   "at": "0:33.2",
+   "detail": "camera still for 4.2 s"
+  },
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "71% of shots are longer than 8 s (median 12.0 s)"
+  }
+ ],
+ "still_share": 0.25,
+ "shots": 7,
+ "median_shot_s": 12.0
+}

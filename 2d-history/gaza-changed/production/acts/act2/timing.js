@@ -1,1 +1,857 @@
-window.TIMING={"dur": 72.2, "shots": [{"i": 0, "start": 0, "end": 11.87, "vo_start": 0.6, "vo_end": 11.62, "text": "On the thirteenth of October, Israel told the United Nations that about one point one million people in northern Gaza had twenty-four hours to move south."}, {"i": 1, "start": 11.87, "end": 26.76, "vo_start": 12.17, "vo_end": 26.51, "text": "For many families, that order had an echo. Around seven in ten people in Gaza are refugees or their descendants, from families who left their homes in nineteen forty-eight and were never allowed back."}, {"i": 2, "start": 26.76, "end": 43.01, "vo_start": 27.06, "vo_end": 42.76, "text": "There was really only one road south, Salah al-Din. It filled with cars, donkey carts and people on foot. That afternoon, a strike hit the road and around seventy people were killed. Who fired it is still disputed."}, {"i": 3, "start": 43.01, "end": 58.46, "vo_start": 43.3, "vo_end": 58.21, "text": "That same day, Israel's Intelligence Ministry wrote a ten-page paper with three options for Gaza's civilians. It was leaked a fortnight later. Its recommendation was option C: move them all into Egypt's Sinai desert."}, {"i": 4, "start": 58.46, "end": 72.2, "vo_start": 58.76, "vo_end": 71.65, "text": "Israeli officials called it a concept paper, not government policy. Egypt's answer was a flat no. President el-Sisi said moving Gaza's people into Sinai could drag Egypt into the war."}], "words": [{"w": "On", "s": 0.6, "e": 0.87}, {"w": "the", "s": 0.92, "e": 1.23}, {"w": "thirteenth", "s": 1.27, "e": 1.82}, {"w": "of", "s": 1.88, "e": 2.15}, {"w": "October", "s": 2.19, "e": 2.67}, {"w": "Israel", "s": 2.72, "e": 3.13}, {"w": "told", "s": 3.18, "e": 3.52}, {"w": "the", "s": 3.57, "e": 3.88}, {"w": "United", "s": 3.93, "e": 4.34}, {"w": "Nations", "s": 4.39, "e": 4.83}, {"w": "that", "s": 4.88, "e": 5.22}, {"w": "about", "s": 5.27, "e": 5.65}, {"w": "one", "s": 5.7, "e": 6.0}, {"w": "point", "s": 6.05, "e": 6.43}, {"w": "one", "s": 6.48, "e": 6.78}, {"w": "million", "s": 6.83, "e": 7.28}, {"w": "people", "s": 7.33, "e": 7.74}, {"w": "in", "s": 7.79, "e": 8.06}, {"w": "northern", "s": 8.11, "e": 8.59}, {"w": "Gaza", "s": 8.64, "e": 8.98}, {"w": "had", "s": 9.03, "e": 9.33}, {"w": "twenty-four", "s": 9.38, "e": 9.97}, {"w": "hours", "s": 10.02, "e": 10.39}, {"w": "to", "s": 10.45, "e": 10.71}, {"w": "move", "s": 10.77, "e": 11.11}, {"w": "south.", "s": 11.16, "e": 11.57}, {"w": "For", "s": 12.17, "e": 12.47}, {"w": "many", "s": 12.52, "e": 12.86}, {"w": "families", "s": 12.91, "e": 13.43}, {"w": "that", "s": 13.48, "e": 13.82}, {"w": "order", "s": 13.87, "e": 14.24}, {"w": "had", "s": 14.29, "e": 14.6}, {"w": "an", "s": 14.65, "e": 14.92}, {"w": "echo.", "s": 14.97, "e": 15.34}, {"w": "Around", "s": 15.39, "e": 15.8}, {"w": "seven", "s": 15.85, "e": 16.23}, {"w": "in", "s": 16.28, "e": 16.55}, {"w": "ten", "s": 16.6, "e": 16.9}, {"w": "people", "s": 16.95, "e": 17.36}, {"w": "in", "s": 17.41, "e": 17.68}, {"w": "Gaza", "s": 17.73, "e": 18.07}, {"w": "are", "s": 18.12, "e": 18.43}, {"w": "refugees", "s": 18.48, "e": 18.96}, {"w": "or", "s": 19.01, "e": 19.28}, {"w": "their", "s": 19.33, "e": 19.7}, {"w": "descendants", "s": 19.75, "e": 20.37}, {"w": "from", "s": 20.42, "e": 20.76}, {"w": "families", "s": 20.81, "e": 21.29}, {"w": "who", "s": 21.34, "e": 21.65}, {"w": "left", "s": 21.7, "e": 22.04}, {"w": "their", "s": 22.09, "e": 22.46}, {"w": "homes", "s": 22.51, "e": 22.89}, {"w": "in", "s": 22.94, "e": 23.21}, {"w": "nineteen", "s": 23.26, "e": 23.74}, {"w": "forty-eight", "s": 23.79, "e": 24.37}, {"w": "and", "s": 24.42, "e": 24.73}, {"w": "were", "s": 24.78, "e": 25.12}, {"w": "never", "s": 25.17, "e": 25.54}, {"w": "allowed", "s": 25.59, "e": 26.04}, {"w": "back.", "s": 26.09, "e": 26.46}, {"w": "There", "s": 27.06, "e": 27.44}, {"w": "was", "s": 27.49, "e": 27.79}, {"w": "really", "s": 27.84, "e": 28.25}, {"w": "only", "s": 28.3, "e": 28.64}, {"w": "one", "s": 28.69, "e": 29.0}, {"w": "road", "s": 29.05, "e": 29.39}, {"w": "south", "s": 29.44, "e": 29.85}, {"w": "Salah", "s": 29.9, "e": 30.27}, {"w": "al-Din.", "s": 30.32, "e": 30.77}, {"w": "It", "s": 30.82, "e": 31.09}, {"w": "filled", "s": 31.14, "e": 31.55}, {"w": "with", "s": 31.6, "e": 31.94}, {"w": "cars", "s": 31.99, "e": 32.36}, {"w": "donkey", "s": 32.41, "e": 32.82}, {"w": "carts", "s": 32.87, "e": 33.25}, {"w": "and", "s": 33.3, "e": 33.6}, {"w": "people", "s": 33.65, "e": 34.06}, {"w": "on", "s": 34.11, "e": 34.38}, {"w": "foot.", "s": 34.43, "e": 34.81}, {"w": "That", "s": 34.86, "e": 35.2}, {"w": "afternoon", "s": 35.25, "e": 35.8}, {"w": "a", "s": 35.85, "e": 36.08}, {"w": "strike", "s": 36.13, "e": 36.54}, {"w": "hit", "s": 36.59, "e": 36.9}, {"w": "the", "s": 36.95, "e": 37.25}, {"w": "road", "s": 37.3, "e": 37.64}, {"w": "and", "s": 37.69, "e": 38.0}, {"w": "around", "s": 38.05, "e": 38.46}, {"w": "seventy", "s": 38.51, "e": 38.95}, {"w": "people", "s": 39.0, "e": 39.41}, {"w": "were", "s": 39.46, "e": 39.8}, {"w": "killed.", "s": 39.85, "e": 40.3}, {"w": "Who", "s": 40.35, "e": 40.65}, {"w": "fired", "s": 40.7, "e": 41.08}, {"w": "it", "s": 41.13, "e": 41.4}, {"w": "is", "s": 41.45, "e": 41.72}, {"w": "still", "s": 41.77, "e": 42.14}, {"w": "disputed.", "s": 42.19, "e": 42.71}, {"w": "That", "s": 43.3, "e": 43.65}, {"w": "same", "s": 43.7, "e": 44.04}, {"w": "day", "s": 44.09, "e": 44.43}, {"w": "Israel's", "s": 44.48, "e": 44.95}, {"w": "Intelligence", "s": 45.01, "e": 45.62}, {"w": "Ministry", "s": 45.68, "e": 46.16}, {"w": "wrote", "s": 46.21, "e": 46.58}, {"w": "a", "s": 46.63, "e": 46.87}, {"w": "ten-page", "s": 46.91, "e": 47.39}, {"w": "paper", "s": 47.45, "e": 47.82}, {"w": "with", "s": 47.87, "e": 48.21}, {"w": "three", "s": 48.26, "e": 48.63}, {"w": "options", "s": 48.68, "e": 49.13}, {"w": "for", "s": 49.18, "e": 49.48}, {"w": "Gaza's", "s": 49.53, "e": 49.94}, {"w": "civilians.", "s": 49.99, "e": 50.54}, {"w": "It", "s": 50.59, "e": 50.86}, {"w": "was", "s": 50.91, "e": 51.22}, {"w": "leaked", "s": 51.27, "e": 51.68}, {"w": "a", "s": 51.73, "e": 51.96}, {"w": "fortnight", "s": 52.01, "e": 52.53}, {"w": "later.", "s": 52.58, "e": 52.99}, {"w": "Its", "s": 53.04, "e": 53.34}, {"w": "recommendation", "s": 53.39, "e": 54.08}, {"w": "was", "s": 54.13, "e": 54.44}, {"w": "option", "s": 54.49, "e": 54.9}, {"w": "C", "s": 54.95, "e": 55.22}, {"w": "move", "s": 55.27, "e": 55.61}, {"w": "them", "s": 55.66, "e": 56.0}, {"w": "all", "s": 56.05, "e": 56.35}, {"w": "into", "s": 56.4, "e": 56.74}, {"w": "Egypt's", "s": 56.79, "e": 57.24}, {"w": "Sinai", "s": 57.29, "e": 57.66}, {"w": "desert.", "s": 57.71, "e": 58.16}, {"w": "Israeli", "s": 58.76, "e": 59.2}, {"w": "officials", "s": 59.25, "e": 59.77}, {"w": "called", "s": 59.82, "e": 60.23}, {"w": "it", "s": 60.28, "e": 60.55}, {"w": "a", "s": 60.6, "e": 60.83}, {"w": "concept", "s": 60.88, "e": 61.33}, {"w": "paper", "s": 61.38, "e": 61.79}, {"w": "not", "s": 61.84, "e": 62.14}, {"w": "government", "s": 62.19, "e": 62.74}, {"w": "policy.", "s": 62.79, "e": 63.24}, {"w": "Egypt's", "s": 63.29, "e": 63.73}, {"w": "answer", "s": 63.78, "e": 64.19}, {"w": "was", "s": 64.24, "e": 64.55}, {"w": "a", "s": 64.6, "e": 64.83}, {"w": "flat", "s": 64.88, "e": 65.22}, {"w": "no.", "s": 65.27, "e": 65.58}, {"w": "President", "s": 65.63, "e": 66.14}, {"w": "el-Sisi", "s": 66.19, "e": 66.64}, {"w": "said", "s": 66.69, "e": 67.03}, {"w": "moving", "s": 67.08, "e": 67.49}, {"w": "Gaza's", "s": 67.54, "e": 67.95}, {"w": "people", "s": 68.0, "e": 68.41}, {"w": "into", "s": 68.46, "e": 68.8}, {"w": "Sinai", "s": 68.85, "e": 69.22}, {"w": "could", "s": 69.27, "e": 69.65}, {"w": "drag", "s": 69.7, "e": 70.04}, {"w": "Egypt", "s": 70.09, "e": 70.46}, {"w": "into", "s": 70.51, "e": 70.85}, {"w": "the", "s": 70.9, "e": 71.21}, {"w": "war.", "s": 71.26, "e": 71.6}], "estimated": true}
+window.TIMING={
+"dur": 60.428,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 8.398,
+"text": "On the thirteenth of October, Israel told the United Nations that about one point one million people in northern Gaza had twenty-four hours to move south.",
+"end": 8.673
+},
+{
+"i": 2,
+"start": 8.673,
+"vo_start": 8.948,
+"vo_end": 19.108,
+"text": "For many families, that order had an echo. Around seven in ten people in Gaza are refugees or their descendants, from families who left their homes in nineteen forty-eight and were never allowed back.",
+"end": 19.383
+},
+{
+"i": 3,
+"start": 19.383,
+"vo_start": 19.658,
+"vo_end": 33.338,
+"text": "There was really only one road south, Salah al-Din. It filled with cars, donkey carts and people on foot. That afternoon, a strike hit the road and around seventy people were killed. Who fired it is still disputed.",
+"end": 33.613
+},
+{
+"i": 4,
+"start": 33.613,
+"vo_start": 33.888,
+"vo_end": 46.528,
+"text": "That same day, Israel's Intelligence Ministry wrote a ten-page paper with three options for Gaza's civilians. It was leaked a fortnight later. Its recommendation was option C: move them all into Egypt's Sinai desert.",
+"end": 46.803
+},
+{
+"i": 5,
+"start": 46.803,
+"vo_start": 47.078,
+"vo_end": 59.478,
+"text": "Israeli officials called it a concept paper, not government policy. Egypt's answer was a flat no. President el-Sisi said moving Gaza's people into Sinai could drag Egypt into the war.",
+"end": 60.428
+}
+],
+"words": [
+{
+"w": "On",
+"s": 0.6,
+"e": 0.818
+},
+{
+"w": "the",
+"s": 0.6,
+"e": 1.458
+},
+{
+"w": "thirteenth",
+"s": 0.818,
+"e": 1.718
+},
+{
+"w": "of",
+"s": 1.458,
+"e": 1.718
+},
+{
+"w": "October,",
+"s": 1.458,
+"e": 2.198
+},
+{
+"w": "Israel",
+"s": 2.198,
+"e": 2.698
+},
+{
+"w": "told",
+"s": 2.538,
+"e": 2.878
+},
+{
+"w": "the",
+"s": 2.698,
+"e": 2.878
+},
+{
+"w": "United",
+"s": 2.698,
+"e": 3.418
+},
+{
+"w": "Nations",
+"s": 2.878,
+"e": 3.938
+},
+{
+"w": "that",
+"s": 3.418,
+"e": 3.938
+},
+{
+"w": "about",
+"s": 3.418,
+"e": 4.158
+},
+{
+"w": "one",
+"s": 3.938,
+"e": 4.518
+},
+{
+"w": "point",
+"s": 4.158,
+"e": 5.138
+},
+{
+"w": "one",
+"s": 4.998,
+"e": 5.138
+},
+{
+"w": "million",
+"s": 4.998,
+"e": 5.498
+},
+{
+"w": "people",
+"s": 5.138,
+"e": 5.698
+},
+{
+"w": "in",
+"s": 5.498,
+"e": 5.918
+},
+{
+"w": "northern",
+"s": 5.698,
+"e": 5.918
+},
+{
+"w": "Gaza",
+"s": 5.698,
+"e": 6.258
+},
+{
+"w": "had",
+"s": 5.918,
+"e": 6.598
+},
+{
+"w": "twenty-four",
+"s": 6.258,
+"e": 7.258
+},
+{
+"w": "hours",
+"s": 7.058,
+"e": 7.518
+},
+{
+"w": "to",
+"s": 7.518,
+"e": 7.698
+},
+{
+"w": "move",
+"s": 7.518,
+"e": 7.958
+},
+{
+"w": "south.",
+"s": 7.698,
+"e": 7.958
+},
+{
+"w": "For",
+"s": 8.948,
+"e": 9.148
+},
+{
+"w": "many",
+"s": 8.948,
+"e": 9.428
+},
+{
+"w": "families,",
+"s": 9.148,
+"e": 9.888
+},
+{
+"w": "that",
+"s": 9.428,
+"e": 10.348
+},
+{
+"w": "order",
+"s": 9.888,
+"e": 10.748
+},
+{
+"w": "had",
+"s": 10.348,
+"e": 10.988
+},
+{
+"w": "an",
+"s": 10.748,
+"e": 10.988
+},
+{
+"w": "echo.",
+"s": 10.748,
+"e": 11.448
+},
+{
+"w": "Around",
+"s": 11.148,
+"e": 12.308
+},
+{
+"w": "seven",
+"s": 12.248,
+"e": 12.548
+},
+{
+"w": "in",
+"s": 12.308,
+"e": 12.708
+},
+{
+"w": "ten",
+"s": 12.548,
+"e": 12.868
+},
+{
+"w": "people",
+"s": 12.708,
+"e": 13.108
+},
+{
+"w": "in",
+"s": 12.868,
+"e": 13.288
+},
+{
+"w": "Gaza",
+"s": 13.108,
+"e": 13.748
+},
+{
+"w": "are",
+"s": 13.288,
+"e": 13.748
+},
+{
+"w": "refugees",
+"s": 13.288,
+"e": 14.048
+},
+{
+"w": "or",
+"s": 13.748,
+"e": 14.048
+},
+{
+"w": "their",
+"s": 13.748,
+"e": 14.608
+},
+{
+"w": "descendants,",
+"s": 14.448,
+"e": 14.968
+},
+{
+"w": "from",
+"s": 14.608,
+"e": 14.968
+},
+{
+"w": "families",
+"s": 14.608,
+"e": 15.748
+},
+{
+"w": "who",
+"s": 15.428,
+"e": 15.748
+},
+{
+"w": "left",
+"s": 15.428,
+"e": 15.968
+},
+{
+"w": "their",
+"s": 15.748,
+"e": 16.128
+},
+{
+"w": "homes",
+"s": 15.968,
+"e": 16.328
+},
+{
+"w": "in",
+"s": 16.128,
+"e": 16.328
+},
+{
+"w": "nineteen",
+"s": 16.128,
+"e": 16.748
+},
+{
+"w": "forty-eight",
+"s": 16.548,
+"e": 17.868
+},
+{
+"w": "and",
+"s": 17.408,
+"e": 17.988
+},
+{
+"w": "were",
+"s": 17.868,
+"e": 18.148
+},
+{
+"w": "never",
+"s": 17.988,
+"e": 18.408
+},
+{
+"w": "allowed",
+"s": 18.148,
+"e": 18.768
+},
+{
+"w": "back.",
+"s": 18.408,
+"e": 18.768
+},
+{
+"w": "There",
+"s": 19.658,
+"e": 20.018
+},
+{
+"w": "was",
+"s": 19.658,
+"e": 20.138
+},
+{
+"w": "really",
+"s": 20.018,
+"e": 20.398
+},
+{
+"w": "only",
+"s": 20.138,
+"e": 20.578
+},
+{
+"w": "one",
+"s": 20.398,
+"e": 20.858
+},
+{
+"w": "road",
+"s": 20.578,
+"e": 21.078
+},
+{
+"w": "south,",
+"s": 20.858,
+"e": 21.338
+},
+{
+"w": "Salah",
+"s": 21.078,
+"e": 22.338
+},
+{
+"w": "al-Din.",
+"s": 22.038,
+"e": 22.738
+},
+{
+"w": "It",
+"s": 22.498,
+"e": 22.738
+},
+{
+"w": "filled",
+"s": 22.498,
+"e": 23.838
+},
+{
+"w": "with",
+"s": 23.598,
+"e": 24.098
+},
+{
+"w": "cars,",
+"s": 23.838,
+"e": 24.378
+},
+{
+"w": "donkey",
+"s": 24.098,
+"e": 24.898
+},
+{
+"w": "carts",
+"s": 24.678,
+"e": 25.198
+},
+{
+"w": "and",
+"s": 24.898,
+"e": 25.478
+},
+{
+"w": "people",
+"s": 25.198,
+"e": 25.698
+},
+{
+"w": "on",
+"s": 25.478,
+"e": 25.698
+},
+{
+"w": "foot.",
+"s": 25.478,
+"e": 26.138
+},
+{
+"w": "That",
+"s": 25.898,
+"e": 27.038
+},
+{
+"w": "afternoon,",
+"s": 26.818,
+"e": 27.498
+},
+{
+"w": "a",
+"s": 27.038,
+"e": 27.498
+},
+{
+"w": "strike",
+"s": 27.038,
+"e": 28.258
+},
+{
+"w": "hit",
+"s": 27.858,
+"e": 28.578
+},
+{
+"w": "the",
+"s": 28.258,
+"e": 28.798
+},
+{
+"w": "road",
+"s": 28.578,
+"e": 29.018
+},
+{
+"w": "and",
+"s": 28.798,
+"e": 29.518
+},
+{
+"w": "around",
+"s": 29.018,
+"e": 29.758
+},
+{
+"w": "seventy",
+"s": 29.518,
+"e": 30.478
+},
+{
+"w": "people",
+"s": 30.118,
+"e": 30.658
+},
+{
+"w": "were",
+"s": 30.478,
+"e": 30.938
+},
+{
+"w": "killed.",
+"s": 30.658,
+"e": 31.758
+},
+{
+"w": "Who",
+"s": 31.538,
+"e": 32.078
+},
+{
+"w": "fired",
+"s": 31.758,
+"e": 32.258
+},
+{
+"w": "it",
+"s": 32.078,
+"e": 32.398
+},
+{
+"w": "is",
+"s": 32.258,
+"e": 32.578
+},
+{
+"w": "still",
+"s": 32.398,
+"e": 32.998
+},
+{
+"w": "disputed.",
+"s": 32.578,
+"e": 32.998
+},
+{
+"w": "That",
+"s": 33.888,
+"e": 34.288
+},
+{
+"w": "same",
+"s": 34.048,
+"e": 34.568
+},
+{
+"w": "day,",
+"s": 34.288,
+"e": 35.188
+},
+{
+"w": "Israel's",
+"s": 34.848,
+"e": 35.488
+},
+{
+"w": "Intelligence",
+"s": 35.188,
+"e": 35.928
+},
+{
+"w": "Ministry",
+"s": 35.488,
+"e": 36.168
+},
+{
+"w": "wrote",
+"s": 35.928,
+"e": 36.168
+},
+{
+"w": "a",
+"s": 35.928,
+"e": 36.368
+},
+{
+"w": "ten-page",
+"s": 36.168,
+"e": 36.668
+},
+{
+"w": "paper",
+"s": 36.508,
+"e": 37.068
+},
+{
+"w": "with",
+"s": 36.668,
+"e": 37.568
+},
+{
+"w": "three",
+"s": 37.068,
+"e": 37.788
+},
+{
+"w": "options",
+"s": 37.568,
+"e": 38.128
+},
+{
+"w": "for",
+"s": 37.788,
+"e": 38.348
+},
+{
+"w": "Gaza's",
+"s": 38.128,
+"e": 38.768
+},
+{
+"w": "civilians.",
+"s": 38.348,
+"e": 39.028
+},
+{
+"w": "It",
+"s": 38.768,
+"e": 40.148
+},
+{
+"w": "was",
+"s": 40.008,
+"e": 40.308
+},
+{
+"w": "leaked",
+"s": 40.148,
+"e": 40.528
+},
+{
+"w": "a",
+"s": 40.308,
+"e": 40.788
+},
+{
+"w": "fortnight",
+"s": 40.528,
+"e": 41.048
+},
+{
+"w": "later.",
+"s": 40.788,
+"e": 41.488
+},
+{
+"w": "Its",
+"s": 41.048,
+"e": 42.448
+},
+{
+"w": "recommendation",
+"s": 42.308,
+"e": 42.788
+},
+{
+"w": "was",
+"s": 42.448,
+"e": 43.268
+},
+{
+"w": "option",
+"s": 42.788,
+"e": 43.548
+},
+{
+"w": "C:",
+"s": 43.268,
+"e": 43.888
+},
+{
+"w": "move",
+"s": 43.548,
+"e": 44.508
+},
+{
+"w": "them",
+"s": 44.248,
+"e": 44.688
+},
+{
+"w": "all",
+"s": 44.508,
+"e": 44.808
+},
+{
+"w": "into",
+"s": 44.688,
+"e": 45.048
+},
+{
+"w": "Egypt's",
+"s": 44.808,
+"e": 45.728
+},
+{
+"w": "Sinai",
+"s": 45.048,
+"e": 45.868
+},
+{
+"w": "desert.",
+"s": 45.728,
+"e": 46.228
+},
+{
+"w": "Israeli",
+"s": 47.078,
+"e": 47.878
+},
+{
+"w": "officials",
+"s": 47.418,
+"e": 48.298
+},
+{
+"w": "called",
+"s": 47.878,
+"e": 48.498
+},
+{
+"w": "it",
+"s": 48.298,
+"e": 48.738
+},
+{
+"w": "a",
+"s": 48.498,
+"e": 49.038
+},
+{
+"w": "concept",
+"s": 48.738,
+"e": 49.478
+},
+{
+"w": "paper,",
+"s": 49.038,
+"e": 50.098
+},
+{
+"w": "not",
+"s": 49.918,
+"e": 50.458
+},
+{
+"w": "government",
+"s": 50.098,
+"e": 50.938
+},
+{
+"w": "policy.",
+"s": 50.458,
+"e": 52.098
+},
+{
+"w": "Egypt's",
+"s": 51.678,
+"e": 52.258
+},
+{
+"w": "answer",
+"s": 52.098,
+"e": 52.558
+},
+{
+"w": "was",
+"s": 52.258,
+"e": 52.678
+},
+{
+"w": "a",
+"s": 52.558,
+"e": 52.898
+},
+{
+"w": "flat",
+"s": 52.678,
+"e": 53.278
+},
+{
+"w": "no.",
+"s": 52.898,
+"e": 54.398
+},
+{
+"w": "President",
+"s": 54.138,
+"e": 54.658
+},
+{
+"w": "el-Sisi",
+"s": 54.398,
+"e": 54.978
+},
+{
+"w": "said",
+"s": 54.658,
+"e": 55.338
+},
+{
+"w": "moving",
+"s": 54.978,
+"e": 55.738
+},
+{
+"w": "Gaza's",
+"s": 55.338,
+"e": 56.338
+},
+{
+"w": "people",
+"s": 55.738,
+"e": 56.538
+},
+{
+"w": "into",
+"s": 56.338,
+"e": 56.898
+},
+{
+"w": "Sinai",
+"s": 56.538,
+"e": 57.378
+},
+{
+"w": "could",
+"s": 56.898,
+"e": 57.738
+},
+{
+"w": "drag",
+"s": 57.378,
+"e": 58.078
+},
+{
+"w": "Egypt",
+"s": 57.738,
+"e": 58.398
+},
+{
+"w": "into",
+"s": 58.078,
+"e": 58.698
+},
+{
+"w": "the",
+"s": 58.398,
+"e": 58.838
+},
+{
+"w": "war.",
+"s": 58.698,
+"e": 59.058
+}
+]
+}

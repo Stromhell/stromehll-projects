@@ -1,0 +1,17 @@
+frames 150/1813  30 ms/frame
+frames 300/1813  36 ms/frame
+frames 450/1813  45 ms/frame
+frames 600/1813  54 ms/frame
+frames 750/1813  67 ms/frame
+frames 900/1813  76 ms/frame
+frames 1050/1813  80 ms/frame
+frames 1200/1813  73 ms/frame
+frames 1350/1813  68 ms/frame
+frames 1500/1813  64 ms/frame
+frames 1650/1813  60 ms/frame
+frames 1800/1813  57 ms/frame
+DONE 1813 frames 60.43s
+/home/user/repo/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed gaza-changed/production/acts/act2/mix.wav 60.43s
+WROTE gaza-changed/production/acts/act2/act2.mp4

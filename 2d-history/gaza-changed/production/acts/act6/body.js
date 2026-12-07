@@ -63,7 +63,7 @@ window.SHOTS = [
   { plate: pl('newsroom'), cam: { z: [1.25, 1.42], x: [1220, 1320], y: [800, 820] }, bed: [['office_loop', .05], ['hum_loop', .06]], light: { dir: -1, key: 'rgba(180,200,255,.1)' },
     init: S => { const tAn = at(S, 'another'), tFo = at(S, 'Foreign'), tAl = at(S, 'allowed'), tHu = at(S, 'Hundreds'), tKi = at(S, 'killed'), tAc = at(S, 'according'), FL = 1250;
       const offs = Array.from({ length: 12 }, (_, k) => k === 5 ? 999 : tFo + ((k * 7) % 12) * .32);
-      S.D.figs = [{ x: 0, y: FL, s: 2.05, ...JOURNO(0), pose: 'stand', facing: 1, mood: 'worried', walk: { x0: 380, x1: 1640, t0: tAn, dur: 4.2 }, anim: (o, lt) => { if (lt > tAn + 4.2) { o.facing = 1; o.lean = Math.sin(lt) * 2; if (lt > tKi) o.mood = 'sad'; } } }];
+      S.D.figs = [{ x: 0, y: FL, s: 2.05, ...JOURNO(0), pose: 'stand', facing: 1, mood: 'sad', walk: { x0: 380, x1: 1640, t0: tAn, dur: 4.2 }, anim: (o, lt) => { if (lt > tAn + 4.2) { o.facing = 1; o.lean = Math.sin(lt) * 2; if (lt > tKi) o.mood = 'sad'; } } }];
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(10,14,30,.45)'; c.fillRect(0, 0, 2560, 1440); c.fillStyle = '#16181e'; c.fillRect(560, 200, 1440, 760);
           for (let k = 0; k < 12; k++) tv(c, 600 + (k % 4) * 350, 240 + Math.floor(k / 4) * 240, 310, 200, lt, offs[k], k);
           for (let k = 0; k < 12; k++) if (lt > offs[k] && lt < offs[k] + .3) TW.glow(c, 755 + (k % 4) * 350, 340 + Math.floor(k / 4) * 240, 260, '255,80,60', .3);
@@ -113,7 +113,7 @@ window.SHOTS = [
   // 6.03 Oct 2025: split reunions (silhouettes); then the map table: yellow blocks drop along a line, east half ISRAELI CONTROL ~50%; THE MAP updates
   { plate: pl('map_table'), cam: { z: [1.15, 1.32], x: [1240, 1320], y: [760, 740] }, bed: [['wind_loop', .05], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,220,160,.1)' },
     init: S => { const tCe = at(S, 'ceasefire'), tOc = at(S, 'October'), tHo = at(S, 'Hostages'), tPr = at(S, 'prisoners'), tBu = at(S, 'But'), tYe = at(S, 'yellow'), tHa = at(S, 'half'), cut = tBu - .2;
-      const hugA = (o, lt) => { o.arms = () => ({ shR: 75, elR: -40, shL: 75, elL: -40 }); o.lean = 6 + 2 * Math.sin(lt * 2); };
+      const hugA = (o, lt) => { o.arms = () => ({ shR: 48, elR: -100, shL: 40, elL: -95, handR: 'open', handL: 'open' }); o.lean = 6 + 2 * Math.sin(lt * 2); };
       const HUG = [{ x: 330, y: 1150, s: 1.9, ...G.WOMAN(0), pose: 'stand', facing: 1, mood: 'sad', anim: hugA }, { x: 470, y: 1150, s: 1.9, ...G.MAN(1), pose: 'stand', facing: -1, mood: 'sad', anim: hugA },
         { x: 820, y: 1150, s: 1.6, ...G.GIRL(), pose: 'stand', facing: 1, mood: 'neutral', anim: hugA }, { x: 930, y: 1150, s: 1.9, ...G.WOMAN(3), pose: 'stand', facing: -1, mood: 'sad', anim: hugA }];
       const HUG2 = [{ x: 1420, y: 1200, s: 1.8, ...G.MOTHER(), pose: 'stand', facing: 1, mood: 'sad', anim: hugA }, { x: 1550, y: 1200, s: 1.8, ...G.MAN(4), pose: 'stand', facing: -1, mood: 'sad', anim: hugA },
@@ -126,7 +126,7 @@ window.SHOTS = [
           dust(c, lt, 26, '255,230,190', 300, 2000, 300, 900); }];
       S.D.front = [(c, lt) => { if (lt > cut) return; const g = c.createLinearGradient(0, 0, 0, 1440); g.addColorStop(0, '#f0b070'); g.addColorStop(.7, '#e89060'); g.addColorStop(1, '#6a4a3a'); c.fillStyle = g; c.fillRect(0, 0, 2560, 1440); c.fillStyle = '#3a2a24'; c.fillRect(0, 1150, 2560, 290); c.fillStyle = '#f4f0e8'; c.fillRect(1270, 0, 20, 1440);
           // left: airfield, plane shape, hugging silhouettes
-          c.fillStyle = '#2a2024'; c.beginPath(); c.ellipse(500, 900, 360, 50, 0, 0, 7); c.fill(); c.fillRect(420, 760, 60, 140); c.beginPath(); c.moveTo(380, 900); c.lineTo(700, 840); c.lineTo(700, 870); c.closePath(); c.fill();
+          
           HUG.forEach(f => { c.save(); A.figure(c, f, lt, 0, S); c.restore(); });
           // right: bus + crowd
           const bx = 1500 + 300 * E.out(K.seg(lt, tPr - 1.5, tPr + .5)); c.fillStyle = '#d8d0c0'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, bx, 860, 640, 230, 18); c.fill(); c.stroke(); for (let k = 0; k < 6; k++) { c.fillStyle = '#3a4a5a'; c.fillRect(bx + 30 + k * 100, 890, 80, 70); } for (const wx of [bx + 120, bx + 520]) { c.save(); c.translate(wx, 1100); c.rotate(lt * 4); c.fillStyle = '#1a1a1a'; c.beginPath(); c.arc(0, 0, 44, 0, 7); c.fill(); c.fillStyle = '#888'; c.fillRect(-30, -4, 60, 8); c.restore(); }
@@ -141,7 +141,7 @@ window.SHOTS = [
   // 6.04 dusk: yellow blocks across a ruined road; a boy walks up, stops, steps back; counters with GAZA HEALTH MINISTRY tag
   { plate: pl('ruins_dusk'), cam: { z: [1.3, 1.46], x: [1200, 1300], y: [880, 900] }, bed: [['wind_loop', .08]], light: { dir: 1, key: 'rgba(255,150,90,.14)' },
     init: S => { const tPe = at(S, 'People'), tNe = at(S, 'near'), tSh = at(S, 'shot.'), tGa = at(S, "Gaza's"), tSe = at(S, 'seventy-four'), tSv = at(S, 'seventeen'), tTh = at(S, 'Thousands'), FL = 1260, BX = 1300;
-      S.D.figs = [{ x: 0, y: FL, s: 1.7, ...BOY(), pose: 'stand', facing: 1, mood: 'neutral', anim: (o, lt) => { const w1 = K.seg(lt, tPe - .4, tNe + .4), back = K.seg(lt, tSh, tSh + 1.2); o.x = 500 + (BX - 500) * w1 - 260 * back; o.pose = (w1 > 0 && w1 < 1) || (back > 0 && back < 1) ? 'walk' : 'stand'; o.t = lt * (back > 0 && back < 1 ? -1 : 1); o.facing = 1; o.mood = lt > tNe + .2 ? 'worried' : 'neutral'; } }];
+      S.D.figs = [{ x: 0, y: FL, s: 1.7, ...BOY(), pose: 'stand', facing: 1, mood: 'neutral', anim: (o, lt) => { const w1 = K.seg(lt, tPe - .4, tNe + .4), back = K.seg(lt, tSh, tSh + 1.2); o.x = 500 + (BX - 500) * w1 - 260 * back; o.pose = (w1 > 0 && w1 < 1) || (back > 0 && back < 1) ? 'walk' : 'stand'; o.t = lt * (back > 0 && back < 1 ? -1 : 1); o.facing = 1; o.mood = lt > tNe + .2 ? 'sad' : 'neutral'; } }];
       S.D.live = [(c, lt) => { const g = c.createLinearGradient(0, 0, 0, 1440); g.addColorStop(0, 'rgba(255,120,70,.1)'); g.addColorStop(1, 'rgba(30,10,30,.25)'); c.fillStyle = g; c.fillRect(0, 0, 2560, 1440);
           for (let k = 0; k < 8; k++) yBlock(c, 1520 + k * 160, FL + 10, 1.1); for (let k = 0; k < 5; k++) { c.fillStyle = 'rgba(90,80,80,.2)'; c.beginPath(); c.arc(((lt * 30 + k * 500) % 2800) - 100, 600 - k * 40, 120, 0, 7); c.fill(); } dust(c, lt, 30, '255,200,160', 0, 2560, 200, 1100); }];
       S.D.over = [(c, lt) => card(c, 'THE LINE', lt, { at: tPe, x: 520, y: 110, px: 46, bg: YEL, until: tGa }),

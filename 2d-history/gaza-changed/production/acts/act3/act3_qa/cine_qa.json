@@ -1,0 +1,15 @@
+{
+ "video": "/home/user/repo/2d-history/gaza-changed/production/acts/act3/act3.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "73% of shots are longer than 8 s (median 11.0 s)"
+  }
+ ],
+ "still_share": 0.063,
+ "shots": 11,
+ "median_shot_s": 11.0
+}

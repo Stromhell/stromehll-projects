@@ -1,0 +1,43 @@
+{
+ "video": "/home/user/repo/2d-history/gaza-changed/production/acts/act5/act5.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 65.5,
+   "at": "1:05.5",
+   "detail": "camera still for 4.0 s"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 63.83,
+   "at": "1:03.8",
+   "detail": "22% of the frame unchanged across the cut while 59% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 64.0,
+   "at": "1:04.0",
+   "detail": "22% of the frame unchanged across the cut while 75% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 116.83,
+   "at": "1:56.8",
+   "detail": "25% of the frame unchanged across the cut while 56% changed"
+  },
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "50% of shots are longer than 8 s (median 7.8 s)"
+  }
+ ],
+ "still_share": 0.138,
+ "shots": 18,
+ "median_shot_s": 7.83
+}

@@ -74,9 +74,9 @@ window.SHOTS = [
     init: S => { const tAu = at(S, 'autumn'), tMo = at(S, 'morgues'), tSp = at(S, 'space.'), tFa = at(S, 'Families'), tVa = at(S, 'vans'), tCo = at(S, 'cool.');
       const FL = 1250, FX = 1820, BX = 1950;
       S.D.figs = [{ x: FX, y: FL, s: 1.6, ...CAST('FATHER'), pose: 'stand', facing: 1, mood: 'sad', anim: (o, lt) => { o.lean = 3 + Math.sin(lt * .9) * 1.2; o.arms = () => ({ shR: 18 + 4 * K.seg(lt, tFa, tFa + .6), elR: -6, handR: 'open', shL: -2, elL: -10 }); } },
-        { x: BX, y: FL, s: 1.6, ...CAST('BOY'), pose: 'stand', facing: -1, mood: 'sad', anim: (o, lt) => { const sq = Math.max(0, 1 - Math.abs(lt - tVa - .3) / .4); o.lean = 2 + Math.sin(lt * 1.1 + 1) * 1.5; o.arms = () => ({ shR: 26 + 8 * sq, elR: -12 - 10 * sq, handR: 'fist' }); if (lt > tVa) o.mood = 'worried'; } }];
+        { x: BX, y: FL, s: 1.6, ...CAST('BOY'), pose: 'stand', facing: -1, mood: 'sad', anim: (o, lt) => { const sq = Math.max(0, 1 - Math.abs(lt - tVa - .3) / .4); o.lean = 2 + Math.sin(lt * 1.1 + 1) * 1.5; o.arms = () => ({ shR: 26 + 8 * sq, elR: -12 - 10 * sq, handR: 'fist' }); if (lt > tVa) o.mood = 'sad'; } }];
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(40,20,30,.18)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 2300, 520, 240, '255,190,120', .25 + .06 * Math.sin(lt * 7) * Math.sin(lt * 2.3));
-          vanLocal(c, 900, FL - 6, .82, '#f2c6d6'); vanLocal(c, 1440, FL - 4, .82, '#bfe0d4'); dust(c, lt, 34, '255,210,170', 0, 2560, 300, 1000); }];
+          vanLocal(c, 380, FL - 8, 1.45, '#bfe0d4'); vanLocal(c, 1230, FL - 4, 1.45, '#f2c6d6'); dust(c, lt, 34, '255,210,170', 0, 2560, 300, 1000); }];
       S.D.over = [(c, lt) => dateTag(c, 380, 120, 1, 'OCTOBER 2023', lt, tAu),
         (c, lt) => card(c, 'THE MORGUES WERE FULL', lt, { at: tSp - .3, x: 520, y: 220, px: 40, rot: -1.5, until: tCo + .2 }),
         (c, lt) => { const a = slideIn(lt, tFa - .4); if (a <= 0) return; c.save(); c.translate((1 - a) * 360, 0); mapDev(c, lt, MAP0); c.restore(); }];
@@ -86,7 +86,7 @@ window.SHOTS = [
   { get plate() { return PLATE('rooftops'); }, cam: { z: [1.4, 1.6], x: [1180, 1300], y: [880, 860] }, bed: [['wind_loop', .08], ['birds_loop', .03]], light: { dir: 1, key: 'rgba(255,220,180,.1)' },
     init: S => { const tLe = at(S, 'Leaflets'), tQR = at(S, 'QR'), tSc = at(S, 'Scan'), tBl = at(S, 'block'), tSt = at(S, 'street'), tNe = at(S, 'next.');
       const FL = 1250, WX = 1300;
-      S.D.figs = [{ x: WX, y: FL, s: 2.3, ...CAST('WOMAN', 1), pose: 'stand', facing: 1, mood: 'worried', walk: { x0: 300, x1: WX, t0: .2, dur: Math.max(1.5, tLe + 1.2) }, anim: (o, lt) => { if (o.pose === 'walk') return; const r = K.seg(lt, tLe + 1.4, tLe + 1.9); o.arms = () => ({ shR: 30 + 110 * r - 40 * K.seg(lt, tQR, tQR + .5), elR: -20 - 60 * K.seg(lt, tQR, tQR + .5), handR: 'open', shL: 10, elL: -20 }); o.lean = -4 * r + Math.sin(lt) * 1; } }];
+      S.D.figs = [{ x: WX, y: FL, s: 2.3, ...CAST('WOMAN', 1), pose: 'stand', facing: 1, mood: 'sad', walk: { x0: 300, x1: WX, t0: .2, dur: Math.max(1.5, tLe + 1.2) }, anim: (o, lt) => { if (o.pose === 'walk') return; const r = K.seg(lt, tLe + 1.4, tLe + 1.9); o.arms = () => ({ shR: 30 + 110 * r - 40 * K.seg(lt, tQR, tQR + .5), elR: -20 - 60 * K.seg(lt, tQR, tQR + .5), handR: 'open', shL: 10, elL: -20 }); o.lean = -4 * r + Math.sin(lt) * 1; } }];
       const cy = tLe + 1.9;
       S.D.live = [(c, lt) => { for (let k = 0; k < 26; k++) { const t0 = (k * .37) % 4, p = ((lt - t0) * .09 + k * .13) % 1; if (lt < t0) continue; const x = (k * 197) % 2560 + Math.sin(lt * 1.7 + k) * 60, y = -60 + p * 1350; if (y > FL - 6) continue; leafLocal(c, x, y, 1.7, Math.sin(lt * 3 + k) * .9); }
           // the caught leaflet drifts into her hand
@@ -128,7 +128,7 @@ window.SHOTS = [
       S.D.sfx = [[tSe, 'pop', .2], [tSe + .4, 'creak', .2], [tKi - .3, 'whoosh_soft', .3], [tKi, 'tick', .2], [tKi + .5, 'tick', .2], [tKi + 1, 'thud', .25], [tHo, 'thud', .25], [cut, 'whoosh', .35], [cut + .2, 'paper', .3], [tMa, 'tick', .4], [tMa + .35, 'tick', .4], [tGo, 'swell', .2]]; } },
 
   // 0.04 TITLE: Gaza outline, grid draws block by block, tape 41 KM along it, title slams
-  { get plate() { return PLATE('title'); }, cam: { z: [1.0, 1.15], x: [1280, 1340], y: [720, 740] }, bed: [['wind_loop', .06], ['hum_loop', .05]], light: {},
+  { get plate() { return PLATE('title'); }, cam: { z: [1.0, 1.32], x: [1220, 1400], y: [700, 760] }, bed: [['wind_loop', .06], ['hum_loop', .05]], light: {},
     init: S => { const tSt = at(S, 'strip'), tFo = at(S, 'forty-one'), tKm = at(S, 'kilometres'), tRe = at(S, 'redrawn'), tBl = at(S, 'block'), tTi = at(S, 'time.'), L = S.end - S.start;
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(10,8,14,.35)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1280, 760, 800, '255,200,140', .12); const MX = 900, MY = 300, MW = 760;
           const m = gazaLocal(c, MX, MY, MW, { grid: E.io(K.seg(lt, tRe - .3, tTi + .4)), sea: 'rgba(60,110,160,.4)', fill: '#e9dcb8' });
@@ -136,7 +136,7 @@ window.SHOTS = [
           const u = E.out(K.seg(lt, tFo - .2, tKm + .4)); if (u > 0) { const a = m.pt ? m.pt('north') : [1500, 330], b = m.pt ? m.pt('rafah') : [1000, 1100], ex = a[0] + (b[0] - a[0]) * u, ey = a[1] + (b[1] - a[1]) * u, ang = Math.atan2(ey - a[1], ex - a[0]); c.save(); c.translate(a[0] + 60, a[1]); c.rotate(ang); const len = Math.hypot(ex - a[0], ey - a[1]); c.fillStyle = '#f2c14a'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(0, -16, len, 32); c.strokeRect(0, -16, len, 32); c.fillStyle = INK; for (let k = 0; k < len; k += 30) c.fillRect(k, -16, 3, k % 150 ? 10 : 18); c.restore(); c.fillStyle = '#c8a030'; rr(c, a[0] + 20, a[1] - 40, 80, 80, 12); c.fill(); c.stroke(); }
           for (let k = 0; k < 20; k++) TW.sparkle(c, (k * 331) % 2560, (k * 97) % 1300, lt * .3 + k, .25); }];
       S.D.over = [(c, lt) => { const a = E.back(K.seg(lt, tKm + .2, tKm + .5)); if (a <= 0) return; c.save(); c.translate(1500, 560); c.scale(a, a); c.fillStyle = '#f2c14a'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -90, -40, 180, 80, 10); c.fill(); c.stroke(); txt(c, '41 KM', 0, 2, 50, INK, 'center', 'Anton'); c.restore(); },
-        (c, lt) => { const a = E.back(K.seg(lt, tSt - .1, tSt + .3)); if (a <= 0) return; c.save(); c.translate(960, 130); c.scale(a, a); txt(c, 'HOW GAZA WAS CHANGED FOREVER', 6, 6, 92, 'rgba(0,0,0,.6)', 'center', 'Anton'); txt(c, 'HOW GAZA WAS CHANGED FOREVER', 0, 0, 92, '#f2e6c8', 'center', 'Anton'); c.restore(); }];
+        (c, lt) => { const a = E.back(K.seg(lt, tSt - .1, tSt + .3)); if (a <= 0) return; c.save(); c.translate(960, 130); c.scale(a * (1 + lt * .006), a * (1 + lt * .006)); txt(c, 'HOW GAZA WAS CHANGED FOREVER', 6, 6, 92, 'rgba(0,0,0,.6)', 'center', 'Anton'); txt(c, 'HOW GAZA WAS CHANGED FOREVER', 0, 0, 92, '#f2e6c8', 'center', 'Anton'); c.restore(); }];
       S.D.sfx = [[tSt - .1, 'whoosh', .4], [tSt + .1, 'hit', .4], [tSt + .15, 'drum', .3], [tFo - .2, 'scrape', .35], [tKm + .2, 'pop', .3], [tRe - .3, 'typing', .2], [tBl, 'tick', .25], [tTi, 'swell', .3]]; } },
 ];
 // LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px

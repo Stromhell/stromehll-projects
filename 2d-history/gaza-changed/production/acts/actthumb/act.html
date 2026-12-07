@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8"><title>GZ act thumb - thumb</title>
+<style>@font-face{font-family:Anton;src:url(../../../../shared/fonts/Anton.ttf)}@font-face{font-family:Oswald;src:url(../../../../shared/fonts/Oswald.ttf)}@font-face{font-family:Caveat;src:url(../../../../shared/fonts/Caveat.ttf)}@font-face{font-family:SourceSerif;src:url(../../../../shared/fonts/SourceSerif4.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../../../shared/rig_v5.js"></script><script src="../../../../shared/rig_leo.js"></script><script>window.RIGSTYLE = "gumball";</script><script src="../../../../shared/kit.js"></script><script src="../../../../shared/anim.js"></script>
+<script src="../../../../whatnot/production/tw_kit.js"></script><script src="../../../../whatnot/production/xu_kit.js"></script><script src="../../../../whatnot/production/jh_kit.js"></script><script src="../../../../whatnot/production/pr_kit.js"></script><script src="../../../../whatnot/production/wn_kit.js"></script>
+<script src="../../../../jack-doherty/production/jd_kit.js"></script><script src="../../../../linus-tech-tips/production/lt_kit.js"></script><script src="../../../../ksi-sidemen/production/ks_kit.js"></script><script src="../../../../logan-janko/production/lj_kit.js"></script><script src="../../gz_kit.js"></script>
+<script src="timing.js"></script>
+<script>
+const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // GZ: short dissolves (long ones double-expose characters)
+const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
+const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
+const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
+const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.shots.length - 1]; T.shots.push({ i: T.shots.length, start: last.end, end: last.end + secs, vo_start: last.end, vo_end: last.end, text: '' }); T.dur = last.end + secs; };
+// GZ thumbnail: sad boy (left) holding a QR leaflet; big Gaza map (right), greyed/cracked except a thin lit coastal strip of tent lights. Static frame (snap t=1).
+// V = variant via URL hash (#1 = A 'OPTION C' / #2 = B before/after 'GAZA, REDRAWN').
+const V = +(location.hash.slice(1) || 1);
+K.load('beach_night', PL + 'beach_night.jpg');
+const GOLD = '#ffe11f';
+const big = (c, s, x, y, px, col, al = 'left') => { c.save(); c.font = `${px}px Anton`; c.textAlign = al; c.textBaseline = 'middle'; c.lineJoin = 'round';
+  c.fillStyle = 'rgba(0,0,0,.8)'; c.fillText(s, x + 10, y + 12); c.strokeStyle = '#000'; c.lineWidth = px * .18; c.strokeText(s, x, y); c.fillStyle = col; c.fillText(s, x, y); c.restore(); };
+// words: [[text, colour], ...] laid left-to-right
+const line = (c, words, x, y, px) => { c.save(); c.font = `${px}px Anton`; let cx = x; for (const [w, col] of words) { big(c, w, cx, y, px, col); cx += c.measureText(w + ' ').width; } c.restore(); };
+// map drawn on an offscreen world-size canvas so cracks/lights clip to the land; full = untouched (before)
+const map = (c, x, y, w, full) => {
+  const off = document.createElement('canvas'); off.width = 2560; off.height = 1440; const o = off.getContext('2d');
+  const m = GZ.gaza(o, x, y, w, { sea: false, labels: false, cities: false, wadi: false, glow: 0, zones: full ? [] : ['all_but_coast'] }); const H = m.h;
+  const land = o.getImageData(0, 0, 2560, 1440).data, coastX = (py) => { py = Math.round(py); for (let px = Math.round(x - 10); px < x + w; px++) if (land[(py * 2560 + px) * 4 + 3] > 200) return px; return null; };
+  if (!full) {
+    o.save(); o.globalCompositeOperation = 'source-atop'; o.fillStyle = 'rgba(20,20,26,.45)'; o.fillRect(0, 0, 2560, 1440);
+    o.strokeStyle = 'rgba(8,8,10,.95)'; o.lineWidth = w * .016; o.lineJoin = 'round'; let sd = 3; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+    for (let k = 0; k < 11; k++) { let px = x + w * (.3 + .6 * r()), py = y + H * (.04 + .088 * k); o.beginPath(); o.moveTo(px, py); for (let j = 0; j < 6; j++) { px += w * (r() * .4 - .2); py += H * .02 * (.5 + r()); o.lineTo(px, py); } o.stroke(); }
+    o.restore();
+  }
+  c.save(); if (!full) { c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 40; } else { c.shadowColor = 'rgba(255,220,150,.6)'; c.shadowBlur = 50; } c.drawImage(off, 0, 0); c.restore();
+  if (!full) for (let k = 0; k < 26; k++) { const py = y + H * (.1 + k * .033), cx = coastX(py); if (cx == null) continue; const px = cx + w * (.05 + .03 * Math.sin(k * 2.3));
+    TW.glow(c, px, py, w * .14, '255,180,80', .5); c.fillStyle = '#fff0c0'; const t = w * .028; c.beginPath(); c.moveTo(px - t, py + t * .7); c.lineTo(px, py - t); c.lineTo(px + t, py + t * .7); c.closePath(); c.fill(); }
+  return m;
+};
+window.SHOTS = [{ plate: 'beach_night', sub: 'off', cam: { z: [1, 1], x: [1280, 1280], y: [720, 720] }, bed: [], light: {},
+  init: S => {
+    S.D.figs = [{ x: V === 1 ? 1330 : 700, y: V === 1 ? 2620 : 2840, s: V === 1 ? 10.5 : 10, ...GZ.BOY(), facing: 1, mood: 'sad', pose: 'stand', arms: () => ({ shR: 150, elR: -60 }) }];
+    S.D.live = [(c) => { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = 'blur(10px) brightness(.4) saturate(1.2)'; c.drawImage(c.canvas, 0, 0); c.restore();
+      c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = 'rgba(10,15,40,.35)'; c.fillRect(0, 0, c.canvas.width, c.canvas.height); c.restore();
+      TW.glow(c, 640, 700, 800, '255,170,90', .45);
+      if (V === 1) map(c, 1960, -20, 470, false);
+      else { map(c, 1500, 200, 380, true); map(c, 2060, 200, 380, false); TW.glow(c, 2040, 820, 200, '255,255,255', .0); }
+    }];
+    S.D.front = [(c) => { if (V === 1) GZ.leaflet(c, 1690, 1180, 4, .1, 'qr'); else GZ.leaflet(c, 1180, 1250, 3.4, .1, 'qr'); }];
+    S.D.over = [(c) => {
+      if (V === 1) { c.save(); const g = c.createLinearGradient(0, 640, 0, 1080); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.55, 'rgba(0,0,0,.85)'); c.fillStyle = g; c.fillRect(0, 640, 1920, 440); c.restore(); big(c, 'OPTION C', 40, 840, 190, '#fff'); line(c, [['WHAT HAPPENED TO', '#fff'], ['GAZA', GOLD]], 44, 1000, 74); }
+      else { big(c, '2023', 1195, 110, 96, '#fff', 'center'); big(c, 'TODAY', 1615, 110, 96, GOLD, 'center'); big(c, '→', 1450, 560, 120, '#fff', 'center'); big(c, 'GAZA,', 40, 130, 190, GOLD); big(c, 'REDRAWN', 40, 320, 190, '#fff'); }
+    }];
+  } }];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
+const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
+A.build(); K.boot();
+</script></body></html>

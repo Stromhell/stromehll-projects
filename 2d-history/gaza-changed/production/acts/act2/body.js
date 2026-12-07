@@ -118,7 +118,7 @@ window.SHOTS = [
           if (lt > tSt) { flash(c, lt, tSt, .55); c.save(); TW.glow(c, 2380, 760, 260, '255,200,140', .7 * (1 - K.seg(lt, tSt, tSt + 2))); c.restore(); smoke(c, 2380, 820, lt, tSt, 1.1); }
           for (const [x0, col, sc, ld] of [[300, '#c8c4b8', 1.5, 1], [-500, '#6a8aa8', 1.5, 1], [-1300, '#b84a3a', 1.5, 0]]) { const x = xs(x0, SPEED * 1.1, lt); car(c, x, ROADY - 100, sc, col, 1, ld); carWheels(c, x, ROADY - 100, sc, 1, (lt < stop ? lt : stop) * 4); }
           donkeyCart(c, xs(1300, SPEED * .9, lt), ROADY - 100, 1.25, lt, lt < stop); dust(c, lt, 40, '230,210,170', 0, 2560, 900, 400); }];
-      const W = (k, x0, v, sk, ex = {}) => ({ x: x0, y: ROADY + 30, s: sk, ...ex, facing: 1, mood: 'tired', walk: { x0, x1: x0 + v * stop, t0: 0, dur: stop }, anim: (o, lt) => { if (lt > stop) { o.mood = 'worried'; o.lean = -4; } } });
+      const W = (k, x0, v, sk, ex = {}) => ({ x: x0, y: ROADY + 30, s: sk, ...ex, facing: 1, mood: 'tired', walk: { x0, x1: x0 + v * stop, t0: 0, dur: stop }, anim: (o, lt) => { if (lt > stop) { o.mood = 'sad'; o.lean = -4; } } });
       S.D.figs = [W(0, 500, 46, 2.0, { ...Z('FATHER')(), hold: bag(2), pose: 'carry' }), W(1, 260, 46, 1.95, { ...Z('MOTHER')() }), W(2, 760, 46, 1.4, { ...Z('BOY')() }), W(3, 1700, 42, 1.95, { ...Z('MAN')(3) }), W(4, 1960, 42, 1.9, { ...Z('WOMAN')(2) })];
       S.D.over = [(c, lt) => card(c, 'ONE ROAD SOUTH', lt, { at: tOn - .2, x: 330, y: 150, px: 46, rot: -2, bg: GOLD, until: tAf }), (c, lt) => { const a = vis(lt, tSa, tAf); if (a > 0) { c.save(); c.globalAlpha = a; txt(c, 'SALAH AL-DIN ROAD', 330, 240, 34, '#fff', 'center', 'Anton'); c.restore(); } },
         (c, lt) => { for (const [w, t, x] of [['CARS', tCa, 200], ['DONKEY CARTS', tDo, 420], ['ON FOOT', tFo, 680]]) { const a = vis(lt, t, tAf); if (a > 0) { c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(14,16,22,.8)'; rr(c, x - 100, 300, 200, 50, 25); c.fill(); txt(c, w, x, 326, 26, '#fff', 'center', 'Anton'); c.restore(); } } },
@@ -144,7 +144,7 @@ window.SHOTS = [
       S.D.sfx = [[tSa, 'pop', .15], [tIn - .4, 'whoosh_soft', .3], [tTe, 'paper', .3], [tTh, 'paper', .2], [tLe, 'stamp', .45], [tFo, 'tick', .15], [tRe - .3, 'paper', .25], [tRe + .15, 'paper', .25], [tRe + .6, 'paper', .25], [tRe + 1, 'scrape', .3], [tRe + 1.4, 'scrape', .3], [tC, 'scrape', .35], [tMo, 'whoosh', .3], [tSi, 'thud', .25]]; } },
 
   // 2.04 split: left, a podium silhouette (no face) 'A CONCEPT PAPER' ISRAEL SAYS; right, the shut Rafah gate, 'NO' EGYPT; el-Sisi: 'COULD DRAG EGYPT INTO THE WAR'
-  { plate: PLATE('rafah_gate', 'skyline'), cam: { z: [1.15, 1.32], x: [1500, 1600], y: [800, 820] }, bed: [['wind_loop', .1]], light: { dir: 1, key: 'rgba(255,220,170,.14)' },
+  { plate: PLATE('rafah_gate', 'skyline'), cam: { z: [1.1, 1.42], x: [1420, 1720], y: [780, 840] }, bed: [['wind_loop', .1]], light: { dir: 1, key: 'rgba(255,220,170,.14)' },
     init: S => { const tIs = at(S, 'Israeli'), tCo = at(S, 'concept'), tPo = at(S, 'policy.'), tEg = at(S, "Egypt's"), tNo = at(S, 'no.'), tPr = at(S, 'President'), tDr = at(S, 'drag'), tWa = at(S, 'war.'), FL = 1250, GX = 1800;
       const shut0 = lt => 1 - .35 * E.io(K.seg(lt, .2, 1.2)) + .35 * E.io(K.seg(lt, tNo - .4, tNo));
       S.D.live = [(c, lt) => { c.fillStyle = 'rgba(60,40,20,.1)'; c.fillRect(0, 0, 2560, 1440); dust(c, lt, 40, '240,220,180', 0, 2560, 700, 600); 

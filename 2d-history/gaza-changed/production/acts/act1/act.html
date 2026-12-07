@@ -145,8 +145,8 @@ window.SHOTS = [
   // 1.04 harbour: white streaks drift down far off; small figures on the quay run; tags
   { get plate() { return PLATE('harbour'); }, cam: { z: [1.3, 1.46], x: [1200, 1300], y: [820, 830] }, bed: [['ocean_loop', .08], ['wind_loop', .04]], light: { dir: 1, key: 'rgba(255,230,200,.08)' },
     init: S => { const tEl = at(S, 'eleventh'), tWh = at(S, 'white'), tPo = at(S, 'port.'), tHu = at(S, 'Human'), tPh = at(S, 'phosphorus.'), tDe = at(S, 'denied'), tUn = at(S, 'unlawfully.');
-      const FL = 1250; S.D.figs = [{ x: 1500, y: FL, s: 1.1, ...CAST('MAN', 3), pose: 'stand', facing: 1, mood: 'worried', walk: { x0: 1500, x1: 2900, t0: tWh + 1, dur: 3.2, pose: 'run' } },
-        { x: 1700, y: FL, s: 1.05, ...CAST('WOMAN', 2), pose: 'stand', facing: 1, mood: 'worried', walk: { x0: 1700, x1: 3000, t0: tWh + 1.3, dur: 3.2, pose: 'run' } }];
+      const FL = 1250; S.D.figs = [{ x: 1500, y: FL, s: 1.1, ...CAST('MAN', 3), pose: 'stand', facing: 1, mood: 'sad', walk: { x0: 1500, x1: 2900, t0: tWh + 1, dur: 3.2, pose: 'run' } },
+        { x: 1700, y: FL, s: 1.05, ...CAST('WOMAN', 2), pose: 'stand', facing: 1, mood: 'sad', walk: { x0: 1700, x1: 3000, t0: tWh + 1.3, dur: 3.2, pose: 'run' } }];
       S.D.live = [(c, lt) => { streaks(c, lt, tWh - .2, 900, 760); smoke(c, lt, 1300, 800, .9, .15, '235,235,230'); }];
       S.D.over = [(c, lt) => dateTag(c, 380, 110, 1, '11 OCTOBER', lt, tEl),
         (c, lt) => card(c, 'GAZA CITY PORT', lt, { at: tPo, x: 400, y: 200, px: 40, rot: 1.5, until: tHu + 2 }),
