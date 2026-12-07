@@ -53,7 +53,7 @@ window.SHOTS = [
   { plate: 'podcast', cam: { z: [1.55, 1.75], x: [1180, 1260], y: [740, 760] }, bed: [['hum_loop', .08], ['tension', .03]], light: { dir: 1, key: 'rgba(255,150,220,.12)' },
     init: S => { const tSe = at(S, 'September'), tYo = at(S, 'YouTuber'), tLo = at(S, 'loving'), tCa = at(S, 'caught'), tEm = at(S, 'employee.'), tSh = at(S, 'show'), tDe = at(S, 'despicable'), tKi = at(S, 'kids'), tWo = at(S, 'worse.'), SY = 1080;
       const cr = lt => E.out(K.seg(lt, tCa, tCa + .5));
-      S.D.live = [(c, lt) => { podSign(c, lt, 1300, 390); dust(c, lt, 24, '255,200,255', 500, 1500, 200, 800);
+      S.D.live = [(c, lt) => { (c.save(), c.translate(1300, 529), c.scale(.75, .75), podSign(c, lt, 0, 0), c.restore()); dust(c, lt, 24, '255,200,255', 500, 1500, 200, 800);
           tv(c, 560, 470, 420, 300, lt, cc => { cc.fillStyle = '#4a3a5e'; cc.fillRect(560, 470, 420, 300); EK.silhouette(cc, 700, 750, .95, null, { col: '#121018' }); heart(cc, 860, 590, 1.1 + .05 * Math.sin(lt * 5), '#e8384a', cr(lt)); txt(cc, 'WIFE GUY', 770, 500, 30, '#ffd', 'center', 'Anton'); }); }];
       S.D.figs = [{ x: 1180, y: SY, s: 1.34, ...EK.ETHAN(), pose: 'sit', facing: -1, mood: 'neutral', talk: [tSh, tWo + .4], anim: (o, lt) => { o.lean = 4 + Math.sin(lt * 1.4) * 2; if (lt > tSh - .3) { o.pose = 'point'; o.mood = 'angry'; o.lean = 10 + Math.sin(lt * 3) * 3; } if (lt > tKi && lt < tWo - .4) o.pose = 'sit'; } }];
       S.D.front = [(c, lt) => { podDesk(c, lt); }];
@@ -64,7 +64,7 @@ window.SHOTS = [
   // 3.02 podcast (wide, left): Ethan stands; tier list with faceless hearts dropping; NEVER x3 fingers; RULE 3
   { plate: 'podcast', cam: { z: [1.3, 1.46], x: [1120, 1200], y: [800, 790] }, bed: [['hum_loop', .08]], light: { dir: -1, key: 'rgba(255,170,230,.12)' },
     init: S => { const tLov = at(S, 'love'), tDi = at(S, 'divorce.'), tWe = at(S, 'week'), tRa = at(S, 'ranked'), tTi = at(S, 'tier'), tCl = at(S, 'clear.'), tNe = at(S, 'never'), tHi = at(S, 'Hila.'), FL = 1260, n = [tNe, tNe + .45, tNe + .9];
-      S.D.live = [(c, lt) => { podSign(c, lt, 1300, 390); dust(c, lt, 24, '255,200,255', 300, 1800, 200, 800); podDesk(c, lt); deskMic(c, 1110, 900, lt, 0, -1); deskMic(c, 1560, 900, lt, 1, 1); }];
+      S.D.live = [(c, lt) => { dust(c, lt, 24, '255,200,255', 300, 1800, 200, 800); podDesk(c, lt); deskMic(c, 1110, 900, lt, 0, -1); deskMic(c, 1560, 900, lt, 1, 1); }];
       S.D.figs = [{ x: -300, y: FL, s: 1.4, ...EK.ETHAN(), facing: 1, mood: 'neutral', walk: { x0: 500, x1: 760, t0: 0, dur: 1 }, talk: [tLov - .5, tDi + .3], anim: (o, lt) => { if (lt > tLov) o.pose = 'shrug'; if (lt > tTi) { o.pose = 'present'; o.mood = 'smug'; } if (lt > tNe - .2) { o.pose = 'stand'; o.mood = 'angry'; o.arms = () => ({ shR: 150, elR: -10, handR: 'open', shL: 20, elL: -20 }); } } }];
       S.D.over = [RB([old(R0), old(R1), old(R2), nw(R3, tDi)]), (c, lt) => { const a = E.out(K.seg(lt, tRa - .4, tRa)); if (a > 0) { c.save(); c.globalAlpha = a; EK.tier(c, 1060, 500, .72, K.seg(lt, tRa, tCl)); txt(c, 'CHEATERS TIER LIST', 1060, 280 - 20 * (1 - a), 42, '#fff', 'center', 'Anton'); c.restore(); } },
         (c, lt) => card(c, "'JUST GET A DIVORCE'", lt, { at: tDi, x: 440, y: 130, px: 42, rot: -2, bg: GOLD, until: tCl }),
@@ -96,7 +96,7 @@ window.SHOTS = [
   // 3.05 podcast: RULE 5 writes; TV shows a faceless COMEBACK thumbnail; MOST PATHETIC MAN ALIVE pops; SEP 2025 / MAY 2026
   { plate: 'podcast', cam: { z: [1.6, 1.8], x: [1000, 1080], y: [720, 740] }, bed: [['hum_loop', .08]], light: { dir: -1, key: 'rgba(255,150,220,.12)' },
     init: S => { const tSe = at(S, 'September'), tRu = at(S, 'rule.'), tPe = at(S, 'perfect'), tDe = at(S, 'detail'), tBo = at(S, 'boss'), tMa = at(S, 'May'), tWi = at(S, 'wife'), tPa = at(S, 'pathetic'), tBa = at(S, 'back'), SY = 1080;
-      S.D.live = [(c, lt) => { podSign(c, lt, 1300, 390); dust(c, lt, 24, '255,200,255', 400, 1400, 200, 800);
+      S.D.live = [(c, lt) => { (c.save(), c.translate(1300, 518), c.scale(.75, .75), podSign(c, lt, 0, 0), c.restore()); dust(c, lt, 24, '255,200,255', 400, 1400, 200, 800);
           c.save(); c.translate(40, 100); tv(c, 480, 360, 440, 300, lt, cc => { const on = lt > tMa - .3; cc.fillStyle = on ? '#3a1a22' : '#1a2236'; cc.fillRect(480, 360, 440, 300); if (on) { EK.silhouette(cc, 700, 640, .9, null, { col: '#121018' }); cc.fillStyle = 'rgba(0,0,0,.6)'; rr(cc, 500, 380, 220, 50, 8); cc.fill(); txt(cc, 'COMEBACK', 610, 406, 32, '#fff', 'center', 'Anton'); cc.fillStyle = 'rgba(255,255,255,.85)'; cc.beginPath(); cc.moveTo(820, 560); cc.lineTo(860, 585); cc.lineTo(820, 610); cc.fill(); } else txt(cc, 'THE SHOW', 700, 510, 50, '#8ab', 'center', 'Anton'); }); c.restore(); }];
       S.D.figs = [{ x: 1120, y: SY, s: 1.34, ...EK.ETHAN(), pose: 'sit', facing: -1, mood: 'neutral', talk: [tPe - .3, tBa + .3], anim: (o, lt) => { o.lean = 4 + Math.sin(lt * 1.3) * 2; if (lt > tPe - .3 && lt < tMa) o.arms = () => ({ shR: 70, elR: -40, handR: 'open' }); if (lt > tWi) { o.pose = 'point'; o.mood = 'smug'; } if (lt > tPa) o.mood = 'angry'; } }];
       S.D.front = [(c, lt) => { podDesk(c, lt); }];

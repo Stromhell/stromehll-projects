@@ -104,7 +104,7 @@ window.SHOTS = [
   { plate: 'podcast', cam: { z: [1.42, 1.6], x: [1300, 1240], y: [700, 720] }, bed: [['hum_loop', .08]], light: { dir: 1, key: 'rgba(255,160,230,.12)' },
     init: S => { const tWe = at(S, 'went'), tPa = at(S, 'pranksters'), tGu = at(S, 'gurus'), tMy = at(S, 'mystery'), tOf = at(S, 'Often'), tBu = at(S, 'But'), tRo = at(S, 'roasted'), tLa = at(S, 'later'), tGs = at(S, 'guests'), tPo = at(S, 'podcast.'), SY = 1080;
       const P = [['PRANKSTER', tPa, 1160], ['GURU', tGu, 1420], ['MYSTERY BOX', tMy, 1680]];
-      S.D.live = [(c, lt) => { podSign(c, lt, 1300, 270); dust(c, lt, 26, '255,200,255', 600, 1400, 200, 800);
+      S.D.live = [(c, lt) => { (c.save(), c.translate(1300, 460), c.scale(.75, .75), podSign(c, lt, 0, 0), c.restore()); dust(c, lt, 26, '255,200,255', 600, 1400, 200, 800);
           P.forEach(([lab, t0, x], i) => { const pe = E.io(K.seg(lt, tLa + i * .15, tLa + .6 + i * .15)); if (pe >= 1) return; c.save(); c.translate(x, 600 + pe * 500); c.rotate((i - 1) * .04 + pe * (i - 1) * .8); c.globalAlpha = 1 - pe * .8;
             c.fillStyle = '#efe2c0'; c.strokeStyle = INK; c.lineWidth = 4; c.fillRect(-120, -170, 240, 320); c.strokeRect(-120, -170, 240, 320); txt(c, 'WANTED', 0, -136, 40, '#6a2a1a', 'center', 'Anton'); EK.silhouette(c, 0, 90, .55, null, { col: '#3a3038' }); c.font = '30px Anton'; txt(c, lab, 0, 122, lab.length > 8 ? 26 : 32, INK, 'center', 'Anton');
             const st = K.seg(lt, t0 + .2, t0 + .45); if (st > 0) EK.stamp(c, 0, -10, .9, 'ROASTED', '#c8262e', st); c.restore(); }); }];

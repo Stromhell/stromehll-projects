@@ -9,7 +9,7 @@
 //   EK.STREAMER(k) streamer at a desk: headset, varied looks (k 0..2)
 //   EK.JUDGE()    = LJ.JUDGE()
 // PROPS / DEVICES (screen-space unless said):
-//   EK.rulebook(c, lt, rules, opts)  THE RULEBOOK: spiral notebook top-right (x 1500..1880, y 26..~560). rules [{n:'1', text, t, stamp:{text, col, t}, circle: t}]
+//   EK.rulebook(c, lt, rules, opts)  THE RULEBOOK: spiral notebook top-right (right edge x 1880, y 26.., max ~400 px tall: shrinks as rules pile up; opts.maxH). rules [{n:'1', text, t, stamp:{text, col, t}, circle: t}]
 //        each rule handwrites itself in from its t (t <= 0 = already written); stamp thumps a small rubber stamp (BROKEN red / PASSED green) over the line at stamp.t;
 //        circle draws a red pen ring around the line from circle t. opts {alpha, big 0..1 (eases to a centred full-screen notebook, dims bg), total:{text,t} (double rule + boxed line at the bottom), title}
 //        Keep it clear of faces: where a face sits top-right set opts.alpha .5 or leave it out.
@@ -78,8 +78,8 @@ window.EK = (() => {
     const tot = opts.total, totOn = tot && lt >= (tot.t ?? 0), totU = totOn ? seg(lt, tot.t ?? 0, (tot.t ?? 0) + .4) : 0;
     let lines = 0; const lay = vis.map(r => { c.font = '30px Caveat'; const L2 = wrap(c, `${r.n ? r.n + '. ' : ''}${r.text}`, W - 70); const o = { r, L: L2, y: HD + lines * LH * .62 + 16 }; lines += Math.max(1, L2.length) + .45; return o; });
     const H = Math.max(240, HD + lines * LH * .62 + PAD + (totOn ? 80 * eo(totU) : 0));
-    const x0 = 1500, y0 = 26, sc1 = Math.min(1.7, 940 / H), sc = 1 + (sc1 - 1) * big;
-    const cx = x0 + W / 2 + (960 - x0 - W / 2) * big, cy = y0 + (540 - H * sc1 / 2 - y0) * big;
+    const MAXH = opts.maxH || 400, sc0 = Math.min(1, MAXH / H), x0 = 1880 - W * sc0, y0 = 26, sc1 = Math.min(1.6, 790 / H), sc = sc0 + (sc1 - sc0) * big; // v2: small book capped at ~400 px tall; big view stays above the subtitle band
+    const cx = x0 + W * sc0 / 2 + (960 - x0 - W * sc0 / 2) * big, cy = y0 + (450 - H * sc1 / 2 - y0) * big;
     c.save(); c.globalAlpha *= al;
     if (big > 0) { c.fillStyle = `rgba(8,6,10,${.6 * big})`; c.fillRect(0, 0, 1920, 1080); }
     c.translate(cx, cy); c.scale(sc, sc); c.translate(-W / 2, 0); c.rotate(.012);
