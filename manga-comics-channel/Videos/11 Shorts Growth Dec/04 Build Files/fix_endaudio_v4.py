@@ -1,0 +1,22 @@
+# v4 (8 Dec 2026, LISTEN check): the v3 end card was 2.5 s of silence after a 0.25 s fade (heard as an abrupt cut).
+# Fix: 0.7 s fade on the body tail, the body's own music continues quietly under the end card and fades,
+# and a spoken Kokoro CTA (em_santa, es) over the end card. Video stream copied untouched.
+# usage: fix_endaudio_v4.py IN.mp4 OUT.mp4
+import sys,subprocess,soundfile as sf,numpy as np
+from kokoro_onnx import Kokoro
+IN,OUT=sys.argv[1],sys.argv[2]
+d=float(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=duration','-of','csv=p=0',IN]))  # video length (audio is ~0.45 s longer)
+# end card start = last hard scene cut in the final 4 s (v3 card starts ~2.1 s before the video end)
+o=subprocess.run(['ffmpeg','-ss',f'{d-4:.3f}','-i',IN,'-vf',"select='gt(scene,0.3)',showinfo",'-an','-f','null','-'],capture_output=True,text=True).stderr
+import re; cuts=[float(x) for x in re.findall(r'pts_time:([0-9.]+)',o)]
+E=d-4+cuts[-1] if cuts else d-2.1
+k=Kokoro('/tmp/claude-0/kok/kokoro-v1.0.onnx','/tmp/claude-0/kok/voices-v1.0.bin')
+a,sr=k.create('¡Suscríbete para más!',voice='em_santa',speed=1.15,lang='es')
+tmp=OUT+'.cta.wav'; sf.write(tmp,a,sr)
+# music tail: loop the 1.5 s before the fade (quiet, fading) under the card
+fc=(f"[0:a]atrim=0:{E-0.25:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={E-0.95:.3f}:d=0.7[body];"
+    f"[0:a]atrim={E-1.9:.3f}:{E-0.4:.3f},asetpts=PTS-STARTPTS,aloop=loop=1:size=72000,volume=0.22,afade=t=in:d=0.3,afade=t=out:st={max(0.5,d-E-0.6):.3f}:d=0.8,apad,atrim=0:{d-E+0.25:.3f}[tail];"
+    f"[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay=100|100,volume=1.0,apad,atrim=0:{d-E+0.25:.3f}[cta];"
+    f"[tail][cta]amix=inputs=2:normalize=0[endmix];[body][endmix]concat=n=2:v=0:a=1,afade=t=out:st={d-0.35:.3f}:d=0.35,alimiter=limit=0.84,atrim=0:{d:.3f},aresample=48000[a]")
+subprocess.run(['ffmpeg','-y','-v','error','-i',IN,'-i',tmp,'-filter_complex',fc,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',OUT],check=True)
+print(OUT, f'{d:.2f}s, card at {E:.2f}, CTA {len(a)/sr:.2f}s')
