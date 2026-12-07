@@ -10,7 +10,7 @@ for a in acts:
     C=json.load(open(f'{D}/cues.json')); T=json.load(open(f'{D}/timing.json')); cues=C['cues']; ts=[c['t'] for c in cues]
     def add(t,n,g,gap):
         if t>0 and not any(abs(t-x)<gap for x in ts): cues.append({'t':round(t,3),'name':n,'gain':g}); ts.append(t)
-    add(0.02,'hit',.55,.01); cues.append({'t':0.0,'name':'riser','gain':.4})
+    add(0.02,'hit',.55,.01); cues.append({'t':0.0,'name':'riser','gain':.22})
     for i,s in enumerate(T['shots']):
         if i: add(max(.05,s['start']-.3),'whoosh',.55,.45)
     W=T['words']

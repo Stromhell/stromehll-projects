@@ -205,6 +205,26 @@
    "t": 45.738,
    "name": "coins_cascade",
    "gain": 0.3
+  },
+  {
+   "t": 43.258,
+   "name": "pop",
+   "gain": 0.15
+  },
+  {
+   "t": 44.158,
+   "name": "pop",
+   "gain": 0.15
+  },
+  {
+   "t": 45.058,
+   "name": "pop",
+   "gain": 0.15
+  },
+  {
+   "t": 42.958,
+   "name": "tick",
+   "gain": 0.15
   }
  ],
  "beds": [

@@ -17,6 +17,11 @@
    "gain": 0.2
   },
   {
+   "t": 0.3,
+   "name": "typing",
+   "gain": 0.2
+  },
+  {
    "t": 8.14,
    "name": "whoosh",
    "gain": 0.3
@@ -25,6 +30,11 @@
    "t": 8.84,
    "name": "paper",
    "gain": 0.3
+  },
+  {
+   "t": 8.89,
+   "name": "hit",
+   "gain": 0.2
   },
   {
    "t": 8.5,
@@ -45,6 +55,11 @@
    "t": 9.9,
    "name": "paper",
    "gain": 0.3
+  },
+  {
+   "t": 9.95,
+   "name": "hit",
+   "gain": 0.2
   },
   {
    "t": 9.9,
@@ -182,6 +197,21 @@
    "gain": 0.2
   },
   {
+   "t": 26.925,
+   "name": "footsteps",
+   "gain": 0.25
+  },
+  {
+   "t": 28.74,
+   "name": "whoosh_soft",
+   "gain": 0.15
+  },
+  {
+   "t": 29.52,
+   "name": "whoosh_soft",
+   "gain": 0.15
+  },
+  {
    "t": 33.195,
    "name": "whoosh_soft",
    "gain": 0.5
@@ -279,7 +309,7 @@
   {
    "t": 0.0,
    "name": "riser",
-   "gain": 0.4
+   "gain": 0.22
   },
   {
    "t": 12.14,
