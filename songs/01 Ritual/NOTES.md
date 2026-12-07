@@ -6,3 +6,4 @@
 - Mix: vocal HPF 90 Hz, comp 3:1, +2 dB 3.5 kHz, short echo/room, over instrumental, loudnorm -14 LUFS, TP -1.
 - Renders: ritual_ai-vocal_v1.mp3 (AI singer), ritual_pushpam-voice_v1.mp3 (Pushpam voice). Stems in 03 Renders/stems.
 - No ElevenLabs used.
+- v2 (7 Dec): Pushpam sent his own voice sample (voice/pushpam-sample-2026-12-07, Drive AI/Songs/Voice samples). Seed-VC target = 15 s cleaned clip of it. Vocal raised ~+6 dB vs music (vocal x2.4 + comp makeup, music -2 dB), loudnorm -14. File ritual_pushpam-voice_v2.mp3.
