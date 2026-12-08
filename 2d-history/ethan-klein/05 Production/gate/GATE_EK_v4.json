@@ -1,0 +1,51 @@
+{
+ "id": "EK",
+ "version": 4,
+ "at": "2026-12-08T18:42:29.776331+00:00",
+ "title": "Ethan Klein Broke 5 of His Own 6 Cheating Rules",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 5.11,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.96,
+  "hook": 1.28,
+  "retention": 1.42,
+  "engagement": 1.0,
+  "topic": 0.45,
+  "craft": 0.0
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "hard check qa_lean_clean not true",
+  "hard check listen_no_high not true",
+  "hard check feedback_lessons_checked not true",
+  "hard check editorial_ok not true",
+  "hard check end_screen_clean_5s not true",
+  "hard check loudness_ok not true",
+  "listen score 0 < 9",
+  "lessons not met/unchecked: G02, G04, G05, G06"
+ ],
+ "weakest": [
+  "craft",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "1. Fix the timeline bug: move the fair-use/streamer-lawsuit block (2.00-4.01) to before rule 1 as a 20 s aside, or after the affair, so [5.01] 'Six days later' directly follows rule 6 on 7 Oct (or say 'Six days after that show, on 13 October'). Cut the block to <=25 s - it is the dead stretch.",
+  "2. Rework the 'one rule kept' verdict: rule 4 = accept criticism fully AND talk openly, but his apology swiped at the crew and said 'the rest will come in time'. Either pick a rule he plainly kept (e.g. he did not blame Hila) and define it that way when it is set, or say 'half-kept'. A skeptic will tear the current call apart and the title rests on it.",
+  "3. G02 angle: 3rd YouTuber-downfall in a row with the last 2 under median. Either reposition (lead with the fair-use irony / 'Mr Fair Use' lawsuit as the money story with numbers) or ship knowingly as DRAFT; add numbers for the business persona (H3 size, ownership share).",
+  "4. Thumbnail likeness: give Ethan his full beard and an H3 cue so he reads without the tag; make Hila's reaction stronger (tears/hurt) - current frown is mild.",
+  "5. Retention: add a visual/laugh beat every ~20 s in the rules section (on-air quote cards with dates, a running 6-box scorecard that ticks live), and hold the green tick reveal until 5:30 - the thumbnail already gives away that one rule survived, so tease WHICH one."
+ ],
+ "evidence_file": "sim_EK_v3.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

@@ -24,7 +24,7 @@ const rule = (i, o = {}) => Object.assign({}, RULES[i], { t: -9 }, o);
 endTitle(5);
 const ETH = EK.ETHAN(), HIL = EK.HILA();
 const ALL = [0, 1, 2, 3, 4, 5, 6].map(i => rule(i));
-const P4 = { text: 'PASSED', t: -9 }, B = { text: 'BROKEN', t: -9 };
+const P4 = { text: 'HALF KEPT', t: -9 }, B = { text: 'BROKEN', t: -9 };
 const studioDress = (c, lt) => { c.fillStyle = 'rgba(20,10,30,.2)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1400, 500, 600, '255,170,110', .12 + .03 * Math.sin(lt)); dust(c, lt, 24, '255,220,180', 400, 1800, 300, 900); TW.glow(c, 2240, 210, 60, '255,60,60', .3 + .3 * (Math.sin(lt * 4) > 0)); };
 const podDress = (c, lt, dim = 0) => { c.fillStyle = `rgba(10,6,30,${.25 + .45 * dim})`; c.fillRect(0, 0, 2560, 1440); showSign(c, 1300, 330, .9, lt, 1 - .8 * dim); ledStrip(c, 760, 1860, 1100, lt, [255, 80, 200]); dust(c, lt, 26, '255,200,255', 300, 2000, 200, 900); };
 // seven story cards fanned in a row; lit card (idx) grows to the left
@@ -36,20 +36,20 @@ const door = (c, x, y0, FL, open, lt, col = '160,200,255') => { c.save(); c.fill
 
 window.SHOTS = [
   // 6.1 seven plain story cards fan out; card 1 lights ENTIRELY MY FAULT; rulebook RULE 4 stamped PASSED
-  { plate: 'studio', cam: { z: [1.72, 1.98], x: [1240, 1330], y: [1050, 1060] }, bed: [['hum_loop', .06], ['office_loop', .04]], light: { dir: -1, key: 'rgba(255,200,150,.12)' },
-    init: S => { const tNe = at(S, 'survived.'), tSp = at(S, 'wrote'), tSe = at(S, 'fault'), tAf = at(S, 'affair'), tSh = at(S, 'show'), tHi = at(S, 'Hila'), tFo = at(S, 'four'), tPa = at(S, 'passes.');
+  { plate: 'studio', cam: { z: [1.6, 2.15], x: [1180, 1360], y: [1040, 1065] }, bed: [['hum_loop', .06], ['office_loop', .04]], light: { dir: -1, key: 'rgba(255,200,150,.12)' },
+    init: S => { const tNe = at(S, 'survived.'), tSp = at(S, 'wrote'), tSe = at(S, 'fault'), tAf = at(S, 'affair'), tSh = at(S, 'show'), tHi = at(S, 'Hila'), tFo = at(S, 'four'), tPa = at(S, 'counts.');
       const FL = 1330, EX = 1420;
       S.D.figs = [{ x: EX, y: FL, s: 1.3, ...ETH, pose: 'stand', facing: -1, mood: 'sad', hold: PHONE(1.1, '#ffd0a0'), arms: () => ({ shR: 45, elR: -110, shL: 15, elL: -20 }), anim: (o, lt) => { o.lean = 6 + Math.sin(lt * 1.3) * 3; const rub = lt > tSh && lt < tHi + .6; if (rub) { o.lean = 12; o.arms = () => ({ shR: 45, elR: -110, shL: 140 + 12 * Math.sin(lt * 7), elL: -150 + 10 * Math.sin(lt * 9), handL: 'open' }); o.mood = 'sad'; } else if (lt > tFo) { o.lean = -3; o.mood = 'neutral'; o.arms = () => ({ shR: 45 + 10 * Math.sin(lt * 2), elR: -110, shL: 15, elL: -20 }); } else o.arms = () => ({ shR: 45, elR: -110 + 6 * Math.sin(lt * 3), shL: 15, elL: -20 }); } }];
       S.D.live = [(c, lt) => { studioDress(c, lt); TW.glow(c, EX - 60, FL - 430, 140, '255,200,150', .35); }];
       S.D.over = [(c, lt) => fan(c, lt, tSe - .3, 0, tAf, [['ENTIRELY MY FAULT', tAf], ['THE SHOW ENDING: MY FAULT', tSh], ['HILA: NO BLAME', tHi]]),
-        (c, lt) => EK.rulebook(c, lt, ALL.map((r, i) => i === 4 ? Object.assign({}, r, { stamp: { text: 'PASSED', t: tPa } }) : r), { alpha: .9 }),
+        (c, lt) => EK.rulebook(c, lt, ALL.map((r, i) => i === 4 ? Object.assign({}, r, { stamp: { text: 'HALF KEPT', t: tPa } }) : r), { alpha: .9 }),
         (c, lt) => EK.claim(c, 430, 820, 1, "ETHAN'S STATEMENT", K.seg(lt, tAf, tAf + .4)),
         (c, lt) => dateTag(c, '24 NOV 2026', 260, 110, lt, tNe, 40),
-        (c, lt) => card(c, 'RULE 4: PASSED', lt, { at: tFo, x: 560, y: 720, px: 44, rot: 2, bg: '#3aa05a', color: '#fff', until: 99 })];
+        (c, lt) => card(c, 'RULE 4: HALF KEPT', lt, { at: tFo, x: 560, y: 720, px: 44, rot: 2, bg: '#3aa05a', color: '#fff', until: 99 })];
       S.D.sfx = [[tNe, 'pop', .2], [tSp, 'chime', .2], [tSe - .3, 'whoosh', .35], ...[0, 1, 2, 3, 4, 5, 6].map(k => [tSe + k * .08, 'paper', .1]), [tAf, 'pop', .3], [tSh, 'pop', .2], [tHi, 'pop', .2], [tFo, 'paper', .3], [tPa, 'stamp', .5], [tPa + .1, 'chime', .3]]; } },
 
   // 6.2 card 2: I WAS THE BOSS AND THE ELDER, then blank lines EXPLANATION: COMING IN TIME; RULE 5 stamped BROKEN
-  { plate: 'studio', cam: { z: [1.75, 2.0], x: [1300, 1360], y: [1060, 1070] }, bed: [['hum_loop', .06]], light: { dir: -1, key: 'rgba(255,200,150,.12)' },
+  { plate: 'studio', cam: { z: [1.62, 2.12], x: [1260, 1400], y: [1050, 1070] }, bed: [['hum_loop', .06]], light: { dir: -1, key: 'rgba(255,200,150,.12)' },
     init: S => { const tRu = at(S, 'Rule'), tDe = at(S, 'detail.'), tLi = at(S, 'line.'), tBo = at(S, 'boss'), tRe = at(S, 'rest'), tCo = at(S, 'come'), tTi = at(S, 'time.');
       const FL = 1330, EX = 1420;
       S.D.figs = [{ x: EX, y: FL, s: 1.3, ...ETH, pose: 'stand', facing: -1, mood: 'neutral', hold: PHONE(1.1, '#ffd0a0'), arms: () => ({ shR: 45, elR: -110, shL: 15, elL: -20 }), anim: (o, lt) => { o.lean = 3 + Math.sin(lt) * 2; if (lt < tLi) o.lean = 8 + 3 * Math.sin(lt * 1.5); if (lt > tLi) o.pose = 'shrug', o.hold = undefined, o.arms = undefined; if (lt > tCo) { o.pose = 'stand'; o.mood = 'sad'; o.lean = 10; o.arms = () => ({ shR: 150 + 10 * Math.sin(lt * 6), elR: -150, handR: 'open', shL: 140, elL: -150 + 8 * Math.sin(lt * 7), handL: 'open' }); } } }];
@@ -62,7 +62,7 @@ window.SHOTS = [
       S.D.sfx = [[tRu, 'pop', .2], [tDe, 'paper', .25], [tLi - .3, 'whoosh', .3], [tLi, 'stamp', .5], [tBo, 'typing', .2], [tRe - .2, 'paper', .3], [tCo, 'tick', .25], [tTi, 'thud', .25]]; } },
 
   // 6.3 card 3 with a crown: GAME OF THRONES; card 7 I WILL PROBABLY BE BACK; the May label slides back in
-  { plate: 'studio', cam: { z: [1.72, 1.98], x: [1320, 1250], y: [1050, 1060] }, bed: [['hum_loop', .06]], light: { dir: -1, key: 'rgba(255,200,150,.12)' },
+  { plate: 'studio', cam: { z: [1.62, 2.1], x: [1360, 1220], y: [1045, 1065] }, bed: [['hum_loop', .06]], light: { dir: -1, key: 'rgba(255,200,150,.12)' },
     init: S => { const tSa = at(S, 'same'), tSw = at(S, 'swipe'), tCr = at(S, 'crew'), tGa = at(S, 'Game'), tPr = at(S, 'probably'), tSi = at(S, 'Six'), tPa = at(S, 'pathetic'), tCo = at(S, 'come');
       const FL = 1330, EX = 1420;
       S.D.figs = [{ x: EX, y: FL, s: 1.3, ...ETH, pose: 'stand', facing: -1, mood: 'smug', hold: PHONE(1.1, '#ffd0a0'), arms: () => ({ shR: 45, elR: -110, shL: 15, elL: -20 }), anim: (o, lt) => { o.lean = 7 + Math.sin(lt * 1.4) * 3; if (lt > tSw - .2 && lt < tPr - .2) o.arms = () => ({ shR: 45, elR: -110, shL: 40 + 30 * Math.sin(lt * 8), elL: -100, handL: 'point' }); if (lt > tSi) { o.mood = 'sad'; o.lean = 12; } if (lt > tPr - .2 && lt < tSi) { o.pose = 'wave'; o.hold = undefined; o.arms = undefined; o.mood = 'happy'; } } }];
@@ -108,8 +108,8 @@ window.SHOTS = [
       S.D.figs = [{ x: HX, y: FL, s: 1.25, ...HIL, pose: 'sit', facing: 1, mood: 'neutral', walk: { x0: HX - 120, x1: DX + 150, t0: up + .5, dur: 6 }, anim: (o, lt) => { if (lt < off && lt > off - .8) { o.pose = 'reach'; } if (lt > up && lt < up + .5) { o.pose = 'stand'; o.x = HX - 120 * K.seg(lt, up, up + .5); } if (lt > tSo) o.mood = 'neutral'; } }];
       S.D.live = [(c, lt) => { podDress(c, lt, .85); const op = K.seg(lt, up + 1.5, up + 2.3); door(c, DX, 700, FL + 20, .3 + .7 * op, lt, op > .3 ? '255,240,200' : '160,200,255'); seat(c, HX, FL, 1.25, -1, '#3a2a4a'); if (op > 0) { c.save(); c.globalCompositeOperation = 'lighter'; for (let k = 0; k < 5; k++) { const sw = 40 * Math.sin(lt * .6 + k); c.fillStyle = `rgba(255,235,190,${(.05 + .03 * Math.sin(lt * 1.5 + k)) * op})`; c.beginPath(); c.moveTo(DX + 200, 720 + k * 100); c.lineTo(DX + 200, 780 + k * 100); c.lineTo(DX + 1300 + sw, FL + 40 + k * 20); c.lineTo(DX + 1200 + sw, FL - 120 + k * 30); c.closePath(); c.fill(); } c.restore(); dust(c, lt, 40 * op, '255,235,190', DX + 150, 900, 700, 600); } }];
       S.D.front = [(c, lt) => { const on = 1 - K.seg(lt, off, off + .15); desk(c, HX, FL - 105, 820, lt, '#1a1820'); lamp(c, HX + 260, FL - 105, on); if (on < 1) { c.fillStyle = `rgba(0,0,10,${.3 * (1 - on)})`; c.fillRect(0, 0, 2560, 1440); } }];
-      S.D.over = [(c, lt) => card(c, '5 BROKEN, 1 KEPT', lt, { at: tSo, x: 1300, y: 120, px: 52, rot: -2, bg: GOLD, until: 99 }),
-        (c, lt) => card(c, 'DOES IT COUNT? ↓ COMMENTS', lt, { at: tCo, x: 1300, y: 240, px: 38, rot: 2, until: 99 }),
+      S.D.over = [(c, lt) => card(c, '5 BROKEN, 1 HALF KEPT', lt, { at: tSo, x: 1300, y: 120, px: 52, rot: -2, bg: GOLD, until: 99 }),
+        (c, lt) => card(c, 'DOES HALF COUNT? ↓ COMMENTS', lt, { at: tCo, x: 1300, y: 240, px: 38, rot: 2, until: 99 }),
         (c, lt) => { const a = E.back(K.seg(lt, tSu - .2, tSu + .2)); if (a <= 0) return; c.save(); c.translate(1300, 380); c.scale(a, a); c.fillStyle = '#c8302a'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, -200, -50, 400, 100, 20); c.fill(); c.stroke(); txt(c, '▶ SUBSCRIBE', 0, 2, 50, '#fff', 'center', 'Anton'); c.restore(); }];
       S.D.sfx = [[tSo, 'pop', .25], [off, 'tick', .4], [up, 'creak', .3], [up + .5, 'footsteps', .35], [up + 1.5, 'creak', .25], [up + 1.6, 'birds_loop', .2], [tCo, 'pop', .25], [tSu, 'chime', .3]]; } },
 

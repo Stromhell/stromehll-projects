@@ -37,7 +37,7 @@ const sofaFront = (c, x, y, fl, w = 640) => { c.save(); c.fillStyle = '#56688c';
 window.SHOTS = [
   // 2.00 creator room sofa: Ethan + Hila open an envelope -> lawsuit folder; monitor shows a faceless skit-maker pointing; 2016
   { plate: 'creator_room', cam: { z: [1.7, 1.88], x: [1220, 1300], y: [900, 905] }, bed: [['hum_loop', .08], ['city_loop', .04]], light: { dir: 1, key: 'rgba(220,180,255,.12)' },
-    init: S => { const tFo = at(S, 'Before'), tSi = at(S, 'sixteen'), tYo = at(S, 'YouTuber'), tSu = at(S, 'sued'), tFe = at(S, 'skits'), tRe = at(S, 'reaction'), tMo = at(S, 'mocked'), FL = 1270, SY = 1090;
+    init: S => { const tFo = at(S, 'Before'), tSi = at(S, 'YouTuber'), tYo = at(S, 'YouTuber'), tSu = at(S, 'sued'), tFe = at(S, 'judge'), tRe = at(S, 'reaction'), tMo = at(S, 'quintessential'), FL = 1270, SY = 1090;
       S.D.live = [(c, lt) => { dust(c, lt, 24, '230,200,255', 400, 1800, 300, 900);
           tv(c, 1580, 560, 400, 240, lt, cc => { const a = K.clamp((lt - tYo + .3) / .4); cc.fillStyle = '#2a1a3a'; cc.fillRect(1580, 560, 400, 240); if (a > 0) { cc.save(); cc.globalAlpha = a; EK.silhouette(cc, 1720, 790, .8, null); cc.strokeStyle = '#ffd23a'; cc.lineWidth = 8; cc.beginPath(); cc.moveTo(1760, 650); cc.lineTo(1860 + 10 * Math.sin(lt * 6), 630); cc.stroke(); txt(cc, 'SKITS', 1890, 600, 34, '#ffd23a', 'center', 'Anton'); cc.restore(); } });
           sofaLow(c, 1280, FL, 700, 47.6 * 1.36); }];

@@ -50,7 +50,7 @@ const crystal = (c, x, y, lt, glow = 1) => { c.save(); c.fillStyle = '#4a3020'; 
 window.SHOTS = [
   // 4.00 office: three streamer desks (faceless, LIVE lights); three lawsuit folders slide across to them; Ethan at his desk, arms folded: 'I DON'T CARE'. JUN 2025
   { plate: 'office', cam: { z: [1.22, 1.4], x: [1280, 1350], y: [930, 950] }, bed: [['office_loop', .1], ['hum_loop', .04]], light: { dir: 1, key: 'rgba(200,215,255,.12)' },
-    init: S => { const tFa = at(S, 'Fair'), tSu = at(S, 'suing'), tJu = at(S, 'June'), tCo = at(S, 'company'), tSd = at(S, 'sued'), tTh = at(S, 'three'), tRe = at(S, 'streams'), tCr = at(S, 'critics'), tHy = at(S, 'hypocritical'), tDo = at(S, "don't"), FL = 1300, ES = 1.42, SS = 1.22, DX = [1340, 1620, 1900], EX = 800;
+    init: S => { const tFa = at(S, 'Fair'), tSu = at(S, 'suing'), tJu = at(S, 'twenty-five,'), tCo = at(S, 'company'), tSd = at(S, 'sued'), tTh = at(S, 'three'), tRe = at(S, 'reacting'), tCr = at(S, 'critics'), tHy = at(S, 'hypocritical'), tDo = at(S, "don't"), FL = 1300, ES = 1.42, SS = 1.22, DX = [1340, 1620, 1900], EX = 800;
       const fT = [tSd, tTh, tTh + .7];
       const ST = DX.map((x, k) => ({ x: x - 60, y: SY(FL, SS), s: SS, ...EK.STREAMER(k), pose: 'sit', facing: 1, mood: 'happy', talk: [0, fT[k] - .2], anim: (o, lt) => { const hit = lt > fT[k] + .5, r = K.seg(lt, fT[k] + .5, fT[k] + .9);
           if (!hit) { o.lean = 6 + 3 * Math.sin(lt * 2 + k); o.arms = () => ({ shR: 75 + 8 * Math.sin(lt * 9 + k), elR: -70 + 10 * Math.sin(lt * 11 + k), shL: 65 + 8 * Math.sin(lt * 8 + k * 2), elL: -70 }); }
@@ -70,7 +70,7 @@ window.SHOTS = [
 
   // 4.01 courtroom: the judge holds up the 2017 ruling; it glows; RULE 0 circled red on 'own'; FAIR USE stamp on the streamer's folder; gavel. JUN 2026
   { plate: 'courtroom', cam: { z: [1.3, 1.48], x: [1210, 1290], y: [880, 890] }, bed: [['hum_loop', .08], ['crowd_loop', .04]], light: { dir: -1, key: 'rgba(255,230,190,.14)' },
-    init: S => { const tWa = at(S, 'way.'), tJn = at(S, 'summer'), tJu = at(S, 'judge'), tRu = at(S, 'ruled'), tFa = at(S, 'fair'), tLe = at(S, 'leaned'), tOw = at(S, 'own'), tSe = at(S, 'seventeen.'), tAp = at(S, 'appeal.'), BY = 900, FL = 1300;
+    init: S => { const tWa = at(S, 'In'), tJn = at(S, 'twenty-six,'), tJu = at(S, 'judge'), tRu = at(S, 'ruled'), tFa = at(S, 'fair'), tLe = at(S, 'leaning'), tOw = at(S, 'own'), tSe = at(S, 'case.'), tAp = at(S, 'appeal.'), BY = 900, FL = 1300;
       const bang = lt => [tRu, tFa + .2, tAp].reduce((m, t) => Math.max(m, 1 - Math.abs(lt - t) / .2), 0), docU = lt => E.out(K.seg(lt, tLe - .5, tLe + .2));
       S.D.live = [(c, lt) => { TW.glow(c, 1280, 500, 700, '255,230,190', .12 + .03 * Math.sin(lt)); dust(c, lt, 30, '255,230,200', 300, 2000, 200, 1000); }];
       S.D.figs = [{ x: 1280, y: BY + 10, s: 1.7, ...EK.JUDGE(), pose: 'sit', facing: 1, mood: 'neutral', anim: (o, lt) => { const b = bang(lt); o.hold = GAVEL(1.5); o.arms = () => ({ shR: 40 + 60 * (1 - b), elR: -90 + 50 * b, shL: 20 + 100 * docU(lt), elL: -60 + 40 * docU(lt) }); if (lt > tOw) o.mood = 'smug'; } }];

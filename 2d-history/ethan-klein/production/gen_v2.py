@@ -2,7 +2,7 @@
 # whisper-gated per sentence. Usage: gen_v2.py --texts   (write act texts)   |   gen_v2.py ACT[,ACT] [--takes 4]
 import os, re, sys, json, glob, shutil
 P = os.path.dirname(os.path.abspath(__file__)); V = P + '/voice'
-S = json.load(open(P + '/v2/' + os.environ.get('SCRIPT', 'script_v4.json')))
+S = json.load(open(P + '/v2/' + os.environ.get('SCRIPT', 'script_v6.json')))
 def line_of(shot):
     a, k = shot.split('.'); a = int(a); k = int(k)
     return a, (k + 1 if a in (2, 3, 4, 5) else k)   # acts 2-5 number shots from 00

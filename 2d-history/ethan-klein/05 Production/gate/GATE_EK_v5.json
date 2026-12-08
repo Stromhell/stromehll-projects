@@ -1,0 +1,51 @@
+{
+ "id": "EK",
+ "version": 5,
+ "at": "2026-12-08T21:29:34.589551+00:00",
+ "title": "Ethan Klein Broke 5 of His Own 6 Cheating Rules",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 6.26,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.17,
+  "hook": 1.73,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 0.45,
+  "craft": 0.0
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "hard check qa_lean_clean not true",
+  "hard check listen_no_high not true",
+  "hard check feedback_lessons_checked not true",
+  "hard check editorial_ok not true",
+  "hard check end_screen_clean_5s not true",
+  "hard check loudness_ok not true",
+  "listen score 0 < 9",
+  "lessons not met/unchecked: G02, G04, G05, G06"
+ ],
+ "weakest": [
+  "craft",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "1. G02/angle: owner decision needed - either explicitly waive G02 for this video or reframe toward the money/fair-use irony (H3 revenue, ownership stake, lawsuit) so it isn't a 3rd plain YouTuber-downfall.",
+  "2. Fix the first line to 'In November, Ethan Klein finally apologised for cheating on his wife, Hila' (the affair was public from 23 Oct) and source-check the five pre-2026 on-air quotes.",
+  "3. Retention in the rules block (0:48-2:00): tick each rule live on a running 6-box scorecard and show the broken X immediately ('he'd break this one in May') so viewers get a payoff every 15-20 s instead of waiting for 3:00.",
+  "4. Thumbnail: stronger Hila hurt/tears and hide which box is ticked (e.g. '?' in the tick box) so the kept rule is a curiosity gap; consider real-event cue (wedding ring/phone).",
+  "5. Business persona: add 1-2 hard numbers (H3 subscribers/revenue, the streamer suit details) to the fair-use and 'empire split in court' beats."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/EK/sim_EK_v4.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "EK",
+ "version": 4,
+ "format": "long",
+ "title": "Ethan Klein Broke 5 of His Own 6 Cheating Rules",
+ "thumb": "launch/EK_Thumbnail_v5.jpg",
+ "script": "01 Script/EK_script_v5.md",
+ "duration_s": 287.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 47,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 74.6,
+   "colour_spread": 73.7,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 832,
+   "first_sentence_words": 12,
+   "first_sentence": "[6.4] In November, Ethan Klein admitted to cheating on his wife, Hila.",
+   "questions": 2,
+   "wpm": 174.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": false,
+  "listen_score": 0,
+  "listen_no_high": false,
+  "feedback_lessons_checked": false,
+  "editorial_ok": false,
+  "end_screen_clean_5s": false,
+  "loudness_ok": false
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "H3's Hila Klein Speaks Out for First Time Since Revealing Ethan's Betrayal",
+    "channel": "Entertainment Tonight",
+    "views": 400000,
+    "views_verified": false
+   },
+   {
+    "title": "Hila Klein DESTROYS Ethan's Lies With SHOCKING Affair Details!",
+    "channel": "Mask Off with Def Noodles",
+    "views": 250000,
+    "views_verified": false
+   },
+   {
+    "title": "Ethan Klein's Cheating Scandal Keeps Getting Worse...",
+    "channel": "ByteHound",
+    "views": 150000,
+    "views_verified": false
+   }
+  ],
+  "our_rank": 3,
+  "note": "Competitors carried from v2/v3 (title/channel verified via oEmbed earlier; views unverified estimates, not re-searched today). v5 thumb is the best yet: Ethan now has beard + headphones + mic so he reads as a podcaster, 'BROKE 5 OF 6' plus the X/tick notebook reads at 160 px. Still 3/4: cartoon vs real faces/tears from ET and Def Noodles; Hila's frown is mild; the green tick gives away that one rule survived. Beats ByteHound on clarity."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.35,
+   "finish": 0.22,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "1:50",
+   "why": "Ethan is a niche name in the UK; the cold open is strong but the six-rule list (0:48-2:00) feels like homework before the affair arrives."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.02,
+   "hold30": 0.6,
+   "half": 0.45,
+   "finish": 0.32,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "2:40",
+   "why": "Clear dated timeline and the fair-use irony is a fact they didn't know, but it's celebrity gossip, not their lane."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.5,
+   "half": 0.3,
+   "finish": 0.18,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.01,
+   "leaves_at": "1:30",
+   "why": "Knows H3 well and the drama; already watched Def Noodles; cartoon recap with no clips has no laugh every 20 s."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.65,
+   "half": 0.5,
+   "finish": 0.4,
+   "like": 0.05,
+   "comment": 0.06,
+   "share": 0.005,
+   "leaves_at": "3:30",
+   "why": "On-screen dates and 'by Hila's account' labels help; will argue the rule counting ('rule 6' broken? 'half kept'?) and the opener 'In November admitted' when it came out in October."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.5,
+   "half": 0.35,
+   "finish": 0.22,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.005,
+   "leaves_at": "2:55",
+   "why": "Wants the money: no figures for H3's revenue, ownership split or the lawsuit stakes; the 'Mr Fair Use' bit is the only business hook and it's 30 s."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.12,
+   "hold30": 0.7,
+   "half": 0.5,
+   "finish": 0.35,
+   "like": 0.1,
+   "comment": 0.03,
+   "share": 0.01,
+   "leaves_at": "3:00",
+   "why": "3rd YouTuber-downfall in a row (LTT, KSI, now H3); same purple studio set and podcast-desk framing as recent videos."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true,
+  "note": "Sampled v18 every 3 s (96 frames). Visual changes nearly every sample: date tags, quote cards, tier list, notebook, courtroom, crew walkout, Instagram cards, divorce filing, scorecard. No shot held > ~6 s without a new caption/card, so no dead stretch over 20 s; the weakest stretch is the fair-use/lawsuit aside (~2:20-2:50) which interrupts the countdown to the affair. Open loops: which rule is kept (0:20->4:15), who paid (0:20->4:30), 'remember this one' rule 4 (1:15->4:15), the 'seven weeks earlier' cold open (0:10->3:50). Payoff: '5 broken, 1 half kept' scorecard + rulebook at end. End card clean (Stormi + subscribe). Continuity fixed: 'Back to that October' bridges the aside."
+ },
+ "topic": {
+  "demand_0_10": 4,
+  "same_angle_last2_under_median": true,
+  "evidence": "News peaked 22-24 Oct 2026 (Hila post, crew statement, hiatus), bumps for divorce filing (late Oct) and 24 Nov apology; feed saturated with big reaction channels. Ethan Klein is mid-awareness in the UK. Google Trends UK / last-30-day views not checked today (no access).",
+  "note": "Owner said on the project timeline that topic age may be ignored for this Ethan video only; demand is scored on awareness/saturation, not recency, so the age penalty from v3 (5->4) is not applied as a blocker; the 4 reflects UK awareness + saturated feed. Last two same-format videos in the YouTuber-downfall lane (LTT 8, KSI 14) both under the 28 median."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": false,
+  "G03": true,
+  "G04": null,
+  "G05": null,
+  "G06": null
+ },
+ "fixes_needed": [
+  "1. G02/angle: owner decision needed - either explicitly waive G02 for this video or reframe toward the money/fair-use irony (H3 revenue, ownership stake, lawsuit) so it isn't a 3rd plain YouTuber-downfall.",
+  "2. Fix the first line to 'In November, Ethan Klein finally apologised for cheating on his wife, Hila' (the affair was public from 23 Oct) and source-check the five pre-2026 on-air quotes.",
+  "3. Retention in the rules block (0:48-2:00): tick each rule live on a running 6-box scorecard and show the broken X immediately ('he'd break this one in May') so viewers get a payoff every 15-20 s instead of waiting for 3:00.",
+  "4. Thumbnail: stronger Hila hurt/tears and hide which box is ticked (e.g. '?' in the tick box) so the kept rule is a curiosity gap; consider real-event cue (wedding ring/phone).",
+  "5. Business persona: add 1-2 hard numbers (H3 subscribers/revenue, the streamer suit details) to the fair-use and 'empire split in court' beats."
+ ],
+ "lessons_note": "G01 met (named person + '5 of 6'). G02 NOT met: 3rd YouTuber-downfall in a row with last 2 under median - this is about angle, not topic age, so the owner's topic-age waiver does not cover it; owner must waive explicitly or it stays DRAFT. G03 met (4:47; short of the 6-10 min band but the story doesn't need more). G04-G06 are audio/rig QA checks for the video thread; panel can't verify from frames (seated shots on the couch look correctly seated in the samples).",
+ "fairness_flags": [
+  "Opener 'In November, Ethan Klein admitted to cheating' - the affair was made public by Hila's 23 Oct post and the crew; his own statement came 24 Nov. Say 'In November, Ethan Klein finally apologised for cheating' to avoid a skeptic correction.",
+  "'Rule six' is a commentary quote, not a rule; calling it broken because he too called himself pathetic is our interpretation - the script says 'by our count', keep that.",
+  "The six earlier on-air quotes (Sept 2022 tier list, 2023 apology rule, Sept 2025 'boss broke the trust', May 2026 'most pathetic man alive', 7 Oct 2026) were not in the verified list handed to the panel; confirm each has a source/date before upload.",
+  "'Asked to keep the show going quietly' and the HR detail are Hila's account - labelled 'by Hila's account' in VO; keep the on-screen 'HILA'S ACCOUNT' tag on those shots."
+ ]
+}
