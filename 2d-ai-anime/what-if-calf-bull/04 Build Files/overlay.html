@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Hand;src:url(fonts/PatrickHand-Regular.ttf)}
+@font-face{font-family:Gochi;src:url(fonts/GochiHand-Regular.ttf)}
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+html,body{margin:0;background:transparent;overflow:hidden}
+svg{position:absolute;left:0;top:0;width:1920px;height:1080px}
+</style></head><body>
+<svg id="s" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+/* Deterministic overlay + in-house scenes. render(t) draws frame at global time t (s). */
+const NAVY='#241e32',PLUM='#3a2f4a',CREAM='#f1e7d6',MUST='#e0a93b',RED='#b4483c',OUT='#2b1e16';
+let T={};  // timeline, injected
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const out=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=cl(x);const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const ph=(t,a,d)=>cl((t-a)/d);
+function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+// hand-drawn wobble: quantised to 8 fps like animation "on threes"
+function wob(t,i,amp=2){const k=Math.floor(t*8);return (rnd(k*13+i)-.5)*2*amp}
+
+/* ---------- reusable drawings ---------- */
+function chalkText(x,y,txt,size,p,opt={}){ // p 0..1 reveal
+  if(p<=0)return'';const col=opt.col||'#fff';const anchor=opt.anchor||'middle';const rot=opt.rot||0;
+  const sc=0.6+0.4*back(p);
+  return `<g transform="translate(${x},${y}) rotate(${rot}) scale(${sc})" opacity="${cl(p*3)}">
+  <text text-anchor="${anchor}" font-family="${opt.font||'Gochi'}" font-size="${size}" fill="none" stroke="rgba(20,14,30,.75)" stroke-width="${size*0.16}" stroke-linejoin="round">${txt}</text>
+  <text text-anchor="${anchor}" font-family="${opt.font||'Gochi'}" font-size="${size}" fill="${col}">${txt}</text></g>`;
+}
+function chalkPath(d,p,opt={}){ // stroke draw-on
+  if(p<=0)return'';const len=opt.len||2000;const w=opt.w||7;const col=opt.col||'#fff';
+  return `<path d="${d}" fill="none" stroke="rgba(20,14,30,.55)" stroke-width="${w+6}" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${len}" stroke-dashoffset="${len*(1-ease(p))}"/>
+  <path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${len}" stroke-dashoffset="${len*(1-ease(p))}"/>`;
+}
+function board(x,y,l1,l2,p,t){ // wooden counter board, slides up
+  if(p<=0)return'';const yy=y+ (1-back(p))*160;const w=430,h=150;
+  return `<g transform="translate(${x},${yy}) rotate(${-2+wob(t,3,.3)})">
+  <rect x="26" y="${h-6}" width="18" height="120" fill="#5a3b25" stroke="${OUT}" stroke-width="5"/>
+  <rect x="${w-44}" y="${h-6}" width="18" height="120" fill="#5a3b25" stroke="${OUT}" stroke-width="5"/>
+  <rect x="6" y="10" width="${w}" height="${h}" rx="10" fill="rgba(0,0,0,.28)"/>
+  <rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="#8a5a36" stroke="${OUT}" stroke-width="7"/>
+  <path d="M10 50 H${w-10} M10 100 H${w-10}" stroke="#6f4528" stroke-width="3" opacity=".7"/>
+  <rect x="14" y="14" width="${w-28}" height="${h-28}" rx="6" fill="#2f2a36" stroke="${OUT}" stroke-width="4"/>
+  <text x="${w/2}" y="62" text-anchor="middle" font-family="Anton" font-size="44" fill="#f4d58a" letter-spacing="3">${l1}</text>
+  <text x="${w/2}" y="122" text-anchor="middle" font-family="Anton" font-size="56" fill="#fff" letter-spacing="2">${l2}</text></g>`;
+}
+function burst(cx,cy,n,r1,r2,col,seed,wd=10){let s='';for(let i=0;i<n;i++){const a=i/n*Math.PI*2+rnd(i+seed)*.2;const rr1=r1*(.8+rnd(i*3+seed)*.5),rr2=r2*(.7+rnd(i*7+seed)*.6);
+  s+=`<path d="M${cx+Math.cos(a-.012*wd/10)*rr1} ${cy+Math.sin(a-.012*wd/10)*rr1} L${cx+Math.cos(a)*rr2} ${cy+Math.sin(a)*rr2} L${cx+Math.cos(a+.012*wd/10)*rr1} ${cy+Math.sin(a+.012*wd/10)*rr1}Z" fill="${col}"/>`}return s}
+// our hero as silhouette: round head + cloud tuft + bolt, small body. origin at feet
+function hero(x,y,s,pose,fill,t){ // pose: 'sad','push'
+  const lean=pose==='push'?18:0; const bob=pose==='push'?wob(t,5,3):0;
+  const arm=pose==='push'
+   ? `<path d="M10 -150 L95 -135 L98 -112 L12 -118Z"/><path d="M6 -128 L92 -100 L88 -78 L4 -100Z"/>`
+   : `<path d="M-34 -150 L-50 -70 L-34 -66 L-20 -146Z"/><path d="M34 -150 L50 -70 L34 -66 L20 -146Z"/>`;
+  const legs=pose==='push'
+   ? `<path d="M-20 -70 L-75 0 L-45 0 L0 -60Z"/><path d="M6 -70 L-10 0 L20 0 L28 -66Z"/>`
+   : `<path d="M-26 -70 L-30 0 L-6 0 L-4 -70Z"/><path d="M4 -70 L6 0 L30 0 L26 -70Z"/>`;
+  const droop=pose==='sad'?10:0;
+  return `<g transform="translate(${x+bob},${y}) scale(${s}) rotate(${lean})" fill="${fill}">
+   ${legs}<path d="M-34 -160 Q0 -172 34 -160 L28 -64 L-28 -64Z"/>${arm}
+   <g transform="translate(${pose==='push'?8:0},${-232+droop})"><circle r="70"/>
+   <path d="M-48 -52 q-6 -30 22 -30 q10 -22 34 -12 q26 -6 28 20 q14 6 6 22Z"/>
+   <path d="M44 -84 l22 -26 l-6 22 l16 -2 l-26 30 l6 -22Z" fill="${MUST}"/></g></g>`;
+}
+function villager(x,y,s,i,fill,t,laugh){
+  const b=laugh?Math.abs(Math.sin(t*9+i*1.7))*14:0; const tilt=laugh?Math.sin(t*9+i*1.7)*5-6:0;
+  const w=44+rnd(i)*22,h=250+rnd(i+9)*90;
+  return `<g transform="translate(${x},${y-b}) scale(${s}) rotate(${tilt})" fill="${fill}">
+  <path d="M${-w} 0 L${-w*.8} ${-h*.72} Q0 ${-h*.82} ${w*.8} ${-h*.72} L${w} 0Z"/>
+  <ellipse cx="0" cy="${-h*.86}" rx="34" ry="40"/>
+  ${i%2?`<path d="M${w*.7} ${-h*.66} L${w*1.9} ${-h*.9} L${w*2} ${-h*.8} L${w*.8} ${-h*.5}Z"/>`:`<path d="M${-w*.7} ${-h*.66} L${-w*1.7} ${-h*.3} L${-w*1.4} ${-h*.26} L${-w*.6} ${-h*.5}Z"/>`}
+  ${i%3==0?`<path d="M-40 ${-h*.98} q40 -44 80 0 l10 14 l-100 0Z"/>`:''}</g>`;
+}
+function stone(x,y,s,fill){return `<g transform="translate(${x},${y}) scale(${s})"><path d="M-170 0 Q-190 -150 -90 -200 Q0 -235 100 -198 Q195 -150 172 0Z" fill="${fill}"/>
+  <path d="M-46 -214 q46 -62 92 0" fill="none" stroke="${fill}" stroke-width="22" stroke-linecap="round"/></g>`}
+
+/* ---------- scene: FOUR YEARS EARLIER (opaque) ---------- */
+function sceneEarlier(t){ // local t 0..D
+  const D=T.S2D; let s='';
+  const cut1=T.S2c1, cut2=T.S2c2; // shot boundaries (local)
+  if(t<cut1){ // shot A: wide, crowd laughing at small hero
+    const z=1.0+0.06*(t/cut1); const px=-30*(t/cut1);
+    s+=`<rect width="1920" height="1080" fill="${NAVY}"/>`;
+    s+=`<g transform="translate(960,540) scale(${z}) translate(${-960+px},-540)">`;
+    s+=`<circle cx="1500" cy="250" r="150" fill="${PLUM}"/>`;
+    s+=`<path d="M-100 780 Q500 730 960 770 T2100 760 V1200 H-100Z" fill="${PLUM}"/>`;
+    for(let i=0;i<9;i++){const x=120+i*95+rnd(i)*30; s+=villager(x,800+rnd(i+3)*40,.9+rnd(i+5)*.25,i,'#4b3d5e',t,true)}
+    for(let i=0;i<9;i++){const x=1130+i*95+rnd(i+20)*30; s+=villager(x,800+rnd(i+23)*40,.9+rnd(i+25)*.25,i+20,'#4b3d5e',t,true)}
+    s+=`<ellipse cx="960" cy="930" rx="150" ry="22" fill="#1a1526"/>`;
+    s+=hero(960,930,1.15,'sad',CREAM,t);
+    const hs=[[760,330,-12,.25],[1560,300,10,.55],[1000,210,6,.9],[1300,250,-8,1.2],[640,170,8,1.5],[1720,440,-10,1.75]];
+    hs.forEach((h,i)=>{const p=ph(t,h[3],.25); if(p>0) s+=`<g transform="translate(${h[0]+wob(t,i,5)},${h[1]+wob(t,i+9,5)}) rotate(${h[2]}) scale(${.5+.5*back(p)})"><text text-anchor="middle" font-family="Anton" font-size="${90+rnd(i)*40}" fill="${MUST}" stroke="${OUT}" stroke-width="6" paint-order="stroke">HA HA</text></g>`});
+    s+=`</g>`;
+    s+=board(70,60,'THE HARVEST GAMES','4 YEARS EARLIER',ph(t,.15,.45),t);
+  } else if(t<cut2){ // shot B: close, hero pushing stone that will not move
+    const u=t-cut1, d=cut2-cut1; const z=1.02+0.08*(u/d);
+    const shake=wob(t,2,4);
+    s+=`<rect width="1920" height="1080" fill="${RED}"/>`;
+    s+=`<g transform="translate(960,540) scale(${z}) translate(-960,-540)">`;
+    s+=burst(1180,560,44,330,1500,'#a23e33',4,26);
+    s+=`<path d="M-100 860 H2100 V1200 H-100Z" fill="${NAVY}"/>`;
+    s+=stone(1230,862,2.1,NAVY);
+    s+=hero(640+shake,862,2.3,'push',CREAM,t);
+    // strain marks
+    for(let i=0;i<5;i++){const a=-2.4+i*.28;const r=250+((t*8+i)%3)*26; s+=`<path d="M${700+Math.cos(a)*r} ${330+Math.sin(a)*r} l${Math.cos(a)*46} ${Math.sin(a)*46}" stroke="${CREAM}" stroke-width="12" stroke-linecap="round"/>`}
+    // sweat
+    for(let i=0;i<3;i++){const p=((t*1.6+i*.33)%1); s+=`<path d="M${560-i*40-p*90} ${300+i*30+p*p*160} q-14 22 0 34 q14 -12 0 -34Z" fill="${CREAM}" opacity="${1-p}"/>`}
+    // dust at feet scraping
+    for(let i=0;i<6;i++){const p=((t*2+i*.17)%1); s+=`<circle cx="${470-p*160-i*14}" cy="${850-p*40}" r="${10+p*26}" fill="#3a2f4a" opacity="${.9*(1-p)}"/>`}
+    s+=`</g>`;
+  } else { // shot C: ruler under stone, 0 IN
+    const u=t-cut2; const z=1.25-0.25*out(u/.35);
+    s+=`<rect width="1920" height="1080" fill="${NAVY}"/>`;
+    s+=`<g transform="translate(960,560) scale(${z}) translate(-960,-560)">`;
+    s+=burst(960,520,60,420,1700,'#2f2741',9,22);
+    s+=`<path d="M-100 800 H2100 V1200 H-100Z" fill="${PLUM}"/>`;
+    s+=stone(960,802,1.9,CREAM);
+    // ruler
+    s+=`<g transform="translate(560,850)"><rect width="800" height="92" rx="8" fill="${MUST}" stroke="${OUT}" stroke-width="7"/>`;
+    for(let i=0;i<=16;i++){s+=`<path d="M${25+i*47} 0 v${i%4==0?46:26}" stroke="${OUT}" stroke-width="6"/>`}
+    s+=`</g>`;
+    const p=ph(u,.25,.3);
+    if(p>0){s+=`<g transform="translate(960,250) scale(${.4+.6*back(p)}) rotate(${-4+wob(t,1,.6)})"><text text-anchor="middle" font-family="Anton" font-size="250" fill="${RED}" stroke="${OUT}" stroke-width="16" paint-order="stroke" letter-spacing="6">0 IN</text></g>`}
+    s+=`</g>`;
+  }
+  return s;
+}
+
+/* ---------- scene: BONE x-ray (opaque) ---------- */
+function sceneBone(t){ const D=T.BD; let s='';
+  const z=1+0.05*(t/D);
+  s+=`<defs><radialGradient id="bg" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#23355e"/><stop offset="1" stop-color="#0d1226"/></radialGradient></defs>`;
+  s+=`<rect width="1920" height="1080" fill="url(#bg)"/>`;
+  s+=`<g transform="translate(960,540) scale(${z}) translate(-960,-540)">`;
+  // grid
+  for(let i=0;i<20;i++){s+=`<path d="M${i*100} 0 V1080" stroke="#3b5a94" stroke-width="1.5" opacity=".25"/>`} for(let i=0;i<11;i++){s+=`<path d="M0 ${i*100} H1920" stroke="#3b5a94" stroke-width="1.5" opacity=".25"/>`}
+  const g=ease(ph(t,T.Bgrow,2.2)); // thickness growth 0..1
+  const w=58+g*64; // shaft half width
+  const cx=760, top=350, bot=950;
+  // load arrows from top
+  const lp=ph(t,.3,.5);
+  if(lp>0){ for(let i=-1;i<=1;i++){const yy=top-130+ (Math.sin(t*5+i)*8); s+=`<g opacity="${lp}"><path d="M${cx+i*110} ${yy-90} V${yy+20}" stroke="${MUST}" stroke-width="16" stroke-linecap="round"/><path d="M${cx+i*110-30} ${yy-8} l30 38 l30 -38" fill="none" stroke="${MUST}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g>`}
+    s+=chalkText(cx,top-250,'LOAD',64,lp,{col:MUST,font:'Anton'}); }
+  // bone: outer glow
+  const bone=(ww,col,sw,fill)=>`<path d="M${cx-ww-46} ${top} q-34 -74 40 -84 q46 -4 ${ww+6} 34 q${ww-40} -38 ${ww+6} -34 q74 10 40 84 q-30 40 -46 90 L${cx+ww} ${bot-90} q16 50 46 90 q34 74 -40 84 q-46 4 ${-ww-6} -34 q${-ww+40} 38 ${-ww-6} 34 q-74 -10 -40 -84 q30 -40 46 -90 L${cx-ww} ${top+90} q-16 -50 -46 -90Z" fill="${fill}" stroke="${col}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+  s+=`<g opacity="${ph(t,0,.4)}">`+bone(w,'#bfe1ff',26,'none').replace('stroke="#bfe1ff"','stroke="#6fb1ff" opacity=".25"')+bone(w,'#eaf6ff',9,'#cfe6fb')+`</g>`;
+  // inner marrow lines (trabeculae) appear with growth
+  for(let i=0;i<9;i++){const yy=top+105+i*58; const p=ph(g,i/12,.3); if(p>0) s+=`<path d="M${cx-w+14} ${yy} q${w} ${-30+rnd(i)*60} ${2*w-28} 0" fill="none" stroke="#7fa9d6" stroke-width="7" opacity="${p*.9}" stroke-linecap="round"/>`}
+  // thickness callout
+  const cp=ph(t,T.Bgrow+.2,.4);
+  if(cp>0){const yy=640; s+=`<g opacity="${cp}"><path d="M${cx-w} ${yy} H${cx+w}" stroke="#fff" stroke-width="7"/><path d="M${cx-w} ${yy-26} v52 M${cx+w} ${yy-26} v52" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>`;
+    s+=chalkText(1330,500,'BONE GROWS',96,cp,{col:'#fff',font:'Anton'});
+    s+=chalkText(1330,620,'WHERE THE LOAD LANDS',64,ph(t,T.Bgrow+.5,.4),{col:MUST,font:'Anton'});
+    s+=chalkPath(`M1030 600 Q960 590 ${cx+w+24} 636`,ph(t,T.Bgrow+.6,.5),{len:400,w:8});
+  }
+  const np=ph(t,T.Bnobody,.4);
+  s+=chalkText(1330,790,'(nobody sees it)',70,np,{col:'#bcd7f5'});
+  // scan line
+  const sy=((t*.45)%1)*1080; s+=`<rect x="0" y="${sy}" width="1920" height="5" fill="#9fd0ff" opacity=".28"/>`;
+  s+=`</g>`; return s;
+}
+
+/* ---------- scene: END card (opaque) ---------- */
+function sceneEnd(t){let s=`<rect width="1920" height="1080" fill="${NAVY}"/>`;
+  s+=`<g transform="rotate(${t*4} 960 540)">`+burst(960,540,70,520,1800,'#2c2540',21,20)+`</g>`;const zz=1+0.035*(t/5);s+=`<g transform="translate(960,540) scale(${zz}) translate(-960,-540)">`;
+  const p1=ph(t,.15,.5),p2=ph(t,.55,.5);const p0=ph(t,0,.4);
+  s+=`<image href="mascot.png" x="840" y="${70+(1-back(p0))*60}" width="240" height="240" opacity="${p0}"/>`;
+  s+=`<g transform="translate(960,${450+ (1-out(p1))*40})" opacity="${p1}"><text text-anchor="middle" font-family="Anton" font-size="118" fill="${CREAM}" letter-spacing="3">WOULD YOU HAVE</text></g>`;
+  s+=`<g transform="translate(960,${610+ (1-out(p2))*40})" opacity="${p2}"><text text-anchor="middle" font-family="Anton" font-size="150" fill="${MUST}" letter-spacing="3">PICKED UP THE CALF?</text></g>`;
+  const p3=ph(t,1.2,.5);
+  s+=`<g opacity="${p3}"><text x="960" y="770" text-anchor="middle" font-family="Hand" font-size="58" fill="#cfc6dc">Tell us in the comments</text>
+   <text x="960" y="960" text-anchor="middle" font-family="Anton" font-size="52" fill="${CREAM}" letter-spacing="6">STORMI EXPLAIN EVERYTHING</text></g>`;
+  s+=`</g>`;return s;}
+
+/* ---------- overlays on AI footage (transparent) ---------- */
+function overlays(t){let s='';
+  // HOOK: board with the bull's weight
+  if(t>=T.h_lb && t<T.S2){const p=ph(t,T.h_lb,.4); s+=board(70,820,'THE BULL','2,000 LB',p*(1-ph(t,3.0,.3)),t)}
+  // BARN: board Day 1 80 LB
+  if(t>=T.P3 && t<T.P4){const p=ph(t,T.P3+T.b80,.4); s+=board(70,820,'DAY 1','80 LB',p*(1-ph(t,T.P4-.3,.3)),t)}
+  // MORNING: day counter + milk bottle
+  if(t>=T.P4 && t<T.P5){const u=t-T.P4; const p=ph(u,.2,.4);
+    const k=ease(ph(u,1.2,T.P5-T.P4-1.6)); const day=2+Math.floor(k*118); const lb=80+2*(day-1);
+    s+=board(70,820,'DAY '+day,lb+' LB',p*(1-ph(t,T.P5-.3,.3)),t);
+    const m=ph(u,T.m_two,.35); const mf=1-ph(u,T.P5-T.P4-.4,.3);
+    if(m>0){s+=`<g opacity="${mf}">`+chalkText(1500,250,'+2 LB A DAY',110,m,{rot:-4});
+      const b=ph(u,T.m_bottle,.6);
+      s+=`<g transform="translate(780,140) scale(.62)">`+chalkPath('M1430 520 v-40 q0 -22 22 -40 v-50 h56 v50 q22 18 22 40 v220 q0 22 -22 22 h-56 q-22 0 -22 -22Z M1452 390 h56 M1430 600 h100',b,{len:1300,w:12})+`</g>`;
+      s+=chalkText(1560,690,'= 1 bottle of milk',64,ph(u,T.m_bottle+.4,.35),{rot:-3})+`</g>`}}
+  // SNOW: day 500 board + piano outline
+  if(t>=T.P5 && t<T.BONE){const u=t-T.P5; const p=ph(u,.1,.4);
+    s+=board(70,820,'DAY 500','1,080 LB',p*(1-ph(t,T.BONE-.3,.3)),t);
+    const pp=ph(u,T.s_piano,.8); const pf=1-ph(t,T.BONE-.4,.3);
+    if(pp>0){s+=`<g opacity="${pf}" transform="translate(120,30) scale(.75)">`+
+      chalkPath('M40 150 h470 v70 h-470Z M40 150 q-10 -120 150 -120 q150 0 190 60 q40 60 130 60 M70 220 v110 M480 220 v110 M270 220 v80 M60 185 h440 M100 185 v35 M140 185 v35 M180 185 v35 M220 185 v35 M260 185 v35 M300 185 v35 M340 185 v35 M380 185 v35 M420 185 v35 M460 185 v35',pp,{len:3400,w:8})
+      +`</g>`+`<g opacity="${pf}">`+chalkText(330,330,'= a grand piano',58,ph(u,T.s_piano+.6,.35),{rot:-3})+`</g>`}}
+  // FINALE: 4 years later board
+  if(t>=T.P6 && t<T.P6+3.2){const p=ph(t,T.P6+.1,.4); s+=board(70,820,'THE HARVEST GAMES','4 YEARS LATER',p*(1-ph(t,T.P6+2.8,.35)),t)}
+  return s;}
+
+/* letterbox-free film grain-ish vignette to marry AI and in-house shots */
+function finish(t){return `<defs><radialGradient id="vg" cx="50%" cy="50%" r="75%"><stop offset=".6" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(10,6,20,.38)"/></radialGradient></defs><rect width="1920" height="1080" fill="url(#vg)"/>`}
+
+function render(t){let s='';
+  if(t>=T.S2 && t<T.S2+T.S2D) s+=sceneEarlier(t-T.S2);
+  else if(t>=T.BONE && t<T.BONE+T.BD) s+=sceneBone(t-T.BONE);
+  else if(t>=T.END) s+=sceneEnd(t-T.END);
+  else s+=overlays(t);
+  s+=finish(t);
+  document.getElementById('s').innerHTML=s;}
+window.render=render; window.setT=o=>{T=o};
+</script></body></html>
