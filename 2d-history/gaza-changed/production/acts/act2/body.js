@@ -62,7 +62,9 @@ const NORTH55 = { grey: ['border', 'north'], text: 'NORTH: TOLD TO LEAVE' };
 const FL1 = (lt, t) => Math.max(0, 1 - Math.abs(lt - t) / .6);
 
 // ---- act 2 helpers ----
-const plasticChair = (c, x, fl, s) => { c.save(); c.translate(x, fl); c.scale(s, s); c.fillStyle = '#e8e6de'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -46, -112, 92, 14, 5); c.fill(); c.stroke(); rr(c, -42, -200, 84, 90, 12); c.fill(); c.stroke(); c.lineWidth = 6; c.beginPath(); c.moveTo(-40, -98); c.lineTo(-48, 0); c.moveTo(40, -98); c.lineTo(48, 0); c.stroke(); c.strokeStyle = '#e8e6de'; c.lineWidth = 3; c.stroke(); c.restore(); };
+// seat top at SEAT local px (real chair height ~ knee height of the sitter); back rises behind the hips (Pushpam 8 Dec: sit properly)
+const SEAT = 66;
+const plasticChair = (c, x, fl, s) => { c.save(); c.translate(x, fl); c.scale(s, s); c.fillStyle = 'rgba(0,0,0,.22)'; c.beginPath(); c.ellipse(0, 0, 60, 8, 0, 0, 7); c.fill(); c.fillStyle = '#e8e6de'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -56, -SEAT - 150, 22, 154, 8); c.fill(); c.stroke(); rr(c, -58, -SEAT - 6, 116, 14, 5); c.fill(); c.stroke(); c.lineWidth = 6; c.beginPath(); c.moveTo(-48, -SEAT + 8); c.lineTo(-54, 0); c.moveTo(48, -SEAT + 8); c.lineTo(54, 0); c.stroke(); c.strokeStyle = '#e8e6de'; c.lineWidth = 3; c.stroke(); c.restore(); };
 const donkeyCart = (c, x, y, s, lt, mv) => { c.save(); c.translate(x, y); c.scale(s, s); const b = mv ? Math.sin(lt * 9) * 3 : 0; c.fillStyle = '#8a7a6a'; c.strokeStyle = INK; c.lineWidth = 4; // donkey (facing right)
   c.beginPath(); c.ellipse(150, -100 + b, 60, 34, 0, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.moveTo(196, -112 + b); c.lineTo(236, -160 + b); c.lineTo(262, -146 + b); c.lineTo(214, -96 + b); c.fill(); c.stroke(); c.beginPath(); c.moveTo(230, -164 + b); c.lineTo(222, -196 + b); c.lineTo(238, -166 + b); c.fill(); c.stroke();
   for (const [lx, ph] of [[110, 0], [126, 2], [178, 1], [194, 3]]) { const sw = mv ? Math.sin(lt * 9 + ph) * 10 : 0; c.beginPath(); c.moveTo(lx, -76 + b); c.lineTo(lx + sw, 0); c.lineWidth = 8; c.stroke(); } c.lineWidth = 4;
@@ -96,8 +98,8 @@ window.SHOTS = [
   // 2.01 doorway: grandmother on a plastic chair holds the big old iron key; grandson beside her looks at it; sepia village photo with '1948' fades in; 7-in-10 icons
   { plate: PLATE('doorway', 'kitchen_night'), cam: { z: [1.25, 1.5], x: [1180, 1260], y: [860, 900] }, bed: [['wind_loop', .06], ['birds_loop', .04]], light: { dir: 1, key: 'rgba(255,214,170,.16)' },
     init: S => { const tEc = at(S, 'echo.'), tSe = at(S, 'seven'), tRe = at(S, 'refugees'), tNi = at(S, 'nineteen'), tNe = at(S, 'never'), FL = 1300, CX = 1100;
-      S.D.live = [(c, lt) => { c.fillStyle = 'rgba(30,20,10,.15)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1200, 700, 700, '255,210,150', .14); dust(c, lt, 26, '255,230,190', 600, 1400, 400, 800); plasticChair(c, CX, FL, 2.3); }];
-      S.D.figs = [{ x: CX, y: FL - 104 * 2.3 + 4, s: 2.3, ...Z('GRANDMA')(), pose: 'sit', facing: 1, mood: 'sad', hold: KEYH(0.45), anim: (o, lt) => { o.lean = 4 + Math.sin(lt * 1.1) * 2; o.arms = () => ({ shR: 20 + 3 * Math.sin(lt * 1.5), elR: -70, shL: 20, elL: -70 }); if (lt > tNe) o.mood = 'sad'; } },
+      S.D.live = [(c, lt) => { c.fillStyle = 'rgba(30,20,10,.15)'; c.fillRect(0, 0, 2560, 1440); TW.glow(c, 1200, 700, 700, '255,210,150', .14); dust(c, lt, 26, '255,230,190', 600, 1400, 400, 800); plasticChair(c, CX + 30, FL, 2.3); }];
+      S.D.figs = [{ x: CX, y: FL, s: 2.3, ...Z('GRANDMA')(), pose: 'sit', facing: 1, mood: 'sad', hold: KEYH(0.45), anim: (o, lt) => { o.lean = 4 + Math.sin(lt * 1.1) * 2; o.arms = () => ({ shR: 20 + 3 * Math.sin(lt * 1.5), elR: -70, shL: 20, elL: -70 }); if (lt > tNe) o.mood = 'sad'; } },
         { x: 1560, y: FL, s: 1.7, ...Z('BOY')(), pose: 'stand', facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = -6 + Math.sin(lt * 1.3) * 2; o.mood = lt > tRe ? 'sad' : 'neutral'; if (lt > tEc) o.arms = () => ({ shL: 10, elL: -20, shR: 40, elR: -60 }); } }];
       S.D.front = [(c, lt) => { const g = Math.max(0, Math.sin(lt * 1.7)); TW.glow(c, CX + 210, FL - 380, 60, '255,240,190', .3 * g); }];
       S.D.over = [(c, lt) => card(c, 'THE KEY', lt, { at: tEc - .4, x: 300, y: 160, px: 46, rot: -2, bg: GOLD, until: tSe + 2 }),
