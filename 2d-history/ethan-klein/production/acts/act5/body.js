@@ -16,7 +16,7 @@ const bubble = (c, s, x, y, lt, t0, until = 99, px = 38, tx = null, ty = null) =
   c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -w / 2, -h / 2, w, h, 24); c.fill(); c.stroke(); if (tx != null) { c.beginPath(); c.moveTo(-18, h / 2 - 3); c.lineTo((tx - x) / a, (ty - y) / a); c.lineTo(18, h / 2 - 3); c.fill(); c.stroke(); c.fillRect(-16, h / 2 - 8, 32, 8); }
   lines.forEach((l, i) => txt(c, l, 0, -h / 2 + 15 + px * .6 + i * px * 1.2, px, INK, 'center', 'Anton')); c.restore(); };
 // THE RULEBOOK rule texts
-const RT = { 0: 'CRITICISING IT = FAIR USE', 1: 'KIDS AT HOME = DESPICABLE', 2: 'AN EMPLOYEE = EVEN WORSE', 3: 'JUST GET A DIVORCE', 4: 'FULLY ACCEPT IT. TALK OPENLY', 5: 'A PERFECT APOLOGY GOES INTO DETAIL', 6: '"PATHETIC" = PLAYING THE PART' };
+const RT = { 0: 'CRITICISING IT = FAIR USE', 1: 'KIDS AT HOME = DESPICABLE', 2: 'JUST GET A DIVORCE', 3: 'NEVER CHEAT ON HILA', 4: 'FULLY ACCEPT IT. TALK OPENLY', 5: 'A PERFECT APOLOGY GOES INTO DETAIL', 6: '"PATHETIC" = PLAYING THE PART' };
 const RL = (n, t = -1, extra = {}) => Object.assign({ n: String(n), text: RT[n], t }, extra);
 const BOOK = (rules, o = {}) => (c, lt) => EK.rulebook(c, lt, rules, Object.assign({ alpha: .85 }, o));
 const claim = (c, x, y, s, text, lt, t0, kind) => { if (lt < t0) return; EK.claim(c, x, y, s, text, K.clamp((lt - t0) / .4), kind); };
@@ -106,7 +106,7 @@ window.SHOTS = [
 
   // 5.04 studio, 22 Oct: two plain posts slide up side by side; a notification counter explodes upward
   { plate: 'studio', cam: { z: [1.2, 1.36], x: [1240, 1320], y: [760, 770] }, bed: [['hum_loop', .08], ['city_loop', .04]], light: { dir: 1, key: 'rgba(255,200,180,.1)' },
-    init: S => { const tTw = at(S, 'twenty-second'), tPo = at(S, 'posted'), tLi = at(S, 'lie'), tAd = at(S, 'admitted'), tSi = at(S, 'six'), tHo = at(S, 'hour'), tCr = at(S, 'crew'), tWo = at(S, 'work'), tPr = at(S, 'profit.');
+    init: S => { const tTw = at(S, 'twenty-third'), tPo = at(S, 'posted'), tLi = at(S, 'lie'), tAd = at(S, 'admitted'), tSi = at(S, 'six'), tHo = at(S, 'hour'), tCr = at(S, 'crew'), tWo = at(S, 'work'), tPr = at(S, 'profit.');
       S.D.live = [(c, lt) => { night(c, .45); dust(c, lt, 30, '255,220,200', 0, 2560, 200, 1100); }];
       S.D.over = [BOOK(B5(), { alpha: .6 }), (c, lt) => dateTag(c, '22 OCT 2026', 230, 90, lt, tTw, 44), (c, lt) => card(c, 'THE POSTS', lt, { at: .2, x: 760, y: 90, px: 46, rot: -2, bg: GOLD, until: 99 }),
         (c, lt) => { post(c, 440, 430, 640, 'HILA', ['"LIE AFTER LIE"', 'FOR MONTHS...', 'AN AFFAIR OF', 'OVER 6 MONTHS'].slice(0, lt > tAd ? 4 : 2), '#cdb796', K.seg(lt, tPo - .5, tPo + .2)); claim(c, 440, 750, .9, "HILA'S ACCOUNT", lt, tLi); },
@@ -116,17 +116,15 @@ window.SHOTS = [
 
   // 5.05 law office: Ethan's statement card vs the filing (TMZ REPORT); Hila files; then the studio sign THE SHOW switches off: 23 NOV
   { plate: 'law_office', cam: { z: [1.35, 1.52], x: [1240, 1320], y: [900, 910] }, bed: [['office_loop', .06], ['hum_loop', .06]], light: { dir: 1, key: 'rgba(255,220,180,.12)' },
-    init: S => { const tSa = at(S, 'said'), tSt = at(S, 'stake'), tSu = at(S, 'support'), tBu = at(S, 'But'), tTM = at(S, 'TMZ'), tDe = at(S, 'deny'), tFi = at(S, 'filed'), tNo = at(S, 'November'), tTw = at(S, 'twenty-third'), tEn = at(S, 'ended'), FL = 1330;
+    init: S => { const tSa = at(S, 'said'), tSt = at(S, 'ownership'), tSu = at(S, 'support.'), tBu = at(S, 'late'), tTM = at(S, 'filed'), tDe = at(S, 'split'), tFi = at(S, 'filed'), tNo = at(S, 'October,'), FL = 1330;
       S.D.live = [(c, lt) => { TW.glow(c, 1280, 700, 700, '255,220,170', .12); dust(c, lt, 22, '255,230,200', 300, 2000, 300, 900); }];
       S.D.figs = [{ x: 700, y: FL, s: 1.45, ...EK.ETHAN(), pose: 'stand', facing: 1, mood: 'neutral', talk: [tSa, tSu + .2], anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; if (lt > tSa && lt < tBu) o.pose = 'present'; else o.pose = 'stand'; if (lt > tDe) o.mood = 'worried'; } },
         { x: 2700, y: FL, s: 1.4, ...EK.HILA(), facing: -1, mood: 'neutral', walk: { x0: 2700, x1: 1660, t0: tFi - 1.2, dur: 1.6 }, anim: (o, lt) => { o.hold = { near: cc => { cc.save(); unscale(cc); cc.fillStyle = '#e8c878'; cc.strokeStyle = INK; cc.lineWidth = 2; cc.fillRect(-26, -50, 52, 40); cc.strokeRect(-26, -50, 52, 40); cc.restore(); } }; o.arms = () => ({ shR: 35, elR: -75 }); } }];
       S.D.over = [BOOK(B5(), { alpha: .6 }),
-        (c, lt) => { const a = K.seg(lt, tSa, tSa + .4); if (a <= 0 || lt > tFi - .2) return; EK.quote(c, 520, 260, 560, 'I WILL REMOVE MY OWN STAKE', a, { who: 'ETHAN' }); claim(c, 520, 400, .9, "ETHAN'S STATEMENT", lt, tSa + .4); },
-        (c, lt) => { const u = E.out(K.seg(lt, tBu - .3, tTM)); if (u <= 0 || lt > tTw) return; c.save(); c.translate(1150, 330 + (1 - u) * 500); c.rotate(.03); c.fillStyle = '#fffaf0'; c.strokeStyle = INK; c.lineWidth = 4; c.fillRect(-190, -190, 380, 380); c.strokeRect(-190, -190, 380, 380); txt(c, 'DIVORCE FILING', 0, -150, 36, INK, 'center', 'Anton'); c.fillStyle = '#bbb'; for (let k = 0; k < 5; k++) c.fillRect(-150, -100 + k * 24, 300, 4);
-          if (lt > tDe) { c.fillStyle = 'rgba(226,52,46,.15)'; c.fillRect(-170, 40, 340, 110); txt(c, 'RESPONSE:', 0, 66, 28, '#8a2a1a', 'center', 'Anton'); txt(c, 'DENY SPOUSAL SUPPORT', 0, 116, 32, '#c0201a', 'center', 'Anton'); } c.restore(); claim(c, 1150, 560, .9, 'TMZ REPORT', lt, tTM, 'grey'); },
-        (c, lt) => card(c, 'HILA FILES · EARLY NOV', lt, { at: tFi, x: 560, y: 230, px: 40, rot: -2, bg: GOLD, until: tTw }),
-        (c, lt) => { const a = K.seg(lt, tTw - .12, tTw); if (a <= 0) return; c.save(); c.globalAlpha = a; backdrop('podcast', .55, 4)(c); c.restore(); const off = K.seg(lt, tEn, tEn + .6), on = off >= 1 ? 0 : (off > 0 && Math.sin(lt * 40) > 0 ? .3 : 1);
-          c.save(); c.globalAlpha = a; c.translate(960, 430); showSign(c, lt, 0, 0, on); c.fillStyle = `rgba(0,0,0,${.5 * off})`; c.fillRect(-960, -430, 1920, 1080); c.restore();
-          card(c, '23 NOV: THE SHOW ENDS', lt, { at: tEn + .4, x: 960, y: 700, px: 50, rot: -2, bg: '#e2342e', color: '#fff', until: 99 }); }];
+        (c, lt) => { const a = K.seg(lt, tSa, tSa + .4); if (a <= 0 || lt > tFi - .2) return; EK.quote(c, 520, 260, 560, 'I WILL REMOVE MY OWNERSHIP', a, { who: 'ETHAN' }); claim(c, 520, 400, .9, "ETHAN'S STATEMENT", lt, tSa + .4); },
+        (c, lt) => { const u = E.out(K.seg(lt, tBu - .3, tTM)); if (u <= 0) return; c.save(); c.translate(1150, 330 + (1 - u) * 500); c.rotate(.03); c.fillStyle = '#fffaf0'; c.strokeStyle = INK; c.lineWidth = 4; c.fillRect(-190, -190, 380, 380); c.strokeRect(-190, -190, 380, 380); txt(c, 'DIVORCE FILING', 0, -150, 36, INK, 'center', 'Anton'); c.fillStyle = '#bbb'; for (let k = 0; k < 5; k++) c.fillRect(-150, -100 + k * 24, 300, 4);
+          if (lt > tSu - 1.4) { c.fillStyle = 'rgba(226,52,46,.15)'; c.fillRect(-170, 40, 340, 110); txt(c, 'SHE ASKS FOR:', 0, 66, 28, '#8a2a1a', 'center', 'Anton'); txt(c, 'JOINT CUSTODY', 0, 104, 30, '#c0201a', 'center', 'Anton'); txt(c, 'SPOUSAL SUPPORT', 0, 138, 28, '#c0201a', 'center', 'Anton'); } c.restore(); claim(c, 1150, 560, .9, 'COURT FILING, PER TMZ', lt, tTM, 'grey'); },
+        (c, lt) => card(c, 'HILA FILES · LATE OCT', lt, { at: tFi, x: 560, y: 230, px: 40, rot: -2, bg: GOLD, until: 99 }),
+        (c, lt) => card(c, 'THE EMPIRE, SPLIT IN COURT', lt, { at: tDe, x: 960, y: 900, px: 44, rot: -1, bg: '#e2342e', color: '#fff', until: 99 })];
       S.D.sfx = [[tSa, 'pop', .2], [tSt, 'paper', .2], [tBu - .3, 'whoosh', .3], [tTM, 'pop', .25], [tDe, 'stamp', .45], [tFi - 1.2, 'footsteps', .3], [tFi, 'paper', .3], [tNo, 'tick', .2], [tTw, 'whoosh_soft', .25], [tEn, 'hum_loop', .1], [tEn + .1, 'drone', .1], [tEn + .6, 'thud', .5]]; } },
 ];

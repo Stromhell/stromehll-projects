@@ -6,7 +6,7 @@ def load(f,ss=0,t=None):
     return torch.from_numpy(np.frombuffer(subprocess.run(a,capture_output=True).stdout,np.float32).copy())
 for f in sys.argv[1:]:
     x=load(f); seg=16000*10; R=[]
-    for i in range(0,len(x)-seg//2,seg):
+    for i in (range(0,len(x)-seg//2,seg) if len(x)>seg else [0]):
         c=x[i:i+seg][None]
         with torch.no_grad(): s,p,sd=m(c)
         R.append((s.item(),p.item(),sd.item()))
