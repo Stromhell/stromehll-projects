@@ -8,7 +8,7 @@ const dateTag = (c, s, x, y, lt, t0, px = 40, until = 99) => { const a = E.back(
 const ntag = (c, name, x, y, lt, t0, px = 36, until = 99) => { const a = pop(lt, t0, .4) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.font = `${px}px Anton`; const w = c.measureText(name).width + px * .9, h = px * 1.45; c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, -w / 2 + 6, -h / 2 + 6, w, h, 10); c.fill(); c.fillStyle = GOLD; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -w / 2, -h / 2, w, h, 10); c.fill(); c.stroke(); txt(c, name, 0, 2, px, INK, 'center', 'Anton'); c.restore(); };
 const dust = (c, lt, n, col, x0, w, y0, h) => { for (let k = 0; k < n; k++) { const x = x0 + (k * 263 + lt * 14 * (1 + k % 3)) % w, y = y0 + (k * 151 + Math.sin(lt * .7 + k) * 40 + 4000) % h; c.fillStyle = `rgba(${col},${.12 + .1 * Math.sin(lt * 2 + k)})`; c.fillRect(x, y, 5, 5); } };
 const unscale = cc => { const m = cc.getTransform(); cc.setTransform(Math.hypot(m.a, m.b), 0, 0, Math.hypot(m.c, m.d), m.e, m.f); };
-const seat = (c, x, FL, s, f = 1, col = '#3a3a48') => TW.chair(c, x, FL, FL - 63 * s, f, col);
+const seat = (c, x, FL, s, f = 1, col = '#3a3a48') => TW.chair(c, x, FL, FL - 47.6 * s, f, col); // seat top = rig hip line for a figure whose y = FL
 const ease = (lt, t0, a, b, d = .8) => a + (b - a) * E.io(K.seg(lt, t0, t0 + d));
 const ledStrip = (c, x0, x1, y, lt, col = [255, 80, 200]) => { for (let x = x0; x < x1; x += 40) { const a = .35 + .35 * Math.sin(lt * 3 + x * .01); c.fillStyle = `rgba(${col[0]},${col[1]},${col[2]},${a})`; c.fillRect(x, y, 30, 6); } TW.glow(c, (x0 + x1) / 2, y, (x1 - x0) / 2, col.join(','), .12); };
 const PHONE = (s = 1, col = '#9ad8ff') => ({ near: cc => { cc.save(); unscale(cc); cc.scale(s, s); cc.fillStyle = '#1a1a22'; cc.strokeStyle = INK; cc.lineWidth = 3; rr(cc, -16, -32, 32, 58, 6); cc.fill(); cc.stroke(); cc.fillStyle = col; cc.fillRect(-12, -27, 24, 44); cc.restore(); } });
@@ -79,7 +79,7 @@ window.SHOTS = [
   { plate: 'podcast', cam: { z: [2.2, 2.45], x: [1160, 1240], y: [1010, 1030] }, bed: [['hum_loop', .08], ['night_loop', .04]], light: { dir: 1, key: 'rgba(255,190,150,.1)' },
     init: S => { const tLi = at(S, 'list.'), W = [['SELFISH', at(S, 'Selfish.')], ['DISHONEST', at(S, 'Dishonest.')], ['HYPOCRITICAL', at(S, 'Hypocritical.')], ['PATHETIC', at(S, 'Pathetic.')]], tSe = at(S, 'seven'), tCh = at(S, 'cheater'), tPl = at(S, 'playing'), tPa = at(S, 'part.');
       const FL = 1290, EX = 1300;
-      S.D.figs = [{ x: EX, y: FL, s: 1.3, ...ETH, pose: 'sit', facing: -1, mood: 'sad', anim: (o, lt) => { o.lean = 5 + Math.sin(lt) * 2; if (lt > tPl) o.pose = 'shrug'; } }];
+      S.D.figs = [{ x: EX, y: FL, s: 1.3, ...ETH, pose: 'sit', facing: -1, mood: 'sad', anim: (o, lt) => { o.lean = 5 + Math.sin(lt) * 2; if (lt > tPl) o.arms = () => ({ shR: 40, elR: -115, handR: 'open', shL: 40, elL: -115, handL: 'open' }); } }];
       S.D.live = [(c, lt) => { podDress(c, lt, .3); seat(c, EX, FL, 1.3, -1, '#3a2a4a'); }];
       S.D.front = [(c, lt) => { desk(c, EX, FL - 105, 820, lt); micArm(c, EX - 330, FL - 105, EX - 150, FL - 230, 1); }];
       S.D.over = [(c, lt) => W.forEach(([w, t0], k) => { const u = E.out(K.seg(lt, t0 - .1, t0 + .4)); if (u <= 0) return; c.save(); c.translate(400, 180 + k * 120 - 140 * (1 - u)); c.globalAlpha = u; c.rotate(-.03); txt(c, w, 5, 5, 84, 'rgba(0,0,0,.55)', 'center', 'Anton'); txt(c, w, 0, 0, 84, k === 3 ? '#ff6a5a' : '#fff', 'center', 'Anton'); c.restore(); }),

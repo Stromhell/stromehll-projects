@@ -1,14 +1,13 @@
-frames 150/1416  76 ms/frame
-frames 300/1416  77 ms/frame
-frames 450/1416  81 ms/frame
-frames 600/1416  80 ms/frame
-frames 750/1416  78 ms/frame
-frames 900/1416  74 ms/frame
-frames 1050/1416  70 ms/frame
-frames 1200/1416  67 ms/frame
-frames 1350/1416  63 ms/frame
+frames 150/1416  39 ms/frame
+frames 300/1416  38 ms/frame
+frames 450/1416  40 ms/frame
+frames 600/1416  39 ms/frame
+frames 750/1416  38 ms/frame
+frames 900/1416  36 ms/frame
+frames 1050/1416  35 ms/frame
+frames 1200/1416  33 ms/frame
+frames 1350/1416  31 ms/frame
 DONE 1416 frames 47.21s
 /home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
   sr, x = wavfile.read(p); x = x.astype(np.float32)
 mixed ethan-klein/production/acts/act1/mix.wav 47.21s
-WROTE ethan-klein/production/acts/act1/act1.mp4

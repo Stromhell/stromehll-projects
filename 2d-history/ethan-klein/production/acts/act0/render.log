@@ -1,10 +1,10 @@
-frames 150/1129  39 ms/frame
-frames 300/1129  38 ms/frame
-frames 450/1129  58 ms/frame
-frames 600/1129  194 ms/frame
-frames 750/1129  250 ms/frame
-frames 900/1129  215 ms/frame
-frames 1050/1129  189 ms/frame
+frames 150/1129  30 ms/frame
+frames 300/1129  32 ms/frame
+frames 450/1129  45 ms/frame
+frames 600/1129  155 ms/frame
+frames 750/1129  192 ms/frame
+frames 900/1129  165 ms/frame
+frames 1050/1129  145 ms/frame
 DONE 1129 frames 37.62s
 /home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
   sr, x = wavfile.read(p); x = x.astype(np.float32)
