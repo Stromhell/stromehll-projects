@@ -5,7 +5,7 @@ SH = '/root/repo/2d-history/shared'
 src = open(f'{SH}/voice_batch.py').read().split("os.chdir(")[0]
 g = {}; exec(src, g)
 EXTRA = [(r"\bUNRWA\b", 'Un-rah'), (r"\bNetzarim\b", 'Net-sah-reem'), (r"\bPhiladelphi\b", 'Fila-del-fee'), (r"\bMorag\b", 'Mo-rahg'),
- (r"\bal-Mawasi\b", 'al-Mah-wah-see'), (r"\bSalah al-Din\b", 'Sah-lah al-Deen'), (r"\bel-Sisi\b", 'el-See-see'), (r"\bal-Ahli\b", 'al-Ah-lee'),
+ (r"\bal-Mawasi\b", 'al-Mah-wah-see'), (r"\bSalah al-Din\b", 'Sala-hud-deen'), (r"\bel-Sisi\b", 'el-See-see'), 
  (r"\bal-Shifa\b", 'al-Shee-fah'), 
  (r"\bHamas's\b", 'Ha-mahss\'s'), (r"\bHamas\b", 'Ha-mahss'), 
  (r"\bNetanyahu\b", 'Net-an-yah-hoo'), (r"\bKarim Khan\b", 'Kah-reem Kahn'), (r"\bRafah\b", 'Rah-fah'), 
