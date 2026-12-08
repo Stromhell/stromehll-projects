@@ -1,0 +1,335 @@
+{
+ "dur": 73.053,
+ "cues": [
+  {
+   "t": 1.64,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 2.2,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 3.3,
+   "name": "paper",
+   "gain": 0.3
+  },
+  {
+   "t": 5.48,
+   "name": "typing",
+   "gain": 0.2
+  },
+  {
+   "t": 6.92,
+   "name": "typing",
+   "gain": 0.2
+  },
+  {
+   "t": 8.56,
+   "name": "typing",
+   "gain": 0.2
+  },
+  {
+   "t": 9.36,
+   "name": "typing",
+   "gain": 0.2
+  },
+  {
+   "t": 11.65,
+   "name": "stamp",
+   "gain": 0.248
+  },
+  {
+   "t": 11.98,
+   "name": "thud",
+   "gain": 0.138
+  },
+  {
+   "t": 12.895,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 13.31,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 16.09,
+   "name": "chime",
+   "gain": 0.15
+  },
+  {
+   "t": 16.79,
+   "name": "heartbeat",
+   "gain": 0.2
+  },
+  {
+   "t": 17.81,
+   "name": "hit",
+   "gain": 0.165
+  },
+  {
+   "t": 17.91,
+   "name": "paper_tear",
+   "gain": 0.2
+  },
+  {
+   "t": 20.91,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 21.71,
+   "name": "paper",
+   "gain": 0.3
+  },
+  {
+   "t": 21.91,
+   "name": "thud",
+   "gain": 0.138
+  },
+  {
+   "t": 26.01,
+   "name": "paper",
+   "gain": 0.3
+  },
+  {
+   "t": 26.21,
+   "name": "drum",
+   "gain": 0.25
+  },
+  {
+   "t": 27.123,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 27.123,
+   "name": "footsteps",
+   "gain": 0.3
+  },
+  {
+   "t": 27.916,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 29.876,
+   "name": "paper",
+   "gain": 0.3
+  },
+  {
+   "t": 31.116,
+   "name": "tick",
+   "gain": 0.15
+  },
+  {
+   "t": 31.716,
+   "name": "whoosh",
+   "gain": 0.25
+  },
+  {
+   "t": 33.496,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 34.096,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 34.696,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 35.516,
+   "name": "drum",
+   "gain": 0.2
+  },
+  {
+   "t": 36.796,
+   "name": "hit",
+   "gain": 0.165
+  },
+  {
+   "t": 37.246,
+   "name": "hit",
+   "gain": 0.165
+  },
+  {
+   "t": 37.696,
+   "name": "hit",
+   "gain": 0.165
+  },
+  {
+   "t": 39.256,
+   "name": "swell",
+   "gain": 0.15
+  },
+  {
+   "t": 40.471,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 41.486,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 42.246,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 44.726,
+   "name": "chime",
+   "gain": 0.2
+  },
+  {
+   "t": 46.426,
+   "name": "paper",
+   "gain": 0.3
+  },
+  {
+   "t": 46.926,
+   "name": "swell",
+   "gain": 0.12
+  },
+  {
+   "t": 48.486,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 49.541,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 49.716,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 52.036,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 53.296,
+   "name": "chime",
+   "gain": 0.2
+  },
+  {
+   "t": 53.416,
+   "name": "typing",
+   "gain": 0.2
+  },
+  {
+   "t": 55.016,
+   "name": "typing",
+   "gain": 0.2
+  },
+  {
+   "t": 56.436,
+   "name": "heartbeat",
+   "gain": 0.2
+  },
+  {
+   "t": 56.816,
+   "name": "swell",
+   "gain": 0.12
+  },
+  {
+   "t": 57.931,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 58.106,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 59.703,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 62.603,
+   "name": "paper",
+   "gain": 0.35
+  },
+  {
+   "t": 63.703,
+   "name": "tick",
+   "gain": 0.2
+  },
+  {
+   "t": 65.083,
+   "name": "pop",
+   "gain": 0.138
+  },
+  {
+   "t": 65.383,
+   "name": "tick",
+   "gain": 0.2
+  },
+  {
+   "t": 68.563,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 69.483,
+   "name": "thud",
+   "gain": 0.22
+  },
+  {
+   "t": 69.583,
+   "name": "hit",
+   "gain": 0.165
+  },
+  {
+   "t": 71.363,
+   "name": "tension",
+   "gain": 0.15
+  },
+  {
+   "t": 0.02,
+   "name": "hit",
+   "gain": 0.45
+  },
+  {
+   "t": 0.0,
+   "name": "riser",
+   "gain": 0.22
+  }
+ ],
+ "beds": [
+  {
+   "start": 0,
+   "end": 13.595,
+   "name": "office_loop",
+   "gain": 0.07
+  },
+  {
+   "start": 12.795,
+   "end": 27.823,
+   "name": "tension",
+   "gain": 0.03
+  },
+  {
+   "start": 49.441,
+   "end": 58.631,
+   "name": "night_loop",
+   "gain": 0.03
+  }
+ ]
+}
