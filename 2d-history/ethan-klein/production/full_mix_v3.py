@@ -25,7 +25,7 @@ def get(name):
     if name not in cache:
         p = f'{LIB}/{name}.wav'; cache[name] = load(p) if os.path.exists(p) else None
     return cache[name]
-X = int(1.5 * SR)
+X = int(float(os.environ.get("XF", 1.5)) * SR)
 for i in range(7):
     s0, L = starts[i], lens[i]; v = load(f'{A}/act{i}/vo_clean.wav')[:L]; VO[s0:s0 + len(v)] += v
     C = json.load(open(f'{A}/act{i}/cues_v3.json'))
@@ -41,7 +41,7 @@ for i in range(7):
         rep = np.tile(x, Lb // len(x) + 1)[:Lb]; f = min(Lb // 2, int(SR * .8)); r = np.ones(Lb); r[:f] = np.linspace(0, 1, f); r[-f:] = np.linspace(1, 0, f); BED[s:e] += rep * r * b.get('gain', 1)
     # music for this act, extended X/2 on both sides, equal-power fades at the joins
     name, off = TRACK[i]; a0 = max(0, s0 - X // 2); a1 = min(N, s0 + L + X // 2); D = (a1 - a0) / SR
-    run('ffmpeg', '-y', '-v', 'error', '-ss', str(off), '-t', str(D + .1), '-i', f'{MUS}/{name}.mp3', '-af', 'highpass=f=110,equalizer=f=260:t=q:w=1.2:g=-3,equalizer=f=2000:t=q:w=1.2:g=-2.5,loudnorm=I=-16:TP=-1.5:linear=true', '-ar', str(SR), '-ac', '1', f'{T}/m{i}.wav')
+    run('ffmpeg', '-y', '-v', 'error', '-ss', str(off), '-t', str(D + .1), '-i', f'{MUS}/{name}.mp3', '-af', 'highpass=f=110,equalizer=f=260:t=q:w=1.2:g=-3,equalizer=f=2000:t=q:w=1.2:g=-2.5,acompressor=threshold=-26dB:ratio=4:attack=60:release=600:makeup=3,loudnorm=I=-16:TP=-1.5:linear=true', '-ar', str(SR), '-ac', '1', f'{T}/m{i}.wav')
     m = load(f'{T}/m{i}.wav'); m = np.pad(m, (0, max(0, a1 - a0 - len(m))))[:a1 - a0]
     env = np.ones(len(m)); fi = X if i > 0 else int(1.0 * SR); fo = X if i < 6 else int(3 * SR)
     env[:fi] = np.sin(np.linspace(0, np.pi / 2, fi)); env[-fo:] = np.cos(np.linspace(0, np.pi / 2, fo))
