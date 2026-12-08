@@ -1,0 +1,1 @@
+arnndn=m=models/sh.rnnn:mix=0.7,afftdn=nr=10:nf=-50:tn=1,highpass=f=90,equalizer=f=300:t=q:w=1.6:g=-2.5,equalizer=f=450:t=q:w=1.8:g=-2,deesser=i=0.6:m=0.6:f=0.45,volume=2dB,aresample=48000
