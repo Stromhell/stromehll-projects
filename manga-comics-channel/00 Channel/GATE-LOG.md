@@ -5,3 +5,4 @@
 - 2026-12-07 21:40 UTC: gate v2 (QUALITY-GATE-v2.md): LISTEN check (qa_lean v4) now required; not run or HIGH left = hard fail; listen folded into Technical QA. Applies to all anime scripts/videos from now, including the 8 Dec checks.
 - 2026-12-07 22:30 UTC: LISTEN on booked Shorts S04/S06/S08: HIGH = hard cut into a silent end card + AI voice. Fix v5 (fix_endaudio_v5.py: 0.7 s fade, quiet music under the end card, spoken '¡Suscríbete para más!', peaks <= -1.2 dBTP) applied to all 10 booked Shorts and swapped on Zernio (06 Launch/zernio_shorts_audiofix_v5.json). End cut now MEDIUM. AI-voice HIGH = channel-wide, decision asked of Pushpam.
 - 2026-12-08 12:14 UTC: Pushpam chose 'Score it, don't block': Kokoro AI-voice listen flag = -2 in Retention, not a hard fail. Every other HIGH listen item still blocks.
+- 2026-12-08 14:40 UTC | Shorts S30 86 POST, S31 86 POST, S32 84 DRAFT (GATE_shorts_v4.json). End-audio v6 (v5 clipped last word) on all 9 booked.

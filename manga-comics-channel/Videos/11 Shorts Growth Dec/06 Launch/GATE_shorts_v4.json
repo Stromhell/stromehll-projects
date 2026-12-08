@@ -1,0 +1,5 @@
+{"gate":"QUALITY-GATE-v3","scored":"2026-12-08T14:40Z","version":"S30-S32 Demon Slayer twist Shorts (make_short_v4 + fix_endaudio_v6), endings whisper-checked; listen run (fell back to flash-lite, end cut fixed, AI voice = -2 per Pushpam 8 Dec)",
+"scores":{
+"S30":{"fact":14,"trend":12,"hook":14,"retention":13,"packaging":13,"technical":14,"value":6,"total":86,"decision":"POST 11 Dec 20:00 UTC"},
+"S31":{"fact":14,"trend":12,"hook":14,"retention":13,"packaging":13,"technical":14,"value":6,"total":86,"decision":"POST 11 Dec 15:00 UTC"},
+"S32":{"fact":14,"trend":12,"hook":13,"retention":12,"packaging":13,"technical":14,"value":6,"total":84,"decision":"DRAFT (not booked): 42 s, 'entonces aparece esta cosa' leans on context after the cold line"}}}
