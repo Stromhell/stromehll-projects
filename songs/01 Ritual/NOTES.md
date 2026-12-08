@@ -9,3 +9,12 @@
 - v2 (7 Dec): Pushpam sent his own voice sample (voice/pushpam-sample-2026-12-07, Drive AI/Songs/Voice samples). Seed-VC target = 15 s cleaned clip of it. Vocal raised ~+6 dB vs music (vocal x2.4 + comp makeup, music -2 dB), loudnorm -14. File ritual_pushpam-voice_v2.mp3.
 - v3 (8 Dec): Pushpam's review (pitch warble, flat dynamics, clipped endings/sibilance, needs doubles/harmonies/ad-libs, polished mix) logged as QA lessons L107-L111. New Mureka take (job 21d35623-e324-4ab1-8aaa-1d3afa838964) with directed performance (natural untuned baritone, soft verses, chest-mix chorus, airy bridge, harmonies, sparse ad-libs). Seed-VC 25 steps (was 15). Mix: 04 Build Files/mix_v3.sh = HPF 90, -2.5 dB @280 (mud), de-esser, 2.5:1 comp, light exciter saturation, presence/air EQ, section automation (verses 0.82, choruses 1.15, final chorus 1.30, bridge 0.95), chorus-only ADT doubles L/R + low octave double, plate-style reverb + 441 ms ping delay lanes, music -2 dB, loudnorm -14. File ritual_pushpam-voice_v3.mp3 (4:12).
 - 8 Dec scoring loop (qa_listen.py, gemini-3.5-flash, strict producer prompt): v3 5.1/5.3; raw AI singer (no conversion) 6.7; v4a 5.3 (4-stem arrangement dynamics: drums out in bridge, softer verses; cleaner vocal chain); v4b 5.8 (+30% AI singer blended under converted vocal); v5a 5.7 / v5b 5.9 (listener's fix list: carve 280 Hz in music, de-ess 6.5k, air shelf, doubles hard-panned and de-harshed, chorus vocal +1.5 dB; 45% blend). v5b saved as ritual_pushpam-voice_v4.mp3. Plateau ~6: limit = source vocal quality + voice conversion artefacts, not the mix.
+
+## 8 Dec, AI vocals only (Pushpam: drop his voice, reach 9, try free models)
+Judge = qa_listen.py --kind song. g35 = gemini-3.5-flash (main), g38 = gemini-3.8-flash (fallback, kinder).
+- ai-vocal_v3 (raw Mureka V9.5): 6.7 g35, 6.5 g38. Still the best.
+- ai-vocal_v5_mastered (light EQ/de-ess/section automation on the master): 6.5 g35, rerun 5.8.
+- ai-vocal_v6_mastered-doubles (v5 + chorus drums/bass lift + panned doubles): 8.1 g38 but 6.0 g35. Same file, judge spread about 2 points.
+- ai-vocal_v4_acestep (free ACE-Step 1.5 turbo, local CPU, no LM, 8 steps, config acestep_full1_v1.toml): 5.8 g38; 30 s test 4.2 g35. Robotic pitch snapping, monotone dynamics.
+- CPU notes: ACE-Step needs ACESTEP_VAE_DECODE_CHUNK_SIZE=48 and LM off (1.7B LM and default decode OOM at 15 GB). 4-min take about 35 min.
+- Conclusion: no free CPU path beats Mureka. 9 needs better source takes (HF token for GPU Spaces, or Creative Claw credits for several takes and pick best).
