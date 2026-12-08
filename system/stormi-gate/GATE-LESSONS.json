@@ -1,0 +1,53 @@
+{
+ "note": "append-only; retire instead of delete",
+ "lessons": [
+  {
+   "id": "G01",
+   "source": "performance",
+   "area": "packaging",
+   "rule": "Title names a person or thing UK viewers already know AND a concrete stake (money, number, count). Abstract or 'explained' SEO titles flop.",
+   "evidence": "WIN: 'Logan Paul Lost $100M by Refusing to Sell' 1,352 views/17 d; 'He Owned the World's Silver Mountain. He Went Bankrupt 4 Times' 375. LOSE: 'The Six Kings Who Refused to Fall' 11, 'Adolf Hitler's early life explained, from his birth...' 28, 'Why Thomas Edison Tried to Destroy Nikola Tesla' 2 (8 Dec pull)",
+   "added": "2026-12-08 18:06 UTC"
+  },
+  {
+   "id": "G02",
+   "source": "performance",
+   "area": "topic",
+   "rule": "Do not run the same angle a 3rd time in a row: check the last 2 videos of the same format; if both are under the channel median, change the angle or the subject.",
+   "evidence": "Creator-collapse run fell each time: Jack Doherty 82, Linus Tech Tips 8, KSI/Sidemen 14 after Logan Paul/Prime 1,352 (8 Dec pull)",
+   "added": "2026-12-08 18:06 UTC"
+  },
+  {
+   "id": "G03",
+   "source": "performance",
+   "area": "retention",
+   "rule": "Long videos stay 6-10 min unless the story truly needs more; anything over 12 min must show why in the simulation (each part earns its minute).",
+   "evidence": "GTA 6 story 17:39 got 38 views/15 d; winners were 7:26 (Prime) and 8:00 (Silver Mountain) (8 Dec pull)",
+   "added": "2026-12-08 18:06 UTC"
+  },
+  {
+   "id": "G04",
+   "source": "qa",
+   "area": "craft",
+   "rule": "Clone narration must come from the DENOISED reference voice (ChatterboxVC to voice_vc/pushpam_ref_denoised.wav), PESQ about 3 or more, no hiss in pauses; never fix noise later with EQ/room tone.",
+   "evidence": "Gaza v3 + Ethan Klein v11 'very noisy' (Pushpam 8 Dec 12:16, 16:04 UTC); root cause noisy pushpam.wav ref, PESQ 1.34; FEEDBACK L113",
+   "added": "2026-12-08 18:06 UTC"
+  },
+  {
+   "id": "G05",
+   "source": "qa",
+   "area": "craft",
+   "rule": "Every seated character really sits: hips on the seat (rig_v5: seatY = y - 47.6*s), feet on the floor, pose 'sit' kept for the whole shot.",
+   "evidence": "Ethan Klein v12 + Gaza act2/act6 (Pushpam 8 Dec 16:24 UTC); checklist v3.3 #98, FEEDBACK L114",
+   "added": "2026-12-08 18:06 UTC"
+  },
+  {
+   "id": "G06",
+   "source": "pushpam",
+   "area": "craft",
+   "rule": "Audio must score 9/10 or better on the listen check before sharing (VO + music).",
+   "evidence": "Pushpam 8 Dec 12:15-12:17 UTC on Gaza and Ethan Klein: rework VO and music until the audio check scores 9/10",
+   "added": "2026-12-08 18:06 UTC"
+  }
+ ]
+}

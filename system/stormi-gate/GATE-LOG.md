@@ -1,0 +1,2 @@
+# Stormi gate log (STORMI-VIRAL-GATE). One line per score, append only.
+- 2026-12-08 18:08 UTC | DRYRUN-EK v1 | 0.0/10 (raw 5.81) | DRAFT | weakest craft, packaging | FAILS: hard check qa_lean_clean not true; hard check listen_no_high not true; hard check feedback_lessons_checked not true; hard check editorial_ok not true; hard check end_screen_clean_5s not true; hard check loudness_ok not true; listen score 0 < 9; lessons not met/unchecked: G01, G04, G05, G06 | Hila Klein Was Right About Ethan Klein

@@ -1,0 +1,164 @@
+{
+ "id": "DRYRUN-EK",
+ "version": 2,
+ "format": "long",
+ "title": "Hila Klein Was Right About Ethan Klein",
+ "thumb": "/mnt/project-files/2d-history/ethan-klein/07 Launch/EK_Thumbnail_v2.jpg",
+ "script": "/mnt/project-files/2d-history/ethan-klein/01 Script/ethan-klein-production-script_v1.md",
+ "duration_s": 416.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 38,
+   "has_number": false,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 78.7,
+   "colour_spread": 77.8,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 1190,
+   "first_sentence_words": 9,
+   "first_sentence": "For ten years, Ethan Klein ran the internet's courtroom.",
+   "questions": 1,
+   "wpm": 172.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": false,
+  "listen_score": 0,
+  "listen_no_high": false,
+  "feedback_lessons_checked": false,
+  "editorial_ok": false,
+  "end_screen_clean_5s": false,
+  "loudness_ok": false
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "Ethan Klein cheating scandal explained (commentary, e.g. penguinz0/Def Noodles type) - not located by WebSearch, views estimated",
+    "channel": "large drama commentary channel (unverified)",
+    "views": 1500000
+   },
+   {
+    "title": "H3 Podcast crew / Hila statement coverage (news recap) - unverified",
+    "channel": "drama news channel (unverified)",
+    "views": 400000
+   },
+   {
+    "title": "Ethan Klein 'I would never cheat on Hila' old clip resurfaces (BollywoodShaadis reports it went viral) - unverified",
+    "channel": "clip/reupload channel (unverified)",
+    "views": 200000
+   }
+  ],
+  "our_rank": 4,
+  "note": "WebSearch standard found news coverage (WJLA, Pajiba, Yahoo, Wikipedia) but no YouTube titles/view counts; competitor rows are estimates, verify on YouTube."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.25,
+   "finish": 0.12,
+   "like": 0.03,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "1:30",
+   "why": "Barely knows H3 in UK; thumb text 'HE BROKE THEM' is vague, leaves in the 2016 backstory."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.02,
+   "hold30": 0.65,
+   "half": 0.4,
+   "finish": 0.25,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "3:40",
+   "why": "Clean structure and fair-use ruling fact are good, but celebrity divorce drama is off-brand for them."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.05,
+   "hold30": 0.5,
+   "half": 0.22,
+   "finish": 0.1,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "1:05",
+   "why": "Knows the scandal, wants the affair/drama; cartoon recap with no new shock, Brand/Fair Use acts too slow."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.7,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.06,
+   "share": 0.005,
+   "leaves_at": "5:20",
+   "why": "Likes the attribution tags; will contest the 'karma'/moralising framing and the title picking a side."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.6,
+   "half": 0.35,
+   "finish": 0.2,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.005,
+   "leaves_at": "2:50",
+   "why": "Lawsuit scoreboard and $170k fund land, but no money trail of the H3 business or who owns what now."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.7,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.08,
+   "comment": 0.03,
+   "share": 0.01,
+   "leaves_at": "4:30",
+   "why": "Same 'creator collapse' angle as Logan/Jack Doherty; rulebook device is fresh enough to hold them."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 2,
+  "open_loops": 3,
+  "max_visual_gap_s": 18.8,
+  "payoff_at_end": true,
+  "notes": "Dead: 1.01-1.04 origin (~55s, no question open), 2.05-2.06 roasted->booked. Loops: 'remember it' ruling (2.04->4.02), rulebook stamps, 'was Hila right'. Longest shots 3.06 18.8s, 5.06 17.7s."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Major news Oct-Nov 2026 (WJLA/ABC affiliates, Yahoo, Pajiba, Wikipedia H3 page); old clips going viral. But by 8 Dec the story is ~6 weeks old and saturated by big drama channels; low UK search interest; no view data found.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": false,
+  "G05": false,
+  "G06": false
+ },
+ "fixes_needed": [
+  "Title has no concrete stake: try 'Ethan Klein Broke 5 of His Own 6 Rules' or 'Ethan Klein Lost His Show by His Own Rules' (G01).",
+  "Thumbnail: 'HE BROKE THEM' is vague and notebook text is unreadable at feed size; use 3 big words ('HIS OWN RULES') and add Hila walking away as in the brief.",
+  "Cut or compress The Brand act (1.01-1.04, 55s) to ~20s and open with hook 9.0 (pathetic apology vs 7 weeks earlier) in the first sentence.",
+  "Add a fresh angle competitors lack: the H3 business/money trail (stake, crew, spousal support) for the business persona.",
+  "Soften the verdict title/ending ('karma', 'Hila was right') to a question to avoid side-taking on contested allegations.",
+  "Run G04-G06 craft checks (denoised VO, seated poses, listen score 9+) before sharing; currently unverified."
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "DRYRUN-EK",
+ "version": 1,
+ "format": "long",
+ "title": "Hila Klein Was Right About Ethan Klein",
+ "thumb": "/mnt/project-files/2d-history/ethan-klein/07 Launch/EK_Thumbnail_v2.jpg",
+ "script": "/mnt/project-files/2d-history/ethan-klein/01 Script/ethan-klein-production-script_v1.md",
+ "duration_s": 416.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 38,
+   "has_number": false,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 78.7,
+   "colour_spread": 77.8,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 634,
+   "first_sentence_words": 26,
+   "first_sentence": "Working title: **Ethan Klein Wrote the Rules That Ended Him** 7 parts (cold open + 6 acts), 36 shots, 1190 words, about 7:55 at 160 wpm.",
+   "questions": 0,
+   "wpm": 91.0,
+   "ok": false
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": false,
+  "listen_score": 0,
+  "listen_no_high": false,
+  "feedback_lessons_checked": false,
+  "editorial_ok": false,
+  "end_screen_clean_5s": false,
+  "loudness_ok": false
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "",
+    "channel": "",
+    "views": 0
+   },
+   {
+    "title": "",
+    "channel": "",
+    "views": 0
+   },
+   {
+    "title": "",
+    "channel": "",
+    "views": 0
+   }
+  ],
+  "our_rank": null
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "US teen 14-19",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": null,
+  "open_loops": null,
+  "max_visual_gap_s": null,
+  "payoff_at_end": null
+ },
+ "topic": {
+  "demand_0_10": null,
+  "evidence": "",
+  "same_angle_last2_under_median": null
+ },
+ "lessons": {
+  "G01": null,
+  "G02": null,
+  "G03": null,
+  "G04": null,
+  "G05": null,
+  "G06": null
+ },
+ "fixes_needed": []
+}
