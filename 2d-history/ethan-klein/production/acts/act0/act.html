@@ -33,7 +33,7 @@ const desk = (c, x, y, w, lt, col = '#22202a') => { c.save(); c.fillStyle = 'rgb
 const micArm = (c, bx, by, hx, hy, s = 1) => { c.save(); c.strokeStyle = '#1a1a20'; c.lineWidth = 9 * s; c.lineCap = 'round'; const mx = (bx + hx) / 2 + 40 * s, my = Math.min(by, hy) - 90 * s; c.beginPath(); c.moveTo(bx, by); c.lineTo(mx, my); c.lineTo(hx, hy - 20 * s); c.stroke(); c.fillStyle = '#2a2a32'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, hx - 22 * s, hy - 30 * s, 44 * s, 86 * s, 18 * s); c.fill(); c.stroke(); c.fillStyle = '#555'; for (let k = 0; k < 4; k++) c.fillRect(hx - 16 * s, hy - 18 * s + k * 14 * s, 32 * s, 4 * s); c.restore(); };
 const gavelF = (c, x, y, s, a) => { c.save(); c.translate(x, y); c.scale(s, s); c.rotate(a); c.fillStyle = '#7a4a22'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -6, -10, 12, 110, 4); c.fill(); c.stroke(); rr(c, -40, -34, 80, 34, 8); c.fill(); c.stroke(); c.restore(); };
 const tv = (c, x, y, w, h, lt, draw) => { c.save(); c.fillStyle = '#0c0c12'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, x - 12, y - 12, w + 24, h + 24, 10); c.fill(); c.stroke(); c.beginPath(); c.rect(x, y, w, h); c.clip(); const g = c.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, '#1c2440'); g.addColorStop(1, '#2a1a34'); c.fillStyle = g; c.fillRect(x, y, w, h); if (draw) draw(c); c.fillStyle = `rgba(255,255,255,${.03 + .03 * Math.sin(lt * 23)})`; for (let yy = y; yy < y + h; yy += 6) c.fillRect(x, yy, w, 2); c.restore(); TW.glow(c, x + w / 2, y + h / 2, w * .7, '120,160,255', .1 + .03 * Math.sin(lt * 9)); };
-const RULES = [{ n: '0', text: 'CRITICISING IT = FAIR USE' }, { n: '1', text: 'KIDS AT HOME = DESPICABLE' }, { n: '2', text: 'AN EMPLOYEE = EVEN WORSE' }, { n: '3', text: 'JUST GET A DIVORCE' }, { n: '4', text: 'FULLY ACCEPT IT. TALK OPENLY' }, { n: '5', text: 'A PERFECT APOLOGY GOES INTO DETAIL' }, { n: '6', text: '"PATHETIC" = PLAYING THE PART' }];
+const RULES = [{ n: '0', text: 'CRITICISING IT = FAIR USE' }, { n: '1', text: 'KIDS AT HOME = DESPICABLE' }, { n: '2', text: 'JUST GET A DIVORCE' }, { n: '3', text: 'NEVER CHEAT ON HILA' }, { n: '4', text: 'FULLY ACCEPT IT. TALK OPENLY' }, { n: '5', text: 'A PERFECT APOLOGY GOES INTO DETAIL' }, { n: '6', text: '"PATHETIC" = PLAYING THE PART' }];
 const rule = (i, o = {}) => Object.assign({}, RULES[i], { t: -9 }, o);
 const ETH = EK.ETHAN();
 const WIG = (c, hx, hy, r) => EK.wig(c, hx, hy - r * .15, r * 1.05);
@@ -78,7 +78,7 @@ window.SHOTS = [
 
   // 0.3 studio: Ethan lays down the law; THE RULEBOOK slides in and handwrites rules 1..6, a big BROKEN stamp slams, pen rolls away
   { plate: 'studio', cam: { z: [1.55, 1.8], x: [1180, 1260], y: [920, 940] }, bed: [['office_loop', .05], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(255,200,150,.12)' },
-    init: S => { const tEt = at(S, 'Ethan'), tJu = at(S, 'judge'), tWr = at(S, 'wrote'), tRu = at(S, 'rules'), tCa = at(S, 'camera'), tYe = at(S, 'years.'), tBr = at(S, 'broke'), tAl = at(S, 'all');
+    init: S => { const tEt = at(S, 'Ethan'), tJu = at(S, 'rules'), tWr = at(S, 'wrote'), tRu = at(S, 'rules'), tCa = at(S, 'camera'), tYe = at(S, 'years.'), tBr = at(S, 'broke'), tAl = at(S, 'five.');
       const FL = 1330, EX = 900, w0 = tWr - .1, gap = Math.max(.35, (tBr - .6 - w0) / 6);
       const rs = [1, 2, 3, 4, 5, 6].map((i, k) => rule(i, { t: w0 + k * gap }));
       S.D.cam.shake = lt => lt > tBr && lt < tBr + .4 ? 1 : 0;
@@ -94,7 +94,7 @@ window.SHOTS = [
 
   // 0.4 TITLE: ETHAN KLEIN WROTE HIS OWN RULES slams in beside an open rulebook with one red BROKEN stamp
   { plate: 'title', cam: { z: [1.0, 1.14], x: [1280, 1300], y: [720, 740] }, bed: [['wind_loop', .06], ['hum_loop', .05]], light: {},
-    init: S => { const tTh = at(S, 'This'), tHy = at(S, 'hypocrite'), tBe = at(S, 'became'), tCl = at(S, 'clown.');
+    init: S => { const tTh = at(S, 'This'), tHy = at(S, 'hypocrite'), tBe = at(S, 'broke'), tCl = at(S, 'kept.');
       S.D.live = [(c, lt) => { for (let k = 0; k < 24; k++) TW.sparkle(c, (k * 331) % 2560, (k * 197) % 1440, lt * .3 + k, .4); dust(c, lt, 30, '255,230,190', 0, 2560, 0, 1440); }];
       S.D.over = [(c, lt) => { // open book, left
           const a = E.out(K.seg(lt, .1, .7)); c.save(); c.globalAlpha = a; c.translate(470, 470 + 40 * (1 - a)); c.rotate(-.05 + .01 * Math.sin(lt)); c.fillStyle = 'rgba(0,0,0,.4)'; rr(c, -300, -230, 620, 470, 16); c.fill(); c.fillStyle = '#2a3a5a'; rr(c, -310, -240, 620, 470, 16); c.fill();

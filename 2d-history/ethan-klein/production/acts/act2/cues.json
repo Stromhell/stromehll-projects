@@ -1,333 +1,333 @@
 {
- "dur": 60.74,
+ "dur": 61.317,
  "cues": [
   {
-   "t": 1.48,
+   "t": 0.6,
    "name": "whoosh_soft",
    "gain": 0.25
   },
   {
-   "t": 3.4,
+   "t": 4.383,
    "name": "pop",
    "gain": 0.2
   },
   {
-   "t": 4.28,
+   "t": 4.383,
    "name": "chime",
    "gain": 0.15
   },
   {
-   "t": 5.04,
+   "t": 4.223,
    "name": "paper_tear",
    "gain": 0.4
   },
   {
-   "t": 5.44,
+   "t": 4.623,
    "name": "hit",
    "gain": 0.3
   },
   {
-   "t": 5.74,
+   "t": 4.923,
    "name": "paper",
    "gain": 0.3
   },
   {
-   "t": 6.88,
+   "t": 6.043,
    "name": "drum",
    "gain": 0.2
   },
   {
-   "t": 8.18,
+   "t": 5.463,
    "name": "pop",
    "gain": 0.2
   },
   {
-   "t": 8.98,
+   "t": 8.743,
    "name": "thud",
    "gain": 0.25
   },
   {
-   "t": 10.492,
+   "t": 11.069,
    "name": "whoosh_soft",
    "gain": 0.5
   },
   {
-   "t": 10.492,
+   "t": 11.069,
    "name": "footsteps",
    "gain": 0.3
   },
   {
-   "t": 10.667,
+   "t": 11.244,
    "name": "whoosh_soft",
    "gain": 0.2
   },
   {
-   "t": 12.027,
+   "t": 11.244,
    "name": "coins_cascade",
    "gain": 0.3
   },
   {
-   "t": 13.307,
+   "t": 12.144,
    "name": "coins",
    "gain": 0.25
   },
   {
-   "t": 16.127,
+   "t": 14.404,
    "name": "chime",
    "gain": 0.25
   },
   {
-   "t": 17.027,
+   "t": 16.704,
    "name": "pop",
    "gain": 0.2
   },
   {
-   "t": 18.227,
+   "t": 18.244,
    "name": "coins",
    "gain": 0.3
   },
   {
-   "t": 18.227,
+   "t": 18.584,
    "name": "swell",
    "gain": 0.15
   },
   {
-   "t": 19.527,
+   "t": 19.864,
    "name": "chime",
    "gain": 0.2
   },
   {
-   "t": 20.922,
+   "t": 21.499,
    "name": "whoosh_soft",
    "gain": 0.5
   },
   {
-   "t": 21.097,
+   "t": 21.992,
    "name": "pop",
    "gain": 0.2
   },
   {
-   "t": 22.755,
+   "t": 23.852,
    "name": "whoosh_soft",
    "gain": 0.2
   },
   {
-   "t": 23.015,
+   "t": 25.192,
    "name": "hit",
    "gain": 0.4
   },
   {
-   "t": 23.515,
+   "t": 25.692,
    "name": "hit",
    "gain": 0.35
   },
   {
-   "t": 23.715,
+   "t": 25.892,
    "name": "crowd_cheer",
    "gain": 0.15
   },
   {
-   "t": 26.215,
+   "t": 29.252,
    "name": "paper",
    "gain": 0.3
   },
   {
-   "t": 28.995,
+   "t": 31.632,
    "name": "tick",
    "gain": 0.15
   },
   {
-   "t": 31.055,
+   "t": 30.772,
    "name": "pop",
    "gain": 0.15
   },
   {
-   "t": 32.035,
+   "t": 31.532,
    "name": "paper",
    "gain": 0.25
   },
   {
-   "t": 32.435,
+   "t": 31.932,
    "name": "chime",
    "gain": 0.25
   },
   {
-   "t": 33.19,
+   "t": 33.767,
    "name": "whoosh_soft",
    "gain": 0.5
   },
   {
-   "t": 33.534,
+   "t": 33.942,
    "name": "chime",
    "gain": 0.2
   },
   {
-   "t": 34.674,
+   "t": 34.891,
    "name": "whoosh_soft",
    "gain": 0.2
   },
   {
-   "t": 34.474,
+   "t": 34.751,
    "name": "pop",
    "gain": 0.15
   },
   {
-   "t": 34.974,
+   "t": 35.251,
    "name": "pop",
    "gain": 0.15
   },
   {
-   "t": 35.474,
+   "t": 35.751,
    "name": "pop",
    "gain": 0.15
   },
   {
-   "t": 36.254,
+   "t": 36.251,
    "name": "tick",
    "gain": 0.25
   },
   {
-   "t": 36.934,
+   "t": 36.831,
    "name": "drum",
    "gain": 0.25
   },
   {
-   "t": 38.574,
+   "t": 39.151,
    "name": "tick",
    "gain": 0.25
   },
   {
-   "t": 39.074,
+   "t": 39.651,
    "name": "tick",
    "gain": 0.25
   },
   {
-   "t": 38.374,
+   "t": 38.951,
    "name": "footsteps",
    "gain": 0.3
   },
   {
-   "t": 40.034,
+   "t": 40.111,
    "name": "whoosh",
    "gain": 0.35
   },
   {
-   "t": 40.914,
+   "t": 41.371,
    "name": "arrow_hit",
    "gain": 0.35
   },
   {
-   "t": 41.789,
+   "t": 42.366,
    "name": "whoosh_soft",
    "gain": 0.5
   },
   {
-   "t": 43.291,
+   "t": 43.868,
    "name": "whoosh_soft",
    "gain": 0.2
   },
   {
-   "t": 44.041,
+   "t": 44.618,
    "name": "stamp",
    "gain": 0.4
   },
   {
-   "t": 44.861,
+   "t": 45.438,
    "name": "stamp",
    "gain": 0.4
   },
   {
-   "t": 46.181,
+   "t": 46.758,
    "name": "stamp",
    "gain": 0.4
   },
   {
-   "t": 47.771,
+   "t": 48.348,
    "name": "chime",
    "gain": 0.2
   },
   {
-   "t": 49.311,
+   "t": 49.888,
    "name": "drum",
    "gain": 0.2
   },
   {
-   "t": 50.731,
+   "t": 51.308,
    "name": "paper_tear",
    "gain": 0.35
   },
   {
-   "t": 50.931,
+   "t": 51.508,
    "name": "paper",
    "gain": 0.25
   },
   {
-   "t": 51.131,
+   "t": 51.708,
    "name": "footsteps",
    "gain": 0.3
   },
   {
-   "t": 51.531,
+   "t": 52.108,
    "name": "footsteps",
    "gain": 0.3
   },
   {
-   "t": 52.311,
+   "t": 52.888,
    "name": "pop",
    "gain": 0.25
   },
   {
-   "t": 52.611,
+   "t": 53.188,
    "name": "pop",
    "gain": 0.25
   },
   {
-   "t": 53.735,
+   "t": 54.312,
    "name": "whoosh_soft",
    "gain": 0.5
   },
   {
-   "t": 53.61,
+   "t": 54.187,
    "name": "riser",
    "gain": 0.25
   },
   {
-   "t": 54.89,
+   "t": 55.467,
    "name": "coins",
    "gain": 0.3
   },
   {
-   "t": 57.03,
+   "t": 57.607,
    "name": "footsteps",
    "gain": 0.35
   },
   {
-   "t": 57.73,
+   "t": 58.307,
    "name": "run_steps",
    "gain": 0.2
   },
   {
-   "t": 57.43,
+   "t": 58.007,
    "name": "whoosh",
    "gain": 0.3
   },
   {
-   "t": 57.73,
+   "t": 58.307,
    "name": "whoosh",
    "gain": 0.25
   },
   {
-   "t": 58.03,
+   "t": 58.607,
    "name": "whoosh",
    "gain": 0.25
   },
   {
-   "t": 59.09,
+   "t": 59.667,
    "name": "swell",
    "gain": 0.2
   },
   {
-   "t": 59.35,
+   "t": 59.927,
    "name": "crowd_cheer",
    "gain": 0.2
   }
@@ -335,67 +335,67 @@
  "beds": [
   {
    "start": 0,
-   "end": 11.192,
+   "end": 11.769,
    "name": "hum_loop",
    "gain": 0.08
   },
   {
    "start": 0,
-   "end": 11.192,
+   "end": 11.769,
    "name": "city_loop",
    "gain": 0.04
   },
   {
-   "start": 10.392,
-   "end": 21.622,
+   "start": 10.969,
+   "end": 22.199,
    "name": "hum_loop",
    "gain": 0.08
   },
   {
-   "start": 10.392,
-   "end": 21.622,
+   "start": 10.969,
+   "end": 22.199,
    "name": "ocean_loop",
    "gain": 0.04
   },
   {
-   "start": 20.822,
-   "end": 33.89,
+   "start": 21.399,
+   "end": 34.467,
    "name": "hum_loop",
    "gain": 0.06
   },
   {
-   "start": 20.822,
-   "end": 33.89,
+   "start": 21.399,
+   "end": 34.467,
    "name": "crowd_loop",
    "gain": 0.03
   },
   {
-   "start": 33.09,
-   "end": 42.489,
+   "start": 33.667,
+   "end": 43.065999999999995,
    "name": "office_loop",
    "gain": 0.08
   },
   {
-   "start": 33.09,
-   "end": 42.489,
+   "start": 33.667,
+   "end": 43.065999999999995,
    "name": "hum_loop",
    "gain": 0.04
   },
   {
-   "start": 41.689,
-   "end": 54.434999999999995,
+   "start": 42.266,
+   "end": 55.012,
    "name": "hum_loop",
    "gain": 0.08
   },
   {
-   "start": 53.635,
-   "end": 61.54,
+   "start": 54.212,
+   "end": 62.117,
    "name": "trading_loop",
    "gain": 0.07
   },
   {
-   "start": 53.635,
-   "end": 61.54,
+   "start": 54.212,
+   "end": 62.117,
    "name": "hum_loop",
    "gain": 0.05
   }

@@ -34,7 +34,7 @@ const chair = (c, x, y, fl, spin = 0, dim = 0) => { c.save(); c.fillStyle = '#26
   if (dim) { c.fillStyle = `rgba(0,0,0,${dim})`; c.fillRect(x - 100, y - 240, 200, fl - y + 260); } c.restore(); };
 const mic = (c, x, y, lt, k = 0) => { c.save(); c.strokeStyle = '#18181c'; c.lineWidth = 9; c.beginPath(); c.moveTo(x, 1010); c.lineTo(x + 40, y + 70); c.lineTo(x + 10, y); c.stroke(); c.fillStyle = '#2a2a32'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, x - 18, y - 50, 40, 70, 18); c.fill(); c.stroke(); TW.glow(c, x + 2, y + 30, 14, '255,60,60', .5 + .4 * Math.sin(lt * 4 + k)); c.restore(); };
 // ---- EK shared-in-file helpers (act 2/3 writer) ----
-const R0 = { n: '0', text: 'CRITICISING IT = FAIR USE' }, R1 = { n: '1', text: 'KIDS AT HOME = DESPICABLE' }, R2 = { n: '2', text: 'AN EMPLOYEE = EVEN WORSE' }, R3 = { n: '3', text: 'JUST GET A DIVORCE' }, R4 = { n: '4', text: 'FULLY ACCEPT IT. TALK OPENLY' }, R5 = { n: '5', text: 'A PERFECT APOLOGY GOES INTO DETAIL' };
+const R0 = { n: '0', text: 'CRITICISING IT = FAIR USE' }, R1 = { n: '1', text: 'KIDS AT HOME = DESPICABLE' }, R2 = { n: '2', text: 'JUST GET A DIVORCE' }, R3 = { n: '3', text: 'NEVER CHEAT ON HILA' }, R4 = { n: '4', text: 'FULLY ACCEPT IT. TALK OPENLY' }, R5 = { n: '5', text: 'A PERFECT APOLOGY GOES INTO DETAIL' };
 const old = r => Object.assign({}, r, { t: -9 }), nw = (r, t) => Object.assign({}, r, { t });
 const RB = (rules, o = { alpha: .85 }) => (c, lt) => EK.rulebook(c, lt, rules, o);
 const claimAt = (c, x, y, s, text, lt, t0) => { if (lt >= t0) EK.claim(c, x, y, s, text, K.clamp((lt - t0) / .4)); };
@@ -51,7 +51,7 @@ const sofaFront = (c, x, y, fl, w = 640) => { c.save(); c.fillStyle = '#56688c';
 window.SHOTS = [
   // 2.00 creator room sofa: Ethan + Hila open an envelope -> lawsuit folder; monitor shows a faceless skit-maker pointing; 2016
   { plate: 'creator_room', cam: { z: [1.7, 1.88], x: [1220, 1300], y: [900, 905] }, bed: [['hum_loop', .08], ['city_loop', .04]], light: { dir: 1, key: 'rgba(220,180,255,.12)' },
-    init: S => { const tFo = at(S, 'fought'), tSi = at(S, 'sixteen'), tYo = at(S, 'YouTuber'), tSu = at(S, 'sued'), tFe = at(S, 'federal'), tRe = at(S, 'reaction'), tMo = at(S, 'mocked'), FL = 1270, SY = 1090;
+    init: S => { const tFo = at(S, 'Before'), tSi = at(S, 'YouTuber'), tYo = at(S, 'YouTuber'), tSu = at(S, 'sued'), tFe = at(S, 'judge'), tRe = at(S, 'reaction'), tMo = at(S, 'quintessential'), FL = 1270, SY = 1090;
       S.D.live = [(c, lt) => { dust(c, lt, 24, '230,200,255', 400, 1800, 300, 900);
           tv(c, 1580, 560, 400, 240, lt, cc => { const a = K.clamp((lt - tYo + .3) / .4); cc.fillStyle = '#2a1a3a'; cc.fillRect(1580, 560, 400, 240); if (a > 0) { cc.save(); cc.globalAlpha = a; EK.silhouette(cc, 1720, 790, .8, null); cc.strokeStyle = '#ffd23a'; cc.lineWidth = 8; cc.beginPath(); cc.moveTo(1760, 650); cc.lineTo(1860 + 10 * Math.sin(lt * 6), 630); cc.stroke(); txt(cc, 'SKITS', 1890, 600, 34, '#ffd23a', 'center', 'Anton'); cc.restore(); } });
           sofaLow(c, 1280, FL, 700, 47.6 * 1.36); }];
@@ -85,7 +85,7 @@ window.SHOTS = [
 
   // 2.02 courtroom: judge bangs the gavel; quote card; Ethan + Hila hug; rulebook writes RULE 0 on 'fair'
   { plate: 'courtroom', cam: { z: [1.45, 1.62], x: [1240, 1300], y: [860, 870] }, bed: [['hum_loop', .06], ['crowd_loop', .03]], light: { dir: 1, key: 'rgba(255,230,190,.12)' },
-    init: S => { const tAu = at(S, 'August'), tJu = at(S, 'judge'), tRu = at(S, 'ruled'), tQu = at(S, 'quintessential'), tPl = at(S, 'plain'), tCr = at(S, 'criticise'), tFa = at(S, 'fair'), FL = 1330, BY = 800;
+    init: S => { const tAu = at(S, 'August'), tJu = at(S, 'judge'), tRu = at(S, 'ruled'), tQu = at(S, 'quintessential'), tPl = at(S, 'Remember'), tCr = at(S, 'criticism.'), tFa = at(S, 'Remember'), FL = 1330, BY = 800;
       const bang = lt => { let b = 0; for (const t of [tRu, tRu + .5]) b = Math.max(b, Math.exp(-Math.abs(lt - t) * 8)); return b; };
       S.D.live = [(c, lt) => { TW.glow(c, 1280, 500, 520, '255,240,200', .2); dust(c, lt, 20, '255,240,210', 500, 1600, 300, 800); }];
       S.D.figs = [

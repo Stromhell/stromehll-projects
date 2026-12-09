@@ -34,7 +34,7 @@ const chair = (c, x, y, fl, spin = 0, dim = 0) => { c.save(); c.fillStyle = '#26
   if (dim) { c.fillStyle = `rgba(0,0,0,${dim})`; c.fillRect(x - 100, y - 240, 200, fl - y + 260); } c.restore(); };
 const mic = (c, x, y, lt, k = 0) => { c.save(); c.strokeStyle = '#18181c'; c.lineWidth = 9; c.beginPath(); c.moveTo(x, 1010); c.lineTo(x + 40, y + 70); c.lineTo(x + 10, y); c.stroke(); c.fillStyle = '#2a2a32'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, x - 18, y - 50, 40, 70, 18); c.fill(); c.stroke(); TW.glow(c, x + 2, y + 30, 14, '255,60,60', .5 + .4 * Math.sin(lt * 4 + k)); c.restore(); };
 // ---- EK shared-in-file helpers (act 2/3 writer) ----
-const R0 = { n: '0', text: 'CRITICISING IT = FAIR USE' }, R1 = { n: '1', text: 'KIDS AT HOME = DESPICABLE' }, R2 = { n: '2', text: 'AN EMPLOYEE = EVEN WORSE' }, R3 = { n: '3', text: 'JUST GET A DIVORCE' }, R4 = { n: '4', text: 'FULLY ACCEPT IT. TALK OPENLY' }, R5 = { n: '5', text: 'A PERFECT APOLOGY GOES INTO DETAIL' };
+const R0 = { n: '0', text: 'CRITICISING IT = FAIR USE' }, R1 = { n: '1', text: 'KIDS AT HOME = DESPICABLE' }, R2 = { n: '2', text: 'JUST GET A DIVORCE' }, R3 = { n: '3', text: 'NEVER CHEAT ON HILA' }, R4 = { n: '4', text: 'FULLY ACCEPT IT. TALK OPENLY' }, R5 = { n: '5', text: 'A PERFECT APOLOGY GOES INTO DETAIL' };
 const old = r => Object.assign({}, r, { t: -9 }), nw = (r, t) => Object.assign({}, r, { t });
 const RB = (rules, o = { alpha: .85 }) => (c, lt) => EK.rulebook(c, lt, rules, o);
 const claimAt = (c, x, y, s, text, lt, t0) => { if (lt >= t0) EK.claim(c, x, y, s, text, K.clamp((lt - t0) / .4)); };
@@ -65,14 +65,14 @@ window.SHOTS = [
 
   // 3.01 podcast: Ethan leans into the mic, pointing at a TV with a faceless WIFE GUY + cracking heart; RULE 1 and RULE 2 write
   { plate: 'podcast', cam: { z: [1.55, 1.75], x: [1180, 1260], y: [740, 760] }, bed: [['hum_loop', .08], ['tension', .03]], light: { dir: 1, key: 'rgba(255,150,220,.12)' },
-    init: S => { const tSe = at(S, 'September'), tYo = at(S, 'YouTuber'), tLo = at(S, 'loving'), tCa = at(S, 'caught'), tEm = at(S, 'employee.'), tSh = at(S, 'show'), tDe = at(S, 'despicable'), tKi = at(S, 'kids'), tWo = at(S, 'worse.'), SY = 1080;
+    init: S => { const tSe = at(S, 'September'), tYo = at(S, 'YouTuber'), tLo = at(S, 'loving'), tCa = at(S, 'caught'), tEm = at(S, 'affair.'), tSh = at(S, 'show'), tDe = at(S, 'despicable'), tKi = at(S, 'kids'), tWo = at(S, 'home.'), SY = 1080;
       const cr = lt => E.out(K.seg(lt, tCa, tCa + .5));
       S.D.live = [(c, lt) => { (c.save(), c.translate(1300, 529), c.scale(.75, .75), podSign(c, lt, 0, 0), c.restore()); dust(c, lt, 24, '255,200,255', 500, 1500, 200, 800);
           tv(c, 560, 470, 420, 300, lt, cc => { cc.fillStyle = '#4a3a5e'; cc.fillRect(560, 470, 420, 300); EK.silhouette(cc, 700, 750, .95, null, { col: '#121018' }); heart(cc, 860, 590, 1.1 + .05 * Math.sin(lt * 5), '#e8384a', cr(lt)); txt(cc, 'WIFE GUY', 770, 500, 30, '#ffd', 'center', 'Anton'); }); }];
       S.D.live.push((c, lt) => chair(c, 1180, SY - 47.6 * 1.34 + 10, 1240));
       S.D.figs = [{ x: 1180, y: SY, s: 1.34, ...EK.ETHAN(), pose: 'sit', facing: -1, mood: 'neutral', talk: [tSh, tWo + .4], anim: (o, lt) => { o.lean = 4 + Math.sin(lt * 1.4) * 2; if (lt > tSh - .3) { o.arms = () => ({ shR: 88, elR: -6, handR: 'point' }); o.mood = 'angry'; o.lean = 10 + Math.sin(lt * 3) * 3; } if (lt > tKi && lt < tWo - .4) o.arms = undefined; } }];
       S.D.front = [(c, lt) => { podDesk(c, lt); }];
-      S.D.over = [RB([old(R0), nw(R1, tDe), nw(R2, tWo)]), (c, lt) => dateTag(c, 'SEP 2022', 230, 110, lt, tSe, 44), (c, lt) => card(c, 'CAUGHT: AFFAIR WITH AN EMPLOYEE', lt, { at: tCa, x: 620, y: 220, px: 36, rot: -2, bg: GOLD, until: tDe - .2 }),
+      S.D.over = [RB([old(R0), nw(R1, tDe)]), (c, lt) => dateTag(c, 'SEP 2022', 230, 110, lt, tSe, 44), (c, lt) => card(c, 'CAUGHT: AFFAIR WITH AN EMPLOYEE', lt, { at: tCa, x: 620, y: 220, px: 36, rot: -2, bg: GOLD, until: tDe - .2 }),
         (c, lt) => card(c, "'DESPICABLE'", lt, { at: tDe, x: 520, y: 220, px: 50, rot: 2, bg: '#e2342e', color: '#fff', until: 99 })];
       S.D.sfx = [[tSe, 'pop', .2], [tYo, 'chime', .15], [tLo, 'heartbeat', .2], [tCa, 'hit', .3], [tCa + .1, 'paper_tear', .2], [tSh, 'whoosh_soft', .2], [tDe, 'paper', .3], [tDe + .2, 'thud', .25], [tKi, 'tick', .15], [tWo, 'paper', .3], [tWo + .2, 'drum', .25]]; } },
 
@@ -81,7 +81,7 @@ window.SHOTS = [
     init: S => { const tLov = at(S, 'love'), tDi = at(S, 'divorce.'), tWe = at(S, 'week'), tRa = at(S, 'ranked'), tTi = at(S, 'tier'), tCl = at(S, 'clear.'), tNe = at(S, 'never'), tHi = at(S, 'Hila.'), FL = 1260, n = [tNe, tNe + .45, tNe + .9];
       S.D.live = [(c, lt) => { dust(c, lt, 24, '255,200,255', 300, 1800, 200, 800); podDesk(c, lt); deskMic(c, 1110, 900, lt, 0, -1); deskMic(c, 1560, 900, lt, 1, 1); }];
       S.D.figs = [{ x: -300, y: FL, s: 1.4, ...EK.ETHAN(), facing: 1, mood: 'neutral', walk: { x0: 500, x1: 760, t0: 0, dur: 1 }, talk: [tLov - .5, tDi + .3], anim: (o, lt) => { if (lt > tLov) o.pose = 'shrug'; if (lt > tTi) { o.pose = 'present'; o.mood = 'smug'; } if (lt > tNe - .2) { o.pose = 'stand'; o.mood = 'angry'; o.arms = () => ({ shR: 150, elR: -10, handR: 'open', shL: 20, elL: -20 }); } } }];
-      S.D.over = [RB([old(R0), old(R1), old(R2), nw(R3, tDi)]), (c, lt) => { const a = E.out(K.seg(lt, tRa - .4, tRa)); if (a > 0) { c.save(); c.globalAlpha = a; EK.tier(c, 1060, 500, .72, K.seg(lt, tRa, tCl)); txt(c, 'CHEATERS TIER LIST', 1060, 280 - 20 * (1 - a), 42, '#fff', 'center', 'Anton'); c.restore(); } },
+      S.D.over = [RB([old(R0), old(R1), nw(R2, tDi), nw(R3, tNe)]), (c, lt) => { const a = E.out(K.seg(lt, tRa - .4, tRa)); if (a > 0) { c.save(); c.globalAlpha = a; EK.tier(c, 1060, 500, .72, K.seg(lt, tRa, tCl)); txt(c, 'CHEATERS TIER LIST', 1060, 280 - 20 * (1 - a), 42, '#fff', 'center', 'Anton'); c.restore(); } },
         (c, lt) => card(c, "'JUST GET A DIVORCE'", lt, { at: tDi, x: 440, y: 130, px: 42, rot: -2, bg: GOLD, until: tCl }),
         (c, lt) => n.forEach((t0, i) => { const a = E.back(K.seg(lt, t0, t0 + .3)); if (a <= 0) return; c.save(); c.translate(200 + i * 190, 140); c.scale(a, a); c.rotate((i - 1) * .08); c.fillStyle = '#e2342e'; rr(c, -85, -46, 170, 92, 14); c.fill(); c.strokeStyle = INK; c.lineWidth = 4; c.stroke(); txt(c, i ? 'EVER' : 'NEVER', 0, 3, 50, '#fff', 'center', 'Anton'); c.restore(); }),
         (c, lt) => { const a = pop(lt, tNe - .3, .3); if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(14,10,20,.88)'; rr(c, 140, 230, 200, 120, 14); c.fill(); const k = n.filter(t => lt > t).length; for (let i = 0; i < 3; i++) { c.fillStyle = i < k ? '#f2c14a' : 'rgba(255,255,255,.15)'; rr(c, 175 + i * 50, 250 - (i === 1 ? 10 : 0), 34, 80, 16); c.fill(); } c.restore(); }];
@@ -89,7 +89,7 @@ window.SHOTS = [
 
   // 3.03 podcast2 (tight, right of the desk): Ethan calm, hand on chest; quote card; RULE 4; 2023; soft light shift
   { plate: 'podcast2', cam: { z: [1.85, 2.02], x: [1460, 1390], y: [800, 790] }, bed: [['hum_loop', .07]], light: { dir: 1, key: 'rgba(255,220,180,.14)' },
-    init: S => { const tTh = at(S, 'twenty-three'), tSe = at(S, 'second'), tCa = at(S, 'caught.'), tRe = at(S, 'real'), tAc = at(S, 'accept'), tOp = at(S, 'openly.'), SY = 1080;
+    init: S => { const tTh = at(S, 'twenty-three'), tSe = at(S, 'apology'), tCa = at(S, 'caught.'), tRe = at(S, 'real'), tAc = at(S, 'accept'), tOp = at(S, 'openly.'), SY = 1080;
       S.D.live = [(c, lt) => { podSign(c, lt, 1300, 390); const w = K.seg(lt, tRe, tAc + 1); TW.glow(c, 1450, 700, 600, '255,210,150', .1 + .18 * w); dust(c, lt, 22, '255,230,200', 900, 1200, 300, 700); }];
       S.D.live.push((c, lt) => chair(c, 1440, SY - 47.6 * 1.34 + 10, 1240));
       S.D.figs = [{ x: 1440, y: SY, s: 1.34, ...EK.ETHAN(), pose: 'sit', facing: 1, mood: 'neutral', talk: [tRe - .3, tOp + .3], anim: (o, lt) => { o.lean = 2 + Math.sin(lt * 1.1) * 2; if (lt > tRe - .3) { o.mood = 'happy'; o.arms = () => ({ shR: 30, elR: -125, handR: 'open', shL: 10, elL: -30 }); } if (lt > tOp) o.arms = () => ({ shR: 60, elR: -30, handR: 'open', shL: 60, elL: -30, handL: 'open' }); } }];

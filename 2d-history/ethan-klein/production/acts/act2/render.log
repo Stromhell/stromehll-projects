@@ -1,17 +1,25 @@
-frames 150/1822  39 ms/frame
-frames 300/1822  39 ms/frame
-frames 450/1822  36 ms/frame
-frames 600/1822  35 ms/frame
-frames 750/1822  37 ms/frame
-frames 900/1822  39 ms/frame
-frames 1050/1822  39 ms/frame
-frames 1200/1822  38 ms/frame
-frames 1350/1822  37 ms/frame
-frames 1500/1822  36 ms/frame
-frames 1650/1822  37 ms/frame
-frames 1800/1822  41 ms/frame
-DONE 1822 frames 60.74s
+[page] W miss internet
+[page] W miss fundraiser
+[page] W miss internet
+[page] W miss fundraiser
+[page] W miss internet
+[page] W miss fundraiser
+[page] W miss internet
+[page] W miss fundraiser
+frames 150/1840  79 ms/frame
+frames 300/1840  75 ms/frame
+frames 450/1840  69 ms/frame
+frames 600/1840  66 ms/frame
+frames 750/1840  69 ms/frame
+frames 900/1840  73 ms/frame
+frames 1050/1840  74 ms/frame
+frames 1200/1840  71 ms/frame
+frames 1350/1840  69 ms/frame
+frames 1500/1840  68 ms/frame
+frames 1650/1840  68 ms/frame
+frames 1800/1840  77 ms/frame
+DONE 1840 frames 61.32s
 /home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
   sr, x = wavfile.read(p); x = x.astype(np.float32)
-mixed ethan-klein/production/acts/act2/mix.wav 60.74s
+mixed ethan-klein/production/acts/act2/mix.wav 61.32s
 WROTE ethan-klein/production/acts/act2/act2.mp4
