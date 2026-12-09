@@ -1,0 +1,4 @@
+mix_v6 used the old VO by mistake; mix_v7 is the right one (new takes, no reverb)
+mix_v8 = +1.3 dB (-14.7 LUFS); mix_v9 = +2.0 dB, final
+mix_v10 = one Folk Round bed, VO duck -22 dB; mix_v11 = v10 +2.1 dB (final candidate)
+mix_v12 = music -2 dB, 2 s end fade; mix_v13 = v12 +2.1 dB (final)
