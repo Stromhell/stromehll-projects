@@ -16,3 +16,11 @@ Rebuild: `python3 frames_v1.py && node shoot_v1.js frames_v1 --layers && node bo
 
 Open points for the client: competitor logos (name tiles for now), frame 5 chart is illustrative, frame 13 is mock data.
 Never overwrite: changes go in `_v2` files.
+
+
+## v2 (9 Dec 2026): more orange, richer frames
+Pushpam asked for more orange in the frames and said richer (less simple) frames are fine. v1 is kept unchanged.
+- Build: `storyboard/build/frames_v2.py` -> `frames_v2/`, `scenes_v2.json`, page `page_v2.py` -> `storyboard/site_v2/`.
+- Rebuild: `cd storyboard/build && python3 frames_v2.py frames_v2 && node shoot_v1.js frames_v2 --layers && node boxes_v1.js frames_v2 && python3 attn_sim_v1.py frames_v2 && python3 page_v2.py`
+- Orange is an accent only (key words, numbers, ticks, lines, dial needles, icon discs, CTA button); glass containers stay blue (LESSONS: no orange containers).
+- Attention simulation v2: all 20 pass, lowest 8.69, mean 9.17.
