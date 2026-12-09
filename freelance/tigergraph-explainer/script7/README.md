@@ -24,3 +24,11 @@ Pushpam asked for more orange in the frames and said richer (less simple) frames
 - Rebuild: `cd storyboard/build && python3 frames_v2.py frames_v2 && node shoot_v1.js frames_v2 --layers && node boxes_v1.js frames_v2 && python3 attn_sim_v1.py frames_v2 && python3 page_v2.py`
 - Orange is an accent only (key words, numbers, ticks, lines, dial needles, icon discs, CTA button); glass containers stay blue (LESSONS: no orange containers).
 - Attention simulation v2: all 20 pass, lowest 8.69, mean 9.17.
+
+
+## v3 (9 Dec 2026): no orange dust, moving previews
+Pushpam: remove the dust-particle orange effects from the backgrounds; and "it looks like a PPT, show some movement". v1 and v2 kept.
+- `storyboard/build/frames_v3.py` -> `frames_v3/` (orange bokeh dots and orange network nodes removed), `scenes_v3.json`, `page_v3.py` -> `storyboard/site_v3/`.
+- Motion: `node motion_v2.js /abs/path/frames_v3 [ids]` -> `frames_v3/motion/fNN.mp4` (5 s, 1280x720, 24 fps): one 3D camera orbit + push on the real CSS 3D stage, parts build in by layer, tiles float. Run it on the folder in place (fonts are relative paths). Horizon arc is kept flat behind the stage (it tears when rotated with the camera).
+- Full reel: `storyboard/s7_storyboard_motion_v3.mp4` (all 20 clips, 1:40, no sound).
+- Attention simulation v3 (on the finished stills): all 20 pass, lowest 8.70, mean 9.18.
