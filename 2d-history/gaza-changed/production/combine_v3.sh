@@ -13,7 +13,7 @@ ffmpeg -y -loglevel error -f concat -safe 0 -i $L -an -c copy $W/v.mp4
 ffmpeg -y -loglevel error -f concat -safe 0 -i $A -af 'pan=stereo|c0=c0|c1=c0' -c:a pcm_s16le $W/a.wav
 J=$(ffmpeg -hide_banner -i $W/a.wav -af loudnorm=I=-14:TP=-1.5:LRA=7:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
 g(){ echo "$J" | python3 -c "import json,sys;print(json.load(sys.stdin)['$1'])"; }
-ffmpeg -y -loglevel error -i $W/v.mp4 -i $W/a.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=7:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh):offset=$(g target_offset):linear=true,alimiter=limit=0.84:level=false,aresample=48000" -c:a aac -b:a 192k -shortest -movflags +faststart $D/${N}_full_v9.part.mp4
-ffmpeg -v error -i $D/${N}_full_v9.part.mp4 -f null - && mv $D/${N}_full_v9.part.mp4 $D/${N}_full_v9.mp4 && rm -rf $W
-ffprobe -v error -show_entries format=duration -of csv=p=0 $D/${N}_full_v9.mp4
-ffmpeg -hide_banner -i $D/${N}_full_v9.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary | grep -E "I:|Peak:"
+ffmpeg -y -loglevel error -i $W/v.mp4 -i $W/a.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=7:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh):offset=$(g target_offset):linear=true,alimiter=limit=0.84:level=false,aresample=48000" -c:a aac -b:a 192k -shortest -movflags +faststart $D/${N}_full_v13.part.mp4
+ffmpeg -v error -i $D/${N}_full_v13.part.mp4 -f null - && mv $D/${N}_full_v13.part.mp4 $D/${N}_full_v13.mp4 && rm -rf $W
+ffprobe -v error -show_entries format=duration -of csv=p=0 $D/${N}_full_v13.mp4
+ffmpeg -hide_banner -i $D/${N}_full_v13.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary | grep -E "I:|Peak:"
