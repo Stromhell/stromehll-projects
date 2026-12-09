@@ -1,0 +1,163 @@
+{
+ "id": "HL",
+ "version": 2,
+ "format": "short",
+ "title": "Your Followers Glow Above Your Head. I Have 0",
+ "thumb": null,
+ "script": "/tmp/lt/script_v2.txt",
+ "duration_s": 90.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 45,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 227,
+   "first_sentence_words": 5,
+   "first_sentence": "My head light says zero.",
+   "questions": 0,
+   "wpm": 151.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": false,
+  "listen_score": 0,
+  "listen_no_high": false,
+  "feedback_lessons_checked": false,
+  "editorial_ok": false,
+  "end_screen_clean_5s": true,
+  "loudness_ok": false
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "Serialized Roblox roleplay drama Shorts (Rumi/Jinu/Mira arcs, sentimental twists)",
+    "channel": "Michael Roblox (@michaelrobloxrp), ~5.3M subs",
+    "views": 2000000
+   },
+   {
+    "title": "Roblox story Shorts about the game's past/future (top Shorts drove +400K subs in one week, Apr 2026)",
+    "channel": "Jie GamingStudio",
+    "views": 5000000
+   },
+   {
+    "title": "Roblox story/roleplay Shorts (bacon/poor-kid underdog plots)",
+    "channel": "Roblox Shorts TV (~1.08M subs, ~88M total views)",
+    "views": 500000
+   }
+  ],
+  "our_rank": 3,
+  "note": "Near matches only: standard web search (US-only, no YouTube UK search) returned no exact 'number/follower count above head' Roblox story Short. Competitors are the leading Roblox story-Short channels found (CreatorDB Jul 2026, Tubefilter Apr 2026, VidIQ Apr 2025). Per-video views are rough per-Short estimates from channel scale, not verified counts. Ranked 3rd: our thumb concept (0 vs 1,012 bulbs) is clearer than generic roleplay frames, but competitors have recurring characters, huge subscriber bases and a feed already trained on them; we are a cold explainer channel with no Roblox-story history."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.4,
+   "half": 0.26,
+   "finish": 0.16,
+   "like": 0.04,
+   "comment": 0.006,
+   "share": 0.005,
+   "leaves_at": "0:30",
+   "why": "Hook (0 vs 1,012) lands and the dog-unfollow gag gets a smile, but it reads as a kids' cartoon; swipes when the blackout set-up slows the jokes."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.01,
+   "hold30": 0.22,
+   "half": 0.12,
+   "finish": 0.08,
+   "like": 0.02,
+   "comment": 0.003,
+   "share": 0.002,
+   "leaves_at": "0:15",
+   "why": "Followed Stormi for real stories and facts; an invented Roblox fable has nothing to learn, gone after the premise."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.1,
+   "hold30": 0.55,
+   "half": 0.4,
+   "finish": 0.28,
+   "like": 0.06,
+   "comment": 0.015,
+   "share": 0.012,
+   "leaves_at": "0:45",
+   "why": "Native genre, gets the premise in 1 s and likes the gags; the 90 s runtime and earnest rescue with no shock or laugh between 0:25 and 1:10 loses part of them; ending feels like a 'Nosedive' moral."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.01,
+   "hold30": 0.18,
+   "half": 0.1,
+   "finish": 0.06,
+   "like": 0.01,
+   "comment": 0.004,
+   "share": 0.001,
+   "leaves_at": "0:12",
+   "why": "Not the audience; sees a children's parable, nothing to contest, nothing to comment on."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.2,
+   "half": 0.1,
+   "finish": 0.06,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:12",
+   "why": "Wants money trails and real creators; a follower-count metaphor without a real number story is off-topic."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.38,
+   "half": 0.24,
+   "finish": 0.15,
+   "like": 0.04,
+   "comment": 0.008,
+   "share": 0.004,
+   "leaves_at": "0:35",
+   "why": "Notices the abrupt switch from true-story explainers to kid fiction; curious enough for the hook, drifts when it becomes a standard underdog rescue."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 3,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true,
+  "note": "Script stage, no shot sheets: visual gap assumed from one shot per line. Loops: will his light ever turn on (0:03-1:12), what happens in the blackout (0:36), will Benny be saved (0:45-1:05). Weak spot 0:24-0:44: tone changes from gag to dark set-up with no hook line; the 'eyes knew the dark' power arrives without a plant in act 1."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Roblox content passed 1 trillion all-time YouTube views (YouTube blog / Roblox Replay 2025); Roblox story-Short channels are big (Michael Roblox ~5.3M subs, Jie GamingStudio +400K subs in a week, Apr 2026). But the genre is saturated, has backlash (Change.org petition against recycled storytimes), and the 'visible social score' premise is well worn (Black Mirror 'Nosedive'). Our channel has no Shorts/kids audience: median 28 views on long videos, top performers are real-money stories. Demand is real, our fit for it is weak.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "note": "G01 met narrowly: 'Followers' is a known thing and '0' is a concrete count, but no famous name. G02 met: new format/angle, not a 3rd repeat of the last 2. G03 N/A for a 90 s Short, counted as met. G04-G06 pending-final: craft checks for the render, marked met at script stage only."
+ },
+ "fixes_needed": [
+  "Cut to 45-60 s: drop 'Every street lamp died...', 'Scared people don't follow anyone', 'Nobody could see a thing. Nobody moved' and merge the rescue lines; 90 s is long for this genre and finish rate is the weakest area.",
+  "Plant the power in the first 15 s (e.g. 'Zero light means I've lived in the dark my whole life') so the rescue pays off a setup instead of appearing at 0:50, and add a stake line by 0:05 ('...until the night the whole town needed me').",
+  "Put a gag or shock every ~10 s through 0:24-1:05 (counter flickers to 1 then back to 0 on the ice; Zara's 1,012 followers all freeze), and end with a visual loop back to the opening two-bulb shot to drive rewatches.",
+  "Make the thumbnail now (two bulbs, giant red 0 vs 1,012, crying face, 3 words max) and test it at 160 px; consider title 'Everyone Can See Your Followers. I Have 0'.",
+  "Post on a Shorts-first setup (Shorts shelf, #roblox #story tags) and do not judge it against the explainer audience; expect it to reach new viewers only, not existing subscribers."
+ ]
+}
