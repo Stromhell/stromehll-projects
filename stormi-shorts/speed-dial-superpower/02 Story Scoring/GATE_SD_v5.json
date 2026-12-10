@@ -1,0 +1,46 @@
+{
+ "id": "SD",
+ "version": 5,
+ "at": "2026-12-10T21:48:58.949675+00:00",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.86,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.0,
+  "hook": 1.63,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.27
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "listen score 7 < 9"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "0:05-0:10: cut the 0.0-1.4 dial setup to ~2-3 s (start the dial at 1.0 or speed the ticks), it is the first slow bit and where casual and business viewers swipe.",
+  "Ending: say how long the stop took and close the G loop with a real number: staying at or under 9 G from 11,190 m/s takes about 2 minutes (11,190 / (9 x 9.81) = ~127 s). Replace 'spun it down fast' with e.g. 'She took two minutes to spin it down. Any faster and we'd black out.' Show the dial flashing down (11,190 - 2,000 - 343 - 13 - 0) with both pressed forward, not a jump to Kai smiling at 0.0.",
+  "0:52-0:59 g-force stretch: add one new visual inside it (Mia's hand on the dial, faces squashed by G, a quick fighter-pilot cutaway at '9 G'), so it is not 8 s of the same running shot.",
+  "Faces: Kai smiles at 'That boom was me' (0:03-0:04) and Mia's 'scream' (0:42-0:43) is a small 'o'; make both extreme (wide eyes, big open mouth) so the stakes read on a muted swipe.",
+  "Skeptic holes: show windows and signs blowing out along the street at 605 and 2,000 m/s (at 343 everything exploded, after that nothing does); align the Concorde overlay (605 headline vs 'about 600' subline).",
+  "Thumbnail: push the faces to extreme, add a visible shock cone, speed streaks and more flying glass behind them, so it sells speed against the real-scale simulation competitors.",
+  "Launch kit: the Thumbnail line still names speed-dial_thumb_v2.jpg; update it to /tmp/sd/thumb/speed-dial_thumb_v3.jpg. If the ending line changes, update the description's stopping bullet to match."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/SD/sim_SD_v6.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "SD",
+ "version": 4,
+ "at": "2026-12-10T21:22:09.718026+00:00",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.83,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.97,
+  "hook": 1.63,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.27
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "listen score 7 < 9"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Cut or speed up 0:05-0:11: the static standing kid with the dial ticking 0.0-1.4 is the first swipe point right after the hook; jump straight to the dial close-up and walking within 2-3 s.",
+  "Thumbnail: match the video's character faces (dot eyes, not goggle/glasses eyes), make both faces truly screaming (mouths wide, brows up, hair blown back), and make the shock cone and flying glass visible behind them instead of washed out.",
+  "0:52-0:59: replace the repeated run cycle under the 1,140 G / 9 G cards with a new visual (g-meter needle slamming to 1,140, or a pilot icon blacking out at 9).",
+  "Put Bolt and the cheetah on screen (a sprinting silhouette / cheetah being overtaken) when they are named at 0:14 and 0:17 instead of only a label.",
+  "Change the end card 'Watch the full video' (there is no full version of this Short) to 'More on Stormi Explain Everything' so the skeptic does not call it bait.",
+  "Optional skeptic guard: one small label at the spin-down ('over ~2+ minutes = under 9 G') so 'spun it down fast' is not the top correction comment.",
+  "Fix the launch kit thumbnail line ('screaming', 'shock cone') to match the actual image, or fix the image."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/SD/sim_SD_v5.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

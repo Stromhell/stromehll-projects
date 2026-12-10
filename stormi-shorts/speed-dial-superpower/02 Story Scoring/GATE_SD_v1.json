@@ -1,0 +1,45 @@
+{
+ "id": "SD",
+ "version": 1,
+ "at": "2026-12-10T18:24:01.867602+00:00",
+ "title": "I Outran Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "youtube_id": null,
+ "score": 7.84,
+ "raw_score": 7.84,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.97,
+  "hook": 1.47,
+  "retention": 1.85,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.5
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Fix the Bolt fact: make the beat 'Thirteen' (or '12.5') - Bolt peaked ~12.4 m/s; 12 does not outrun him and the title repeats the error. Add a small 'Bolt 12.4 m/s' label beside the dial.",
+  "Fix dial units: say 'One and a half. Walking pace.' or define the dial in m/s from the first line ('My chest dial shows my speed in metres per second').",
+  "Rebuild the thumbnail as vertical 9:16 (or check the 9:16 centre crop): '343' and 'FASTER THAN SOUND' must survive in the Shorts shelf; make the face extreme (eyes wide, hair blown back, shock-wave rings / shattered glass behind) rather than mildly surprised.",
+  "Give the second half a bigger visual than the window shatter: show the jacket glowing/plasma, and at 11,000 a vivid near-orbit moment (sky going black, street shrinking) before Mia grabs the dial.",
+  "Sharpen the ending: replace the slow 'one click at a time' with a punchier payoff line plus the real fact (e.g. stopping from 11,000 m/s in one second = over 1,000 g), then the question.",
+  "Open on the most visual moment as a cold flash (window shatter + '343' label, 1 s) before 'My chest dial sets my speed', so the first frame is a shock, not a static kid.",
+  "Avoid repeating the HL 'number on my body' gimmick back-to-back; space this Short away from the head-light Short or change the device framing.",
+  "Business/explainer personas swipe regardless: accept a lower ceiling or add one adult-facing number (what a Mach 1 jet costs per hour, Concorde's 2,180 km/h) to widen appeal."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/SD/sim_SD_v2.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

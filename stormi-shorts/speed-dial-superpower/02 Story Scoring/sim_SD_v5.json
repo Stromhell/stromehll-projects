@@ -1,0 +1,172 @@
+{
+ "id": "SD",
+ "version": 5,
+ "format": "short",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "thumb": "/tmp/sd/thumb/speed-dial_thumb_v2.jpg",
+ "script": "/tmp/sd/script.txt",
+ "duration_s": 69.4,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 49,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 74.9,
+   "colour_spread": 76.7,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 194,
+   "first_sentence_words": 7,
+   "first_sentence": "Every window on my street just exploded.",
+   "questions": 1,
+   "wpm": 168.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 7,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "reel v3. 1 fps watch clean (cold open, dial close-up, lit face at 0:52, piggyback overlap fixed). Listen 3 passes on mix v6/v8: overall 7, mix balance 8, no HIGH; remaining notes = clone-voice artefacts. -14.1 LUFS, peak -2.4 dBFS. End card text is Pushpam's branding rule (kept)."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What it looks like to travel around the Earth at the speed of light (simulation)",
+    "channel": "Airplane Mode",
+    "views": 25000000
+   },
+   {
+    "title": "Usain Bolt vs Cheetah vs Average Person - 100m race 3D simulation",
+    "channel": "Reigarw Comparisons",
+    "views": 16000000
+   },
+   {
+    "title": "What Mach 10 looks like (simulation)",
+    "channel": "Airplane Mode",
+    "views": 1700000
+   }
+  ],
+  "our_rank": 4,
+  "note": "Competitors reused from today's v3 research (press-reported counts, not live UK feed). Final thumb is a real render and '343 m/s FASTER THAN SOUND' + 'BOLT: 12.4 m/s' read at shelf size, but it still loses to real-scale spectacle: faces are a nervous half-smile, not screaming (launch kit claims 'screaming'), the shock cone/flying glass is faint and washed out top-left, and the thumbnail faces (big round goggle eyes, one squint) do not match the dot-eye faces in the video. Title is a strong named hook; '13 vs 12.4 m/s' is still a thin 'beat'."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:07",
+   "why": "Window shatter + 'That boom was me' holds 0:00-0:04, then 0:05-0:11 is a static kid standing in front of a wall while the dial ticks 0.0-1.4: the first slow bit, and he swipes there. Survivors get shock rings at 0:24 and the glowing jacket. No money, no drama."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.62,
+   "half": 0.52,
+   "finish": 0.42,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:52",
+   "why": "Real labelled numbers (Bolt 12.4, cheetah 29, Concorde ~600, escape 11,200, 1,140 G vs 9 G) and the shock-ring visual are good; 'real life: you'd burn up' label earns trust. Blocky toy look reads as kids' content; the 0:52-0:59 G-force stretch is one repeated running shot with captions and he leaves before the question."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.08,
+   "hold30": 0.68,
+   "half": 0.58,
+   "finish": 0.48,
+   "like": 0.08,
+   "comment": 0.05,
+   "share": 0.03,
+   "leaves_at": "0:53",
+   "why": "Best fit: shatter cold open, boom rings, Concorde flyover, jacket going red hot and the red 11,190 dial give a shock every ~5-10 s to 0:51. No Bolt or cheetah on screen when they are named (just a label), and 0:52-0:59 is the same run cycle with number cards; some swipe before the question."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.58,
+   "half": 0.52,
+   "finish": 0.47,
+   "like": 0.02,
+   "comment": 0.1,
+   "share": 0.0,
+   "leaves_at": "1:06",
+   "why": "Earlier holes are closed (burn-up label at 2,000, Mia rides on his back so she can reach the dial). Will still comment: 'spun it down fast' takes ~1-2 s on screen, which is still hundreds of G; and no air at 11 km/s at street level. End card 'Watch the full video' on a Short with no full video feels like bait - leaves on it."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.28,
+   "half": 0.18,
+   "finish": 0.1,
+   "like": 0.01,
+   "comment": 0.0,
+   "share": 0.0,
+   "leaves_at": "0:07",
+   "why": "No money, company or winner; sees a toy kid standing still at 0:05 and swipes. Concorde (the only adult hook) arrives at 0:32."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.52,
+   "half": 0.42,
+   "finish": 0.32,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:20",
+   "why": "Dial moved from chest to belt, which helps, but it is still a glowing number counter strapped to a blocky kid in the same pastel street set as the last Short: feels like a template episode. Shock rings and heating are new enough to keep some."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": true,
+  "note": "Loops: how was the boom me (0:02), where does the climb stop (0:08), Mia's 11,200 warning (~0:44), how to stop without being crushed (~0:52). New visuals every 2-6 s through 0:51 (shock rings 0:24-0:31, Concorde 0:32-0:34, heating 0:35-0:41, red dial 0:49-0:51). Weak spots: 0:05-0:11 static standing intro with a slow dial (6 s, right after the hook); 0:52-0:59 one repeated running shot with only caption cards for 1,140 G / 9 G (~8 s, no g-meter); 0:66-0:68 end card. Payoff lands: dial spin-down to 0.0 and a concrete either/or question on screen."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Reused from today's v3 research: speed what-if sims are evergreen and huge (Airplane Mode speed of light ~25M, Mach 10 ~1.7M, Mach 50 ~2M; Reigarw Bolt vs cheetah ~16M; RED SIDE Mach 100 press-covered Aug 2025). Press-reported totals, not last-30-day counts; Google Trends UK not checked; no news hook. Saturated, teen-skewed, off the channel's proven UK adult creator-drama/money audience.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Cut or speed up 0:05-0:11: the static standing kid with the dial ticking 0.0-1.4 is the first swipe point right after the hook; jump straight to the dial close-up and walking within 2-3 s.",
+  "Thumbnail: match the video's character faces (dot eyes, not goggle/glasses eyes), make both faces truly screaming (mouths wide, brows up, hair blown back), and make the shock cone and flying glass visible behind them instead of washed out.",
+  "0:52-0:59: replace the repeated run cycle under the 1,140 G / 9 G cards with a new visual (g-meter needle slamming to 1,140, or a pilot icon blacking out at 9).",
+  "Put Bolt and the cheetah on screen (a sprinting silhouette / cheetah being overtaken) when they are named at 0:14 and 0:17 instead of only a label.",
+  "Change the end card 'Watch the full video' (there is no full version of this Short) to 'More on Stormi Explain Everything' so the skeptic does not call it bait.",
+  "Optional skeptic guard: one small label at the spin-down ('over ~2+ minutes = under 9 G') so 'spun it down fast' is not the top correction comment.",
+  "Fix the launch kit thumbnail line ('screaming', 'shock cone') to match the actual image, or fix the image."
+ ],
+ "lessons_note": "G01 met (Usain Bolt + 343 m/s). G02 not triggered (no last-2 Shorts under median known); belt dial softens the chest-counter repeat. G03/G08/G09/G11 n/a to this Short -> met. G04/G06 not verifiable from frames (no audio given to panel): marked met only on the maker's hard_checks (listen_score 9+, denoised ref) - if those fail, these flip to false. G05: no seated shots in the render -> met. G07 met (real labelled speeds, burn-up caveat). G10 met (one first-person protagonist, escalating physical stake)."
+}
