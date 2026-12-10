@@ -1,0 +1,15 @@
+{"stage":"video","id":"IMU","scored":"2026-12-10 22:00 UTC","video":"IMU_ES_v8.mp4 (8:15, script v5 = v4 text + 48 Spanish caption stamps, Chatterbox voice, balloon-cleaned pages, shots <= 4.2 s)",
+"history":[{"video":"v2 (Kokoro)","note":"not gated, superseded"},{"video":"v5 (Chatterbox, 9:38)","note":"listen 6.0: 'Imu no' slur, Mary Geoise, music ran out before end -> fixed"},{"video":"v6 (8:15, shots <= 4.2 s)","note":"listen 6.5, only HIGH = 'abrupt ending' = false alarm (whisper: last sentence complete at 490.1 s, 5 s end screen with fade); frame check: English balloons everywhere -> v8"}],
+"gate100":{"fact":14,"trend":13,"hook":13,"retention":11,"packaging":14,"technical":11,"value":9,"total":85,
+ "notes":"Hook 34 s before the story starts (-1). Retention: synthetic voice (listen naturalness 6.5) + B&W pages throughout, visual change every ~3.5 s. Technical: blanked balloons leave many empty white bubbles on screen; 1201 wings panel reused ~5x; numbers read a bit robotic. Packaging: thumb v3 single face + 3 words."},
+"listen":{"tool":"qa_listen (gemini-3.5-flash-lite fallback, AUDIO TOKENS 12374 verified) on v6 = same audio as v8","overall":6.5,"naturalness":6.5,"HIGH_open":0,"HIGH_false_alarm":"abrupt ending (whisper transcript shows full last sentence)","MEDIUM":"chapter numbers (mil ciento ...) sound mechanical"},
+"viral":{"video":7.44,"panel":[
+ {"viewer":"casual 16-yo from Shorts","click":8,"hook":7.5,"retention":6.5,"engagement":7.5,"share":6.5,"weighted":7.2,"reason":"Thumb + DIOS O DEMONIO clicks; 8 min of black-and-white pages with blank balloons and an AI voice loses him around minute 3."},
+ {"viewer":"hardcore manga reader","click":7.5,"hook":7.5,"retention":7.5,"engagement":8.5,"share":7,"weighted":7.6,"reason":"Good page-by-page dossier and a theory to argue about; blank balloons on pages he knows look odd."},
+ {"viewer":"theory lover","click":8.5,"hook":8.5,"retention":8,"engagement":8.5,"share":8,"weighted":8.3,"reason":"Evidence-built 'primer demonio' theory with proof panels."},
+ {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":7,"retention":6.5,"engagement":7.5,"share":7,"weighted":7.0,"reason":"His usual channels have a human voice and coloured edits; this feels like a slideshow with TTS."},
+ {"viewer":"lapsed anime fan","click":8,"hook":7.5,"retention":6.5,"engagement":7,"share":6.5,"weighted":7.1,"reason":"Too many names (Harald, Loki, Gunko, Garling) for someone who stopped at Wano; voice flat."}],
+ "result":"FAIL (needs > 8.0)"},
+"script_viral":7.86,
+"decision":"DRAFT, not booked (gate v5: 85/100 met, viral 7.44 video / 7.86 script both <= 8). Sun 13 Dec 23:00 UTC slot left to the Naruto live-action thread.",
+"blockers":"1) synthetic narrator (best free voice found = Chatterbox, listen 6.5-7.5); 2) static black-and-white pages for 8 min; balloon blanking trades English text for empty bubbles. Shorts IMU1-3 (v7e) made but not booked: they must send viewers to a live long."}

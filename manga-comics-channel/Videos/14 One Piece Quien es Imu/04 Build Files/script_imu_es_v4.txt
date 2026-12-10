@@ -1,0 +1,84 @@
+# ¿Quién es Imu? Todo lo que sabemos hasta el 1201 - Stormi Knows Anime, español LatAm v4 (10 Dec 2026)
+# v4 = tightened for retention (script gate v3 viral 7.8: casual/lapsed viewers drop in name-dense stretches): merged/cut 6 lines, shorter 'what we don't know'.
+# v3 = script gate v2 (85/100, viral 7.3): one-line who-is-who for casuals in the hook, a bold labelled theory (Imu = the first demon) teased at 0:20 and paid off at the end, DIOS o DEMONIO comment vote.
+# v2 = lessons from OPT1202 gate: re-hook every ~45 s, one personality/meme line per section, early comment ask, end loop to next upload.
+# Format: PAGE | options | narration. ch=NNNN chapter (required). c=x,y,w,h normalised crop; page = full page scroll; ai=file in 03 Frames/art
+# Facts checked against the real pages: 906, 908, 1084-1086, 1125, 1149-1151, 1167-1168, 1181, 1200, 1201. Theories labelled.
+# Voice: Kokoro em_santa 1.1, lang es. No intro.
+@ Gancho
+18 | ch=1201 bg=black punch c=0.26,0.68,0.68,0.32 | Esta es la cara del ser más peligroso de One Piece. La vimos por fin en el capítulo mil doscientos uno.
+10 | ch=1200 bg=aura:#7a3cff c=0,0.75,1,0.25 stamp=IMU_QUERÍA_SER_DIOS | Hace ochocientos años quería ser Dios. Y según una carta de esa época, era amigo de Joy Boy.
+15 | ch=908 bg=black c=0,0,0.78,0.63 gif=anime-bow-down_1 | Hoy es el jefe secreto del Gobierno Mundial. Los Cinco Ancianos, los que mandan sobre la Marina, se arrodillan ante él, en un trono donde se supone que nadie se puede sentar.
+18 | ch=1201 bg=aura:#e3262e c=0,0.24,1,0.41 | Te voy a contar todo lo que sabemos de Imu, capítulo por capítulo, con las páginas reales. Y al final, mi teoría de por qué Imu, el que se cree Dios, podría ser en realidad el primer demonio.
+@ El trono vacío
+16 | ch=906 bg=black c=0,0.4,0.5,0.6 | Empecemos por el principio. Capítulo novecientos seis. Una sombra camina por Mary Geoise y pasa junto a un sombrero de paja gigante.
+16 | ch=906 bg=paper punch c=0.62,0.79,0.38,0.21 stamp=LUFFY | Y en la mano lleva el cartel de recompensa de Luffy. Desde su primera aparición, Imu ya lo tenía en la mira.
+15 | ch=1084 bg=black c=0,0.25,1,0.75 | El trono vacío es la gran mentira del Gobierno Mundial. Se supone que ningún rey se sienta ahí. Pero alguien sí se sienta. Imu.
+15 | ch=908 bg=black punch c=0,0.66,0.3,0.34 stamp=BORRAR_DE_LA_HISTORIA | Y su primera escena es escalofriante. Los Ancianos le preguntan qué nombre quiere borrar de la historia. Imu no gobierna con ejércitos. Decide quién existe y quién no.
+1 | ch=908 bg=halftone:#7a3cff ai=a2_three_suns.png stamp=¿HOMBRE_O_MUJER? | Pregunta rápida antes de seguir. ¿Imu es hombre, mujer, o algo que ya ni siquiera es humano? Oda todavía no lo dice. Déjame tu respuesta en los comentarios.
+@ El nombre: Nerona Imu
+13 | ch=1086 bg=paper c=0,0.33,1,0.33 | En el capítulo mil ochenta y seis, Ivankov recuerda algo. Entre los veinte reyes que fundaron el Gobierno, hace ochocientos años, hubo un monarca llamado San Imu, de la dinastía Nerona.
+13 | ch=1086 bg=aura:#ffd23d c=0,0.66,1,0.34 stamp=¿VIDA_ETERNA? | Y luego la pregunta que asusta. Se dice que existe la forma de conseguir la vida eterna. ¿Y si es la misma persona?
+14 | ch=1086 bg=black c=0,0.62,1,0.38 gif=anime-shocked-face_1 | Si Imu está vivo desde la época antigua, todo encaja. Ochocientos años en el poder. Sin morir. Sin que nadie lo sepa.
+1 | ch=1086 bg=halftone:#7a3cff ai=a2_three_suns.png | Y un detalle que casi nadie nota. Imu habla de sí mismo en tercera persona. No dice yo. Dice Mu. Guarda ese detalle, porque más adelante vuelve.
+3 | ch=1085 bg=black c=0,0,0.5,0.25 | Pero el nombre no es lo más fuerte. Lo más fuerte es lo que Imu le dijo al único rey que lo vio en persona.
+@ Cobra cara a cara con Imu
+2 | ch=1085 bg=black c=0,0.25,1,0.75 | Ahora, el día que alguien le vio la cara. El rey Cobra de Alabasta entra a la cámara del trono vacío y le pregunta: ¿quién eres?
+3 | ch=1085 bg=paper c=0,0.25,1,0.43 stamp=LOS_QUE_SE_NOS_OPUSIERON | Imu le responde que la D es el nombre de quienes una vez se les opusieron.
+4 | ch=1085 bg=black punch c=0,0,1,0.42 | Y le habla de la reina Lili. Dice que por su error, hace ochocientos años, los poneglyphs se esparcieron por el mundo. Y se pregunta si fue un error, o si fue un plan.
+9 | ch=1085 bg=black c=0,0.62,1,0.38 | Y Cobra muere ahí. Pero antes le deja a Sabo su secreto. El nombre real de la reina era Nefertari D. Lili.
+10 | ch=1086 bg=aura:#e3262e punch c=0,0,0.6,0.33 stamp=DESEO_A_VIVI | Y en el mil ochenta y seis, Imu dice una frase que todavía da miedo. Deseo a Vivi. Hasta hoy no sabemos para qué.
+@ Poder 1: la Llama Madre
+7 | ch=1086 bg=black c=0,0,1,0.3 | Ahora los poderes. El primero no es una fruta. Es un arma. La Llama Madre, la creación de Vegapunk.
+7 | ch=1086 bg=paper c=0,0.3,1,0.38 | Imu elige dónde probarla. El reino de Lulusia, porque había señales de rebelión.
+8 | ch=1086 bg=black punch c=0.62,0,0.38,0.6 stamp=ESTÁ_CERCA | Está cerca, dice. Y una gran sombra cubre el cielo.
+12 | ch=1086 bg=speed:#e3262e c=0,0.72,1,0.28 gif=anime-mind-blown_2 | Y Lulusia desaparece. Una isla entera, borrada del mapa en un instante. Eso no es un ataque. Es un botón de borrar. Y eso es lo que hace Imu con los enemigos. Mira lo que hace con los suyos.
+@ Poder 2: los Cinco Ancianos
+12 | ch=1125 bg=aura:#7a3cff c=0,0,1,0.42 | Pero Imu no solo castiga reinos. También castiga a los suyos. Capítulo mil ciento veinticinco. San Saturno empieza a gritar.
+12 | ch=1125 bg=black punch c=0,0.63,1,0.37 stamp=¿POR_QUÉ_ESCAPÓ_JOY_BOY? | Y escuchamos la voz de Imu dentro de su cabeza. Saturno, ¿por qué dejaste escapar a Joy Boy?
+13 | ch=1125 bg=black c=0,0.6,1,0.4 gif=anime-chills_2 | Saturno pide piedad. No sirve. Su cuerpo se consume en llamas negras hasta quedar solo los huesos.
+10 | ch=1125 bg=paper c=0,0.3,1,0.7 | Y su puesto lo ocupa San Garling Figarland. Ojo con esto. Uno de los hombres más poderosos del mundo murió por un solo error. Recursos humanos, versión Imu. Y fíjate: Imu no dijo Luffy. Dijo Joy Boy. Pero lo más perturbador no pasa en Mary Geoise. Pasa en Elbaph.
+@ Poder 3: posesión y Domi Reversi
+20 | ch=1149 bg=black punch c=0,0.5,1,0.5 | Y luego llegamos a Elbaph, donde todo explota. Al final del capítulo mil ciento cuarenta y nueve, la caballera Gunko cambia de ojos. Permíteme que Mu te muestre, dice, el dominio de Dios.
+5 | ch=1150 bg=aura:#7a3cff c=0,0,1,0.75 | Imu tomó su cuerpo. Le salen alas de murciélago, y flota sobre el campo de batalla.
+7 | ch=1150 bg=paper c=0,0.28,1,0.42 | Y hace algo todavía peor. Les ofrece a los capitanes gigantes Dorry y Brogy ser los reyes de Elbaph.
+10 | ch=1150 bg=black c=0,0.4,1,0.32 | Les ofrece un pacto. A cambio de parte de su vida, recibirán un cuerpo que no muere y una fuerza extraña.
+11 | ch=1150 bg=black punch c=0,0,0.45,0.4 stamp=DOMI_REVERSI | Domi Reversi. Y los dos gigantes más nobles de la historia se convierten en demonios, contra su propia gente.
+14 | ch=1150 bg=speed:#e3262e c=0,0,1,0.7 gif=anime-shocked-face_2 | Dorry y Brogy. Cien años peleando por honor, y Imu los da vuelta en una página. Ese es su verdadero poder. No te destruye. Te convence. Y eso ya lo había hecho antes, con un rey.
+@ El pacto de Harald
+9 | ch=1168 bg=paper c=0,0.72,1,0.28 | Y ahí entendemos el pasado de Elbaph. Capítulo mil ciento sesenta y ocho. El rey Harald llega a Tierra Santa y descubre que alguien sí está sentado en el trono vacío.
+10 | ch=1168 bg=black punch c=0,0.18,1,0.82 | Harald quería que Elbaph entrara al Gobierno Mundial. Imu le da el pacto de las profundidades. Inmortalidad y una fuerza enorme.
+11 | ch=1168 bg=paper c=0,0,1,0.5 | Ahora eres un caballero inmortal al servicio de Mu, le dice. Pero había letra pequeña.
+12 | ch=1168 bg=aura:#e3262e c=0,0.32,1,0.25 stamp=UN_EJÉRCITO | Imu quería que Harald usara todo su país para formar un ejército de guerreros, y una flota gigante para rivalizar con la Marina.
+13 | ch=1168 bg=black punch c=0,0.57,1,0.43 stamp=CONTROLADO | Harald se niega. Y Imu le contesta: no puedes desobedecer a Mu. El pacto da inmortalidad, pero exige obediencia. Harald siente que lo están controlando.
+14 | ch=1168 bg=paper c=0,0.35,1,0.33 | Pide que lo encadenen a un pilar. Y llama a su hijo Loki. Lo que le pide a Loki es lo más triste de todo el arco.
+2 | ch=1181 bg=black c=0,0,1,0.28 gif=anime-crying-friends_2 | Tienes que matarme para tomar el trono, le dice. Eso me convierte en el peor rey de la historia de Elbaph. Y aun así lo prefiere, antes que entregarle su pueblo a Imu.
+@ Loki contra Imu
+2 | ch=1181 bg=aura:#e3262e c=0,0.29,1,0.37 | Años después, en el mil ciento ochenta y uno, Loki por fin está frente a frente con Imu. ¿Eres tú el que manipuló y mató a mi padre?
+2 | ch=1181 bg=black punch c=0,0.66,1,0.34 stamp=FUE_MU | Y la respuesta de Imu es increíble. El que sufrió la mayor pérdida, fue Mu. Para Imu, la víctima es Imu.
+9 | ch=1181 bg=paper c=0,0.37,1,0.23 | Y nos explica su filosofía. Los pactos. Elegir la servidumbre por interés propio.
+12 | ch=1181 bg=black c=0,0.53,1,0.17 gif=anime-villain-laugh_2 | La dominación es la única felicidad verdadera del mundo, dice. Esa es la mente de Imu.
+15 | ch=1181 bg=black punch c=0,0.62,0.4,0.38 stamp=HAS_VUELTO | Y al final del capítulo, después del ataque de Loki, Imu dice una frase muy rara. Así que has vuelto. Y Oda no nos dice a quién se lo dice.
+1 | ch=1181 bg=halftone:#7a3cff ai=ancient_war.png | Teoría, ojo. Yo creo que se lo dice a Joy Boy. Ya lo llamó así delante de Saturno. Para Imu, la guerra de hace ochocientos años nunca terminó. Y la carta de Lili nos dice por qué.
+@ La carta de Lili
+8 | ch=1200 bg=black c=0.25,0,0.75,0.3 | Capítulo mil doscientos. Robin lee la carta de la reina Lili, escondida en Elbaph hace ochocientos años.
+9 | ch=1200 bg=paper c=0.38,0,0.62,0.39 | En mi época hubo una guerra colosal, escribe. Y los dos en el centro eran mis amigos.
+9 | ch=1200 bg=black punch c=0,0,0.38,0.39 stamp=AMIGOS | Joy Boy e Imu.
+9 | ch=1200 bg=paper c=0.72,0,0.28,0.39 gif=anime-crying-friends_2 gpos=bl | Ojalá los tres pudiéramos seguir siendo amigos, como en los buenos tiempos. Lili, Joy Boy e Imu.
+10 | ch=1200 bg=aura:#7a3cff punch c=0,0.75,1,0.25 stamp=DIOS_VS_LIBRE | Y la frase que resume One Piece entero. Imu quería ser Dios. Joy Boy quería ser libre.
+8 | ch=1200 bg=aura:#ffd23d c=0,0.62,1,0.38 | Lili también escribe que el joven Imu le tiene mucho miedo a los tambores de la liberación. El latido de Nika.
+13 | ch=1200 bg=black c=0,0.37,1,0.23 | Y una advertencia. Si Imu consiguió la vida eterna, hará el primer movimiento. Vendrá por los niños de Elbaph.
+@ Imu llega en persona
+18 | ch=1201 bg=speed c=0,0,1,0.21 | Y eso es justo lo que está pasando. En el mil doscientos uno, los gigantes gritan: ahí viene, el jefe de esos demonios.
+18 | ch=1201 bg=black punch c=0,0.24,1,0.41 stamp=EN_PERSONA | Por primera vez, Imu no usa un cuerpo prestado. Viene en persona. Alas negras, un halo, y las llamas negras que salen de él.
+18 | ch=1201 bg=aura:#e3262e c=0.26,0.68,0.68,0.32 | Y mira a Gunko, que acaba de revelar que es una princesa llamada Shuri. Shuri, dice Imu. Qué lástima.
+1 | ch=1201 bg=halftone:#7a3cff ai=masked_princess.png | Dos palabras, y ya sabemos que alguien más va a pagar por hablar. Igual que Cobra. Igual que Saturno. Igual que Harald.
+@ Lo que todavía no sabemos
+1 | ch=1201 bg=paper ai=shadow_ship.png gif=anime-mind-blown_2 gpos=bl | Lo que todavía no sabemos: si Imu tiene una fruta del diablo, para qué quiere a Vivi, y qué rompió la amistad con Joy Boy.
+10 | ch=1150 bg=black punch c=0,0.4,1,0.32 stamp=TEORÍA | Y ahora sí, mi teoría. Fíjate en lo que Imu le ofrece a todos. Un cuerpo que no muere, a cambio de vida y obediencia. Y cuando lo hace, la gente se convierte en demonios. Los demonios son la única forma correcta de vida, dijo Imu en el mil ciento cincuenta.
+11 | ch=1181 bg=aura:#7a3cff c=0,0.74,0.75,0.26 stamp=¿DIOS?_¿DEMONIO? | Y cuando Loki le habla de un pacto con el diablo, Imu responde: ¿Dios? ¿Demonio? ¿Cuál es la diferencia?
+18 | ch=1201 bg=black c=0,0.24,1,0.41 gif=anime-chills_2 | Mira sus alas negras. Mira las llamas negras. Yo creo que Imu no vive hace ochocientos años por ser Dios. Vive porque fue el primero en hacer el pacto. Imu es el primer demonio, y desde entonces le vende a los demás lo mismo que lo convirtió a él. Teoría, ojo. Pero todas las piezas están en las páginas.
+18 | ch=1201 bg=black punch c=0.26,0.68,0.68,0.32 stamp=¿DIOS_O_DEMONIO? | Así que te pregunto. ¿Imu es Dios, o el primer demonio? Escribe DIOS o DEMONIO en los comentarios. Y si tienes otra teoría, la leo.
+@ Cierre
+8 | ch=1200 bg=black c=0.25,0,0.75,0.3 | El capítulo mil doscientos dos sale el veinte de diciembre, y Imu ya está en Elbaph.
+1 | ch=1201 bg=halftone:#e3262e ai=ancient_war.png | Ese mismo día subo el video del capítulo, y vemos si Imu dice el nombre de Joy Boy otra vez. Suscríbete para no perdértelo. Y si quieres mis predicciones, ya tienes el video de la teoría del mil doscientos dos en el canal.

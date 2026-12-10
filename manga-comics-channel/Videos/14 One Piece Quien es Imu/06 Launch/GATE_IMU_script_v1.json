@@ -1,0 +1,16 @@
+{"stage":"script","id":"IMU","scored":"2026-12-10 19:45 UTC","history":[
+ {"script":"v2","gate100":85,"viral":7.3,"why":"no who-is-who line for casuals, no unique claim, comment ask too soft"},
+ {"script":"v3","gate100":87,"viral":7.8,"why":"+ who-is-who line, + labelled theory 'Imu = el primer demonio' teased at 0:20 and paid off at the end, DIOS o DEMONIO vote; still name-dense in the middle"},
+ {"script":"v4","gate100":88,"viral":7.86,"why":"tightened 6 lines (8.2 -> 7.8 min); remaining gap = synthetic narrator + density for casual/lapsed viewers"}],
+"script_version":"script_imu_es_v4.txt",
+"gate100":{"fact":14,"trend":13,"hook":14,"retention":13,"packaging":13,"technical":"n/a at script stage (assumed 12)","value":9,"total":88,
+ "notes":"Fact: every claim checked on the real pages (906-16, 908-15, 1084-15, 1085-2/3/4/9, 1086-7/8/10/12/13/14, 1125-10/12/13, 1149-20, 1150-5/7/10/11/14, 1168-9..15, 1181-2/9/11/12/15, 1200-8/9/10/13, 1201-18); theories said aloud as 'teoría, ojo'; 'así que has vuelto' kept ambiguous on purpose (Oda doesn't say to whom). -1 because 'Imu tomó su cuerpo' and 'en persona' in 1201 are inferences from the art. Trend 13: Imu is the topic of the week after 1201 and the Jump break gap (1202 on 20 Dec), but Spanish channels already have Imu explainers. Hook 14: face + 'ser más peligroso' + amigo de Joy Boy + who-is-who + theory tease inside 30 s. Retention 13 incl. -2 synthetic voice: re-hook line at every section change, one meme line per section, 7.8 min. Value 9: page-by-page dossier with real panels + an original labelled theory with evidence."},
+"viral":{"script":7.86,"panel":[
+ {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":7.5,"engagement":7.5,"share":7,"weighted":7.6,"reason":"Imu's face + 'amigo de Joy Boy' clicks; follows thanks to the who-is-who line; loses a bit in Cobra/Lili name stretch; robot-ish voice."},
+ {"viewer":"hardcore manga reader","click":7.5,"hook":7.5,"retention":8,"engagement":8.5,"share":8,"weighted":7.9,"reason":"Knows most panels, but the chronological dossier + 'primer demonio' theory is worth arguing about in comments."},
+ {"viewer":"theory lover","click":8.5,"hook":8.5,"retention":8.5,"engagement":9,"share":8.5,"weighted":8.6,"reason":"Evidence-built theory (covenant = demon, '¿Dios? ¿Demonio?', black wings) is exactly what he shares."},
+ {"viewer":"RayXaX/DonTmaui viewer","click":7.5,"hook":7.5,"retention":7.5,"engagement":8,"share":7.5,"weighted":7.6,"reason":"Content is solid, but a human-voiced Imu explainer from his usual channel wins the click; synthetic narrator."},
+ {"viewer":"lapsed anime fan","click":8,"hook":8,"retention":7.5,"engagement":7.5,"share":7,"weighted":7.6,"reason":"Imu is the famous mystery he heard about; Harald/Loki/Gunko names need more context than he has."}],
+ "result":"FAIL (needs > 8.0)",
+ "fixes_tried":"v3 + v4 above",
+ "blocker":"4 of 5 panelists dock mainly for the synthetic Kokoro narrator and name density; text fixes alone moved 7.3 -> 7.86. Next lever = a more human Spanish voice (channel voice change = Pushpam's call) or a shorter cut."}}
