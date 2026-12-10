@@ -7,3 +7,4 @@
 - 2026-12-08 12:14 UTC: Pushpam chose 'Score it, don't block': Kokoro AI-voice listen flag = -2 in Retention, not a hard fail. Every other HIGH listen item still blocks.
 - 2026-12-08 14:40 UTC | Shorts S30 86 POST, S31 86 POST, S32 84 DRAFT (GATE_shorts_v4.json). End-audio v6 (v5 clipped last word) on all 9 booked.
 - 2026-12-10 15:20 UTC | Shorts S33-S40: S33 85, S34 86, S35 85, S36 85, S37 86, S39 86, S40 86 POST (12-14 Dec); S38 DRAFT (Himawari mispronounced). Pipeline make_short_v6 + fix_endaudio_v9 (pad end bed); S17/S18/S30/S31 swapped to v10.
+- 2026-12-10 18:50 UTC: gate v4 (QUALITY-GATE-v4.md): virality+engagement panel simulation > 8/10 on script AND video required for anime long videos (Pushpam 10 Dec 18:42 UTC).
