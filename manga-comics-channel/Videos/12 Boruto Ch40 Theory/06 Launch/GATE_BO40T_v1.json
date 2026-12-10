@@ -1,0 +1,44 @@
+{
+ "id": "BO40T",
+ "version": "v12cbx",
+ "file": "BO40T_ES_v12cbx_final.mp4 (3:43, Chatterbox voice)",
+ "date": "2026-12-10",
+ "viral": {
+  "script_best": 7.67,
+  "script_v12": 7.59,
+  "video": 4.93,
+  "video_runs": [
+   5.04,
+   5.08,
+   4.68
+  ],
+  "fixes": [
+   "Static AI-art holds 18-21 s (Kawaki 1:09-1:30), repeated Sarada-eye art: change visual every 3-5 s",
+   "English lettering on panels: Spanish caption cards over key balloons",
+   "Show evidence for the main theory (past Momoshiki takeovers), justify or drop the 70%",
+   "Repackage: shock-first title, thumb with big face + 2-3 words, claw mark unreadable at mobile size",
+   "Lengthen to 7-9 min with mid-video re-hooks; direct key voice lines"
+  ]
+ },
+ "listen": {
+  "tokens": 5564,
+  "naturalness": 7.5,
+  "overall": 8,
+  "high": 0,
+  "medium_like": [
+   "flat delivery on numbers/names (0:01, 1:34)"
+  ]
+ },
+ "qa_auto": "Kokoro v12: style-inherent cut leaks + pop-in CHECKs only; Chatterbox cut: loudness -14.6 LUFS, peak -2.0 dBFS, end fade, faststart; Qwen frame pass stopped at 7/74 (CPU too slow)",
+ "points": {
+  "fact": 13,
+  "trend": 10,
+  "hook": 11,
+  "retention": 8,
+  "packaging": 11,
+  "technical": 11,
+  "value": 6
+ },
+ "total": 70,
+ "result": "DRAFT (viral video 4.93 << 8.0, gate 70 < 85). Not booked."
+}

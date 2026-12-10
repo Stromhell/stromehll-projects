@@ -1,0 +1,50 @@
+# Boruto Two Blue Vortex: teorías del capítulo 40 - Stormi Knows Anime, español LatAm v8 (10 Dec 2026)
+# v8 = panel v5 (7.68) fixes: cold open on Sarada's Mangekyo + promise, claw mark folded into the open, theory 1 cut (4 theories), role labels on name cards, no jargon in recap, bigger Sarada-vs-Momoshiki payoff, yes/no + 1-4 question.
+# Format: PAGE | options | narration. ch=NN chapter of the page (default 39). c=x,y,w,h normalised crop; page = full page scroll; ai=file in 03 Frames/art
+# Voice: Kokoro em_santa 1.1, lang es. No intro. Facts checked against ch38 + ch39 pages. Theories are labelled as theories.
+@ Gancho
+25 | bg=speed:#e3262e punch c=0,0.05,1,0.75 stamp=OHIRUME | Sarada abrió su Mangekyo y un Árbol Divino quedó pegado al suelo, sin poder moverse. Y creo que ese poder decide si Boruto vive o muere.
+41 | bg=speed:#e3262e punch c=0.12,0.6,0.35,0.3 stamp=¡AQUÍ! | Porque mira esto. Última página del treinta y nueve. Boruto se teletransporta, y Code lanza una marca de garra justo a su lado. Y Code puede aparecer donde estén sus marcas.
+15 | bg=black c=0.09,0.49,0.86,0.45 gif=anime-scared_1 | Si Code los siguió, aparece donde Boruto llevó a Sarada para curarla. La casa de Himawari. Con Sarada herida.
+25 | bg=aura:#e3262e c=0,0.05,1,0.75 stamp=4_TEORÍAS | Cuatro teorías para el capítulo cuarenta. Y la cuarta responde la pregunta del título: ¿Sarada es la única que puede salvar a Boruto? Quédate, porque las pistas están escondidas en las páginas.
+@ Contexto en 15 segundos
+8 | ch=38 bg=speed c=0.32,0.06,0.59,0.42 | Si vienes de los Shorts: todo el mundo cree que Boruto mató a Naruto, por un poder que cambió la memoria de todos. Mentira. Naruto y Hinata están sellados, pero vivos.
+30 | bg=aura:#2b4cff c=0.09,0.06,0.86,0.15 | Y en el treinta y nueve, Boruto y Sarada derrotaron juntos a Code y escaparon. Pero no del todo.
+@ Teoría 1: Kawaki contra Boruto
+5 | bg=aura:#7a3cff c=0.09,0.43,0.27,0.52 stamp=KAWAKI:_HERMANO_ADOPTIVO | Teoría uno. En esa casa vive Kawaki. Que en el treinta y nueve está comiendo curry con Himawari, muy tranquilo, el hermano mayor más peligroso del anime.
+6 | ch=38 bg=speed:#e3262e punch c=0.43,0.71,0.42,0.23 gif=anime-betrayal_2 | En el treinta y ocho se lo dijo a Naruto: esta vez voy a matar a Boruto de verdad.
+6 | bg=black c=0.05,0.06,0.86,0.22 | Pero a Himawari le dice cuándo: si Momoshiki despierta dentro de Boruto.
+1 | ai=kawaki_choice.png bg=aura:#7a3cff | Así que Kawaki tiene dos opciones. Salvar a su hermano, o salvar a la aldea. Y como buen hermano mayor de anime, va a intentar las dos y le van a salir mal las dos.
+6 | bg=speed:#7a3cff c=0.05,0.06,0.86,0.22 stamp=60% | Sesenta por ciento de que se crucen en esa casa. Pero lo importante es otra cosa. Kawaki no va a matar a Boruto. Va a matar a Momoshiki. Y el gatillo de Momoshiki tiene nombre.
+@ Teoría 2: lo que Koji escondió
+34 | ch=38 bg=paper c=0.06,0.7,0.85,0.24 stamp=KOJI:_CLON_DE_JIRAIYA | Teoría dos. En el treinta y ocho, Kashin Koji, el que ve el futuro, le dice a Boruto: no te lo dije antes porque no quería que él lo escuchara. Él, así, en cursivas.
+35 | ch=38 bg=aura:#7a3cff c=0.45,0.38,0.44,0.56 stamp=MOMOSHIKI gif=anime-suspicious_1 | Él es Momoshiki. Koji le advierte que es muy probable que Momoshiki vuelva a tomar su cuerpo. Y Momoshiki, desde dentro de Boruto, lo escucha todo y se ríe.
+35 | ch=38 bg=paper c=0.04,0.38,0.39,0.22 | Y en esa misma advertencia aparece un nombre. Sarada.
+36 | ch=38 bg=black c=0.45,0.06,0.45,0.47 | Y luego Koji le dice que pase lo que pase, no se lo va a reprochar. Lo está perdonando por algo que todavía no hizo.
+36 | ch=38 bg=paper c=0.06,0.55,0.62,0.39 stamp=SIGUE_TU_CORAZÓN | Ahora ve. Ella te está esperando. Sigue tu corazón.
+1 | ai=two_futures.png bg=halftone:#7a3cff gif=anime-detective_1 | Mi teoría: Momoshiki despierta cuando Boruto protege a Sarada con todo. Y Code atacando a Sarada herida es exactamente ese momento.
+35 | ch=38 bg=black punch c=0.45,0.38,0.44,0.56 stamp=50% | Cincuenta por ciento en el cuarenta. Y si pasa, solo queda una persona capaz de detenerlo. Ya sabes quién. Pero antes, hay alguien que la está protegiendo y no debería.
+@ Teoría 3: el árbol que salvó a Sarada
+39 | ch=38 bg=black page | Teoría tres. Cuando Code iba a arrancarle los ojos a Sarada, Hidari lo detuvo. Basta. Estás siendo cruel.
+16 | ch=38 bg=black c=0.06,0.73,0.85,0.21 stamp=HIDARI:_EL_ÁRBOL_DE_SASUKE | Hidari. El Árbol Divino que nació de Sasuke. Protegiendo a la hija de Sasuke.
+13 | bg=aura:#2b4cff c=0.09,0.77,0.65,0.17 | Y justo después, Koji dice que el futuro está cambiando muchísimo, y no sabe por qué. Yo sí creo saberlo.
+1 | ai=hidari_split.png bg=aura:#2b4cff stamp=65% | Mi teoría: queda algo de Sasuke dentro de Hidari, y eso es lo que cambió el futuro. Sesenta y cinco por ciento de que vuelva a meterse cuando Sarada esté en peligro. Suegro del año.
+19 | bg=black c=0.38,0.57,0.56,0.37 stamp=JURA:_EL_MÁS_PELIGROSO | Y ojo, porque Jura, el Árbol Divino más peligroso, ya sabe que Sarada está ahí. Y el tiempo que le compraron se acabó.
+@ Teoría 4: Sarada es la clave
+11 | bg=paper c=0.09,0.42,0.52,0.52 | Teoría cuatro. La que lo une todo. Sarada aguantó el dolor a propósito, esperando a Boruto para usar su Mangekyo, el Ohirume, en el momento justo.
+27 | bg=black punch c=0.09,0.06,0.86,0.15 | Y Code, un Árbol Divino, no pudo ni moverse. ¿Qué fuerza gravitacional es esta?
+21 | bg=black c=0.31,0.59,0.36,0.35 | Code sabía el punto débil del Rasengan más fuerte de Boruto: necesita los dos pies en el suelo. Sarada lo resolvió trayendo al enemigo al suelo.
+1 | ai=sarada_eye.png bg=aura:#e3262e | Ohirume es otro nombre de Amaterasu, la diosa del sol. Y el sol es lo que atrae a los planetas. Mi lectura: el poder de Sarada es atraer. Como el sol.
+12 | bg=aura:#2b4cff c=0.05,0.16,0.48,0.27 | Ahora junta todo. Su nombre en la advertencia de Momoshiki. Hidari protegiéndola. Y los dos futuros de Koji: en uno, Boruto y Sarada regresan juntos. En el otro, Boruto muere.
+1 | ai=sarada_eye.png bg=halftone:#e3262e gif=anime-gasp_2 | Mi teoría: si Momoshiki toma a Boruto, Sarada es la única que puede frenarlo, con esa misma gravedad.
+1 | ai=two_futures.png bg=halftone:#7a3cff | Imagínalo. Momoshiki usando el cuerpo de Boruto en la casa de su hermana. Kawaki listo para matarlo. Y Sarada, con su Mangekyo, pegándolo al suelo para que Kawaki no lo mate y Boruto pueda volver.
+12 | bg=aura:#2b4cff c=0.57,0.46,0.35,0.48 | Ese es el futuro donde regresan juntos. Y en el que ella no está, Boruto muere.
+25 | bg=aura:#e3262e punch c=0,0.05,1,0.75 stamp=45% | Cuarenta y cinco por ciento. Y lo digo sin miedo: en esta historia, Sarada ya es más importante que Sasuke. Pelea conmigo en los comentarios.
+@ Mi predicción
+11 | bg=aura:#2b8a3e c=0.09,0.06,0.53,0.22 | Mi predicción para el cuarenta. Llegan con Himawari, y Code aparece detrás, gracias a su marca.
+6 | ch=38 bg=black c=0.05,0.51,0.43,0.43 | Kawaki tiene que elegir. Hidari duda.
+19 | bg=black c=0.38,0.57,0.56,0.37 gif=anime-dramatic-cry_1 | Y en la última página, Jura se levanta. Se acabó el tiempo.
+1 | ai=claw_mark.png bg=speed:#e3262e | Si sigue su ritmo mensual, el capítulo cuarenta sale alrededor del veinte de diciembre. Ese día lo explicamos completo.
+@ Tu turno
+1 | ai=sarada_eye.png bg=paper gif=anime-brother-hug_2 | Ahora tú. ¿Sarada es la única que puede salvar a Boruto? Escribe SÍ o NO. Y si crees que alguna teoría está mal, pon su número, del uno al cuatro. La más votada la reviso en el video del cuarenta.
+1 | ai=sarada_eye.png bg=aura:#e3262e | Y suscríbete, para ver quién acertó.

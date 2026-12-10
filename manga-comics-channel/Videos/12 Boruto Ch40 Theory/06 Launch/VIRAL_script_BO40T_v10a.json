@@ -1,0 +1,68 @@
+{
+ "panel": [
+  {
+   "viewer": "casual 16-yo from Shorts",
+   "click": 8,
+   "hook": 8,
+   "retention": 7.5,
+   "engagement": 8,
+   "shareability": 7.5,
+   "weighted": 7.8,
+   "reason": "Sarada Mangekyo + claw circle clicks; 'Mala suerte, hermano'/'Suegro del año' land; lore in lines 9-14 gets dense, robot voice noticed"
+  },
+  {
+   "viewer": "hardcore manga reader",
+   "click": 7.5,
+   "hook": 8.5,
+   "retention": 8,
+   "engagement": 9,
+   "shareability": 7.5,
+   "weighted": 8.1,
+   "reason": "Claw-mark hook is a real ch39 detail; 'Sarada > Sasuke' bait works; title '¿Code los siguió?' feels already-asked; wants page proof for Sarada-name clue"
+  },
+  {
+   "viewer": "theory lover",
+   "click": 8.5,
+   "hook": 8.5,
+   "retention": 8.5,
+   "engagement": 9,
+   "shareability": 8.5,
+   "weighted": 8.6,
+   "reason": "Three theories chain cleanly into a 70% bet + two-futures payoff; Kawaki/Sarada poll is perfect comment fuel"
+  },
+  {
+   "viewer": "RayXaX/DonTmaui viewer",
+   "click": 7.5,
+   "hook": 8,
+   "retention": 7.5,
+   "engagement": 8,
+   "shareability": 7,
+   "weighted": 7.6,
+   "reason": "Competitors have a face/voice personality; synthetic Kokoro and 2.9 min feel thin vs their 10+ min; thumbnail is good but not more shocking than theirs"
+  },
+  {
+   "viewer": "lapsed anime fan",
+   "click": 7,
+   "hook": 8,
+   "retention": 7.5,
+   "engagement": 7,
+   "shareability": 7,
+   "weighted": 7.3,
+   "reason": "15-s context is a gift; still lost on Koji/Jura/Code/Hidari roster; would not comment, may share 'Boruto puede morir'"
+  }
+ ],
+ "score": 7.88,
+ "pass": false,
+ "fixes": [
+  "Retention: lines 9-14 stack three lore beats (Kawaki condition, Koji quote, Momoshiki) without a visual reveal; add a punch-zoom payoff or cut line 13 to keep the Sarada-name reveal under 20 s from line 11's tease",
+  "Click: title packs two questions; lead with stakes, e.g. 'BORUTO 40: Boruto puede MORIR y solo Sarada lo evita (¿Code los siguió?)' and make the thumb text 'BORUTO MUERE?' instead of repeating the title question",
+  "Shareability: give one clip-able meme moment with a SFX hit (e.g. 'Suegro del año' over Hidari, held 2 s with stamp) and mirror it as the feeder Short",
+  "Voice: add 2-3 real reaction stingers/varied Kokoro speed on reveal lines (14, 22) to mask the synthetic flatness"
+ ],
+ "fact_flags": [
+  "Line 8: 'Kawaki se lo dijo a Naruto en el treinta y ocho' - Naruto is sealed; confirm Kawaki addresses the sealed Naruto on that page",
+  "Line 14: confirm Sarada's name appears inside Koji's Momoshiki warning in ch38 (p.35), not a separate bubble - the whole 'hidden clue' rests on it",
+  "Line 3/20: confirm Koji's vision shows Jura as the killer specifically",
+  "Line 27: '~20 de diciembre' is an estimate; keep 'debería'"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":6,"engagement":7,"shareability":6,"weighted":7.0,
+     "reasons":"Sarada Mangekyo thumb = the Short I liked; hook pays fast, but the 4-theory middle (Koji quotes, Hidari lore) drags for me and the robot voice gets old by minute 3."},
+    {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":8,"engagement":8,"shareability":7,"weighted":7.6,
+     "reasons":"Claw-mark-next-to-Boruto catch and italic 'él' detail are real reads; 'aguantó el dolor a propósito' and 'Sasuke dentro de Hidari' are stretched, I'd comment to argue. Four separate % bets feel arbitrary."},
+    {"viewer":"theory lover","click":9,"hook":9,"retention":8,"engagement":9,"shareability":8,"weighted":8.6,
+     "reasons":"Open loop on Sarada's name, clues converge in theory 4, numbered SI/NO + theory-number CTA is exactly my thing."},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":7,"retention":7,"engagement":7,"shareability":6,"weighted":6.8,
+     "reasons":"Same topic they will cover with a human voice and personality; title is good but not more shocking than theirs; synthetic narrator is the biggest switch-away reason."},
+    {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":7,"engagement":6,"shareability":6,"weighted":6.6,
+     "reasons":"15-s context helps, but Code/Jura/Hidari/Koji/Momoshiki/Ohirume in 4 minutes is a lot of names; 'Suegro del año' and 'Sarada > Sasuke' are the only shareable lines."}
+  ],
+  "score": 7.32,
+  "pass": false,
+  "fixes": [
+    "1. Cut the four separate % bets to ONE big final bet and merge theory 3 (Hidari/Sasuke) into theory 4 as a single clue line; that removes the ~35 s lore stretch (lines 20-24) where casual and lapsed viewers drop.",
+    "2. Make the hook a single shocking claim in the first 3 s ('Boruto puede morir en el capítulo 40, y solo Sarada lo puede evitar') before explaining the claw mark; currently the first sentence opens on Ohirume mechanics.",
+    "3. Add one sharper, meme/share line per section (like 'Suegro del año') and put 'Sarada > Sasuke' earlier (around 1:30) as a debate bait so comments start before mid-video drop-off.",
+    "4. Reduce narrator fatigue: more character dialogue panels read as on-screen text with SFX, shorter narration sentences, and 1-2 s silent beats on reveals (Code's claw, Sarada's name)."
+  ],
+  "fact_flags": [
+    "Line 25: 'Sarada aguantó el dolor a propósito, esperando a Boruto' is interpretation; phrase as 'parece que' unless the chapter states it.",
+    "Lines 4/15: Sarada's name appearing inside Koji's Momoshiki warning (c038-035) is the central clue; re-verify the exact panel wording since the whole theory rests on it.",
+    "Line 23: 'algo de Sasuke dentro de Hidari' must stay clearly labelled as theory (it is).",
+    "Line 37: chapter 40 date ~20 Dec is an estimate; keep 'debería'.",
+    "Line 3: 'la casa de Himawari' as Boruto's teleport destination should match ch39 last page exactly."
+  ]
+}

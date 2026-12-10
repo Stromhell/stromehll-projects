@@ -1,0 +1,28 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":6,"engagement":7,"shareability":6,"weighted":7.0,
+     "reasons":{"click":"Sarada Mangekyo face + 'Boruto puede morir' is the Short that brought me in","hook":"claw mark circled + 'Boruto muere' by 0:12 keeps me","retention":"Koji/Momoshiki/'no quería que él lo escuchara' block (1:06-1:38) loses me; robotic voice","engagement":"Kawaki o Sarada is easy to answer","shareability":"'Suegro del año' is the only meme moment"}},
+    {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":8,"engagement":8,"shareability":6,"weighted":7.4,
+     "reasons":{"click":"title reads like every RayXaX theory, nothing I can't guess","hook":"the claw-mark-next-to-Boruto detail is a real catch from 39","retention":"tight, panel-backed, 2.9 min no filler","engagement":"'Sarada > Sasuke' and 70% call make me argue","shareability":"Sarada-in-Koji's-warning clue is decent but not a 'whoa'"}},
+    {"viewer":"theory lover","click":8,"hook":8,"retention":8,"engagement":9,"shareability":7,"weighted":8.0,
+     "reasons":{"click":"'¿Code los SIGUIÓ?' is a question I want answered","hook":"three stakes stacked in 20 s","retention":"open loops at 0:20, 1:00, 2:07 land","engagement":"concrete 70% + two-futures mapping is very commentable","shareability":"'two futures = Sarada present or absent' is a clean, sendable idea"}},
+    {"viewer":"RayXaX/DonTmaui viewer","click":6,"hook":7,"retention":7,"engagement":7,"shareability":6,"weighted":6.6,
+     "reasons":{"click":"unknown channel vs 100K creators on same chapter; thumb is busy (circle+arrow+eye+badge+text)","hook":"good but TTS voice vs a real host personality","retention":"short and punchy, but Kokoro flat delivery on jokes","engagement":"poll is fine, no personal stakes from a host","shareability":"nothing they haven't said"}},
+    {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":7,"engagement":6,"shareability":6,"weighted":6.6,
+     "reasons":{"click":"'Boruto puede morir' pulls me back","hook":"'Mira esta marca' assumes I know what Code is for ~5 s","retention":"15-s context helps, but names (Koji, Jura, Hidari, Code) pile up","engagement":"don't know enough to pick","shareability":"might send Sarada > Sasuke to an old Naruto friend"}}
+  ],
+  "score": 7.12,
+  "pass": false,
+  "fixes": [
+    "1. Theory 2 (1:06-1:38) is the dead zone: cut 'no quería que él lo escuchara' + 'Él es Momoshiki' into one line and jump straight to 'en la advertencia aparece un nombre: Sarada' with a punch zoom; add a mid-video open loop at ~1:30 ('y lo que hace en el 39 lo confirma').",
+    "2. Make line 1 a shock payoff not an instruction: 'Boruto va a morir en el cuarenta… y la prueba está en esta marca' so the death promise is in the first 3 s, before the claw mark.",
+    "3. Thumbnail: drop to 3 elements (Boruto+claw circle, Sarada Mangekyo, 2-3 word text); remove 70% badge and arrow clutter to beat RayXaX/DonTmaui at feed size; title could front-load 'SARADA' (the proven Short hook).",
+    "4. Add one bold sendable line/meme moment in Theory 3 (e.g. 'Sarada no necesita a Boruto, Boruto necesita a Sarada') and pre-mark Kokoro pauses/emphasis on jokes ('Suegro del año', 'Mala suerte, hermano') so they land."
+  ],
+  "fact_flags": [
+    "Line 3: verify Koji's vision explicitly shows Boruto dying at JURA's hands (not just 'a future where Boruto dies'); if the killer isn't named on-page, soften.",
+    "Line 18: '¿Qué fuerza gravitacional es esta?' must be Code's actual ch39 line; if paraphrased, drop the quoting delivery.",
+    "Line 19: confirm Hidari protected Sarada specifically from Code in ch38 (panel c038-016), not in ch39.",
+    "Line 27: ~20 Dec release is an estimate; keep 'debería'."
+  ]
+}

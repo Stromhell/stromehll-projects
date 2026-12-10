@@ -1,0 +1,22 @@
+{
+ "panel": [
+  {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":6,"engagement":7,"shareability":7,"weighted":7.2,"reasons":"Sarada Mangekyo thumb pulls; hook clear; Theory 3 (1:43-2:47) is a 64 s dense block of Hidari/gravity/two futures, loses him; robot voice hurts."},
+  {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":8,"engagement":9,"shareability":7,"weighted":7.8,"reasons":"Real clues (claw mark, cursive 'el', Sarada in the warning) earn respect; lines 11-12 contradict (Kawaki 'tries both' vs 'won't kill Boruto'); Sarada>Sasuke bait gets a comment."},
+  {"viewer":"theory lover","click":9,"hook":9,"retention":8,"engagement":9,"shareability":8,"weighted":8.6,"reasons":"Three theories converge on one payoff, 70% prediction, 'aquí lo escuchaste primero'; exactly what he wants."},
+  {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":7,"retention":7,"engagement":8,"shareability":6,"weighted":7.0,"reasons":"Same topic as bigger creators, who post closer to release with a human voice; TTS and 3.6 min feel thin; no unique exclusive angle in the title."},
+  {"viewer":"lapsed anime fan","click":8,"hook":8,"retention":7,"engagement":6,"shareability":7,"weighted":7.2,"reasons":"'Boruto puede morir' + 15 s context works; too many names (Koji, Hidari, Jura, Code) without cards for Koji/Hidari/Jura early; little reason to comment."}
+ ],
+ "score": 7.56,
+ "pass": false,
+ "fixes": [
+  "Split Theory 3 (lines 19-28, 64 s) with an open loop mid-way (e.g. 'y lo de Jura cambia todo, ya llego') and cut line 20-23 to one beat; no block over ~40 s without a reveal.",
+  "Fix the Kawaki contradiction: replace line 11's 'va a intentar las dos y le van a salir mal' with a line that sets up line 12's twist cleanly.",
+  "Add role stamps for Koji (VE EL FUTURO), Hidari (ÁRBOL DE SASUKE) and Jura at first mention for casual/lapsed viewers.",
+  "Add a stronger shareable/meme beat or exclusive angle (e.g. 'Momoshiki-Boruto vs Sarada' one-line visual moment) and make the closing question more debatable (who kills Momoshiki: Kawaki or Sarada?)."
+ ],
+ "fact_flags": [
+  "Line 25: verify Koji explicitly frames 'two futures' with Boruto dying at Jura's hands in ch39 page c039-012.",
+  "Line 33: ch40 date '~20 Dec' is an estimate; keep the hedge.",
+  "Line 23 'Suegro del año': Hidari is a Divine Tree born from Sasuke, joke is fine but not literal."
+ ]
+}

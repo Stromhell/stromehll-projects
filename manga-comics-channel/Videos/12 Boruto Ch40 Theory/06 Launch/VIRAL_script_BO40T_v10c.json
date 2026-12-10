@@ -1,0 +1,28 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":7,"engagement":8,"shareability":7,"weighted":7.6,
+     "reasons":{"click":"Sarada Mangekyo + 'Boruto puede morir' pulls; thumb busy with 2 faces+circle+badge+text","hook":"claw mark + 'Code los siguió' in 5 s works","retention":"lines 9-14 are chapter-number bookkeeping (38/39), robotic voice makes it drag","engagement":"Kawaki o Sarada is easy to answer","shareability":"'Suegro del año' is the only meme line"}},
+    {"viewer":"hardcore manga reader","click":8,"hook":8,"retention":8,"engagement":8,"shareability":7,"weighted":7.8,
+     "reasons":{"click":"claw-mark clue is a real detail they may have missed","hook":"knows the panel, wants to see if theory holds","retention":"tight, but 'Sarada named in the warning' clue feels stretched; 'fuerza gravitacional' line reads as a translation quirk","engagement":"will argue Sarada > Sasuke and the 70%","shareability":"theory not bold enough to forward vs. RayXaX takes"}},
+    {"viewer":"theory lover","click":9,"hook":9,"retention":8,"engagement":9,"shareability":8,"weighted":8.6,
+     "reasons":{"click":"'solo Sarada lo evita' is a clear thesis","hook":"hidden-clue promise at 0:20","retention":"three-theory structure with open loops; two-futures payoff lands","engagement":"prediction + poll + 'aquí lo escuchaste primero'","shareability":"two-futures mapping is quotable"}},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":8,"retention":7,"engagement":8,"shareability":7,"weighted":7.4,
+     "reasons":{"click":"competitors already own 'Boruto 40' searches with faces + human voice","hook":"fine","retention":"TTS narrator vs. their personality; 2.9 min feels thin","engagement":"would comment on the poll","shareability":"no exclusive angle beyond the claw mark"}},
+    {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":7,"engagement":7,"shareability":7,"weighted":7.0,
+     "reasons":{"click":"doesn't know Code/Jura/Koji; title assumes current reader","hook":"names fly before context at 0:23","retention":"Momoshiki/Hidari/Koji in 30 s is a lot; context helps","engagement":"Sarada vs Sasuke take is reachable","shareability":"low"}}
+  ],
+  "score": 7.68,
+  "pass": false,
+  "fixes": [
+    "Cut the chapter-number bookkeeping (lines 8-11, 14): replace 'en el treinta y ocho' citations with on-screen tags; tighten 0:35-1:38 so no 20 s stretch is pure setup, add one shock beat (e.g. show Boruto's death panel from Koji's vision) mid-video.",
+    "Make the Sarada clue airtight or reframe it: line 14 claims her name appears in Koji's Momoshiki warning; if it is only in the same scene, say so, otherwise the hardcore crowd calls clickbait in comments.",
+    "Simplify thumbnail: one face (Sarada Mangekyo) + claw mark close-up + 3-word text; drop the 70% badge. Title: lead with the shock, e.g. 'BORUTO 40: Code los SIGUIÓ y solo Sarada puede salvarlo'.",
+    "Add 1-2 more meme/share lines and a bolder end bet (e.g. 'Sarada usa el Susanoo en el 40') to lift shareability; fix line 18 'fuerza gravitacional' to a natural quote."
+  ],
+  "fact_flags": [
+    "Line 14: Sarada's name inside Koji's Momoshiki warning (c038-035) - verify wording.",
+    "Line 19: Hidari 'nació de Sasuke' / protected Sarada from Code (c038-016 is ch38 while the Code clash is ch39) - verify panel and chapter.",
+    "Line 3/20: Koji 'vio a Boruto morir en manos de Jura' and 'two futures' - verify it is Jura specifically.",
+    "Line 27: ch40 ~20 Dec release is an estimate; keep hedged."
+  ]
+}

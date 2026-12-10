@@ -1,0 +1,22 @@
+{
+ "panel": [
+  {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":7,"engagement":7,"share":6,"weighted":7.2,"reason":"Claw-mark hook lands in 5 s, but 0:23-1:01 context + Kawaki quote chain is slow; Theory 2 'italics' clue is unreadable by ear."},
+  {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":7,"engagement":8,"share":7,"weighted":7.4,"reason":"Facts solid, but 'él en cursivas' and '70%' feel thin; Sarada>Sasuke bait gets a comment, not a share."},
+  {"viewer":"theory lover","click":9,"hook":9,"retention":8,"engagement":9,"share":8,"weighted":8.6,"reason":"Three stacked theories tied to Koji's two futures is satisfying; clear prediction and Kawaki-or-Sarada vote."},
+  {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":8,"retention":7,"engagement":8,"share":7,"weighted":7.4,"reason":"Same topic they will cover with a human voice and more depth; synthetic narrator and 2.8 min feel lightweight."},
+  {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":7,"engagement":6,"share":6,"weighted":6.6,"reason":"Recap helps, but Code/Jura/Koji/Hidari names come too fast; little reason to comment."}
+ ],
+ "score": 7.44,
+ "pass": false,
+ "fixes": [
+  "Replace Theory 2's 'él en cursivas' clue with a visual reveal: punch-zoom the italic word, on-screen text 'ÉL = MOMOSHIKI', and a sharper spoken payoff (italics don't work by ear).",
+  "Add a mid-video open loop around 1:00 ('y lo de Jura al final cambia todo') and move a Sarada Mangekyo beat earlier (by 0:40); Sarada Mangekyo is the channel's proven hook.",
+  "Make one shareable meme moment: a punchier line + freeze-frame (e.g. Sarada pinning Momoshiki-Boruto, 'suegro del año' with Hidari) and justify or cut the arbitrary '70%'.",
+  "Tighten lines 9-11 (Kawaki condition + repeated kawaki_choice.png) to cut ~8 s and avoid a static stretch; give lapsed viewers one-line role labels for Code and Jura on first mention."
+ ],
+ "fact_flags": [
+  "Line 12: the 'él' italics claim depends on the ES/EN translation used; confirm italics exist on c038-034.",
+  "Line 19: Hidari 'nació de Sasuke' should be worded as the Divine Tree formed from/absorbing Sasuke.",
+  "Line 27: ~20 Dec release date is an estimate; keep the 'si sigue su ritmo' hedge."
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":6,"engagement":7,"shareability":7,"weighted":7.2,
+     "reasons":{"click":"Sarada Mangekyo face is what brought him from Shorts","hook":"'Boruto puede morir' + claw mark lands in 5 s","retention":"Theory 2-3 (lines 13-25) stacks Koji/cursivas/Hidari/gravity clues; loses him around 1:45-2:30","engagement":"SI/NO prompt is easy, will type","shareability":"'Suegro del año' is the only meme moment"}},
+    {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":8,"engagement":8,"shareability":7,"weighted":7.6,
+     "reasons":{"click":"Title reads like generic 'X puede morir' bait he has seen 50 times","hook":"Claw mark on the last page of 39 is a real, checkable clue","retention":"Panel-accurate, 'Él en cursivas' detail rewards readers; context recap at 0:25 is skippable but short","engagement":"Will argue Sarada > Sasuke and the 70%","shareability":"Good clue, but nothing he has not half-seen on Twitter"}},
+    {"viewer":"theory lover","click":9,"hook":9,"retention":9,"engagement":9,"shareability":8,"weighted":8.8,
+     "reasons":{"click":"Theory + Sarada + chapter number = instant click","hook":"Open loop 'al final te digo por qué' is strong","retention":"Three theories converge into one scenario (line 27); open loops roughly every 60 s","engagement":"Explicit prediction and percentages invite counter-theories","shareability":"Line 27 scenario is the screenshot-able payoff"}},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":8,"retention":7,"engagement":8,"shareability":7,"weighted":7.4,
+     "reasons":{"click":"Unknown channel vs a 100K creator; thumb competes but trust does not","hook":"Fast and visual, but synthetic voice is noticed in 10 s","retention":"Kokoro voice lacks the hype delivery he is used to; 3.6 min feels thin vs their 12-15 min","engagement":"SARADA > SASUKE stamp will get a reply","shareability":"Would share a RayXaX video before this"}},
+    {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":6,"engagement":6,"shareability":6,"weighted":6.4,
+     "reasons":{"click":"Still curious about Sarada, title is clear","hook":"Death stakes work even without knowing Code","retention":"15 s context covers sealed parents/Code/Momoshiki but not Koji, Hidari, Jura, Divine Trees, Himawari's house; lost by Theory 2","engagement":"Not invested enough to predict","shareability":"Nothing for a non-reader friend"}}
+  ],
+  "score": 7.48,
+  "pass": false,
+  "fixes": [
+    "1. Simplify the middle (lines 13-25): cut or merge Hidari 'suegro' + gravity-mechanics detail, keep one clue per beat, and add a 1-line name card for Koji ('ve el futuro'), Jura and 'Árbol Divino' the first time each appears; add a re-hook at ~1:45 ('y aquí es donde Boruto muere').",
+    "2. Move the two-futures reveal (line 25: 'en el otro, Boruto muere en manos de Jura') up into the first 30 s as the payoff promise; it is the strongest stake and currently arrives at ~2:20.",
+    "3. Sharpen packaging vs RayXaX/DonTmaui: title with a specific clue, e.g. 'BORUTO 40 | La MARCA de CODE que nadie vio (Sarada es la clave)', and make the thumbnail's claw-mark circle the dominant element so it is not a generic 'X puede morir' thumb.",
+    "4. Add a second meme/shareable beat and a pinned-comment prediction poll (Code aparece SI/NO, quién frena a Momoshiki: Sarada/Kawaki/Hidari); the voice handicap needs more punch SFX + music hits on lines 1, 14, 27, 31."
+  ],
+  "fact_flags": [
+    "Line 25/28: confirm Koji's two futures are stated in ch39 exactly as 'regresan juntos' vs 'muere en manos de Jura' (not narrator inference).",
+    "Line 4/15: 'Sarada's name appears in the Momoshiki warning' - confirm on c038-035 it is in the warning itself, not an adjacent bubble.",
+    "Line 22: Hidari as 'nacido de Sasuke' and his quote must match c038-039 wording.",
+    "Line 33: ~20 Dec release date is an estimate; keep 'debería'.",
+    "Line 32: 70% is opinion; fine as long as framed as 'mi apuesta'."
+  ]
+}

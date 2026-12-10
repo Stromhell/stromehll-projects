@@ -1,0 +1,39 @@
+{
+  "stage": "script",
+  "id": "BO40T",
+  "version": "v2 panel on script v4",
+  "panel": [
+    {"viewer": "casual 16-yo from Shorts", "click": 8, "hook": 8, "retention": 6, "engagement": 7, "shareability": 6, "weighted": 7.0,
+     "reasons": {"click": "Sarada Mangekyo eye is the thing they liked in the Short; clicks", "hook": "line 1 Mangekyo + 'nadie vio' lands; line 8 context helps them", "retention": "AI voice plus percentages; leaves around theory 4-5 (Jura bookshop/cats, Kobu politics)", "engagement": "KAWAKI/BORUTO one-word comment is easy", "shareability": "no meme moment or clip-able reveal before 6:00"}},
+    {"viewer": "hardcore manga reader", "click": 7, "hook": 8, "retention": 8, "engagement": 9, "shareability": 7, "weighted": 7.8,
+     "reasons": {"click": "'detalle que nadie vio' is a claim every competitor uses; must trust the claw-mark detail", "hook": "claw marks on last page is a real, checkable detail", "retention": "page-accurate recap with panels; recap lines 8-10 and 22-27 are things they already know", "engagement": "will argue the percentages and the Ohirume=gravity reading", "shareability": "claw-mark detail worth sending, rest is standard"}},
+    {"viewer": "theory lover", "click": 9, "hook": 9, "retention": 8, "engagement": 9, "shareability": 8, "weighted": 8.6,
+     "reasons": {"click": "title promises a theory, eye thumb", "hook": "7 theories ranked safe-to-crazy with a promised payoff", "retention": "loops at 31, 40, 58 pull to theory 7; theory 6 feels filler", "engagement": "1-7 vote, prediction, probabilities = comments", "shareability": "sun/earth gravity-rotation combo is a shareable idea"}},
+    {"viewer": "RayXaX/DonTmaui viewer", "click": 7, "hook": 7, "retention": 6, "engagement": 7, "shareability": 6, "weighted": 6.6,
+     "reasons": {"click": "small channel vs trusted voice; same week, same topic", "hook": "good but competitors open with a human reaction", "retention": "synthetic narrator with no personality next to their energy; 7.8 min fine", "engagement": "comment prompts ok but generic", "shareability": "nothing they wouldn't get from their usual creator"}},
+    {"viewer": "lapsed anime fan", "click": 6, "hook": 6, "retention": 5, "engagement": 5, "shareability": 5, "weighted": 5.4,
+     "reasons": {"click": "'BORUTO 40' and Mangekyo mean little if they stopped at Naruto", "hook": "Code/Jura/Hidari/Koji names in first 20 s with no faces explained", "retention": "too many new names (Eida, Daikokuten, Furuta, Kobu, Uzuhiko)", "engagement": "no stake for them", "shareability": "only the 'Naruto sealed, alive' line"}}
+  ],
+  "score": 7.08,
+  "pass": false,
+  "fixes": [
+    "1. Cut or merge theory 6 (Shikamaru/Kobu) and compress recap lines 8-10 and 22-27; get to theory 7's payoff earlier (aim ~6.5 min) and add one more mid-video tease of the Sarada reveal around 4:30.",
+    "2. Give the narrator personality: 3-4 short opinionated reactions/jokes per theory (like the 'Oda, perdón, Ikemoto' line) and tighter VO pacing to offset the Kokoro voice.",
+    "3. Make one clip-able, meme-able moment before 2:00: a visual zoom-in reveal of the claw mark on Boruto/at Himawari's house with a SFX hit and stamp, built to be cut as a Short.",
+    "4. Theory 7: state the gravity link up front in the hook ('el Mangekyo de Sarada es gravedad, y eso salva a Boruto de Momoshiki') so the payoff is a specific, debatable claim, not just 'cambia todo'.",
+    "5. Packaging: title is 93 chars and doubles the hook; shorten to e.g. 'BORUTO 40 | Code los SIGUIÓ... y el MANGEKYO de Sarada lo cambia todo'; thumb text 'CODE LOS SIGUIÓ' plus '?' to read as theory; one Sarada face, not just an eye, for lapsed viewers.",
+    "6. Single pinned comment question (KAWAKI vs BORUTO) plus a reply-bait 'la más loca sale en el próximo video' with a real date; fewer competing CTAs (lines 30, 40, 48, 75-76 ask five different things)."
+  ],
+  "fact_flags": [
+    "Line 2/14: 'Code puede aparecer donde estén sus marcas' stated as fact; true in series lore but confirm wording on c039-041 that marks were thrown at the teleport moment.",
+    "Line 1/13: 'casi nadie vio' / 'Code dice Boru' – verify exact last-page dialogue.",
+    "Line 5/49: 'Kashin Koji vio un futuro donde Boruto muere en manos de Jura' – verify Koji's exact words in ch39; may be a paraphrase.",
+    "Line 12: 'la energía del Uzuhiko no se disipa mientras el planeta siga girando' – verify quote.",
+    "Line 51: Furuta 'le pidió que masacrara a Boruto' and Jura gave a thumbs up – verify; sounds exaggerated.",
+    "Line 56: 'un tal Kobu quiere poner a Konohamaru' – verify name and plan on c038-018.",
+    "Line 62: 'Ohirume es otro nombre de Amaterasu' is fine (Ohirume-no-muchi); 'el sol mantiene planetas con gravedad' link is labelled 'mi lectura' – ok.",
+    "Line 65: 'Code conocía la debilidad del Uzuhiko, los dos pies en el suelo' – stated as fact; verify c039-021.",
+    "Line 20: 'Ikemoto nunca dibuja un ataque en la última página por nada' – opinion presented as rule.",
+    "Line 74: ch40 '~20 de diciembre' – confirm against official schedule."
+  ]
+}

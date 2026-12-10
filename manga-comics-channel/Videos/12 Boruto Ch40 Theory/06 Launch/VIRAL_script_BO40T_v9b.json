@@ -1,0 +1,28 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":7,"engagement":8,"shareability":7,"weighted":7.6,
+     "reasons":"Sarada Mangekyo + 'puede morir' thumb pulls; claw-mark hook lands; lines 5-6 lore and theory 2 (cursivas/Él) lose me; synthetic voice feels robotic; Kawaki vs Sarada vote is easy to comment."},
+    {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":8,"engagement":9,"shareability":7,"weighted":7.8,
+     "reasons":"Claw-mark-next-to-teleport is a real clue I may have missed; 'Sarada > Sasuke' and 70% bait comments; but 'Sarada appears in the warning' (line 14) is a thin 'hidden clue' and the payoff of 'nombre y apellido' (line 11) is never named explicitly."},
+    {"viewer":"theory lover","click":8,"hook":9,"retention":8,"engagement":9,"shareability":8,"weighted":8.4,
+     "reasons":"Three linked theories building to two-futures payoff, concrete prediction with %; satisfying; would share the 'Sarada pins Momoshiki before Kawaki kills' theory."},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":8,"retention":7,"engagement":8,"shareability":7,"weighted":7.4,
+     "reasons":"Title is busier than competitors and channel is unknown; 2.8 min feels thin vs their 10+ min breakdowns; TTS voice is a clear downgrade vs human hosts; still a sharper hook than they usually open with."},
+    {"viewer":"lapsed anime fan","click":8,"hook":8,"retention":8,"engagement":7,"shareability":8,"weighted":7.8,
+     "reasons":"'Boruto puede morir' + Sarada Mangekyo curiosity; 15-s context recap actually works; 'Suegro del año' and 'Mala suerte, hermano' are shareable lines; less invested to comment."}
+  ],
+  "score": 7.8,
+  "pass": false,
+  "fixes": [
+    "1. Pay off the line-11 open loop explicitly: say the name ('Sarada Uchiha') on line 14 with a punch zoom, so the 'pista escondida' promised in the hook clearly lands; right now it reads as vague.",
+    "2. Cut/compress theory 2 setup (lines 12-13 'Él, en cursivas') into one line; it is the dead-ish stretch around 1:00-1:20 for casuals and the voice amplifies it. Add a mid-video tease of the 70% number (e.g. at ~1:00: 'y al final te digo qué tan seguro estoy').",
+    "3. Packaging: shorten title to front-load stakes, e.g. 'BORUTO 40: Boruto MUERE si Sarada no llega (la pista del 38)' (<60 chars); drop 'Code los siguió' from title since thumbnail already carries it.",
+    "4. Mask the TTS: more SFX/music swells on stamps, faster cuts on lines 5-6 and 12-13, and one on-screen reader poll card ('Kawaki o Sarada') at 2:28 to lift comment rate."
+  ],
+  "fact_flags": [
+    "Line 7: 'casa de Himawari... ahí vive Kawaki' -- verify Kawaki is shown living/staying at that location in ch38/39 rather than the Uzumaki home.",
+    "Line 12: 'Él, en cursivas' -- confirm the original/official ES text actually italicizes/emphasizes 'él'; translations differ.",
+    "Line 14: 'en esa misma advertencia, aparece Sarada' -- confirm Sarada is on the same page/panel as Koji's Momoshiki warning (c038-035), else the 'hidden clue' claim overstates.",
+    "Line 27: ch40 date ~20 Dec is an estimate; keep hedged as written."
+  ]
+}

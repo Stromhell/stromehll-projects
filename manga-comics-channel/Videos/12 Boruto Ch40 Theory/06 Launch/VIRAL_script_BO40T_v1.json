@@ -1,0 +1,78 @@
+{
+  "panel": [
+    {
+      "viewer": "casual 16-yo from Shorts",
+      "click": 8,
+      "hook": 7,
+      "retention": 5,
+      "engagement": 6,
+      "share": 6,
+      "weighted": 6.4,
+      "reasons": "Kawaki vs Boruto thumb clicks; 60 s recap (lines 7-16) and the Konoha politics (71-76) lose them; synthetic voice hurts"
+    },
+    {
+      "viewer": "hardcore manga reader",
+      "click": 6,
+      "hook": 6,
+      "retention": 6,
+      "engagement": 8,
+      "share": 6,
+      "weighted": 6.4,
+      "reasons": "Already read 38-39; recap 7-16 is repetition; the claw-mark and Koji-forgiveness reads are good; percentages feel arbitrary"
+    },
+    {
+      "viewer": "theory lover",
+      "click": 7,
+      "hook": 8,
+      "retention": 8,
+      "engagement": 9,
+      "share": 7,
+      "weighted": 7.8,
+      "reasons": "7 ranked theories with % is a strong format; the Hiraishin vs claw-mark parallel and gravity+rotation are good; T7 payoff is a bit thin"
+    },
+    {
+      "viewer": "RayXaX/DonTmaui viewer",
+      "click": 6,
+      "hook": 6,
+      "retention": 6,
+      "engagement": 7,
+      "share": 5,
+      "weighted": 6.0,
+      "reasons": "Smaller channel, robot voice, no personality vs RayXaX; title is generic 'Kawaki va a matar a Boruto', which every channel says"
+    },
+    {
+      "viewer": "lapsed anime fan",
+      "click": 7,
+      "hook": 5,
+      "retention": 5,
+      "engagement": 5,
+      "share": 5,
+      "weighted": 5.4,
+      "reasons": "Needs context; line 8 arrives at ~40 s, too late; names (Jura, Hidari, Kobu, Ohirume) overload; Sarada Mangekyo is the thing that pulls them"
+    }
+  ],
+  "score": 6.4,
+  "pass": false,
+  "fixes": [
+    "Cut the recap (lines 7-16, about 60 s) to 20 s: keep lines 8, 9 and 11 in one sentence each, and drop 12-15 (Furuta is covered again in T5). This is the longest dead stretch and it is where hardcore readers leave.",
+    "Re-order to lead with what the channel is proven on: tease the Sarada Mangekyo (T7) in line 1, e.g. 'El Mangekyo de Sarada puede ser lo unico que salve a Boruto del Momoshiki... y Code ya los siguio.' Then show the claw-mark panel. Its 1,346-view Short shows Sarada is the click topic.",
+    "Move Theory 6 (Konoha politics, 71-76) to a 15 s aside or cut it. It has no face or action and kills momentum just before the payoff. Use the time for a stronger T7 that shows how Sarada's gravity counters Momoshiki.",
+    "Title: lead with Sarada and the 'nobody saw it' detail: 'BORUTO 40 | El DETALLE que nadie vio: Code los siguio... y el MANGEKYO de Sarada lo cambia todo' (<100). 'Kawaki va a matar a Boruto' is old news (ch38) that competitors have already used.",
+    "Thumbnail: give it a concrete hook instead of '¿ESTA VEZ DE VERDAD?': Sarada's Mangekyo plus Code's claw mark circled in red, text 'NADIE LO VIO' or 'CODE LOS SIGUIO'. Keep 2 faces max and make the text readable at 160 px.",
+    "Add a pinned-comment-style vote at the 50% mark (after T3): 'Comenta 1-7: cual teoria se cumple'. This gives an engagement spike mid-video, not only at the end. Line 60's 'Escribe Hidari' is good, so copy that pattern into T2 ('Escribe KAWAKI si lo traiciona').",
+    "Close more open loops: every ~60 s, call back the 'teoria 7 cambia toda la serie' promise (only line 70 does now). Add one callback after T2 and one after T4.",
+    "Give each % a one-line reason, or drop the numbers. Bare percentages read as made up to hardcore and competitor viewers and undercut credibility."
+  ],
+  "fact_flags": [
+    "Line 4 / 66: 'Kashin Koji ya vio un futuro donde Boruto muere en manos de Jura' is stated as fact. Verify the exact ch39 wording (Jura named as the killer?).",
+    "Line 14: Furuta 'trabaja en secreto para Shikamaru' is stated as fact. Line 15 says he only agreed to help keep Jura busy, so soften it to 'ayuda a Shikamaru'.",
+    "Line 65: Furuta 'hasta gritarle que masacrara a Boruto' and Jura gave a thumbs up. This is an unusual claim; check it against c039-039.",
+    "Line 72: the name 'Kobu' and the plan to replace Shikamaru with Konohamaru. Verify the spelling and that Koji says it (c038-018).",
+    "Line 74: Mitsuki was offered immunity if he blamed Shikamaru. Verify on c039-035.",
+    "Line 83: the Uzuhiko 'needs both feet on the ground' weakness and 'Code conocia la debilidad'. Verify on c039-021.",
+    "Line 47: Sarada's name appears in Koji's Momoshiki warning. Verify the panel; the T3 and T7 theories depend on it.",
+    "Line 80: 'Ohirume es otro nombre de Amaterasu' is mythologically true (Ohirumemuchi), but the sun/gravity link to her power is our interpretation. Label it as theory.",
+    "Line 93: the 'sale alrededor del 20 de diciembre' release date. Confirm it against the official schedule.",
+    "Line 2 / 20: Code teleporting to his claw marks is canon, but line 21 (a mark stuck to Boruto) is correctly labelled as theory. OK."
+  ]
+}

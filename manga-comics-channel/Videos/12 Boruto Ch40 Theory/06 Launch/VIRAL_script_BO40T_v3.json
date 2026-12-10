@@ -1,0 +1,24 @@
+{
+ "panel": [
+  {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":6,"engagement":7,"shareability":6,"weighted":7.0,"reason":"Sarada Mangekyo thumb pulls; but synthetic voice plus a 6-theory list with 'probabilidad' recaps feels like homework by min 3"},
+  {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":7,"engagement":8,"shareability":6,"weighted":7.2,"reason":"Claw-mark-next-to-Boruto detail is real value; theories 2/4/5 mostly recap ch38-39 dialogue they already read"},
+  {"viewer":"theory lover","click":9,"hook":9,"retention":8,"engagement":9,"shareability":8,"weighted":8.6,"reason":"Percentages, Hiraishin vs claw-teleport duel, gravity payoff teased 3x; exactly their format"},
+  {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":8,"retention":7,"engagement":8,"shareability":7,"weighted":7.4,"reason":"Title competes, but TTS narrator vs. a personality they follow; no reason to pick this over the creator they trust"},
+  {"viewer":"lapsed anime fan","click":6,"hook":7,"retention":6,"engagement":6,"shareability":5,"weighted":6.0,"reason":"'Boruto 40' assumes they read; 20 s context is dense with names (Eida, Daikokuten, Uzuhiko, Ohirume)"}
+ ],
+ "score": 7.24,
+ "pass": false,
+ "fixes": [
+  "Title/hook promise (Mangekyo ES gravedad) is paid off as the lowest-odds theory (25%) at 6:00; reorder or re-pitch so the headline theory gets confident evidence and an earlier mini-payoff (~3:00) to cut the mid-video sag",
+  "Cut theory 4 (Hidari) or 5 (Jura) to tighten to ~6 min; both are mostly dialogue recap with no new visual clue, the biggest retention risk",
+  "Add a second 'nobody noticed' visual clue (circle/zoom on a real panel) in theories 2-5, like the claw mark; the hook's 'detalle que casi nadie vio' is the only true discovery",
+  "Make the comment prompt tie to the headline: 'Sarada GRAVEDAD sí/no' plus KAWAKI/BORUTO; add a meme-able line per theory for clips/Shorts sharing",
+  "Replace or heavily direct the Kokoro voice (pacing, emphasis on reveals); for this audience the TTS read costs click-through and trust vs RayXaX/DonTmaui"
+ ],
+ "fact_flags": [
+  "Line 1 and title state 'El Mangekyo de Sarada es gravedad' as fact; chapter only has Code asking what gravitational force this is. Frame as theory/claim in the opening line",
+  "Line 49: Furuta asking Jura to 'masacrar a Boruto' and Jura's thumbs-up should be rechecked against c039-039 wording",
+  "Line 70: ch40 date '~20 Dec' must match the actual release schedule",
+  "Line 58: Ohirume = Amaterasu (Ohirume-no-muchi) is correct mythologically; the sun-gravity link is the narrator's reading, flagged as such, OK"
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "panel": [
+  {
+   "viewer": "casual 16-yo from Shorts",
+   "click": 9,
+   "hook": 9,
+   "retention": 8,
+   "engagement": 8,
+   "shareability": 8,
+   "reasons": {
+    "click": "Sarada Mangekyo + red circle is exactly what pulled him from Shorts",
+    "hook": "claw-mark shock line in 1st second, 'Boruto muere' by 0:10",
+    "retention": "2.8 min with GIFs and 2-4 s cuts, stays to end",
+    "engagement": "'Kawaki o Sarada' is an easy one-word comment",
+    "shareability": "'Suegro del año' / 'Sarada > Sasuke' are meme-able"
+   },
+   "weighted": 8.4
+  },
+  {
+   "viewer": "hardcore manga reader",
+   "click": 7,
+   "hook": 8,
+   "retention": 7,
+   "engagement": 8,
+   "shareability": 7,
+   "reasons": {
+    "click": "title asserts 'Code los SIGUIÓ' as fact; script admits only 'pudo haber seguido' - smells like bait",
+    "hook": "claw-mark detail is a real overlooked clue, earns 30 s",
+    "retention": "context recap is redundant for him; theory 2 'él en cursivas' is the best part",
+    "engagement": "will argue Sarada>Sasuke and the 70% number",
+    "shareability": "shares the italics/claw clue, not the whole video"
+   },
+   "weighted": 7.4
+  },
+  {
+   "viewer": "theory lover",
+   "click": 9,
+   "hook": 9,
+   "retention": 8,
+   "engagement": 9,
+   "shareability": 8,
+   "reasons": {
+    "click": "'70%' + named prediction is catnip",
+    "hook": "hidden-clue promise by 0:20 is a strong open loop",
+    "retention": "three numbered theories with payoff at 'mi apuesta', 2.8 min feels short",
+    "engagement": "explicit prediction + 'quién acertó' drives return comment",
+    "shareability": "the two-futures/Sarada pin theory is shareable"
+   },
+   "weighted": 8.6
+  },
+  {
+   "viewer": "RayXaX/DonTmaui viewer",
+   "click": 7,
+   "hook": 8,
+   "retention": 7,
+   "engagement": 8,
+   "shareability": 7,
+   "reasons": {
+    "click": "small channel vs 100K competitors; thumb competes but channel trust low",
+    "hook": "hook fast and tighter than competitors' intros",
+    "retention": "synthetic voice is noticeable and costs attention mid-video",
+    "engagement": "debatable takes invite a comment",
+    "shareability": "less personality than his usual creators to share"
+   },
+   "weighted": 7.4
+  },
+  {
+   "viewer": "lapsed anime fan",
+   "click": 7,
+   "hook": 7,
+   "retention": 7,
+   "engagement": 7,
+   "shareability": 7,
+   "reasons": {
+    "click": "recognises Boruto/Sarada, not Code; 'BORUTO 40' is jargon",
+    "hook": "'Boruto puede morir' lands but names (Code, Koji, Jura) pile up fast",
+    "retention": "15 s context helps, character cards help, still dense",
+    "engagement": "less invested, may like not comment",
+    "shareability": "'Naruto sellado pero vivo' is a fact he'd share"
+   },
+   "weighted": 7.0
+  }
+ ],
+ "score": 7.76,
+ "pass": false,
+ "fixes": [
+  "Title states the theory as fact ('¡Code los SIGUIÓ!') while the script says 'pudo haber seguido' - align: '¿Code los SIGUIÓ?' or make line 1-2 commit harder; mismatch risks bait dislikes from hardcore viewers",
+  "Retention at 1:01-1:34: lines 12-15 are three straight clue-explaining lines; add a stakes reminder ('y si tengo razón, Boruto muere') to break the stretch",
+  "Make Code/Koji/Jura instantly legible for lapsed fans: face + 3-word card each on first mention (Koji, Jura already partly carded)",
+  "Pin a comment poll 'Kawaki o Sarada' and pre-plan the ch40 follow-up long video to pay off 'aquí lo escuchaste primero'"
+ ],
+ "fact_flags": [
+  "Title '¡Code los SIGUIÓ!' asserts as fact what ch39 only implies (claw mark next to teleport); script correctly labels it theory",
+  "'aquí lo escuchaste primero' is a claim of priority - unverifiable vs competitors, keep as banter",
+  "Ch40 date ~20 Dec stated as estimate - OK",
+  "Not independently re-checked vs pages: Sarada Mangekyo pinning Code (ch39), Hidari protecting Sarada (ch38), Koji's two futures (ch39) - production says verified"
+ ]
+}

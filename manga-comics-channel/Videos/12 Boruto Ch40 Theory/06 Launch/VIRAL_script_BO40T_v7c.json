@@ -1,0 +1,22 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":7,"engagement":8,"share":7,"weighted":7.6,"reason":"Sarada Mangekyo thumb is what brought him; context block (L5-7) and Koji/Hidari lore stretch lose him; robot voice noticed."},
+    {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":8,"engagement":9,"share":7,"weighted":7.8,"reason":"Claw-mark clue and 'Él' italics catch are real reads; title feels generic vs. competitors; 'Sarada > Sasuke' bait is fun to argue with."},
+    {"viewer":"theory lover","click":9,"hook":9,"retention":9,"engagement":9,"share":8,"weighted":8.8,"reason":"Four numbered theories with % bets, payoff tying them together, vote-by-number CTA: exactly his format."},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":8,"retention":8,"engagement":8,"share":7,"weighted":7.6,"reason":"Content competitive, but title is 74 chars (truncates before the hook on mobile) and synthetic narrator lacks the personality he's used to."},
+    {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":8,"engagement":7,"share":8,"weighted":7.4,"reason":"15-s context works well, but L1 opens on jargon (Árbol Divino, Mangekyo) before he knows the stakes; 'Suegro del año' is the shareable line."}
+  ],
+  "score": 7.84,
+  "pass": false,
+  "fixes": [
+    "Line 1: lead with stakes, not jargon, e.g. 'Boruto podría morir en el capítulo 40, y la única que puede evitarlo es Sarada.' Then the gravity/Code clue in L2.",
+    "Title: cut to <=60 chars so the hook survives mobile truncation, e.g. 'BORUTO 40: ¿SARADA salva a Boruto? Code los SIGUIÓ' .",
+    "Tighten L13-17 (Koji section, ~50 s) to keep each loop under 20 s; drop L17 quote or merge with L16.",
+    "Add one stronger meme/clip moment mid-video (e.g. 'Suegro del año' with stamp + SFX, or make 'SARADA > SASUKE' earlier around 2:00) for shareability."
+  ],
+  "fact_flags": [
+    "L37 release date ~20 Dec is an estimate; keep 'debería/alrededor'.",
+    "L12/L19/L23/L32 percentages are opinion; fine as labelled bets.",
+    "L4/L15 'Sarada's name appears in the Momoshiki warning' should be visible in the c038-035 crop or viewers will call it out."
+  ]
+}

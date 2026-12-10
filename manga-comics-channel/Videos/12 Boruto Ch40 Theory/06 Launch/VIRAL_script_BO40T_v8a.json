@@ -1,0 +1,28 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":7,"engagement":7,"shareability":8,"weighted":7.6,
+     "reasons":{"click":"Sarada Mangekyo face + MORIR in title = same bait as the Short that worked","hook":"line 1 death claim + claw mark 'AQUI' lands in 5 s","retention":"Theory 3 (1:43-2:47, ~64 s) drifts into Hidari/gravity details; robot voice wears thin","engagement":"SI/NO prompt is easy","shareability":"'Suegro del año' and 'Sarada > Sasuke' are clip-able meme moments"}},
+    {"viewer":"hardcore manga reader","click":7,"hook":7,"retention":7,"engagement":8,"shareability":6,"weighted":7.0,
+     "reasons":{"click":"knows RayXaX will cover it; title is good but generic 'X puede morir' format","hook":"claw-mark teleport clue is a real, sharp detail","retention":"5 s recap fine, but Hidari tangent adds little new and the reading of 'Sarada in the warning' feels stretched","engagement":"will argue Sarada>Sasuke and the 70% number","shareability":"no single never-seen-before clue beyond the claw mark"}},
+    {"viewer":"theory lover","click":8,"hook":8,"retention":8,"engagement":9,"shareability":7,"weighted":8.0,
+     "reasons":{"click":"concrete premise with a named savior","hook":"open loop 'al final te digo por qué' at line 4","retention":"three numbered theories plus bet structure carry it","engagement":"explicit probabilities + debatable take invite replies","shareability":"'two futures' payoff is shareable but the endgame scenario (line 27) is busy"}},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":7,"retention":7,"engagement":8,"shareability":6,"weighted":7.0,
+     "reasons":{"click":"would still pick the bigger creator's thumbnail first; no face/personality","hook":"strong line but TTS voice vs charismatic hosts loses trust fast","retention":"3.6 min is short and tight, yet lacks host energy in the 1:43-2:47 block","engagement":"pinned-style SI/NO works","shareability":"nothing a creator-fan would quote over their usual channel"}},
+    {"viewer":"lapsed anime fan","click":6,"hook":7,"retention":6,"engagement":5,"shareability":5,"weighted":5.8,
+     "reasons":{"click":"'40' means nothing if they stopped at the anime; only Sarada eye pulls","hook":"death claim works","retention":"Code/Kawaki/Hidari/Jura/Koji/Momoshiki = six names in 3 min; lost by theory 3","engagement":"no stake for them to answer","shareability":"too insider"}}
+  ],
+  "score": 7.08,
+  "pass": false,
+  "fixes": [
+    "Tighten Theory 3 (1:43-2:47): cut or compress the Hidari/'suegro' + gravity-weak-point lines to one beat and insert an open loop/mid-reveal around 2:00 so no stretch feels like recap; target <=45 s.",
+    "Make the line-4 Sarada-warning payoff a visible reveal: punch zoom + stamp on the exact panel text when it resolves (line 26-28), and state it in one sentence ('si Boruto cae, Sarada es la llave') instead of the busy line-27 scenario.",
+    "Add a fresh, exclusive-feeling clue or bold numbered prediction in the first 30 s (e.g. 'Kawaki mata... pero no a quien crees') to beat competitor videos; also cut one name (Koji or Hidari intro) for casual/lapsed viewers.",
+    "Packaging: add a second contrast element vs competitors (e.g. '70%' badge or Kawaki silhouette with knife) and consider title 'BORUTO 40: Code los SIGUIÓ y Sarada es la ÚNICA que lo salva' to tie title+thumb clue together."
+  ],
+  "fact_flags": [
+    "Line 4/15: 'El nombre de Sarada aparece en la advertencia sobre Momoshiki' - interpretation of c038-035; verify Koji literally names Sarada in the warning, not just in the next panel.",
+    "Line 20: quote '¿Qué fuerza gravitacional es esta?' - attribute speaker (Code) on screen.",
+    "Line 25: two futures (return together / dies by Jura's hand) - confirm Koji frames them as two separate visions in c039-012.",
+    "Line 33: ~20 Dec release date is an estimate; keep 'debería'."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":6,"engagement":7,"shareability":6,"weighted":7.0,"reasons":["Sarada Mangekyo thumb matches the Short they liked","gravity line plus claw-mark mystery lands in 5 s","1:45-3:57 is dense name-dropping (Koji, Hidari, Jura, Furuta); robotic voice makes it drag","SI/NO prompt is easy","no single meme moment to send"]},
+    {"viewer":"hardcore manga reader","click":7,"hook":8,"retention":8,"engagement":8,"shareability":7,"weighted":7.6,"reasons":["the title promise feels like shipping bait","the claw-mark detail and the italic HIM are real finds","panel-backed, tight cuts","will argue about the Ohirume/sun reading and the 45%","shares the HIM-is-Momoshiki clue"]},
+    {"viewer":"theory lover","click":8,"hook":9,"retention":8,"engagement":9,"shareability":8,"weighted":8.4,"reasons":["5 theories with odds is their catnip","the open loop is set up in the first 30 s","the payoff builds well across T5","percentages beg to be argued with","'aquí lo escuchaste primero' is a shareable stake"]},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":7,"retention":6,"engagement":7,"shareability":6,"weighted":6.6,"reasons":["the competitor's face and energy beat a small channel's thumb","good hook but no personality","TTS narrator against human hosts: drops off around 2-3 min","the question is fine but generic","nothing their friends haven't already seen"]},
+    {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":6,"engagement":6,"shareability":6,"weighted":6.4,"reasons":["Sarada's eye is recognisable","the line 7 recap helps","lost by Arboles Divinos, Hidari, Furuta and Uzuhiko lore","has no strong opinion to post","weak share pull"]}
+  ],
+  "score": 7.2,
+  "pass": false,
+  "fixes": [
+    "1. Retention 1:45-3:57: cut theory 2 or 4 to 3 lines each. Drop Furuta/bookseller lore. Add a 1-line 'why it matters for Sarada' tie-back and a mid-roll open loop at ~2:30 and ~3:30.",
+    "2. Make one meme or quotable moment: a 'Code = the villain who follows you to dinner' beat, or a big on-screen Kawaki-vs-Momoshiki choice card clipped as a Short.",
+    "3. Sharpen the hook in 5 s: open on the claw mark next to Boruto (the strongest new clue) and state the stake before the gravity line: 'Code is already in the next chapter and nobody noticed.'",
+    "4. Engagement: replace SI/NO with a forced pick ('which theory is wrong? 1-5'), and pin a comment poll. Add a soft controversial take, e.g. 'Kawaki is right'.",
+    "5. Voice and pacing: speed Kokoro to ~1.15, add hard SFX hits on every percent stamp, and put a character portrait card on screen the first time each name appears (for lapsed and casual viewers)."
+  ],
+  "fact_flags": [
+    "Line 34: Furuta is described as helping Shikamaru. Check this, since he may be Jura's ally or host. Also check whether he says 'slaughter him' to Jura rather than to Shikamaru.",
+    "Line 17: Kawaki eating curry with Himawari. Check against the ch39 panel.",
+    "Line 40: check that Code (not Boruto/Koji) said the Uzuhiko needs both feet on the ground.",
+    "Line 7: the claim that everyone believes Boruto killed Naruto needs checking. The canon omnipotence premise is that Boruto attacked/sealed Naruto and swapped places with Kawaki.",
+    "Line 39: 'Ohirume = another name of Amaterasu' is mythology, not manga. Frame it as interpretation (already partly done)."
+  ]
+}

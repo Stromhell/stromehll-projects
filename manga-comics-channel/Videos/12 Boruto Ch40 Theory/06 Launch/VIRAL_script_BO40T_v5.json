@@ -1,0 +1,29 @@
+{
+  "panel": [
+    {"viewer":"casual 16-yo from Shorts","click":8,"hook":8,"retention":7,"engagement":7,"shareability":7,"weighted":7.4,
+     "reasons":{"click":"Sarada Mangekyo face is what brought me from Shorts","hook":"'Code ya está en el 40' + claw mark lands fast","retention":"lines 13-22 (Kawaki/Koji quotes) get talky for a casual","engagement":"vote 1-5 is easy but low-stakes","shareability":"no single meme moment; 'suegro del año' is the closest"}},
+    {"viewer":"hardcore manga reader","click":8,"hook":8,"retention":8,"engagement":9,"shareability":7,"weighted":8.0,
+     "reasons":{"click":"claw mark circled is a real ch39 detail, respects me","hook":"knows the claw-mark beat, wants to see if channel caught it","retention":"tight, real panels, but theory 1 'Code is dying' is thin","engagement":"'Sarada > Sasuke' and percentages are arguable","shareability":"nothing I can't already find on Reddit"}},
+    {"viewer":"theory lover","click":9,"hook":9,"retention":9,"engagement":9,"shareability":8,"weighted":8.8,
+     "reasons":{"click":"single question title is exactly my bait","hook":"5 theories promised in 20 s","retention":"each theory hands off with an open loop ('el gatillo tiene nombre')","engagement":"probabilities beg for disagreement","shareability":"Ohirume = sun = gravity read is quotable"}},
+    {"viewer":"RayXaX/DonTmaui viewer","click":7,"hook":8,"retention":7,"engagement":8,"shareability":7,"weighted":7.4,
+     "reasons":{"click":"same week RayXaX posts with face + energy; unknown channel loses tie","hook":"good cold open","retention":"synthetic narrator has no hype/personality vs the humans I watch","engagement":"comment prompt is fine","shareability":"I'd share RayXaX's version, not this"}},
+    {"viewer":"lapsed anime fan","click":7,"hook":7,"retention":7,"engagement":7,"shareability":6,"weighted":6.8,
+     "reasons":{"click":"Sarada Mangekyo pulls nostalgia","hook":"20-s recap helps but Eida/Code/Hidari/Jura names pile up","retention":"too many new names (Koji, Hidari, Jura, Uzuhiko) for me","engagement":"no opinion to give, don't know the manga","shareability":"nobody in my circle follows Boruto now"}}
+  ],
+  "score": 7.68,
+  "pass": false,
+  "fixes": [
+    "1. Answer the title earlier and louder: open with Sarada's Ohirume freezing Code (strongest visual + the Short that worked) before the claw mark, and promise 'la teoría 5 explica por qué solo ella' in first 10 s.",
+    "2. Cut theory 1 'Code is dying' (weak, 2 lines) and merge into the claw-mark cold open; spend saved time on a bigger Sarada-vs-Momoshiki payoff with a visual mock 'gravity' moment.",
+    "3. Add one meme/shareable beat per theory (e.g. Kawaki curry + 'te voy a matar' jump cut as a GIF-able moment; 'suegro del año' with Sasuke/Hidari side-by-side) to lift shareability.",
+    "4. Lapsed-fan onboarding: 1-line name cards with role ('Hidari = Árbol Divino hecho de Sasuke', 'Jura = el más fuerte') on screen; drop Uzuhiko/Hiraishin jargon in the recap.",
+    "5. Sharper comment hook: binary pinned-style question ('¿Sarada salva a Boruto o Boruto muere? SÍ/NO') plus the 1-5 vote, and tease the ch40 video by date in the end screen."
+  ],
+  "fact_flags": [
+    "Line 7: confirm the escape is called/shown as Minato's Hiraishin in ch39 (vs a generic teleport/Boruto's own technique).",
+    "Line 4/35: 'solo alguien que ya demostró que puede pararlo' is opinion stated as fact; Boruto finished Code, so phrase as theory.",
+    "Line 33: Ohirume(-muchi) as another name of Amaterasu is correct; 'el sol atrae a los planetas' is clearly flagged as 'mi lectura' - OK.",
+    "Line 40: ch40 date ~20 Dec is an estimate; keep 'alrededor de'."
+  ]
+}

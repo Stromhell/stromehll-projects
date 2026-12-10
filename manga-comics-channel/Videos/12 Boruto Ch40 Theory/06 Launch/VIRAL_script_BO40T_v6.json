@@ -1,0 +1,29 @@
+{
+  "panel": [
+    {"viewer": "casual 16-yo from Shorts", "click": 8, "hook": 7, "retention": 6, "engagement": 7, "shareability": 6, "weighted": 6.8,
+     "reasons": {"click": "Sarada Mangekyo thumb is the exact thing that pulled me from Shorts", "hook": "line 1-3 good, but line 4 is a menu, not a payoff", "retention": "Koji/Hidari/Jura names pile up, robot voice, I drift around 2:00", "engagement": "SI/NO is easy to type", "shareability": "no meme moment; 'Suegro del año' is the only line"}},
+    {"viewer": "hardcore manga reader", "click": 7, "hook": 8, "retention": 8, "engagement": 7, "shareability": 6, "weighted": 7.2,
+     "reasons": {"click": "claw-mark detail is a real cliffhanger, but I already know ch39", "hook": "claw mark beside Boruto on the last page is a sharp catch", "retention": "Koji's italic 'él' and Hidari-from-Sasuke are real clues", "engagement": "the % numbers feel made up; I'd argue them", "shareability": "Ohirume=Amaterasu=sun=gravity reads as a stretch, I would not send it"}},
+    {"viewer": "theory lover", "click": 9, "hook": 8, "retention": 8, "engagement": 9, "shareability": 7, "weighted": 8.2,
+     "reasons": {"click": "question title is my bait", "hook": "life-or-death promise in 5 s", "retention": "open loops every theory, final scene ties all 4", "engagement": "vote by theory number + 'Sarada > Sasuke' hot take", "shareability": "the 'two futures of Koji' payoff is shareable, rest is mid"}},
+    {"viewer": "RayXaX/DonTmaui viewer", "click": 7, "hook": 7, "retention": 7, "engagement": 8, "shareability": 6, "weighted": 7.0,
+     "reasons": {"click": "small channel vs creators I trust; title is good but not better", "hook": "solid but no personality in the voice", "retention": "4.6 min is tight, but TTS lacks the energy those creators have", "engagement": "explicit comment prompt and promise to review it in ch40 video", "shareability": "nothing those channels won't also say"}},
+    {"viewer": "lapsed anime fan", "click": 6, "hook": 6, "retention": 5, "engagement": 6, "shareability": 5, "weighted": 5.6,
+     "reasons": {"click": "Sarada Mangekyo catches me, 'Code' means nothing", "hook": "Arbol Divino, Code, Ohirume in 10 s: lost", "retention": "15 s recap is too fast for the timeskip; who are Jura, Koji?", "engagement": "might answer SI/NO", "shareability": "would not send it"}}
+  ],
+  "score": 6.96,
+  "pass": false,
+  "fixes": [
+    "1. Cut theory 1-3 % stamps down and rewrite line 4: replace the 'menu' with a concrete payoff (e.g. show the 'Sarada' name in Momoshiki's warning panel teased, blurred, 'en el minuto 2 te enseño dónde aparece su nombre').",
+    "2. Add one meme/shareable beat per theory (a clipable 6-8 s line like 'Suegro del año'), especially at Kawaki and the final 'Sarada > Sasuke' take; make that take a stamp + reaction GIF.",
+    "3. Lapsed/casual onboarding: line 5-6 recap to ~20 s with three one-line cards (timeskip, Code = enemy tree, Momoshiki inside Boruto) before naming Hidari/Jura/Koji.",
+    "4. Tighten theory 4 (lines 24-27): drop or shorten the Ohirume-sun-planets reasoning, show the gravity panel and Code pinned instead; it is the longest low-energy stretch.",
+    "5. Compensate the TTS: more pitch/pace variation on the 3 key reveals (claw mark, 'Sarada' name, two futures) plus a hard SFX/music drop, and pin a comment poll SI/NO."
+  ],
+  "fact_flags": [
+    "Probabilities (60/50/65/45%) are opinion, not data; keep them framed as 'mi apuesta'.",
+    "Line 27 'Ohirume' as another name of Amaterasu is correct (Ohirume-no-muchi), but 'el poder de Sarada es atraer' is speculation; keep 'mi lectura'.",
+    "Line 36 release date ~20 Dec is an estimate; keep 'alrededor'.",
+    "Line 7 'el hermano mayor más peligroso del anime' is hyperbole, fine as voice."
+  ]
+}

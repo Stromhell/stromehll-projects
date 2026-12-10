@@ -1,0 +1,28 @@
+{
+  "panel": [
+    {"viewer": "casual 16-yo from Shorts", "click": 8, "hook": 8, "retention": 7, "engagement": 8, "shareability": 7, "weighted": 7.6,
+     "reasons": {"click": "Sarada Mangekyo face is what pulled them from the Short", "hook": "Mangekyo + 'Boruto vive o muere' in 5 s works, but 'Árbol Divino pegado al suelo' is jargon", "retention": "theory 2 (Koji cursivas, lines 13-17) gets wordy, ~25 s of dialogue reading", "engagement": "SÍ/NO is easy to answer", "shareability": "'Suegro del año' is the only meme line"}},
+    {"viewer": "hardcore manga reader", "click": 7, "hook": 8, "retention": 8, "engagement": 9, "shareability": 7, "weighted": 7.8,
+     "reasons": {"click": "title is generic 'is X the key' framing every LatAm channel uses", "hook": "claw mark next to Boruto on the last page is a real clue", "retention": "context section is skippable for them but short", "engagement": "'Sarada > Sasuke' and % bets invite argument", "shareability": "Sarada name in Koji warning is a good catch but not shocking"}},
+    {"viewer": "theory lover", "click": 8, "hook": 9, "retention": 8, "engagement": 9, "shareability": 8, "weighted": 8.4,
+     "reasons": {"click": "question title + 'Code los siguió' promises a mystery", "hook": "open loop 'al final te digo' in line 4", "retention": "four numbered theories with bets, loops every ~60 s", "engagement": "vote by theory number, reviewed in ch40 video", "shareability": "theory 4 ties clues together"}},
+    {"viewer": "RayXaX/DonTmaui viewer", "click": 7, "hook": 8, "retention": 7, "engagement": 8, "shareability": 7, "weighted": 7.4,
+     "reasons": {"click": "unknown channel vs trusted face; would pick the competitor on the same topic", "hook": "solid", "retention": "synthetic voice vs human hype voice they are used to; 4.7 min feels thin", "engagement": "prompts ok", "shareability": "nothing a competitor would not also say"}},
+    {"viewer": "lapsed anime fan", "click": 6, "hook": 6, "retention": 6, "engagement": 6, "shareability": 5, "weighted": 5.8,
+     "reasons": {"click": "'BORUTO 40' assumes they follow the manga; no Naruto hook", "hook": "Ohirume, Árbol Divino, Code in first 20 s before context", "retention": "context arrives at 0:33, too late; Hidari/Jura/Koji name load high", "engagement": "lacks stakes to comment", "shareability": "would not send"}}
+  ],
+  "score": 7.4,
+  "pass": false,
+  "fixes": [
+    "1. Hook: replace jargon in line 1 with a plain stake ('Sarada tiene el único poder que puede salvar a Boruto de sí mismo'), and put Naruto-alive/Boruto-fugitive in one line before 0:20 for lapsed/casual viewers.",
+    "2. Title/packaging: shorten to <60 chars so it is not truncated on mobile and add a sharper stake, e.g. 'BORUTO 40: Code los SIGUIÓ… y solo SARADA puede pararlo'; consider a Naruto/Sasuke cue for lapsed fans.",
+    "3. Tighten theory 2 (lines 13-17): cut quoted Koji dialogue to one punch line plus the 'pésame por adelantado' reveal; add a visual escalation so no 20 s stretch is just reading panels.",
+    "4. Add one bigger shareable reveal/meme moment mid-video (e.g. a bold 'Boruto muere' future panel with a stamp) and a pinned-comment vote; consider expanding to 6-8 min with a ch40 spoiler-tracker segment to compete with RayXaX/DonTmaui depth."
+  ],
+  "fact_flags": [
+    "Line 37: ch40 '~20 Dec' release date is an estimate; keep 'debería' wording.",
+    "Line 8: 'curry' detail and line 9 Kawaki quote to Naruto should match the exact ch38/39 translation used on screen.",
+    "Line 23: 'queda algo de Sasuke dentro de Hidari' is clearly framed as theory; fine.",
+    "Percentages (60/50/65/45) are opinion bets; fine."
+  ]
+}
