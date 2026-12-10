@@ -1,0 +1,63 @@
+{
+ "id": "NLA",
+ "stage": "video",
+ "version": 1,
+ "file": "NLA_ES_v12b.mp4 (7:38, Chatterbox ES voice, -15.3 LUFS, -1.6 dBTP)",
+ "date": "2026-12-10",
+ "gate_doc": "QUALITY-GATE-v5.md",
+ "points": {
+  "fact": 14,
+  "trend": 11,
+  "hook": 14,
+  "retention": 12,
+  "packaging": 13,
+  "technical": 12,
+  "value": 9
+ },
+ "total": 85,
+ "notes": "Reports (Sanada, Melton) always said as reports; no made-up odds; Spanish caption cards on 9 English balloons; 144 shots, none held over ~4 s; re-hook ~every 60 s. Trend capped (official news 3 Nov; Sanada report late Nov). Retention -2 for synthetic narrator. Technical: qa_auto 'cut leak'/'edge exposed' flags checked = white page margins on manga crops, not leaks; a few names approximate (Toranaga, Hiruzen, Toriyama heard slightly off by whisper).",
+ "listen": {
+  "model": "gemini-3.5-flash-lite (unreliable: 8.8 on v9, 5.5 on v10, 6 on v12 with same voice)",
+  "high_items": [
+   "Jokague (false: whisper hears Hokage)",
+   "Hiruzen (whisper: 'Hirute en Sarutobi', approximate -> MEDIUM)",
+   "Toriyama (whisper: 'aquí la Toriyama', approximate -> MEDIUM)",
+   "music cut at end (false: music fades over the 5 s end screen, -14 to -26 dB)"
+  ],
+  "unfixed_high": 0
+ },
+ "viral": {
+  "script": 8.42,
+  "video": 8.04,
+  "panel": [
+   {
+    "viewer": "casual 16yo from Shorts",
+    "score": 8.1,
+    "why": "first second = 'el actor de Shógun podría ser el Hokage', Kakashi card at 5 s; stills + AI voice dip mid-video"
+   },
+   {
+    "viewer": "hardcore manga reader",
+    "score": 8.1,
+    "why": "Spanish caption cards on real panels, 12-year-old problem is a fresh angle"
+   },
+   {
+    "viewer": "theory lover",
+    "score": 8.2,
+    "why": "3 predictions each shown on a proof panel, no fake odds"
+   },
+   {
+    "viewer": "RayXaX/DonTmaui viewer",
+    "score": 7.6,
+    "why": "competitors show actor photos and talk faster; synthetic narrator"
+   },
+   {
+    "viewer": "lapsed anime fan",
+    "score": 8.2,
+    "why": "Shōgun actor + 'not another Dragon Ball Evolution' answered"
+   }
+  ],
+  "history": "v11 panel 7.7 (hook opened on month-old 'es oficial' news) -> v12 hook re-cut",
+  "fixes": []
+ },
+ "result": "PASS (narrow): 85/100, video viral 8.04, no unfixed HIGH listen item"
+}

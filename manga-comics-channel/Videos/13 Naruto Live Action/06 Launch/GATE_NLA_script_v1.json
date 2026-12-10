@@ -1,0 +1,54 @@
+{
+ "id": "NLA",
+ "stage": "script",
+ "version": 1,
+ "date": "2026-12-10",
+ "gate_doc": "QUALITY-GATE-v5.md",
+ "points": {
+  "fact": 14,
+  "trend": 11,
+  "hook": 13,
+  "retention": 12,
+  "packaging": 13,
+  "technical": 13,
+  "value": 8
+ },
+ "total": 84,
+ "notes": "Trend capped at 11: Sanada report is ~2 weeks old, Spanish channels covered Sony deal + Melton already. Packaging/technical are estimates until render.",
+ "viral": {
+  "script": 7.96,
+  "panel": [
+   {
+    "viewer": "casual 16yo from Shorts",
+    "score": 8.1,
+    "why": "Hollywood Naruto + vote hooks him; deal section a bit dry"
+   },
+   {
+    "viewer": "hardcore manga reader",
+    "score": 7.7,
+    "why": "knows the news already; wants a detail nobody says"
+   },
+   {
+    "viewer": "theory lover",
+    "score": 7.4,
+    "why": "only one vague prediction"
+   },
+   {
+    "viewer": "RayXaX/DonTmaui viewer",
+    "score": 8.2,
+    "why": "clean confirmed vs report split, Dragon Ball Evolution callback"
+   },
+   {
+    "viewer": "lapsed anime fan",
+    "score": 8.4,
+    "why": "Shogun actor as Hokage is a great click"
+   }
+  ],
+  "fixes": [
+   "add the ages detail nobody comments",
+   "3 predictions with odds, #1 teased in hook",
+   "keep votes"
+  ]
+ },
+ "result": "REWRITE"
+}

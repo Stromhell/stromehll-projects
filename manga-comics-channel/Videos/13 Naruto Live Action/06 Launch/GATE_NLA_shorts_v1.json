@@ -1,0 +1,28 @@
+{
+ "id": "NLA_shorts",
+ "stage": "shorts",
+ "version": 1,
+ "date": "2026-12-10",
+ "gate_doc": "QUALITY-GATE-v5.md",
+ "weights": "hook 0-1 s 25%, retention 25%, click to full video 25%, engagement 15%, share 10%",
+ "shorts": {
+  "NLA_S1": {
+   "file": "SKA_NLA_S1_v8f.mp4 (28 s)",
+   "cut": "v12 208.98-230.06 + Chatterbox cold line + spoken CTA",
+   "viral": 8.3,
+   "why": "'¿El Hokage de Shōgun?' + Chatterbox cold line in 1 s; stops before 'is it official?' (open loop to the long); 54 s v7 cut scored 7.9 (repetitive art) and was dropped"
+  },
+  "NLA_S2": {
+   "file": "SKA_NLA_S2_v7f.mp4 (50 s)",
+   "viral": 8.15,
+   "why": "Kakashi report + 'sí o no' vote = comments; ends on the vote, predictions only in the long"
+  },
+  "NLA_S3": {
+   "file": "SKA_NLA_S3_v7f.mp4 (20 s)",
+   "viral": 8.13,
+   "why": "12-year-old problem stated, prediction withheld (open loop), short and rewatchable"
+  }
+ },
+ "checks": "qa_auto reel PASS x3; whisper listen: cold line, body, spoken CTA 'Mira el video completo en el canal' present on all 3, no doubled narration",
+ "result": "PASS x3 -> book 14/15/16 Dec 20:10 UTC"
+}

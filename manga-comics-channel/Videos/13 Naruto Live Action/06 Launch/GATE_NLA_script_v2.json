@@ -1,0 +1,50 @@
+{
+ "id": "NLA",
+ "stage": "script",
+ "version": 2,
+ "date": "2026-12-10",
+ "gate_doc": "QUALITY-GATE-v5.md",
+ "points": {
+  "fact": 14,
+  "trend": 11,
+  "hook": 14,
+  "retention": 13,
+  "packaging": 13,
+  "technical": 13,
+  "value": 9
+ },
+ "total": 87,
+ "notes": "v2: ages detail + 3 predictions with odds (70/80/30), #1 teased in the hook; prediction every ~60-90 s. Trend still capped at 11.",
+ "viral": {
+  "script": 8.42,
+  "panel": [
+   {
+    "viewer": "casual 16yo from Shorts",
+    "score": 8.4,
+    "why": "'no te va a gustar' teaser makes him wait for prediction 1"
+   },
+   {
+    "viewer": "hardcore manga reader",
+    "score": 8.3,
+    "why": "12-year-old shoot problem is a fresh angle; Hiruzen 'Profesor' detail"
+   },
+   {
+    "viewer": "theory lover",
+    "score": 8.4,
+    "why": "three predictions with odds to argue about"
+   },
+   {
+    "viewer": "RayXaX/DonTmaui viewer",
+    "score": 8.5,
+    "why": "faster and clearer than the news recaps, two votes"
+   },
+   {
+    "viewer": "lapsed anime fan",
+    "score": 8.5,
+    "why": "Shogun actor as Hokage + Dragon Ball Evolution fear answered"
+   }
+  ],
+  "fixes": []
+ },
+ "result": "PASS (script)"
+}

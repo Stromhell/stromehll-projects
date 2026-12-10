@@ -1,0 +1,79 @@
+# Naruto live-action: todo lo confirmado (Stormi Knows Anime, español LatAm) v2, 10 Dec 2026
+# v7 = Boruto-40 lessons: Spanish caption cards over English balloons (es=KEY, caps_nla_v1.json), shots split into <=4 s chunks with varied framing, no made-up % odds, Kishimoto re-hook, proof panels for predictions.
+# v10 = video QA v9: LA SOLEDAD line uses the Spanish caption card (es=n49), 0.3 s lead-in, no pixelated sub-zooms.
+# v9 = v8 voice + visuals: new own art for the track-record section (fail_theater, black_notebook, pirate_ship, fans_cheer) instead of reusing angry_fan/cinema.
+# v8 = whisper check of v7 VO: Hokage respelled Jokague in narration (Spanish read the g as j), "Resumen rápido" -> "En resumen", "Nunca se rinde" -> "Él nunca se rinde" (regenerated lines).
+# v6 = v5 text, narrated with Chatterbox Multilingual (Pushpam 10 Dec 18:58 UTC: try other voices, Kokoro only as last resort).
+# v5 = video QA v4 fixes: Hiruzen crop without English text, 'LA SOLEDAD' stamp moved to top (was over Naruto's mouth), end audio fade.
+# v4 = video QA v3 fixes: Kakashi/Kishimoto 'sh' via phonemes, stamps moved off faces (sy=), less art reuse, no thin/dark panels, wide crops framed (no edge strips).
+# v3 = longer (5.8 -> ~8 min): + live-action track record (DBE, Death Note, One Piece Netflix) + 3 things it cannot fail; DBE promise paid off.
+# v2 = script gate v1 fixes (84/100, viral 7.96): + ages detail and 3 predictions with odds for hardcore/theory viewers, prediction teased in hook.
+# Format: PAGE | options | narration. PAGE = CCCC-PPP Naruto manga page (hot.planeptune.us) or - for own art (ai=file).
+# c=x,y,w,h normalised crop; page = full page scroll. Voice Kokoro em_santa 1.1 es. English names respelled for the Spanish voice.
+# Facts: 00 Source/RESEARCH-NOTES.md. Sanada + Melton = REPORTS ONLY, always said as reports.
+@ Gancho
+0001-001 | bg=black punch c=0,0.02,1,0.62 | Naruto va a ser una película de Jólivud. Y esta vez no es rumor.
+- | bg=aura:#ff8a1e ai=clapper.png stamp=RODAJE:_PRIMAVERA_2027 | Ya tiene estudio, ya tiene director, ya tiene el dinero de Sony, y ya tiene fecha para empezar a grabar.
+0137-014 | bg=black es=h14 stamp=¿EL_HOKAGE_DE_SHÓGUN? | Y hay dos actores en el reparto que todavía nadie confirmó oficialmente. Uno de ellos es el protagonista de Shógun. El otro va a dividir al fandom.
+- | bg=halftone:#ff8a1e ai=cinema.png | Hoy te cuento todo lo confirmado, todo lo que solo es reporte, y mis tres predicciones. La número uno es sobre la edad del Equipo siete, y no te va a gustar.
+@ Lo confirmado
+- | bg=paper ai=handshake.png gif=anime-handshake_1 | Empecemos por lo oficial. A principios de noviembre, Laionsgueit cerró un acuerdo con Sony Píctchers para hacer la película juntos.
+- | bg=aura:#ff8a1e ai=handshake.png stamp=LAIONSGUEIT_+_SONY | El reparto es así. Sony pone parte del dinero y se encarga de estrenarla en todo el mundo fuera de Estados Unidos. Laionsgueit produce y la estrena en Estados Unidos.
+- | bg=black ai=handshake.png gif=anime-money-rain_1 | Y ojo con este detalle. Según los medios de Jólivud, varios estudios se pelearon por esta película. Hubo una guerra de ofertas. Todos querían a Naruto.
+- | bg=paper ai=spring.png stamp=PRIMAVERA_2027 | ¿Y cuándo empiezan a grabar? En la primavera del dos mil veintisiete. O sea, en unos meses.
+0001-009 | bg=paper c=0,0.02,1,0.63 stamp=LUZ_VERDE | Para que lo entiendas. Esto ya no es un proyecto en una carpeta. Es una película con luz verde, con dos estudios gigantes poniendo dinero.
+@ El director
+0001-043 | bg=black c=0.62,0.08,0.36,0.24 gif=naruto-shocked_1 | Y espera, porque el director que eligieron tiene la bendición del propio Kishimoto.
+- | bg=aura:#ff8a1e ai=clapper.png stamp=DÉSTIN_DÁNIEL_CRÉTTON | La dirige Déstin Dániel Crétton. Él escribe el guion, dirige y produce.
+- | bg=black ai=cinema.png gif=anime-camera-flash_1 | Si el nombre no te suena, sus películas sí. Dirigió Shang Chi, de Márvel. Y dirigió Spáider Man: Brand New Day, la nueva de Spáider Man.
+0001-049 | bg=paper es=n49 | Y aquí viene lo que más me importa. Kishimoto, el creador de Naruto, lo eligió.
+0001-049 | bg=aura:#ffd23d c=0.22,0.02,0.58,0.38 stamp="NO_HAY_OTRO_DIRECTOR" sy=0.9 | Kishimoto dijo que después de ver sus películas quedó convencido de que no había otro director para Naruto. Y que Crétton escucha sus ideas.
+- | bg=paper ai=clapper.png | Crétton viajó a Tokio a conocerlo. Y en la Nueva York Cómic Con de este año dijo que están tratando el mundo, las relaciones y los viajes que creó Kishimoto sensei con mucho cuidado.
+- | bg=halftone:#ff8a1e ai=angry_fan.png gif=anime-old-man-laugh_1 | Y sí, ya sé lo que estás pensando. Dragon Ball Evolution. Tranquilo. Te prometo que vamos a hablar de eso.
+@ Once años de espera
+0001-010 | bg=black es=h10 stamp=2015 sy=0.88 | Porque esta historia empezó hace mucho. En el dos mil quince, Laionsgueit ya estaba negociando los derechos de Naruto.
+- | bg=paper ai=spring.png gif=anime-waiting-bored_2 | En ese momento el director iba a ser Máikol Gréisi, el de El gran showman. Y después, silencio. Años sin noticias.
+0004-001 | bg=aura:#ff8a1e page | En el dos mil veinticuatro llegó Crétton. En el dos mil veintiséis, Sony. Once años para que Naruto llegue al cine. Muy de Naruto, la verdad. Él nunca se rinde.
+@ El casting mundial
+- | bg=paper ai=casting.png stamp=CASTING_MUNDIAL | En julio, Laionsgueit abrió un casting en todo el mundo para encontrar al Equipo siete. Naruto, Sasuke y Sakura.
+0003-005 | bg=paper c=0,0.25,0.6,0.42 | Lo dijeron así: primero los tres protagonistas, y después el resto del reparto.
+0004-007 | bg=aura:#ff8a1e c=0,0.6,1,0.4 stamp=SIN_ACTORES_AÚN sy=0.2 | Y hoy, diez de diciembre, todavía no hay ningún actor anunciado para Naruto, Sasuke o Sakura. Ninguno.
+@ El detalle que casi nadie comenta
+0004-001 | bg=black punch c=0,0.12,1,0.88 stamp=¿12_AÑOS? | Y aquí está el detalle que casi nadie comenta. En el manga, Naruto, Sasuke y Sakura tienen doce años.
+- | bg=paper ai=casting.png gif=anime-waiting-bored_2 | Hacer una película de acción gigante con tres niños de doce años es muy difícil. Horarios cortos, escenas de riesgo, y un rodaje de meses.
+0003-005 | bg=aura:#ff8a1e c=0,0.25,0.6,0.42 stamp=PREDICCIÓN_1 | Por eso mi predicción número uno: el Equipo siete va a ser adolescente, no de doce años. Y hay reportes que dicen que las edades podrían cambiar.
+- | bg=aura:#ff8a1e ai=casting.png gif=naruto-shocked_2 | Pero eso no es todo. Para dos personajes muy importantes, la prensa de Jólivud ya tiene nombres. Y aquí hay que tener cuidado. Esto es reporte, no anuncio oficial.
+@ Reporte uno: el Hokage
+0001-043 | bg=black punch c=0.3,0.68,0.3,0.19 stamp=REPORTE sy=0.13 | Reporte número uno. Según Dédlain, uno de los medios más serios de Jólivud, Jiroyuki Sanada está en negociaciones finales para ser Jiruzen Sarutobi. El tercer Jokague.
+- | bg=aura:#ffd23d ai=old_leader.png | Sanada es el señor Toranaga de Shógun, la serie que arrasó en los premios Emmy. Un actor japonés de leyenda, con más de cincuenta años haciendo cine de acción.
+0120-001 | bg=black c=0,0.38,1,0.2 | Y piensa en lo que significa. El tercer Jokague no es un abuelito que fuma pipa. Es el Profesor. El ninja que conocía todas las técnicas de la aldea.
+0137-016 | bg=paper punch c=0,0,1,0.4 | Y si la película llega algún día a su pelea contra Orochimaru, necesitas un actor que pueda pelear de verdad a los sesenta y tantos. Sanada puede.
+0137-014 | bg=black es=h14 stamp=NO_OFICIAL sy=0.88 | Pero repito. Laionsgueit no lo ha confirmado. Por ahora es un reporte. Muy fuerte, pero reporte.
+@ Reporte dos: Kakashi
+0004-011 | bg=black punch es=k11 stamp=REPORTE_2 sy=0.1 | Reporte número dos. Y este es el que divide al fandom. Kakashi.
+- | bg=aura:#7a3cff ai=masked_ninja.png gif=kakashi-reading_2 | En agosto, el Jólivud Ripórter publicó que Charls Mélton está en conversaciones finales para ser Kakashi Jatake.
+- | bg=paper ai=masked_ninja.png stamp=CHARLS_MÉLTON | Mélton es el actor de Riverdeil y de Secretos de un escándalo, la película que lo llevó a premios importantes. Y otra vez: Laionsgueit no comentó nada.
+- | bg=halftone:#7a3cff ai=angry_fan.png gif=anime-fangirl-scream_2 | Las reacciones fueron dos. Unos dicen que es perfecto, alto, misterioso, y que media cara tapada le va a quedar increíble. Otros dicen que Kakashi tiene que ser un actor japonés.
+- | bg=aura:#7a3cff ai=masked_ninja.png gif=kakashi-reading_1 | Y aquí te pregunto a ti. ¿Mélton como Kakashi, sí o no? Escríbelo en los comentarios. Sí o no. Quiero contar los votos.
+@ Lo que no sabemos
+- | bg=black ai=spring.png stamp=¿ESTRENO? | Ahora, la pregunta que el estudio todavía no quiere responder. ¿Cuándo se estrena? No hay fecha. Ninguna.
+- | bg=paper ai=spring.png gif=anime-waiting-bored_1 | Pero hagamos cuentas. Si empiezan a grabar en la primavera del dos mil veintisiete, lo normal es que la veamos en el dos mil veintiocho. Eso es estimación mía, no fecha oficial.
+- | bg=aura:#ff8a1e ai=fans_cheer.png | Tampoco sabemos qué historia cuentan. Y aquí entran mis otras dos predicciones.
+@ Mi predicción
+0004-018 | bg=paper es=k18 stamp=PREDICCIÓN_2 sy=0.9 | Predicción número dos: la película cuenta el comienzo. Naruto, el chico que todos ignoran, entra al Equipo siete con Sasuke y Sakura, y con Kakashi.
+- | bg=aura:#ff8a1e ai=old_leader.png | Y el tercer Jokague sería la figura que lo protege desde el principio. Tiene sentido: si contratas a una leyenda como Sanada, no es para un cameo de dos minutos.
+0138-017 | bg=black es=n17 stamp=PREDICCIÓN_3 sy=0.9 | Y predicción número tres, la más arriesgada. Si quieren un final que haga llorar al cine entero, terminan con los exámenes chunin y la invasión de la aldea. El sacrificio del tercer Jokague. Teoría mía, nada confirmado.
+@ ¿Puede salir bien?
+- | bg=black ai=fail_theater.png gif=anime-old-man-laugh_1 | Y ahora sí, Dragon Ball Evolution. Te lo prometí. En el dos mil nueve, Jólivud hizo Dragon Ball en acción real. Y salió tan mal que hasta Akira Toriyama, el creador, dijo que el guion no respetaba su mundo ni sus personajes.
+- | bg=paper ai=black_notebook.png stamp=DEATH_NOTE_2017 | Después vino Death Note de Netflix, en el dos mil diecisiete. Le cambiaron casi todo, y los fans la destrozaron.
+- | bg=aura:#ff8a1e ai=pirate_ship.png stamp=ONE_PIECE:_SÍ_FUNCIONÓ | Pero en el dos mil veintitrés pasó algo diferente. One Piece de Netflix. Oda participó de cerca, respetaron la historia, y fue un éxito en todo el mundo.
+0004-001 | bg=aura:#ff8a1e c=0,0.12,1,0.88 | Y esa es la clave. Cuando el creador está adentro, el live action funciona. Y aquí, Kishimoto eligió al director. Hay dos estudios grandes y un director que ya hizo películas de acción gigantes. No es garantía. Pero es un comienzo mucho mejor que Dragon Ball.
+@ Tres cosas que no puede fallar
+0001-049 | bg=aura:#ff8a1e es=n49 stamp=1:_LA_SOLEDAD sy=0.12 | Ahora, tres cosas que esta película no puede fallar. Uno: el chico que todos ignoran. Si no sentimos la soledad de Naruto, no hay película.
+0004-007 | bg=black es=s07 stamp=2:_SASUKE sy=0.88 | Dos: la rivalidad con Sasuke. No es solo una pelea. Son dos chicos solos que se entienden y se odian al mismo tiempo.
+0001-026 | bg=black punch c=0,0.05,1,0.6 stamp=3:_EL_KYUBI | Tres: el zorro de nueve colas. Tiene que dar miedo de verdad. Si el Kyubi parece un peluche hecho en computadora, se acabó.
+0003-005 | bg=halftone:#ff8a1e es=v5top gif=anime-excited-jump_1 | ¿Y tú qué le agregarías a la lista? Déjalo en los comentarios, junto con tu voto por Kakashi.
+@ Final
+0137-001 | bg=aura:#ffd23d es=c137 | En resumen. Confirmado: Laionsgueit y Sony, Crétton dirige, rodaje en primavera del dos mil veintisiete, y casting mundial del Equipo siete. Solo reportes: Sanada como Jiruzen y Mélton como Kakashi.
+0004-017 | bg=paper c=0,0,1,0.63 gif=anime-clapping_2 | Cuando anuncien al actor de Naruto, aquí vas a tener el video el mismo día. Suscríbete para no perdértelo.
+0001-001 | bg=black c=0,0.02,1,0.62 | Y no olvides dejar tu voto. ¿Mélton como Kakashi, sí o no? Nos vemos en el próximo video.
