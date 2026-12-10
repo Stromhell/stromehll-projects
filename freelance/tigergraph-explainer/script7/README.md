@@ -32,3 +32,7 @@ Pushpam: remove the dust-particle orange effects from the backgrounds; and "it l
 - Motion: `node motion_v2.js /abs/path/frames_v3 [ids]` -> `frames_v3/motion/fNN.mp4` (5 s, 1280x720, 24 fps): one 3D camera orbit + push on the real CSS 3D stage, parts build in by layer, tiles float. Run it on the folder in place (fonts are relative paths). Horizon arc is kept flat behind the stage (it tears when rotated with the camera).
 - Full reel: `storyboard/s7_storyboard_motion_v3.mp4` (all 20 clips, 1:40, no sound).
 - Attention simulation v3 (on the finished stills): all 20 pass, lowest 8.70, mean 9.18.
+
+
+## v4 (10 Dec 2026): PNG stills only
+Pushpam: "don't give mp4, just give png". Page `storyboard/site_v4/` shows the v3 still frames again (no video). The 20 full-size PNGs are in `storyboard/frames_png_v4/` and `storyboard/s7_frames_v4_png.zip`. v3 motion clips are kept but not shown.
