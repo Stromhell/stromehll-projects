@@ -1,0 +1,22 @@
+{
+ "script": 6.74,
+ "panel": [
+  {"viewer": "casual 16-yo from Shorts", "click": 7.5, "hook": 7.5, "retention": 6.5, "engagement": 6.5, "share": 5.5, "score": 6.7,
+   "reason": "Cold-open death claim plus the 'living future #2' beat and the poll are solid, but the Sarada power block (Mangekyo/Ohirume/Sakura warning, ~4:15-4:50) is lore homework, and the hook runs 5 beats (~35 s) before anything happens."},
+  {"viewer": "hardcore manga reader", "click": 6.5, "hook": 7.0, "retention": 7.5, "engagement": 8.0, "share": 6.5, "score": 7.1,
+   "reason": "Real finds on real pages (ch39 claw mark, ch9 resonance, ch37 'mind-reading' reason, full ch34 line), but 'no muere nadie' followed by 'Boruto muere por su mano... de Momoshiki' reads as hedging both ways, and 'su mano' in the ch39 caption was Jura's."},
+  {"viewer": "theory lover", "click": 8.0, "hook": 8.0, "retention": 8.0, "engagement": 8.5, "share": 7.5, "score": 8.0,
+   "reason": "Open loop (line of ch34) paid in half at ~3:30 and in full at ~5:00, a falsifiable answer with a real cost, an A/B/C poll and a public 'si fallo lo digo' receipt: made to be argued about."},
+  {"viewer": "regular RayXaX/DonTmaui viewer", "click": 7.0, "hook": 7.0, "retention": 6.0, "engagement": 6.5, "share": 5.5, "score": 6.4,
+   "reason": "Packaging now competes ('¿MUERE?' + 3er futuro), but a 7-sub channel with a cloned AI voice (7.5/10) still loses on trust and warmth to a 15-min creator they already follow; the theory alone does not overcome that."},
+  {"viewer": "lapsed anime fan", "click": 6.0, "hook": 6.5, "retention": 5.0, "engagement": 5.0, "share": 5.0, "score": 5.5,
+   "reason": "Labels help, but Koji, Jura, Code, Momoshiki, Kawaki, Sarada, Himawari, Sakura, Árboles Divinos, Mangekyo, Ohirume, sapo de Koji in 6 min is still too many proper nouns; loses the thread around the Kawaki/Karma and Ohirume sections."}
+ ],
+ "fixes": [
+  "Make the ending one claim, not two. Right now 'En el cuarenta no muere nadie' is followed by 'Boruto muere por su mano', which sounds like hedging and makes the '¿MUERE?' thumbnail feel like bait. Replace the p.12 closer with: '¿Entonces Koji se equivocó? No. La profecía no se cumple en el cuarenta: se aplaza. Porque la mano que mata a Boruto no va a ser la de Jura. Va a ser la suya... con Momoshiki dentro. Y eso es lo que nadie está preparado para ver.' It keeps the hook honest and opens the ch41 loop.",
+  "Cut the proper-noun load for casual and lapsed viewers (the two lowest scores). Drop Himawari from the recap ('...y se teletransporta para que la curen.'), drop 'SAPO_DE_KOJI' as speaker (who=KOJI is fine), and merge the three Sarada beats into two: 'Sarada tiene un ojo que pega al suelo a quien mire. Ya lo hizo con Code. Pero Sakura le advirtió: si lo sigue usando, se queda ciega.' Never say 'Ohirume' or 'Mangekyo' aloud; keep them only as on-screen stamps.",
+  "Tighten the 0-30 s window from 5 beats to 4 so the first payoff ('el treinta y nueve en veinte segundos') starts before 0:25. Merge beats 4 and 5: 'Tres pistas que ningún canal juntó, y una línea del treinta y cuatro que todos leyeron mal. Aquí no resumimos: predecimos. Y el veinte de diciembre vemos si acerté.' Cuts ~8 s and removes the 'revisé las páginas del nueve al treinta y nueve' brag that sounds like filler.",
+  "Give shareability a concrete artifact instead of a generic dare. At the 'futuro #2' beat use: 'Guarda este video. Diez de diciembre. Si el cuarenta sale como digo, tienes la prueba de que aquí se dijo primero.' with stamp=GUARDA_ESTE_VIDEO, and keep the poll's 'mándaselo a tu amigo que jura que Kawaki es el villano'. A receipt is what people forward after the chapter drops.",
+  "Fix the trust/voice gap the script cannot carry alone: record the first 30 s (gancho) and the final 'mi respuesta es la C' beat with a human or the warmest Chatterbox take, and add one personal line in the hook ('Llevo leyendo Boruto desde el capítulo uno del manga, y esta es la primera vez que una profecía me asusta de verdad.'). RayXaX-type viewers stay for a person, not a narrator."
+ ]
+}

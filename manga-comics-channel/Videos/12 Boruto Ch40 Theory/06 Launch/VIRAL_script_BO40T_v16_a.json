@@ -1,0 +1,22 @@
+{
+ "script": 6.58,
+ "panel": [
+  {"viewer": "casual 16-yo from Shorts", "click": 7.0, "hook": 7.5, "retention": 6.0, "engagement": 6.5, "share": 5.0, "score": 6.4,
+   "reason": "Death-prophecy hook and 20 s recap land, but the ch9 Karma-resonance + Ohirume-weakness stretch (~3:30-5:00) is lore homework, and after the 'C' answer the 45 s of predictions/release date is an easy exit."},
+  {"viewer": "hardcore manga reader", "click": 6.5, "hook": 7.0, "retention": 7.5, "engagement": 8.0, "share": 6.5, "score": 7.1,
+   "reason": "Logic hole is fixed (Koji only told the futures Momoshiki may hear), 'living future #2', the ch39 claw mark and ch9 resonance are real finds with pages on screen; the 'his hand = Boruto's own hand' twist is clever but a stretch."},
+  {"viewer": "theory lover", "click": 8.0, "hook": 8.0, "retention": 8.0, "engagement": 8.5, "share": 7.5, "score": 8.0,
+   "reason": "Clear open loop (frase del 34) re-hooked mid-video, falsifiable predictions and an A/B/C poll with a 'pinned winner' promise: built to be argued about in comments."},
+  {"viewer": "regular RayXaX/DonTmaui viewer", "click": 6.5, "hook": 7.0, "retention": 6.0, "engagement": 6.0, "share": 5.0, "score": 6.1,
+   "reason": "Title no longer reads as a fake recap, but a 7-sub channel with an AI-cloned voice at 7.5 min still has to beat a trusted 15-min creator; the theory is good, the voice and trust are not there yet."},
+  {"viewer": "lapsed anime fan", "click": 5.5, "hook": 6.5, "retention": 5.0, "engagement": 5.0, "share": 4.5, "score": 5.3,
+   "reason": "Labels help, but Koji, Code, Jura, Momoshiki, Karmas, Ohirume, Mangekyo, Árboles Divinos, sapo de Koji, Sakura and Himawari in 7 min is still too many names; loses them in the Kawaki/Karma section."}
+ ],
+ "fixes": [
+  "Kill the post-payoff drop: the video peaks at 'mi respuesta es la C' and then spends ~50 s on the Momoshiki-hand reinterpretation, three predictions and the release date. Fold the predictions into the poll and end within 20 s of the answer: 'Mis predicciones: Code sale por la marca junto a Himawari, Kawaki tiene a Boruto a tiro y no lo mata, y Sarada paga con su vista. ¿Tú qué dices? A, muere Boruto. B, muere Kawaki. C, nadie. Comenta tu letra; el veinte de diciembre fijo al que acertó.' Drop the 'cada mes / ese día lo explicamos' line.",
+  "Collapse the ch9 Karma-resonance block (3 beats, ~25 s, adds 'Karma', 'sapo de Koji') into one beat for the casual/lapsed viewers: 'En el capítulo nueve, cuando Boruto se acercó a Kawaki, sus marcas empezaron a reaccionar y casi pierde el control. Y en el treinta y nueve... lo llevaron directo con Kawaki.' Also cut the duplicate claw-mark explanation ('Ya lo hizo. Sale de una marca en un árbol...') since the recap already set it up.",
+  "Resolve the hook-vs-answer whiplash in one clean line instead of a 4-sentence reinterpretation. Replace the p.12 closing line with: '¿Entonces Boruto no muere? En el cuarenta, no. Pero Koji dijo que muere por su mano... y esa mano puede ser la suya, con Momoshiki dentro.' This also becomes the open loop for the ch40 follow-up.",
+  "Sharpen the 0:15-0:30 window: the generic 'Quédate hasta el final' and the 'Aquí no resumimos' line burn ~10 s. Merge into one specific promise: 'Hay una línea del capítulo treinta y cuatro que todos los canales leyeron, y nadie entendió. Al final te la pongo en pantalla, y te digo a quién salva. Aquí no resumimos: predecimos.'",
+  "Add a share trigger and fix the thumbnail's stakes: '3er FUTURO' alone is abstract next to competitors' faces. Use '¿MUERE?' in red over Boruto's half with a small '3er FUTURO' tag under Koji's eye, and add one spoken share line after the 'future #2' beat: 'Si tienes un amigo que dice que esto no tiene sentido, mándale este video.' Shareability is the weakest factor for 4 of 5 viewers."
+ ]
+}

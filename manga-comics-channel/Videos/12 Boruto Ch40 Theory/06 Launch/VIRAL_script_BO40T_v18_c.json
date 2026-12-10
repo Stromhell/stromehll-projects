@@ -1,0 +1,62 @@
+{
+ "script": 6.78,
+ "panel": [
+  {
+   "viewer": "casual 16-yo from Shorts",
+   "click": 7,
+   "hook": 7.5,
+   "retention": 6.5,
+   "engagement": 7,
+   "share": 6,
+   "score": 6.8,
+   "reason": "Hook lands in 4 beats and the A/B/C poll is easy, but the lore stretch (Momoshiki body deal, Koji's hidden vision, three futures) is a lot of names for a Shorts kid with a 7.5/10 AI voice."
+  },
+  {
+   "viewer": "hardcore manga reader",
+   "click": 6.5,
+   "hook": 7,
+   "retention": 7.5,
+   "engagement": 7.5,
+   "share": 6,
+   "score": 6.9,
+   "reason": "Quotes match the pages and the ch34 'solo es posible porque ya te conté los dos primeros' angle is fresh, but 'uno donde alguien se salva' overstates Koji, and the ch25 body promise is set up ('Guarda eso, que vuelve') then never paid off."
+  },
+  {
+   "viewer": "theory lover",
+   "click": 7.5,
+   "hook": 8,
+   "retention": 7.5,
+   "engagement": 8,
+   "share": 7,
+   "score": 7.6,
+   "reason": "Three clues + a committed C answer with a real cost (Sarada's eyes) is exactly the format; loses points because Pista 1 (Code's claw mark) and the body-promise setup do not visibly connect in the final answer."
+  },
+  {
+   "viewer": "regular RayXaX/DonTmaui viewer",
+   "click": 6,
+   "hook": 7,
+   "retention": 6.5,
+   "engagement": 6.5,
+   "share": 5.5,
+   "score": 6.3,
+   "reason": "Unknown channel, 5.8 min vs 15-min recaps, cloned voice; the title promises a death and the answer is 'no muere', which this viewer may read as bait."
+  },
+  {
+   "viewer": "lapsed anime fan",
+   "click": 6.5,
+   "hook": 7,
+   "retention": 6.5,
+   "engagement": 6,
+   "share": 5.5,
+   "score": 6.3,
+   "reason": "'¿Boruto muere?' clicks, and context in 10 s helps, but Code/Jura/Momoshiki/Koji/Kawaki/Sarada plus three futures by minute 3 is heavy; the Sarada-blind ending lands emotionally."
+  }
+ ],
+ "fixes": [
+  "1. Pay off the ch25 body promise in the answer, because right now 'Guarda eso, que vuelve' is a broken loop. In the C beat (p.30 ch21) add: 'Y por eso Sarada tiene que pagar: si Jura cae, Momoshiki cobra el cuerpo. Sarada lo frena antes de que cobre.' Or cut 'Guarda eso, que vuelve' and keep the promise only as a stamp.",
+  "2. Stop overclaiming the third future in the hook. Koji never said someone is saved. Change p.9 ch34 to: 'Pero Koji vio un tercer futuro. Completamente diferente. Y nunca le dijo a Boruto cuál es.' That keeps it true for hardcore readers and still opens the loop.",
+  "3. Defuse the 'title is bait' reaction for RayXaX viewers by making the cost bigger than the relief. On the ALGUIEN_PAGA beat lead with the loss: 'Boruto no muere en el cuarenta. Pero alguien paga. Sarada usa lo último de su vista y se queda ciega. Para una Uchiha, eso es peor que morir.' Also change the title to '¿Boruto MUERE en el 40? Koji lo dijo... y alguien tiene que pagar'.",
+  "4. Tie Pista 1 (Code's claw mark) directly to the answer so all three clues visibly converge. On p.35 ch38 say: 'Code sale de la marca que dejó en el treinta y nueve, la pista uno, justo frente a Kawaki. Las marcas reaccionan, la pista dos. Y se junta todo, la pista tres.' Add stamp=PISTAS_1+2+3.",
+  "5. Cut the name load for casual and lapsed viewers by about 15 s. Merge the two ch37 Koji beats into one ('Koji vio a Momoshiki quedarse con Boruto, y no se lo puede decir: lo que oye Boruto, lo oye Momoshiki.'), drop 'Kashin' and 'el villano que se teletransporta', and post a 45 s Short of the 'Nadie leyó el final' ch34 beat that points to the long video, so it reaches viewers beyond the 7 subs."
+ ]
+}

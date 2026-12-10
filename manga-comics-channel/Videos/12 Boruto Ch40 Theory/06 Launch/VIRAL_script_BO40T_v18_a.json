@@ -1,0 +1,22 @@
+{
+ "script": 6.86,
+ "panel": [
+  {"viewer": "casual 16-yo from Shorts", "click": 7.5, "hook": 8.0, "retention": 6.5, "engagement": 6.5, "share": 5.5, "score": 6.8,
+   "reason": "The 4-beat hook lands fast ('Boruto va a morir... lo dijo Koji'), but the context block and the Sarada power block (Mangekyo/Ohirume/ceguera, ~3:40-4:20) still feel like homework, and there is nothing to send a friend except the poll."},
+  {"viewer": "hardcore manga reader", "click": 6.5, "hook": 7.5, "retention": 7.5, "engagement": 8.0, "share": 6.5, "score": 7.2,
+   "reason": "Real finds on real pages (ch39 claw mark, ch9 resonance, ch37 mind-link, full ch34 line), and now there is one answer. But the ch25 body promise ('Guarda eso, que vuelve') is never paid off, and 'Sarada pega a Momoshiki al suelo' skips that this pins Boruto's own body."},
+  {"viewer": "theory lover", "click": 8.0, "hook": 8.0, "retention": 8.0, "engagement": 8.5, "share": 7.5, "score": 8.0,
+   "reason": "Clean structure: 3 numbered clues, a half-payoff at 'LA_MITAD', a falsifiable C answer with a real cost (Uchiha going blind), the prophecy postponed into ch41, and an A/B/C poll with a pin reward. Built to be argued about."},
+  {"viewer": "regular RayXaX/DonTmaui viewer", "click": 7.0, "hook": 7.5, "retention": 6.0, "engagement": 6.5, "share": 5.5, "score": 6.5,
+   "reason": "Packaging competes, but a 7-sub channel with a cloned AI voice (7.5/10) still loses on trust and warmth to a creator they already follow; nothing in the script gives a personal reason to stay with this narrator."},
+  {"viewer": "lapsed anime fan", "click": 6.0, "hook": 7.0, "retention": 5.5, "engagement": 5.5, "share": 5.0, "score": 5.8,
+   "reason": "Fewer names than v17 helps, but Koji, Jura, Code, Momoshiki, Kawaki, Sarada, Naruto, Sakura, Árboles Divinos, Mangekyo and Ohirume (both still spoken aloud) in under 6 min is too much; loses the thread in the Kawaki/ch9 and Sarada sections."}
+ ],
+ "fixes": [
+  "Pay off the planted ch25 promise. Right now 'Guarda eso, que vuelve' never returns, so the setup is dead weight and hardcore viewers will call it out. Use it as the reason the prophecy is postponed. Replace the SE_APLAZA line with: '¿Y la profecía? No se rompe. Se aplaza. Porque acuérdate de la promesa: si cae Jura, Momoshiki se queda con el cuerpo de Boruto. Boruto no puede ganarle a Jura sin perderse a sí mismo. Y la próxima vez, Sarada no va a poder ver.'",
+  "Stop saying Mangekyo and Ohirume aloud; keep them only as stamps. Rewrite: 'Sarada, la hija de Sasuke, despertó un ojo nuevo. Pega al suelo a quien mire. Ya lo hizo con Code.' and 'Sarada, herida y casi ciega, no lo ve. Y si no lo ve, su ojo no sirve.' This is the main lever for the lapsed and casual scores.",
+  "Make the climax literal so it does not read as a plot hole: 'Sarada mira a Boruto, con Momoshiki dentro, y lo pega al suelo con lo último de su vista. Kawaki no tiene que matar a su hermano.' Cut 'Y ojo, es teoría' to just 'Mi teoría.' to keep the pace in the final 60 s.",
+  "Merge the two CTAs into one shareable receipt. Replace the 'pon un dos en los comentarios' beat with: 'O sea, ya estamos en el futuro número dos. Guarda este video: diez de diciembre. Cuando salga el cuarenta, vas a saber quién lo dijo primero.' (stamp=GUARDA_ESTE_VIDEO). End poll: '...Comenta tu letra y mándaselo a quien jura que Kawaki es el villano. Si aciertas y yo no, te fijo en el video del cuarenta.'",
+  "Close the trust gap the script cannot carry alone: record the hook and the 'mi respuesta es la C' beat with the warmest take (or a human), add one personal line after the first beat ('Y yo llevo leyendo Boruto desde el capítulo uno, y es la primera vez que una profecía me da miedo de verdad.'), and publish by ~15 Dec, before ch40 leaks, so the prediction is still live when competitors upload their recaps."
+ ]
+}
