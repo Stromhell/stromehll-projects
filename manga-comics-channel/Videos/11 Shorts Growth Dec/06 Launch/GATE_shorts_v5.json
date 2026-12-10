@@ -1,0 +1,10 @@
+{"gate":"QUALITY-GATE-v3","scored":"2026-12-10T15:20Z","version":"S33-S40 twist Shorts (make_short_v6: low-passed cold bed; fix_endaudio_v9: synth pad end bed, 0.7 s hold + fade, peaks <= -2 dBTP); endings and starts whisper-checked; listen (gemini-3.5-flash) clean except the AI-voice flag (-2, Pushpam 8 Dec)",
+"scores":{
+"S33":{"fact":14,"trend":12,"hook":14,"retention":13,"packaging":13,"technical":13,"value":6,"total":85,"decision":"POST 13 Dec 01:00 UTC","note":"listen 'abrupt start' rejected: shock line in 1st second is a channel rule"},
+"S34":{"fact":14,"trend":12,"hook":14,"retention":13,"packaging":13,"technical":14,"value":6,"total":86,"decision":"POST 12 Dec 15:00 UTC","note":"explosion SFX added (listen HIGH)"},
+"S35":{"fact":14,"trend":12,"hook":14,"retention":13,"packaging":13,"technical":13,"value":6,"total":85,"decision":"POST 14 Dec 01:00 UTC","note":"music swell MEDIUM"},
+"S36":{"fact":14,"trend":12,"hook":13,"retention":13,"packaging":13,"technical":14,"value":6,"total":85,"decision":"POST 13 Dec 20:00 UTC"},
+"S37":{"fact":14,"trend":13,"hook":14,"retention":12,"packaging":13,"technical":14,"value":6,"total":86,"decision":"POST 12 Dec 01:00 UTC"},
+"S38":{"total":0,"decision":"DRAFT (not booked): HIGH listen item, 'Himawari' mispronounced 'Imawari' in the source narration"},
+"S39":{"fact":14,"trend":13,"hook":13,"retention":13,"packaging":13,"technical":14,"value":6,"total":86,"decision":"POST 12 Dec 20:00 UTC (v11, cold frame moved so the hook line is not doubled)"},
+"S40":{"fact":14,"trend":13,"hook":13,"retention":12,"packaging":13,"technical":14,"value":7,"total":86,"decision":"POST 13 Dec 15:00 UTC","note":"Ohirume = epithet of Amaterasu (Nihon Shoki)"}}}
