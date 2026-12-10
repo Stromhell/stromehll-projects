@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Anton';src:url(fonts/Anton-Regular.ttf)}@font-face{font-family:'Gochi Hand';src:url(fonts/GochiHand-Regular.ttf)}@font-face{font-family:'Patrick Hand';src:url(fonts/PatrickHand-Regular.ttf)}
+html,body{margin:0;background:#000;overflow:hidden}svg{display:block}</style></head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg"></svg>
+<span style="font-family:Anton;position:absolute;opacity:0">a</span><span style="font-family:'Gochi Hand';position:absolute;opacity:0">a</span>
+<script src="lib.js"></script><script src="bg.js"></script><script src="scenes.js"></script><script src="scenes2.js"></script><script src="shotlist.js"></script><script src="tests.js"></script><script>window.ART_HAVE=['a_1000', 'a_900', 'a_alone', 'a_back', 'a_bed', 'a_beyond', 'a_breath', 'a_bull_gate', 'a_calfborn', 'a_cant', 'a_carry_final', 'a_carry_final_v2', 'a_children', 'a_choice', 'a_danger', 'a_day10', 'a_day100', 'a_day2', 'a_day200', 'a_day30', 'a_day400', 'a_days', 'a_down', 'a_duck', 'a_eat', 'a_eat4', 'a_except', 'a_fall0', 'a_father', 'a_fest2', 'a_fest_wide', 'a_field_only', 'a_garrick2', 'a_garrick_fence', 'a_garrick_lift', 'a_garrick_night', 'a_garrick_push', 'a_garrick_respect', 'a_gate', 'a_gentle', 'a_gym', 'a_hands', 'a_hero_stone', 'a_knee_fore', 'a_laugh', 'a_lender', 'a_lender_talk', 'a_limp', 'a_looks', 'a_milo', 'a_muscle', 'a_nan_close', 'a_nan_door', 'a_nan_floor', 'a_nan_says', 'a_old', 'a_onearm', 'a_onestep', 'a_paper', 'a_pat', 'a_pebble_night', 'a_rain', 'a_reason', 'a_shake', 'a_shirt', 'a_silence', 'a_silver', 'a_silverbag', 'a_sleep', 'a_sleep4', 'a_slip', 'a_snow_carry', 'a_still', 'a_stone', 'a_stone_pass', 'a_stone_still', 'a_strain_close', 'a_tear', 'a_trader', 'a_trough', 'a_vase', 'a_village_watch', 'a_walk4', 'a_weak', 'a_whistle', 'a_window', 'a_winter', 'a_wrap', 'a_year1', 'a_year2', 'a_year4', 'k002', 'test_barn_v1']</script><script src="art_meta.js"></script><script src="anim.js"></script><script src="art.js"></script>
+<script>
+let FMT='h',TL=null,SH=[];const svg=document.getElementById('s');
+const scr=(nx,ny)=>FMT=='h'?[nx*1920,420+ny*1080]:[420+nx*1080,ny*1920];
+function setup(fmt,tl){FMT=fmt;TL=tl;svg.setAttribute('viewBox',fmt=='h'?'0 420 1920 1080':'420 0 1080 1920');svg.setAttribute('width',fmt=='h'?1920:1080);svg.setAttribute('height',fmt=='h'?1080:1920);
+ SH=applyArt(buildShots(tl));return SH.length}
+function camOf(c){ // [fx,fy,z, (v: fx,fy,z)]
+ if(FMT=='v')return c.length>3?[c[3],c[4],Math.max(1,c[5])]:[c[0],c[1]-30,Math.max(1,c[2]*1.15)];return c}
+function frame(sh,lt){if(sh.art)return artFrame(sh,lt);const p=cl(lt/sh.dur),a=camOf(sh.c0),b=camOf(sh.c1||sh.c0),e=sh.lin?p:ez(p);let fx=lerp(a[0],b[0],e),fy=lerp(a[1],b[1],e),z=lerp(a[2],b[2],e);
+ if(sh.shake){const k=sh.shake(p,lt);fx+=(rnd(Math.floor(lt*25))-.5)*k;fy+=(rnd(Math.floor(lt*25)+9)-.5)*k}
+ const hw=(FMT=='h'?960:540)/z,hh=(FMT=='h'?540:960)/z;fx=cl(fx,X0+hw,X1-hw);fy=cl(fy,hh,1920-hh);
+ let s=vignette()+G(`translate(960,960) scale(${z.toFixed(4)}) translate(${(-fx).toFixed(2)},${(-fy).toFixed(2)})`,sh.draw(p,lt,sh));
+ const [x0,y0]=scr(0,0),w=FMT=='h'?1920:1080,h=FMT=='h'?1080:1920;
+ if(!sh.novig)s+=`<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="url(#vg)"/>`;
+ if(sh.ov)s+=sh.ov(p,lt,sh);
+ if(sh.flash){const f=sh.flash(p,lt);if(f>0)s+=`<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#fff" opacity="${f.toFixed(2)}"/>`}
+ if(sh.fadeIn){const f=1-cl(lt/sh.fadeIn);if(f>0)s+=`<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#000" opacity="${f.toFixed(2)}"/>`}
+ if(sh.fadeOut){const f=cl((lt-(sh.dur-sh.fadeOut))/sh.fadeOut);if(f>0)s+=`<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#000" opacity="${f.toFixed(2)}"/>`}
+ return s}
+let li=0;function render(t){if(li>=SH.length||SH[li].t0>t)li=0;while(li<SH.length-1&&SH[li+1].t0<=t)li++;const sh=SH[li];svg.innerHTML=frame(sh,t-sh.t0);return li}
+function test(fmt,sh,lt){FMT=fmt;svg.setAttribute('viewBox',fmt=='h'?'0 420 1920 1080':'420 0 1080 1920');svg.setAttribute('width',fmt=='h'?1920:1080);svg.setAttribute('height',fmt=='h'?1080:1920);svg.innerHTML=frame(sh,lt)}
+</script></body></html>

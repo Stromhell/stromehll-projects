@@ -17,3 +17,11 @@ Drive: AI/Stormi Explain Everything/What If Calf Bull 10 min (AI anime)/Renders
 - Ambience: bigsoundbank.com. Sound effects: synthesised in-house (sfxlib.py).
 - v4: softer grid on the x-ray inserts. v5: wind bed lifted under the "Silence" beat (mix_v4.wav).
 - QA v5: 16:9 machine checks pass; 9:16 flags only the moving scanner line on three x-ray inserts (by design). Listening: no high-severity notes.
+
+## v6 (10 Dec 2026): animated stills + clean voice
+- what-if-calf-bull-10min_16x9_v6.mp4 (366 MB), what-if-calf-bull-10min_9x16_v6.mp4 (238 MB), on Drive in Renders.
+- Every painting now runs through the in-house 2.5D engine (tools/still-animator): depth parallax camera, subject layer
+  with breathing, walk bob and leg stride on twos, blinks, wind, rim light, light rays, bloom, crash zooms.
+- Voice: all 248 lines voice-converted to the denoised reference (tools/pushpam-voice-denoise), mixed with no room tone,
+  echo or compressor (mix_v5.wav). Dry stem PESQ 2.02 -> 3.08. Line 46_3 uses the RNNoise route (VC slurred it).
+- Limit: no new drawn poses; real acting needs painted key poses swapped on threes.
