@@ -1,0 +1,70 @@
+# Boruto Two Blue Vortex: teorías del capítulo 40 - Stormi Knows Anime, español LatAm v13 (10 Dec 2026)
+# v13 = rework after video panel 4.93: every claim shown with its page (ch25, 29, 31, 34, 36, 37, 38, 39), Spanish caption cards over English balloons (cap=/who=),
+# no visual longer than ~4 s (builder splits), each AI art used once, no made-up odds, 7-8 min with a re-hook every ~60 s, open loop "el tercer futuro".
+# Format: PAGE | options | narration. ch=NN (default 39). c=x,y,w,h crop. ai=art file. cap=Spanish translation of the balloon, who=speaker.
+# Voice: Chatterbox Multilingual (ES ref LibriVox PD). Facts checked against the real pages 10 Dec. Theories labelled as theories.
+@ Gancho
+12 | bg=speed:#e3262e punch c=0.57,0.46,0.35,0.48 cap=Jura_vuelve_aquí._Y_Boruto..._muere_por_su_mano. who=KOJI | Koji Kashin, el que ve el futuro, lo dijo en el treinta y nueve. Jura vuelve. Y Boruto muere en sus manos.
+41 | bg=black punch c=0.12,0.6,0.35,0.3 stamp=¡MARCA_DE_CODE! | Y en la última página, justo donde Boruto se teletransporta, aparece esto. Una marca de garra de Code.
+25 | ch=36 bg=aura:#7a3cff c=0.03,0.7,0.94,0.25 cap=Jura_aparece_en_todos_los_futuros._Y_en_la_mayoría..._Kawaki_muere. who=KOJI | Pero hay algo peor. En el treinta y seis, Koji dice que Jura aparece en todos los futuros. Y que en la mayoría, el que muere es Kawaki.
+9 | ch=34 bg=speed:#2b4cff punch c=0.54,0.52,0.42,0.44 cap=Y_el_tercero..._es_algo_completamente_diferente. who=KOJI stamp=EL_TERCER_FUTURO | Y en el treinta y cuatro habló de un tercer futuro. Uno que nunca explicó.
+1 | ai=jura_shadow.png bg=black gif=anime-suspicious_1 | Hoy te doy mi teoría de cuál es, con pruebas, página por página. Quédate al final, porque la última pista cambia todo.
+@ Contexto rápido
+8 | ch=38 bg=speed c=0.32,0.06,0.59,0.42 stamp=BORUTO:_FUGITIVO | Contexto rápido. Para el mundo, Boruto mató a Naruto. Mentira. Naruto y Hinata están sellados, pero vivos.
+35 | ch=38 bg=aura:#7a3cff c=0.45,0.38,0.44,0.56 stamp=MOMOSHIKI:_DENTRO_DE_BORUTO | Y dentro de Boruto vive Momoshiki, un dios alienígena que quiere su cuerpo. Y se ríe de todo.
+11 | bg=paper c=0.45,0.04,0.5,0.4 cap=Quiero_que_curen_a_Sarada._Teletranspórtate_cerca_de_Himawari. who=BORUTO | En el treinta y nueve, Boruto rescata a Sarada de Jura, y se teletransporta a donde está Himawari, para curarla.
+5 | bg=aura:#7a3cff c=0.09,0.43,0.27,0.52 stamp=KAWAKI:_HERMANO_ADOPTIVO | Problema. Con Himawari está Kawaki. Su hermano adoptivo. El que juró matarlo.
+@ Prueba 1: las marcas de Code
+33 | ch=36 bg=paper c=0.45,0.56,0.51,0.26 cap=Code_dejó_marcas_de_garra_por_toda_la_aldea._Puede_aparecer_cuando_quiera. who=BORUTO | Primero, las marcas de Code. Boruto se lo explicó a Sarada: Code dejó marcas de garra por toda la aldea, y puede aparecer cuando quiera.
+35 | ch=34 bg=black c=0.08,0.06,0.88,0.2 stamp=EL_OJO_DE_CODE | Mira el treinta y cuatro. Una marca en un árbol. Y de repente, un ojo.
+36 | ch=34 bg=speed:#e3262e punch c=0.05,0.06,0.9,0.75 gif=anime-scared_1 | Code sale de la marca directo a atacar a Boruto. Sin aviso. Como un susto de Five Nights at Freddy's.
+40 | ch=36 bg=black c=0.0,0.05,0.85,0.48 cap=Lo_siento._Ya_es_tarde. who=CODE | Y en el treinta y seis, así atrapa a Sarada. Ya es tarde.
+41 | bg=black c=0.09,0.06,0.86,0.34 gif=anime-gasp_1 | Entonces, si hay una marca de Code justo donde Boruto desaparece, Code puede seguirlo. Directo a donde Sarada está herida.
+@ Prueba 2: Koji ya lo predijo
+7 | ch=34 bg=paper c=0.42,0.18,0.55,0.38 cap=Casi_puedo_garantizar_que_Code_va_a_aparecer. who=KOJI | Ahora lo que casi nadie notó. En el treinta y cuatro, Koji le cuenta a Boruto lo que vio del futuro.
+7 | ch=34 bg=halftone:#2b4cff c=0.03,0.56,0.3,0.4 cap=Hay_tres_grandes_resultados. who=KOJI stamp=3_FUTUROS | Tres resultados posibles.
+8 | ch=34 bg=black c=0.05,0.06,0.9,0.18 cap=El_primero..._lo_matas. who=KOJI | Uno. Boruto mata a Code.
+8 | ch=34 bg=black c=0.05,0.26,0.43,0.33 cap=El_segundo..._Code_huye,_porque_sabe_que_no_puede_ganarte. who=KOJI | Dos. Code huye, porque sabe que no le puede ganar.
+8 | ch=34 bg=speed:#e3262e punch c=0.36,0.63,0.58,0.33 cap=Y_después..._va_por_Sarada. who=KOJI stamp=VA_POR_SARADA | Y después, va por Sarada.
+9 | ch=34 bg=paper c=0.63,0.05,0.34,0.46 cap=La_llevará_a_los_Árboles_Divinos,_como_carnada_para_atraerte. who=KOJI | La lleva con los Árboles Divinos, como carnada para atraer a Boruto.
+12 | ch=37 bg=aura:#e3262e punch c=0.02,0.05,0.66,0.49 cap=Además_de_ser_hija_de_Sasuke..._es_la_mayor_debilidad_de_Boruto. who=CODE gif=plot-twist-anime_1 | Y adivina qué. Eso ya pasó. En el treinta y siete, Code le entrega a Sarada a los Árboles. La mayor debilidad de Boruto, dice.
+33 | ch=36 bg=paper c=0.25,0.23,0.37,0.32 cap=Sarada,_quiero_que_dejes_que_te_capture. who=BORUTO | Y Boruto hasta lo convirtió en plan. Le pidió a Sarada que se dejara capturar.
+1 | ai=two_futures.png bg=halftone:#7a3cff | O sea, estamos viviendo el futuro número dos.
+9 | ch=34 bg=speed:#2b4cff punch c=0.54,0.52,0.42,0.44 cap=...y_solo_es_posible_porque_ya_te_conté_los_dos_primeros. who=KOJI | Y el tercero es algo completamente diferente. Solo es posible porque Boruto ya conoce los dos primeros. Guarda eso, que al final vuelve.
+@ Prueba 3: el trato con Momoshiki
+6 | ch=38 bg=speed:#e3262e punch c=0.43,0.71,0.42,0.23 cap=...matar_a_Boruto_de_verdad. who=KAWAKI gif=anime-betrayal_2 | Ahora Kawaki. En el treinta y ocho se lo dice a Naruto. Esta vez voy a matar a Boruto de verdad.
+6 | bg=black c=0.05,0.06,0.86,0.22 cap=Si_ese_maldito_Momoshiki_sale,_se_acabó_el_trato. who=KAWAKI | Pero en el treinta y nueve le pone una condición. Si Momoshiki sale, se acabó el trato.
+40 | ch=25 bg=aura:#7a3cff punch c=0.05,0.06,0.9,0.68 cap=Si_logramos_derrotar_a_Jura..._te_daré_mi_cuerpo. who=BORUTO stamp=¿¡QUÉ!? | Y aquí viene la bomba que muchos olvidaron. Capítulo veinticinco. Boruto hace un trato con Momoshiki. Si derrotan a Jura, le da su cuerpo.
+40 | ch=25 bg=black c=0.05,0.77,0.9,0.2 gif=anime-sigh_1 | Su cuerpo. Entero. Ni Fausto firmó algo tan malo.
+4 | ch=29 bg=aura:#7a3cff c=0.55,0.06,0.42,0.55 cap=Cuando_acabemos_con_los_Árboles..._¿Kawaki_vendrá_a_matarme? who=MOMOSHIKI | Y Momoshiki ya lo pensó. Cuando caigan los Árboles, Kawaki vendrá a matarlo.
+4 | ch=29 bg=speed:#e3262e punch c=0.05,0.06,0.38,0.55 cap=En_cuanto_sea_libre..._me_deshago_de_Kawaki_en_un_parpadeo. who=MOMOSHIKI stamp=KAWAKI_EN_PELIGRO | Su respuesta. En cuanto sea libre, se deshace de Kawaki en un parpadeo.
+1 | ai=kawaki_choice.png bg=aura:#7a3cff | Ahora todo encaja. Koji ve a Kawaki morir en casi todos los futuros. Y Momoshiki ya prometió matarlo.
+34 | ch=38 bg=paper c=0.06,0.7,0.85,0.24 cap=No_quería_que_él_lo_escuchara. who=KOJI | Y Koji ya lo advirtió. Hay una alta posibilidad de que Momoshiki vuelva a tomar a Boruto. Por eso no quería que él escuchara.
+@ Prueba 4: Jura y Kawaki
+41 | ch=12 bg=speed:#e3262e punch c=0.03,0.04,0.58,0.88 cap=Ohtsutsuki_Boruto,_ya_lo_decidí..._tienes_que_morir. who=JURA stamp=JURA | ¿Y Jura? En el doce lo decidió. Boruto tiene que morir. Y en el treinta y nueve, Boruto le quitó a Sarada en su propia guarida, y escapó.
+32 | ch=24 bg=black c=0.02,0.7,0.96,0.24 cap=No_te_confundas._Vas_a_morir_por_mi_mano._Lo_juro. who=KAWAKI | Y Kawaki también tiene cuentas con Jura. En el veinticuatro se lo juró. Vas a morir por mi mano.
+41 | ch=12 bg=aura:#e3262e c=0.03,0.55,0.58,0.38 gif=anime-popcorn_1 | Todos quieren matar a alguien, y van a terminar en el mismo lugar. Y Koji ya dijo que Jura aparece en todos los futuros.
+@ Prueba 5: Sarada, la única que puede frenarlo
+30 | ch=21 bg=stars c=0.1,0.03,0.85,0.95 stamp=OHIRUME | ¿Quién puede frenar a un dios? Sarada. Su Mangekyo, Ohirume, crea gravedad.
+27 | bg=black punch c=0.09,0.06,0.86,0.15 cap=¿Qué_fuerza_gravitacional_es_esta? | En el treinta y nueve dejó a Code pegado al suelo.
+16 | ch=38 bg=black c=0.06,0.73,0.85,0.21 stamp=HIDARI:_EL_ÁRBOL_DE_SASUKE | Y hasta Hidari, el Árbol Divino que nació de Sasuke, la protegió de Code. Suegro del año.
+19 | ch=31 bg=paper c=0.03,0.04,0.95,0.2 cap=Solo_puede_afectar_objetos_que_puedo_ver_con_mis_propios_ojos. who=SARADA stamp=PERO... | Pero Ohirume tiene una debilidad. Sarada lo dijo en el treinta y uno. Solo afecta lo que puede ver con sus propios ojos.
+19 | ch=34 bg=paper c=0.0,0.03,0.6,0.36 cap=Tu_vista_empeoró_mucho. who=SAKURA | Y en el treinta y cuatro, Sakura le advierte. Su vista empeora cada vez que lo usa.
+19 | ch=34 bg=black punch c=0.0,0.44,0.3,0.54 cap=...vas_a_quedar_completamente_ciega. who=SAKURA gif=anime-dramatic-cry_1 | Si sigue, se queda ciega.
+1 | ai=sarada_eye.png bg=halftone:#e3262e | Ahora junta todo. Code aparece por la espalda, desde una marca. Sarada, herida y casi ciega, no lo ve. Y si no lo ve, Ohirume no sirve.
+@ Mi teoría: el tercer futuro
+1 | ai=hidari_split.png bg=speed:#e3262e stamp=MI_TEORÍA | Mi teoría del tercer futuro. Es una teoría, ojo. Code ataca a Sarada donde está Himawari.
+36 | ch=38 bg=paper c=0.06,0.55,0.62,0.39 cap=Sigue_tu_corazón. who=KOJI | Boruto la protege con todo, como Koji le dijo. Sigue tu corazón. Y eso es justo lo que Momoshiki estaba esperando.
+35 | ch=38 bg=aura:#7a3cff punch c=0.55,0.45,0.35,0.4 gif=anime-scared_2 | Momoshiki despierta. Y lo primero que ve, es a Kawaki.
+6 | ch=38 bg=black c=0.05,0.51,0.43,0.43 | Kawaki tiene que cumplir su palabra, y matar a su hermano. Y Momoshiki prometió matarlo primero. Uno de los dos cae.
+25 | ch=36 bg=black c=0.42,0.05,0.55,0.62 cap=Puedo_decir_con_total_certeza... who=KOJI | Por eso Koji ve a Kawaki morir en casi todos los futuros.
+30 | ch=21 bg=speed:#e3262e punch c=0.35,0.05,0.4,0.25 stamp=SARADA | Y el tercer futuro, para mí, es este. Sarada no pelea contra Code. Pelea contra Momoshiki. Lo pega al suelo antes de que alguien muera.
+12 | bg=aura:#2b4cff c=0.05,0.16,0.48,0.27 cap=La_presciencia_me_mostró_dos_tipos_de_futuros. who=KOJI | Por eso Koji solo veía dos futuros. El tercero no depende de Boruto. Depende de ella.
+@ Mis 3 predicciones para el 40
+41 | bg=speed:#e3262e c=0.0,0.55,1.0,0.43 stamp=PREDICCIÓN_1 | Mis tres predicciones para el cuarenta. Uno. Code aparece donde está Himawari, gracias a esa marca.
+5 | bg=aura:#7a3cff c=0.05,0.1,0.6,0.35 stamp=PREDICCIÓN_2 | Dos. Kawaki tiene que elegir entre su promesa a Naruto, y su hermano.
+19 | ch=31 bg=black punch c=0.25,0.04,0.45,0.2 stamp=PREDICCIÓN_3 | Tres. Sarada usa Ohirume, aunque le cueste la vista.
+19 | bg=black c=0.38,0.57,0.56,0.37 gif=anime-popcorn_2 | El cuarenta debería salir alrededor del veinte de diciembre, si sigue su ritmo de cada mes. Ese día lo explicamos completo.
+@ Tu turno
+8 | ch=34 bg=paper c=0.05,0.63,0.9,0.33 | Ahora tú. ¿Cuál es el tercer futuro? ¿Kawaki mata a Boruto, Momoshiki mata a Kawaki, o Sarada los salva a los dos? Escríbelo en los comentarios.
+7 | ch=34 bg=paper c=0.03,0.05,0.42,0.5 gif=anime-brother-hug_2 | Y suscríbete, para ver quién acertó cuando salga el cuarenta.

@@ -1,0 +1,62 @@
+{
+ "script": 5.88,
+ "panel": [
+  {
+   "viewer": "1 casual 16-yo (via Shorts)",
+   "click": 6.5,
+   "hook": 6.5,
+   "retention": 5.5,
+   "engagement": 5.0,
+   "share": 4.5,
+   "score": 5.6,
+   "reason": "Hook has a real quote on screen, but the first 30 s throws 3 chapter numbers (39, 36, 34) at him and a cloned voice at 7.5/10; he leaves around minute 2 when the Momoshiki and Kawaki deal setup starts"
+  },
+  {
+   "viewer": "2 hardcore manga reader",
+   "click": 6.0,
+   "hook": 7.0,
+   "retention": 7.0,
+   "engagement": 7.5,
+   "share": 5.0,
+   "score": 6.5,
+   "reason": "Real page proof and the ch25/ch29 Momoshiki callback are strong, but the payoff contradicts Koji: the third future 'only exists because Boruto knows the first two', yet the video says 'no depende de Boruto'. He comments to correct it, but that is not praise"
+  },
+  {
+   "viewer": "3 theory lover",
+   "click": 7.0,
+   "hook": 7.5,
+   "retention": 7.5,
+   "engagement": 7.5,
+   "share": 6.0,
+   "score": 7.1,
+   "reason": "Best-fit viewer. 'Tercer futuro' is a good loop and the evidence chain (Code marks -> Sarada -> Momoshiki -> Kawaki) builds. The final theory (Sarada pins Momoshiki) feels small next to the promise 'la última pista cambia todo'"
+  },
+  {
+   "viewer": "4 regular RayXaX/DonTmaui viewer",
+   "click": 5.5,
+   "hook": 6.5,
+   "retention": 6.0,
+   "engagement": 5.5,
+   "share": 4.5,
+   "score": 5.6,
+   "reason": "The title format and '¿MUERE?' thumb look like 20 other ch40 videos from channels he already trusts. At 6.8 min with an AI voice it seems thin next to their 15-min breakdowns. Nothing exclusive to share"
+  },
+  {
+   "viewer": "5 lapsed anime fan",
+   "click": 5.0,
+   "hook": 5.5,
+   "retention": 5.0,
+   "engagement": 4.0,
+   "share": 3.5,
+   "score": 4.6,
+   "reason": "The quick context (Naruto sealed, Momoshiki inside Boruto) helps, but there are too many names (Koji, Code, Jura, Hidari, Ohirume, Árboles Divinos) by minute 3. He doesn't know why he should care about Kawaki"
+  }
+ ],
+ "fixes": [
+  "HOOK (0-30 s): cut the chapter numbers out of the first 3 lines and lead with stakes. Rewrite L1: 'Boruto va a morir. No lo digo yo: lo dijo el único personaje que puede ver el futuro.' L3: 'Y hay algo peor: en casi todos los futuros que vio, el que muere es Kawaki.' L4: 'Pero vio un tercer futuro. Uno que nunca explicó... y creo que ya sé cuál es.' Move the chapter numbers into an on-screen chip (CAP. 39 / CAP. 36) instead of saying them aloud.",
+  "FIX THE PAYOFF CONTRADICTION: Koji says the third future is only possible because Boruto knows the first two, so it MUST depend on Boruto. Replace 'El tercero no depende de Boruto. Depende de ella.' with: 'El tercer futuro existe porque Boruto ya sabe los otros dos. Sabe que Code va por Sarada. Así que esta vez no la usa de carnada: confía en ella. Y Sarada es la que frena a Momoshiki antes de que Kawaki tenga que matar a su hermano.' Also cut 'Por eso Koji solo veía dos futuros' (it contradicts the '3 resultados' card). Hardcore viewers will flag this.",
+  "PACKAGING: the title is too long and the 'Koji ya vio...' part is cut off on mobile. Use 'BORUTO 40: el TERCER FUTURO que Koji escondió (alguien MUERE)' or 'BORUTO 40: Kawaki MUERE en casi todos los futuros... menos en UNO'. Thumbnail: split face Boruto (karma) vs Kawaki, with Sarada's Mangekyo small in the corner, text '3er FUTURO' in place of the generic '¿MUERE?' that every competitor uses. Make 2 variants for YouTube Test & Compare.",
+  "DELIVER THE PROMISED 'ÚLTIMA PISTA': the hook promises 'la última pista cambia todo', but the ending gives predictions. Put one concrete reveal right before the predictions, for example the ch34 crop 'solo es posible porque ya te conté los dos primeros' + stamp=LA_CLAVE: 'Esta es la pista. Koji no le contó el futuro a Boruto para avisarle. Se lo contó para CREAR el tercero.' Also add a re-hook near 3:00 ('Y aquí es donde todo se rompe...') and merge the thin 'Prueba 4: Jura y Kawaki' (3 lines) into Prueba 3 to remove a soft spot.",
+  "ENGAGEMENT AND TONE: ask the A/B/C comment question at the midpoint too ('Comenta A si crees que Kawaki mata a Boruto, B si Momoshiki mata a Kawaki, C si Sarada los salva'), pin it, and post it as a Community poll. Cut the off-tone Five Nights at Freddy's joke ('Sin aviso. Aparece de la nada, como si siempre hubiera estado ahí.'). Cut 2-3 Shorts (the Momoshiki body deal and Sarada going blind) and post them before ch40 drops, linking to this video. For the voice, render the hook and theory sections with more emotional exaggeration/pauses to get past the 7.5 naturalness."
+ ]
+}

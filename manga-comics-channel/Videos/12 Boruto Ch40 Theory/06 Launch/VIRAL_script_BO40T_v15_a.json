@@ -1,0 +1,22 @@
+{
+ "script": 6.38,
+ "panel": [
+  {"viewer": "casual 16-yo from Shorts", "click": 6.5, "hook": 7.5, "retention": 6.0, "engagement": 6.0, "share": 5.0, "score": 6.2,
+   "reason": "'Boruto va a morir' plus the frase-del-34 tease hooks hard, but the Koji/Shikamaru and Ohirume-weakness stretches (3:30-4:40) feel like lore homework before the payoff."},
+  {"viewer": "hardcore manga reader", "click": 6.5, "hook": 7.0, "retention": 7.0, "engagement": 7.5, "share": 6.0, "score": 6.8,
+   "reason": "Page-backed quotes, the 'we are living future #2' catch and the Code claw-mark on ch39 are good finds, but the payoff contradicts the script's own rule (Boruto knows = Momoshiki knows), so 'told him to create the third future' does not hold."},
+  {"viewer": "theory lover", "click": 7.5, "hook": 8.0, "retention": 7.5, "engagement": 8.5, "share": 7.0, "score": 7.7,
+   "reason": "Escalating loop (Boruto dies, Kawaki dies, third future), the Momoshiki's-hand reinterpretation and the A/B/C poll are exactly what this viewer comments on; predictions are falsifiable."},
+  {"viewer": "regular RayXaX/DonTmaui viewer", "click": 6.0, "hook": 7.0, "retention": 6.0, "engagement": 6.0, "share": 5.0, "score": 6.0,
+   "reason": "Title 'BORUTO 40' reads like a recap of a chapter that is not out; vs a trusted 15-min creator, a 7-sub AI-voiced 6.5-min theory gives them less reason to click or stay."},
+  {"viewer": "lapsed anime fan", "click": 5.0, "hook": 6.5, "retention": 5.0, "engagement": 5.0, "share": 4.5, "score": 5.2,
+   "reason": "Hook is clear, but Koji, Code, Momoshiki, Jura, Ohirume, claw marks, Shikamaru, Sakura and Himawari within 6 min loses them around the Kawaki-promise section."}
+ ],
+ "fixes": [
+  "Fix the payoff's logic hole (the script says 'Todo lo que sabe Boruto, lo sabe Momoshiki', then says Koji told Boruto the futures to create the third one). Replace the line on p.34 with: 'Fíjate. Koji le contó a Boruto los dos futuros que Momoshiki podía escuchar sin problema. El tercero, el que depende de Sarada, no se lo dijo a nadie. Por eso funciona.' Then the payoff stands up for hardcore readers.",
+  "Pay off the 0:20 tease sooner and re-hook it in the middle. Around 2:30, before the Kawaki section, add: 'Y la frase del treinta y cuatro, ya casi. Pero primero tienes que ver por qué Kawaki muere en casi todos los futuros.' On the LA CLAVE beat, say plainly why channels missed it: 'Todos se quedaron con los dos futuros. Nadie leyó la última frase: el tercero solo existe porque Boruto ya conoce los otros dos.'",
+  "Cut lore to kill the 3:30-4:40 dip (lapsed and casual viewers). Drop the Shikamaru framing ('Se lo dijo a Shikamaru, no a él' becomes 'Koji vio un futuro donde Momoshiki toma el cuerpo de Boruto, y todo se va al infierno.'), cut 'Ya lo hizo antes. Sale de una marca, y ataca. Sin aviso.', and merge the two Sakura beats: 'Y Sakura ya se lo advirtió: si sigue usándolo, se queda ciega.' Saves ~15 s.",
+  "Repackage the title so it does not promise a chapter-40 recap. Use: '¿Boruto MUERE en el 40? El TERCER FUTURO que Koji escondió' and on the thumbnail swap '3er FUTURO' for '¿MUERE?' in red over Boruto's half, keeping Koji's eye. It answers the RayXaX viewer's 'why this and not a recap' and matches the hook line word for word.",
+  "Polish the clunky VO lines that the AI voice will flatten: 'Que le prometió a Naruto. Esta vez voy a matar a Boruto de verdad.' becomes 'Se lo juró a Naruto: esta vez, voy a matar a Boruto de verdad.'; 'La lleva con los Árboles Divinos' becomes 'La entrega a los Árboles Divinos'; and close with one line instead of two: 'Comenta tu letra y suscríbete: el veinte de diciembre fijo el comentario del que acertó.'"
+ ]
+}

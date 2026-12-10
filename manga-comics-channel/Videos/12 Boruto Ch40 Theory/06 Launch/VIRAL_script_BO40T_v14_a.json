@@ -1,0 +1,62 @@
+{
+ "script": 6.06,
+ "panel": [
+  {
+   "viewer": "casual 16-yo from Shorts",
+   "click": 6.5,
+   "hook": 7.0,
+   "retention": 5.5,
+   "engagement": 5.5,
+   "share": 4.5,
+   "score": 5.8,
+   "reason": "Strong 'Boruto va a morir' opener, but 0:25-0:50 context dump and the Koji/Shikamaru stretch feel like homework; the Boruto-death hook is never really paid off."
+  },
+  {
+   "viewer": "hardcore manga reader",
+   "click": 6.5,
+   "hook": 7.0,
+   "retention": 6.5,
+   "engagement": 7.0,
+   "share": 5.5,
+   "score": 6.5,
+   "reason": "Accurate page-backed quotes and the futuro #2 = ch.37 link is a real catch, but most beats are recap they already know and the theory leans on a loose reading of Koji's 'third future' line."
+  },
+  {
+   "viewer": "theory lover",
+   "click": 7.5,
+   "hook": 7.5,
+   "retention": 7.5,
+   "engagement": 8.0,
+   "share": 6.5,
+   "score": 7.4,
+   "reason": "Clear three-futures framework, LA CLAVE payoff and A/B/C poll are exactly what they want; payoff is a bit convoluted and Prediction 2 is too vague to argue about."
+  },
+  {
+   "viewer": "regular RayXaX/DonTmaui viewer",
+   "click": 6.0,
+   "hook": 6.5,
+   "retention": 6.0,
+   "engagement": 5.5,
+   "share": 4.5,
+   "score": 5.7,
+   "reason": "Title/thumb compete but a 7-sub channel with an AI voice loses the click vs trusted creators; 6 min theory with no new chapter is less than they get elsewhere."
+  },
+  {
+   "viewer": "lapsed anime fan",
+   "click": 5.0,
+   "hook": 6.0,
+   "retention": 5.0,
+   "engagement": 4.5,
+   "share": 4.0,
+   "score": 4.9,
+   "reason": "Hook works, but fugitive/Momoshiki/Code marks/Ohirume/Hidari is too much lore in 6 min; loses them by the Kawaki-promise section."
+  }
+ ],
+ "fixes": [
+  "Close the hook's main open loop. The video opens with 'Boruto va a morir' (Koji, ch.39) but the payoff only resolves Kawaki's death and ends on a vague Jura question. Before the predictions, add a dedicated payoff beat: 'Y la profecía del inicio. Koji dijo que Boruto muere por su mano. Mi teoría: no es la mano de Jura. Es la de Momoshiki, usando el cuerpo de Boruto. Por eso el trato tiene que morir antes.' Then make the theory section build toward that line.",
+  "Fix the poll so it matches the hook and title ('alguien MUERE'). Replace the CTA with: 'Ahora tú. A: muere Boruto. B: muere Kawaki. C: no muere nadie, porque Sarada lo impide. Comenta tu letra, y el veinte de diciembre fijo el comentario del que acertó.' Make Prediction 2 falsifiable: 'Dos. Kawaki tiene a Boruto a tiro, y no lo mata.'",
+  "Cut the 0:25-0:50 context dump and the dead-air hook line. Replace 'Y creo que sé por qué lo escondió. Te lo muestro con las páginas, una por una.' with 'Y al final te enseño la frase exacta donde Koji lo admite.' Fold the fugitive/Naruto-sealed sentence into one stamp-only visual with no narration, so the Momoshiki body-deal bomb lands by ~0:30.",
+  "Add re-hooks at the two slowest stretches. Before 'Por qué Kawaki muere' (~2:15): 'Y aquí viene lo que nadie está diciendo de Kawaki.' Before 'Lo que Koji le esconde' (~3:15): 'Guarda esto, porque en un minuto te enseño la frase de Koji que cambia todo.' Merge the two Kawaki oath lines (to Naruto and to Jura) into one beat to cut ~8 s of recap.",
+  "Sharpen the packaging for a 7-sub channel. Use a title that names the stakes instead of 'alguien MUERE': 'BORUTO 40: Koji ESCONDIÓ el 3er FUTURO (¿muere KAWAKI?)'. Cut the thumbnail to two elements: Kawaki's face plus Koji's glowing eye, with text '3er FUTURO'. Drop the Sarada corner, since four elements is unreadable on mobile. Also cut a 30-40 s Short from the 'estamos viviendo el futuro número dos' beat as a feeder."
+ ]
+}
