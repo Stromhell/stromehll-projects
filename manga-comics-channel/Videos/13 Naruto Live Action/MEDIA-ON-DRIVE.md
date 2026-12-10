@@ -1,0 +1,1 @@
+Big media (renders NLA_ES_v11/v12b.mp4, Shorts mp4s, VO wavs in 05 Production/voice_es + voice_cbx, music bed) are kept out of git (size) and live on Drive: AI/Stormi Knows Anime/13 Naruto Live Action (same folder structure).
