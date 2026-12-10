@@ -36,3 +36,11 @@ Pushpam: remove the dust-particle orange effects from the backgrounds; and "it l
 
 ## v4 (10 Dec 2026): PNG stills only
 Pushpam: "don't give mp4, just give png". Page `storyboard/site_v4/` shows the v3 still frames again (no video). The 20 full-size PNGs are in `storyboard/frames_png_v4/` and `storyboard/s7_frames_v4_png.zip`. v3 motion clips are kept but not shown.
+
+
+## v5 (10 Dec 2026): client Slides format + more frames (29)
+Pushpam sent the client's deck (Slides 1rvvbeYjtDT_u0GGc24JZLMMaD_iOMKDojB080q614Yw, view-only for us) and asked for the storyboard in that format, then "add more frame".
+- 9 in-between frames (f01a, f03a, f06a, f08a, f09a, f13a, f14a, f17a, f18a) show the scene while it builds: `node build/inbetween_v1.js /abs/frames_v3 IDS --still 0.75` -> `frames_v3/inbetween/`, copied into `build/frames_v5/` with the 20 key frames; text in `build/scenes_v5.json`.
+- Client format: `python3 build/fill_client_template_s7_v1.py TEMPLATE.pptx OUT.pptx build/scenes_v5.json build/frames_v5` -> `client-deck/s7_client_format_v5.pptx/.pdf` (v4 = 20 frames). Uploaded with conversion as Google Slides in Drive Script 7/02 Storyboard.
+- PNG pack: `frames_png_v5/` + `s7_frames_v5_png.zip`. Page: `build/page_v5.py` -> `site_v5/`.
+- Attention simulation: 29 of 29 pass, lowest 8.50 (f09a), mean 9.19. In-between frames use their key frame's focal boxes.
