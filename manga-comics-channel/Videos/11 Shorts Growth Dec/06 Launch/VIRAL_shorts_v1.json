@@ -1,0 +1,14 @@
+{"gate":"QUALITY-GATE-v5 Shorts virality & engagement (>8.0 to post)","scored":"2026-12-10T19:05Z","method":"5-viewer LatAm panel simulation (casual Shorts viewer 16, hardcore manga reader, theory lover, RayXaX/DonTmaui viewer, lapsed fan); weights hook 25, retention 25, click-through to full video 25, engagement 15, share 10. Judgement-based, harsh. CTA now spoken 'Mira el video completo en el canal' (fix_endaudio_v10).",
+"shorts":{
+"S33":{"score":8.2,"why":"twist + emotional last line ('al infierno con él') is shareable; whole Upper Moon 6 arc left for the full video","decision":"POST"},
+"S34":{"score":8.4,"why":"strongest hook (leader blows himself up with Muzan), ends as they fall into the Infinity Castle = open loop to the full video","decision":"POST"},
+"S35":{"score":8.3,"why":"'se dejó devorar a propósito' hook, ends on 'bomba andante' without saying if it worked = open loop","decision":"POST"},
+"S37":{"score":8.4,"why":"'Boruto muere en un futuro' hook, ends on 'el futuro está cambiando y no sabe qué lo provocó' = open loop, comment bait","decision":"POST"},
+"S39":{"score":8.0,"why":"fan-service line, shareable for Naruto fans, but closes its own idea; weak pull to the full video","decision":"DRAFT"},
+"S40":{"score":7.8,"why":"15 s lore nugget, good for comments but little retention payoff and no reason to open the full video","decision":"DRAFT"},
+"S30":{"score":7.9,"why":"Rengoku is beloved but the Short gives the full payoff ('Rengoku ganó'); little reason to click through","decision":"DRAFT"},
+"S31":{"score":7.8,"why":"strong hook, full payoff in 17 s, nothing left open","decision":"DRAFT"},
+"S36":{"score":7.9,"why":"emotional but complete; casual viewers don't know Akaza's backstory setup","decision":"DRAFT"},
+"S17":{"score":7.6,"why":"'traicionó a su hermano' hook ok, 33 s of dense names for casual viewers","decision":"DRAFT"},
+"S18":{"score":7.5,"why":"12 s fan-service moment, no payoff and no pull to the full video","decision":"DRAFT"},
+"S38":{"score":null,"decision":"DRAFT (Himawari mispronounced)"}}}

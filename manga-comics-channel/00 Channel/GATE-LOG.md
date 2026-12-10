@@ -8,3 +8,5 @@
 - 2026-12-08 14:40 UTC | Shorts S30 86 POST, S31 86 POST, S32 84 DRAFT (GATE_shorts_v4.json). End-audio v6 (v5 clipped last word) on all 9 booked.
 - 2026-12-10 15:20 UTC | Shorts S33-S40: S33 85, S34 86, S35 85, S36 85, S37 86, S39 86, S40 86 POST (12-14 Dec); S38 DRAFT (Himawari mispronounced). Pipeline make_short_v6 + fix_endaudio_v9 (pad end bed); S17/S18/S30/S31 swapped to v10.
 - 2026-12-10 18:50 UTC: gate v4 (QUALITY-GATE-v4.md): virality+engagement panel simulation > 8/10 on script AND video required for anime long videos (Pushpam 10 Dec 18:42 UTC).
+- 2026-12-10 18:55 UTC: gate v5 (QUALITY-GATE-v5.md): Shorts must drive to their long video (open loop, spoken 'mira el video completo', related video) and score >8/10 on the virality simulation (Pushpam 10 Dec 18:44 UTC).
+- 2026-12-10 19:05 UTC | Shorts virality v1 (VIRAL_shorts_v1.json): S33 8.2, S34 8.4, S35 8.3, S37 8.4 POST (CTA v10 'mira el video completo'); S39 8.0, S40 7.8, S30 7.9, S31 7.8, S36 7.9, S17 7.6, S18 7.5 -> DRAFT.
