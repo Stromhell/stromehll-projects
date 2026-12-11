@@ -1,0 +1,174 @@
+{
+ "SM1": {
+  "score": 5.61,
+  "pass": false,
+  "panel": [
+   {
+    "viewer": "casual_16yo",
+    "hook": 6,
+    "retention": 4,
+    "click_through": 4,
+    "engagement": 5,
+    "shareability": 3,
+    "weighted": 4.55,
+    "note": "'Koji' y 'Yodo' no le dicen nada; ve paneles quietos de diálogo y se va antes del segundo 10."
+   },
+   {
+    "viewer": "hardcore_manga_reader",
+    "hook": 7,
+    "retention": 7,
+    "click_through": 6,
+    "engagement": 8,
+    "shareability": 5,
+    "weighted": 6.7,
+    "note": "Le interesa, pero la frase 'dejó morir' le parece exagerada y quiere discutirlo en comentarios más que ver el largo."
+   },
+   {
+    "viewer": "theory_lover",
+    "hook": 7,
+    "retention": 7,
+    "click_through": 6,
+    "engagement": 8,
+    "shareability": 5,
+    "weighted": 6.7,
+    "note": "El 'ya vio este futuro muchas veces' le engancha; el '¿héroe o traidor?' le hace comentar."
+   },
+   {
+    "viewer": "RayXaX_DonTmaui_fan",
+    "hook": 7,
+    "retention": 6,
+    "click_through": 5,
+    "engagement": 7,
+    "shareability": 4,
+    "weighted": 5.95,
+    "note": "Formato conocido pero voz IA y paneles repetidos; le falta energía de narrador real."
+   },
+   {
+    "viewer": "lapsed_anime_fan",
+    "hook": 5,
+    "retention": 4,
+    "click_through": 4,
+    "engagement": 4,
+    "shareability": 3,
+    "weighted": 4.15,
+    "note": "No sabe quién es Koji ni Yodo; sin contexto en 1 s no hay razón para quedarse."
+   }
+  ],
+  "fix": "Abrir con el panel de Yodo cayendo/muerta (o Koji diciendo 'Lástima lo de Yodo' con stamp SU SACRIFICIO) en vez del panel 'RESPÓNDEME' de Boruto, y quitar las repeticiones de paneles (los frames 1/7, 2/8, 5/6 y 9/10 son el mismo panel), pasando a un panel nuevo cada 2-3 s. Revisar además que 'dejó morir' sea correcto para el canon, o el lector hardcore lo marca como clickbait."
+ },
+ "SM2": {
+  "score": 5.64,
+  "pass": false,
+  "panel": [
+   {
+    "viewer": "casual_16yo",
+    "hook": 5,
+    "retention": 5,
+    "click_through": 4,
+    "engagement": 5,
+    "shareability": 5,
+    "weighted": 4.75,
+    "note": "'El truco del arete' no promete peligro ni emoción; le parece de relleno hasta que sale el momento del blush."
+   },
+   {
+    "viewer": "hardcore_manga_reader",
+    "hook": 7,
+    "retention": 7,
+    "click_through": 7,
+    "engagement": 7,
+    "shareability": 6,
+    "weighted": 6.9,
+    "note": "La jugada del arete le encanta, pero la ha visto en su capítulo; el Short no añade nada que lo haga ir al largo."
+   },
+   {
+    "viewer": "theory_lover",
+    "hook": 7,
+    "retention": 7,
+    "click_through": 6,
+    "engagement": 7,
+    "shareability": 5,
+    "weighted": 6.55,
+    "note": "Le gusta la deducción paso a paso, pero no hay una teoría abierta al final que lo lleve al largo."
+   },
+   {
+    "viewer": "RayXaX_DonTmaui_fan",
+    "hook": 6,
+    "retention": 6,
+    "click_through": 5,
+    "engagement": 7,
+    "shareability": 7,
+    "weighted": 6.0,
+    "note": "El '¡Ustedes dos son tan preciosos!' es material BoruSara para compartir; el inicio es lento."
+   },
+   {
+    "viewer": "lapsed_anime_fan",
+    "hook": 4,
+    "retention": 4,
+    "click_through": 4,
+    "engagement": 4,
+    "shareability": 4,
+    "weighted": 4.0,
+    "note": "Sin contexto de Coud, Ohirume y las marcas de teletransporte, no entiende el truco."
+   }
+  ],
+  "fix": "Cambiar el gancho a algo con riesgo y con la pareja, por ejemplo 'SARADA SE DEJÓ SECUESTRAR... A PROPÓSITO', y abrir con Sarada siendo empujada por la marca de Coud. Terminar en el sonrojo de Eida, 'tan preciosos', con el stamp BORUSARA para que se comparta."
+ },
+ "SM3": {
+  "score": 6.27,
+  "pass": false,
+  "panel": [
+   {
+    "viewer": "casual_16yo",
+    "hook": 7,
+    "retention": 6,
+    "click_through": 5,
+    "engagement": 6,
+    "shareability": 5,
+    "weighted": 5.9,
+    "note": "'Ciega' sí se entiende al instante y engancha; pero se queda sin final fuerte, porque acaba en un abrazo tranquilo."
+   },
+   {
+    "viewer": "hardcore_manga_reader",
+    "hook": 7,
+    "retention": 6,
+    "click_through": 6,
+    "engagement": 6,
+    "shareability": 5,
+    "weighted": 6.15,
+    "note": "Lo sabía, ya que es el precio clásico del Mangekyo; le falta la conexión Itachi/Sasuke que no está en el Short."
+   },
+   {
+    "viewer": "theory_lover",
+    "hook": 7,
+    "retention": 6,
+    "click_through": 7,
+    "engagement": 7,
+    "shareability": 6,
+    "weighted": 6.65,
+    "note": "Le engancha, pero el Short corta justo antes de la teoría de Sasuke dando su ojo, que era lo que más quería oír."
+   },
+   {
+    "viewer": "RayXaX_DonTmaui_fan",
+    "hook": 7,
+    "retention": 7,
+    "click_through": 6,
+    "engagement": 7,
+    "shareability": 6,
+    "weighted": 6.65,
+    "note": "Formato y tema típicos de los canales grandes; emocional, funciona."
+   },
+   {
+    "viewer": "lapsed_anime_fan",
+    "hook": 7,
+    "retention": 6,
+    "click_through": 5,
+    "engagement": 6,
+    "shareability": 6,
+    "weighted": 6.0,
+    "note": "Reconoce a Sarada y Sakura, y la ceguera es fácil de entender; es el más accesible de los tres."
+   }
+  ],
+  "fix": "Mover el final de la ventana hasta pasar las líneas 55-56 (Itachi casi ciego, Sasuke se salvó con los ojos de su hermano, 'pero Sarada es hija única' y '¿le daría Sasuke su propio ojo?') y quitar la parte tranquila de Sakura consolándola, para que el Short acabe en esa pregunta abierta y empuje los comentarios y la visita al video completo."
+ },
+ "_common_issues": "Los tres tienen lo mismo: (1) La franja inferior de 9:16, bajo 'BORUTO', es fondo borroso sin uso, cerca del 30% de la pantalla. (2) El texto de los globos del manga es ilegible en un teléfono con el clip 16:9 pequeño en el centro. (3) Los paneles se repiten, así que se ve estático. (4) La tarjeta final pide suscribirse en vez de mantener el bucle o llevar al largo; conviene fijar el video completo como 'video relacionado' en Shorts. (5) La voz IA plana resta energía frente a RayXaX o DonTmaui."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "SM",
+ "version": "v2",
+ "video": "SM_ES_v9.mp4 (9:33), Drive 1InAOQ9Jg3lhLLgj110f14f8TSor2A6hP",
+ "gate_doc": "QUALITY-GATE-v7",
+ "date": "2026-12-11",
+ "score": 67,
+ "breakdown": {
+  "fact_check": {
+   "score": 11,
+   "max": 15,
+   "note": "Claims are tied to chapters (20, 21, 26, 31, 32, 34, 37, 39), and the ch21 Koji dialogue on screen backs the premise. The ch80 first Mangekyo, the Ohirume/Amaterasu translator note, Daemon as Eida's brother and the ch40 date of 20 Dec all hold up. Minus: the launch description's 'Yodo cae protegiendo a Sarada' is inaccurate (Ryu kills her). The database figures (4 spheres, 5 cm-2.5 m) can't be checked on screen. 'Dejó MORIR' stretches 'decidí no decírtelo'."
+  },
+  "trend_timing": {
+   "score": 10,
+   "max": 15,
+   "note": "Best-proven topic (Short ~1,350). Posts 3 days before ch40, in the hype window. Thu 23:00 UTC is LatAm evening. Minus: the core event (ch20-21) is old news and ch39 is a month old. Nothing new about ch40 itself."
+  },
+  "hook": {
+   "score": 11,
+   "max": 15,
+   "note": "Strong cold open: Koji knew, Boruto confronts him, 'DEFINITIVAMENTE NO', plus an open loop about the earring at 0:42. Minus: the intro runs 50 s before chapter 1, the first frame is a static panel on black, and the TTS has no urgency."
+  },
+  "retention_structure": {
+   "score": 9,
+   "max": 15,
+   "note": "9 chapters, CTAs in the middle, earring loop paid off at 7:11, ch40 cliff at the end. Minus: about 90% still panels on gray paper with slow pans, only about 10 GIFs in 9.5 min, and the 4:22-6:07 stats/limit block drags. Synthetic narrator -2."
+  },
+  "packaging": {
+   "score": 10,
+   "max": 15,
+   "note": "High contrast, red eyes on the right, 4-word text with MORIR in red, logo. Minus: the 71-char title truncates on mobile. The thumb text repeats the title. 'LA' is ambiguous (reads as Koji letting Sarada die). At 160 px the irises are red blobs with no readable Mangekyo pattern. Koji's face means nothing to casual viewers."
+  },
+  "technical": {
+   "score": 10,
+   "max": 15,
+   "note": "qa_auto pass, -15.4 LUFS, music 23 dB under the voice, consistent chapter tags and letterbox, clean end card. Minus: English text left on screen ('USE' in the ch26 bubble, 'WOW!' in ch31, the English GIF subtitle at ~4:03). From the v8 listen report: SFX peaks +3-4 dB, flat delivery on the 3:00 reveal, Coud mispronounced near 8:15. The ¡Increíble! caption bar stays on over the next Boruto panels (7:57-8:03)."
+  },
+  "value_vs_competitors": {
+   "score": 6,
+   "max": 10,
+   "note": "The official database stats, the translator note and the Koji moral debate add a little. Against 100K+ human-voiced channels that covered this months ago, there's no unique angle, reaction or speed."
+  }
+ },
+ "viral": {
+  "video": 4.24,
+  "panel": [
+   {
+    "viewer": "Casual 16-year-old (came via the Sarada Short)",
+    "click": 7,
+    "hook": 6,
+    "retention": 4,
+    "engagement": 4,
+    "share": 3,
+    "weighted": 4.8,
+    "reason": "Red Sarada eyes on the thumbnail match the Short they liked, but 9.5 minutes of mostly still manga panels with a flat AI voice loses them by minute 3."
+   },
+   {
+    "viewer": "Hardcore manga reader",
+    "click": 5,
+    "hook": 5,
+    "retention": 4,
+    "engagement": 6,
+    "share": 2,
+    "weighted": 4.4,
+    "reason": "Chapters 20-21 are over a year old and already covered everywhere. The database numbers and the Ohirume = Amaterasu note are the only new things. Will vote héroe/traidor, won't share."
+   },
+   {
+    "viewer": "Theory lover",
+    "click": 6,
+    "hook": 6,
+    "retention": 5,
+    "engagement": 6,
+    "share": 3,
+    "weighted": 5.2,
+    "reason": "Koji's foreknowledge is a good premise, but the theories are thin (blind spot, Sasuke gives his eye, key against Jura) and each gets one line, with no evidence built up."
+   },
+   {
+    "viewer": "Regular RayXaX / DonTmaui viewer",
+    "click": 4,
+    "hook": 4,
+    "retention": 3,
+    "engagement": 3,
+    "share": 2,
+    "weighted": 3.2,
+    "reason": "Unknown 7-sub channel. The synthetic voice is noticeable within 5 seconds next to human hosts with personality. Same material those channels covered in 2025."
+   },
+   {
+    "viewer": "Lapsed anime fan",
+    "click": 4,
+    "hook": 5,
+    "retention": 4,
+    "engagement": 3,
+    "share": 2,
+    "weighted": 3.6,
+    "reason": "Doesn't know Koji, Yodo, Ohirume or Coud. 'Someone had to die' works, but the name-heavy title and the Divine Tree lore leave them behind."
+   }
+  ],
+  "fixes": [
+   "1. Repackage: cut the title under 60 chars with the hook up front (e.g. '¡KOJI dejó MORIR a Yodo! El Mangekyo de Sarada | Boruto TBV'). Make the thumb text say something the title doesn't (e.g. '¿HÉROE O TRAIDOR?' or 'TENÍA QUE MORIR'). Draw a readable Mangekyo pattern on the irises so they survive 160 px.",
+   "2. Remove the leftover English: re-letter the ch26 bubble (remove 'USE'), change 'WOW!' to '¡GUAU!' in ch31, and replace or crop the English-subtitled traitor GIF at ~4:03.",
+   "3. Voice and mix: re-generate the climax lines with more energy (3:00 'son el Mangekyo Sharingan', 8:15 Coud line, check the pronunciation) and pull transition SFX down 3-4 dB at 0:11, 4:12, 5:54 and 6:17.",
+   "4. Speed up the middle: trim 4:22-6:07 (stats and limit) by about 30 s, add 3-4 GIF/zoom/stamp beats per minute there, and shorten the cold open from 50 s to about 35 s.",
+   "5. Sync and accuracy: put a Koji panel under 'héroe o traidor' at 4:12 (it currently shows Jura/Matsuri), end the ¡Increíble! caption bar at the panel change (~7:57), and fix the description line 'Yodo cae protegiendo a Sarada'."
+  ]
+ },
+ "listen": {
+  "overall": 7.0,
+  "high": [],
+  "audio_tokens": 14314
+ },
+ "music_gap_db": 23.3,
+ "loudness_lufs": -15.4,
+ "repeat_frames": 0,
+ "english_left": [
+  "'USE' left outside the bubble in the ch26 panel '...NO SIRVE DE NADA' (~5:45-5:48)",
+  "'WOW!' in the ch31 speech balloon next to '¡DE UN SOLO GOLPE!' (~4:57); should be '¡GUAU!' as used elsewhere",
+  "English subtitle on the 'traitor' reaction GIF (~4:03, reads like 'You dirty traitor...')"
+ ],
+ "qa_auto": "FAIL flags = cut leak on static page backgrounds (style-inherent) + one page-edge strip at 8:38; decode OK",
+ "result": "BELOW GATE, BOOKED AS TEST: Pushpam 11 Dec 18:43 UTC gave all anime decisions to Claude; coordinator call = book 17 Dec 23:00 UTC as a test. Zernio post 6b1c4e42e2a13d11a897c6f2"
+}
