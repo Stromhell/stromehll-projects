@@ -1,0 +1,54 @@
+{
+  "id": "GV_ES",
+  "version": "v2",
+  "judged_file": "/tmp/claude-0/gvr/GV_ES_v9c.mp4 (7:52.7, 1920x1080, 30 fps CFR)",
+  "date": "2026-12-11",
+  "gate": "QUALITY-GATE-v7",
+  "scores": {
+    "fact_check": {"points": 12, "max": 15, "reason": "No hard error found against the visible pages or the transcript. Deductions: the title 'Roger y Garp vs IMU' overstates (their duo attack was against Rocks under Domi Reversi; they hit Imu only as part of the six); 'Y el padre de Bonney estuvo ahí' sounds like a separate person (it is Kuma); the orphaned 'Y no le hicieron nada' at 0:15 has no subject; ch 1158-1166 details are past my cutoff, so I only spot-checked them against the panels."},
+    "trend_timing": {"points": 9, "max": 15, "reason": "Film news is 4 months old and the God Valley arc ended in the manga months ago; competitors covered it chapter by chapter. Posting 4 days before Jump Festa is a sensible hook, but nothing is new and the trend is not rising now. The 'late to trend' cap applies."},
+    "hook": {"points": 10, "max": 15, "reason": "Strong shock line at 0 s. But no clear face or key image in the first 3 s (a busy page, tiny figures, Imu not shown), Whisper hears 'Imu' as 'Mimo' at 0:04, 'Y no le hicieron nada' at 0:15 follows 'lo vas a ver en el cine' and makes no sense, and the hook runs 34 s. The cinema promise is baity when only a teaser exists."},
+    "retention": {"points": 9, "max": 15, "reason": "Good cut rhythm (median shot 3 s) and real open loops (0:48 theory, 1:40 Kuma, 2:45 'mátenme'), with a payoff at the end. Against that: -2 synthetic voice, a 20+ name dump at about 165 wpm, many frames mostly empty blanked balloons and gutters, a 3 s pure-white frame at 7:36 right before the CTA, and 7:52 is short of the 10-20 min format."},
+    "packaging": {"points": 10, "max": 15, "reason": "Title is 84 chars in the right format; description, chapters, tags and pinned comment are complete. Thumbnail has 3 text elements (rule is 1 line); the Roger/Garp faces are muddy tinted line art; at 160 px only 'GOD VALLEY' and the red eye read, '¿IMU?' does not. The 'PELÍCULA' framing promises film content, but only about 20 s is about the film."},
+    "technical_qa": {"points": 8, "max": 15, "reason": "Loudness -15.0 LUFS and true peak -1.4 dBTP pass, decode is clean, CFR, end card present. The qa_auto result is still FAIL (edge flags verified as manga gutters, but not whitelisted). Real defects: blank white frame 7:35.9-7:38.9, near-empty logo page around 5:52, English text left in many balloons, 1 repeated panel, listen score 7/10 with MEDIUM name-pronunciation items left."},
+    "value_vs_competitors": {"points": 5, "max": 10, "reason": "A clean chronological recap with real pages and a film tie-in, but RayXaX, DonTmaui and Tigre de Bengala already covered every chapter with human voices and personality. The theory (Davy Jones was king before Imu, so Blackbeard is the heir) is already widely circulated and gets only about 45 s."}
+  },
+  "total": 63,
+  "hard_fail": {
+    "value": false,
+    "reason": "No hard fail after verification, but two items block posting anyway. qa_auto FAIL: I checked the 61 'edge exposed' flags on flagged_01..03 and the frames; they are the manga's own black gutters with page art filling the frame (style-inherent). Cut leak 5:03.8 is the same page on the paper background (the exemption the rubric names); cut leak 4:17.8 is persistent black gutter bands (style-inherent). LISTEN HIGH item (name pronunciation at 1:03): I ran faster-whisper small on the final mix; names are mostly intelligible (Shanks, Kaido, Teach read as 'Titch', the usual LatAm reading). Slurs remain: 'Imu' heard as 'Mimo' at 0:04, 'Imu ordena' heard as 'muerden' at 6:01, 'Garling' heard as 'Gullwing' at 3:15, 'Nikyu Nikyu' heard as 'Niki Unikkyu'. I downgrade it to MEDIUM, not HIGH. Separately, gate v7 says repeated frames must be fixed before posting: there is 1, so this cannot be posted as is."
+  },
+  "music_gap_db": 19.0,
+  "music_gap_note": "Producer stems: music about -46 LUFS vs voice -26.7 LUFS. No stems were available to me. The final-mix floor between lines (-29.4 dBFS) vs speech windows (-12.6 dBFS) is consistent with a gap of about 17-19 dB. The listen MEDIUM 'music occasionally masks voice peaks' contradicts the stems and is treated as a likely false positive; re-check by ear at the impact SFX.",
+  "repeat_frames": 1,
+  "repeat_frames_detail": "The same c1163 panel ('RAAAAAH' crowd + 'HOW-EVER...' balloon + crow/Rocks) is on screen at 0:03.9-0:07.7 and again at about 6:56-7:00 (both chips 'CAP. 1163'), each over 2 s, so this is not an allowed callback. Frames f_0_05_8 vs g_6_56_0 / g_6_59_0 in /tmp/gvj2/. A whole-frame dHash at 2 fps (256-bit, gap >10 s) found no other near-duplicates. The producer's 'non-overlapping page+crop' check missed this one, probably because two page IDs share art or the crop maths is off; check at panel level.",
+  "listen": {
+    "score": 7,
+    "items_left": [
+      "MEDIUM (downgraded from HIGH after Whisper check): proper-noun slurs: 'Imu' as 'Mimo' 0:04 (inside the hook), 'Imu ordena' as 'muerden' 6:01, 'Garling' as 'Gullwing' 3:15, 'Nikyu Nikyu' 3:31, 'Xebec' indistinct 2:28 and 7:06",
+      "MEDIUM (likely false positive per stems): music occasionally masking voice peaks",
+      "LOW: abrupt tail at 7:45 end screen",
+      "Channel-wide synthetic voice flag (-2 Retention, not blocking)"
+    ]
+  },
+  "viral_panel": [
+    {"name": "Casual 16-yo from Shorts", "score": 5.0, "would_click": true, "would_watch_to_end": false, "would_comment": false, "reason": "Clicks for 'PELÍCULA 2027', learns at 0:43 there is only a teaser, then it is a black-and-white manga recap with an AI voice and empty speech balloons. Gone by about 1:30."},
+    {"name": "Hardcore manga reader", "score": 5.5, "would_click": false, "would_watch_to_end": false, "would_comment": true, "reason": "Already read 1158-1166 and gets nothing new. Leftover English balloons (HOW-EVER, XEBEC, HERE I AM BABY) and blank bubbles look unfinished. Might type '2' or correct a detail."},
+    {"name": "Theory lover", "score": 6.0, "would_click": true, "would_watch_to_end": true, "would_comment": true, "reason": "Stays for the promised theory, but it is 45 s of a theory already on Reddit with no new evidence. The 1-or-2 poll is easy to answer."},
+    {"name": "RayXaX / DonTmaui viewer", "score": 4.5, "would_click": false, "would_watch_to_end": false, "would_comment": false, "reason": "Their creators covered every God Valley chapter weeks ago with personality and real voices. This AI-voiced recap from a 7-sub channel loses the click and gives no reason to switch."},
+    {"name": "Lapsed anime fan", "score": 6.0, "would_click": true, "would_watch_to_end": true, "would_comment": false, "reason": "Roger + Garp + 'película' is a good catch-up hook and the story is gripping. But 20+ names at high speed and busy wide page crops on a phone make it hard to follow; might share the Kuma-saves-Blackbeard bit."}
+  ],
+  "viral_avg": 5.4,
+  "verdict": "DRAFT",
+  "top_fixes": [
+    "1. Visual cleanup (biggest lift for retention and the panel): crop tighter so the art and faces fill the 16:9 frame on a phone; typeset short Spanish text into the key blanked balloons or crop them out; remove every leftover English balloon or caption (HOW-EVER, THE DAVY CLAAAAN, XEBEC, HERE I AM BABY, IT'S VICE ADMIRAL, THANK YOU, SO LONG... ST. MAFFEY, CHAPTER 1166: NEW STORIES, DEVOTED BLADE OF GOD ST. GUNKO, NO IT WAS MINE).",
+    "2. Gate blockers: replace the repeated c1163 'HOW-EVER' panel at about 6:56-7:00 with a new panel; fill the 3 s pure-white frame at 7:35.9-7:38.9 and the near-empty One Piece logo page around 5:51-5:54 with real art.",
+    "3. Rebuild the hook: Imu or Imu-Saturn eye plus a clear face in 0-3 s; fix the orphaned 'Y no le hicieron nada' (e.g. 'Seis leyendas atacaron a Imu a la vez... y no le hicieron ni un rasguño'); say what the video is within 15 s, not 34 s; don't promise 'lo vas a ver en el cine' as if footage exists.",
+    "4. Re-voice the names and re-run LISTEN: Imu at 0:04 and 6:01, Garling 3:15, Nikyu Nikyu 3:31, Xebec 2:28 and 7:06 (use phonetic spellings for Chatterbox); log a Whisper names check in the gate file.",
+    "5. Packaging honesty and CTR: Roger and Garp's duo fight was against Rocks, not Imu, so either retitle (e.g. 'ONE PIECE | Lo que el Gobierno BORRÓ de GOD VALLEY (la PELÍCULA 2027)') or show the 6-vs-Imu panel in the thumbnail. Thumbnail: one big readable face or Imu eye, ONE text line, more colour contrast; drop '¿IMU?' and 'PELÍCULA 2027' or merge them into one line.",
+    "6. Add value competitors lack: a 60-90 s film angle (which scenes Toei can't show in cinemas, like the human hunt; what the teaser shows; Jump Festa predictions) to justify 'PELÍCULA' in the title, and a stronger, evidence-backed theory with page references, teased at a mid-video beat too.",
+    "7. Retention pacing: cut the name dump (Ginny, Ivankov, Sommers, Maffey, Morgans can go), add a 'recap so far' beat near 4:00, and either tighten to a crisp 7 min or expand analysis to 10+ min to match the long format.",
+    "8. QA hygiene: add a manga-page mode to qa_auto that whitelists 'edge exposed' when the strip is page gutter, and note the 4:17.8 and 5:03.8 cut-leak exemptions, so the report reads PASS. Fix the repeat checker to hash at panel level (it missed the c1163 repeat)."
+  ],
+  "verification_notes": "Judge checked: rubric v7; script v7; launch kit v2; thumbnail at full size and 168x94; all 5 contact sheets; flagged_01..03; cuts.jpg; motion.jpg; frames extracted from the final mp4 at the cut leaks, the white frame and the repeat (/tmp/gvj2/); 2 fps whole-frame dHash; faster-whisper small transcript of the final mix (/tmp/gvj2/asr.txt); EBU R128 integrated loudness of the final (-15.0 LUFS)."
+}

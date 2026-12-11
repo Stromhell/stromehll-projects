@@ -1,0 +1,73 @@
+# One Piece: la película de God Valley y qué pasó realmente en God Valley - Stormi Knows Anime, español LatAm v6 (11 Dec 2026; v6 = v5 text + alt pages on every line > 8 s (QA v1: one page held 14 s). v5 = v4 text, visual fixes from crop sheet: no blank page, no repeated crops. v4 = script gate v3 77/100 viral 5.9 fixes: full line-up + cinema in line 1, Toei comment question, merged Garling setup, fewer leading Y, Davy Jones evidence beat. v3 = script gate v2 72/100 viral 5.9 fixes: Imu-vs-all hook, news cut to 2 lines, open loops every ~60 s, bold labelled Davy Jones theory + 1-or-2 vote, Jump Festa to outro. v2 = fact fixes vs pages: SE/NW entries, Teach age 2, Garp soldiers line)
+# Facts checked against the real pages 1095, 1096, 1158-1166 + Toei announcement (One Piece Day 23 Aug 2026: Film God Valley summer 2027, Film Baad 2029). Theories labelled.
+# Format: PAGE | options | narration. ch=NNNN chapter (required). c=x,y,w,h normalised crop; page = full page scroll; ai=file in 03 Frames/art
+@ Gancho
+12 | ch=1163 bg=speed:#e3262e punch c=0,0,1,1 stamp=ESTO_LO_BORRARON alt=1163:5:0,0.3,1,0.5;1163:13:0,0,1,0.55;1160:14:0,0,1,0.6 | El Gobierno Mundial borró una isla entera para esconder esto. Imu, el verdadero rey del mundo, contra Roger, Garp, Rocks, Barbablanca, Kaido y Big Mom al mismo tiempo. Y en dos mil veintisiete lo vas a ver en el cine.
+14 | ch=1163 bg=black punch c=0,0,1,0.7 stamp=NI_UN_RASGUÑO gif=anime-jaw-drop_1 | Y no le hicieron nada.
+7 | ch=1166 bg=aura:#ff4fa3 c=0,0,1,0.5 stamp=¿UN_BEBÉ? | Y escondido dentro de un cofre del tesoro, en esa misma isla, un bebé pelirrojo. Shanks.
+15 | ch=1158 bg=black c=0,0,1,0.3 stamp=GOD_VALLEY alt=1160:10:0,0,1,0.6;1161:9:0,0.25,1,0.5 | Esta isla se llamaba God Valley. Hace treinta y ocho años ahí estaban Roger, Garp, Barbablanca, Kaido, Big Mom, y el capitán más temido de la historia, Rocks.
+@ La película God Valley 2027
+1 | ch=1161 bg=halftone:#e3262e c=0,0,1,1 stamp=PELÍCULA_2027 | Y ahora es película. Toei confirmó One Piece Film God Valley para el verano de dos mil veintisiete, justo para los treinta años del manga.
+9 | ch=1160 bg=paper c=0,0,1,0.5 gif=anime-popcorn-excited_1 alt=1159:16:0,0.2,1,0.6;1160:5:0,0,1,0.5;1160:4:0,0.55,1,0.45 | Por ahora solo hay un teaser, así que te cuento la historia que va a adaptar, con las páginas reales del manga. Pero antes, dime abajo. ¿Toei se va a atrever a mostrar una cacería de personas en el cine, o la va a suavizar?
+@ La isla que no debía existir
+5 | ch=1158 bg=paper c=0,0.45,1,0.55 stamp=SAN_GARLING | Todo empieza con un noble, San Garling. Encuentra una isla del West Blue llena de recursos, que se niega a unirse al Gobierno Mundial.
+14 | ch=1095 bg=black c=0,0,1,0.35 stamp=CACERÍA_DE_NATIVOS | Su solución: convertirla en el coto de caza de los Dragones Celestiales. Cazar personas por puntos. Como un juego.
+15 | ch=1158 bg=aura:#ffd23d c=0,0.6,1,0.4 stamp=SHANKS_Y_SHAMROCK | Y un detalle que lo cambia todo. Garling tiene ahí dos hijos gemelos. Uno se llama Shamrock. El otro, Shanks.
+@ La cacería
+4 | ch=1160 bg=black c=0,0.22,1,0.45 stamp=100,000_CONEJOS | Treinta y ocho años antes de la historia de Luffy, empieza la cacería. Cien mil habitantes marcados como conejos.
+15 | ch=1095 bg=black punch c=0.35,0.15,0.65,0.85 stamp=-10,000_PUNTOS alt=1095:14:0,0.55,1,0.45 | Y antes de empezar, Garling mata al rey de la isla, solo porque protestó. ¿Su castigo? Empieza la competencia con menos diez mil puntos.
+16 | ch=1095 bg=paper c=0,0.2,1,0.6 alt=1096:7:0,0,1,0.45;1096:12:0,0,1,0.55;1095:11:0,0.2,1,0.5 | Entre los esclavos llevados a la isla están Kuma, Ginny e Ivankov. Sí. El padre de Bonney estuvo ahí. Y guarda a Kuma en la cabeza, porque al final le salva la vida a alguien que nunca te imaginarías.
+16 | ch=1159 bg=aura:#ff4fa3 c=0,0,1,0.6 stamp=EL_GRAN_PREMIO | ¿Y el gran premio? Una mujer. Shakky, la ex emperatriz de las Kuja, secuestrada para ser la esposa del ganador.
+17 | ch=1159 bg=black punch c=0,0.55,1,0.45 stamp=EL_CLAN_DAVY gif=anime-disgusted-face_1 | Y los conejos súper raros valen diez mil puntos cada uno. Entre ellos, el clan Davy. Y un niño de dos años de ese clan se llama Teach.
+4 | ch=1096 bg=black c=0,0,1,0.45 stamp=COMENTA | Barbanegra, de niño, fue una presa en esa cacería. Antes de seguir, dime en los comentarios: ¿sabías esto, o te acabas de enterar?
+@ Por qué llegaron los piratas
+9 | ch=1159 bg=paper c=0,0.3,1,0.7 stamp=MORGANS | La noticia se filtra. Morgans la publica. Y en la Isla Pirata todos se enteran de que se llevaron a Shakky.
+3 | ch=1159 bg=black c=0,0.4,1,0.6 | Los piratas no van por los esclavos. Van por Shakky, y por el tesoro de los Dragones Celestiales. Todos menos uno.
+13 | ch=1159 bg=aura:#7a3cff punch c=0,0.55,1,0.45 stamp=DAVY_D._XEBEC | Rocks le confiesa un secreto al rey gigante Harald. Su verdadero nombre es Davy D. Xebec.
+14 | ch=1159 bg=black c=0,0,1,0.6 stamp=MI_HOGAR | Y le dice algo que nadie sabía. God Valley es su hogar. Ahí escondió a su esposa y a su hijo.
+17 | ch=1159 bg=paper c=0,0,1,0.5 gif=anime-tears-streaming_1 alt=1162:8:0,0.55,1,0.45;1164:13:0,0,1,0.45 | El pirata más temido del mundo no iba a God Valley por oro. Iba a salvar a su familia. Y su hijo era Teach. Y en unos minutos vas a ver por qué Rocks terminó pidiéndole a Roger y a Garp que lo mataran.
+@ La invasión
+10 | ch=1160 bg=speed:#e3262e c=0,0,1,0.62 stamp=PIRATAS_DE_ROCKS | Entonces llega la invasión. Los Piratas de Rocks entran por el sureste.
+14 | ch=1160 bg=speed:#e3262e c=0,0,1,0.65 stamp=PIRATAS_DE_ROGER | Los Piratas de Roger, por el noroeste.
+17 | ch=1160 bg=black punch c=0,0,1,0.6 stamp=¡AQUÍ_ESTOY! gif=anime-salute-respect_1 | La Marina recibe refuerzos. Llega el vicealmirante Garp, que estaba de vacaciones y solo vino porque Roger iba para allá.
+7 | ch=1159 bg=paper c=0,0,1,0.6 stamp=MONKEY_D._DRAGON | Otro Monkey está en la isla. Un joven marine llamado Dragon. El futuro padre de Luffy.
+7 | ch=1161 bg=black c=0,0.35,1,0.65 | Dragon ve la masacre y desobedece. Intenta salvar a los gemelos de Garling, y una caballera sagrada casi lo mata.
+19 | ch=1161 bg=aura:#ffd23d punch c=0,0,1,0.5 stamp=RAYLEIGH | Mientras tanto, Rayleigh llega justo a tiempo y salva a Shakky. Ojo con esto. Así empezó la historia de Rayleigh y Shakky.
+@ Batalla real
+4 | ch=1162 bg=black c=0,0.5,1,0.5 stamp=LA_FRUTA_NIKYU | En el caos, Kuma se come una de las frutas del premio. La Nikyu Nikyu. Y con ella salva a más de quinientas personas.
+16 | ch=1162 bg=speed:#00b3a4 c=0,0.25,1,0.75 stamp=EL_DRAGÓN_AZUL | Kaido le roba a Big Mom la otra fruta. La del dragón azul. Así nació el Kaido que conocemos.
+6 | ch=1162 bg=black punch c=0,0.25,1,0.75 stamp=DEMONIOS gif=anime-run-away-panic_1 | Pero entonces algo da miedo. La familia de Rocks, su padre y su abuela, se convierten en demonios y lo atacan.
+8 | ch=1162 bg=paper c=0,0,1,0.6 | Rocks deja escapar a su esposa y a su hijo, y se queda a pelear solo.
+17 | ch=1162 bg=black punch c=0,0,1,0.55 stamp=¿SAN_SATURNO? | Aparece San Saturno, uno de los Cinco Ancianos. Pero no es él. Alguien lo está usando.
+17 | ch=1162 bg=aura:#7a3cff c=0,0.6,1,0.4 stamp=IMU | Es Imu. El verdadero rey del mundo, poseyendo el cuerpo de Saturno. Y lo que viene ahora es la razón real por la que la isla fue borrada.
+@ Imu contra todos
+2 | ch=1163 bg=black c=0,0,1,0.6 | Imu ataca a piratas y marines por igual. Y cuando Garp decide ir contra él, sus propios soldados no lo pueden creer.
+5 | ch=1163 bg=aura:#7a3cff punch c=0,0,1,0.55 stamp=¿DAVY_JONES? | Cuando ve a Rocks, Imu lo llama Davy Jones. Como si lo conociera de hace siglos.
+13 | ch=1163 bg=speed:#e3262e punch c=0,0,1,1 stamp=6_CONTRA_IMU gif=anime-team-up-fist-bump_1 | Pasa lo imposible. Rocks, Roger, Garp, Barbablanca, Kaido y Big Mom atacan a Imu al mismo tiempo, con Haki del Rey.
+10 | ch=1163 bg=black c=0,0,1,0.6 | ¿El resultado? Nada. Imu se regenera. Seis de los piratas más fuertes de la historia, y no le hacen nada.
+17 | ch=1163 bg=aura:#e3262e punch c=0,0.55,1,0.45 stamp=DOMI_REVERSI | Entonces Imu usa Domi Reversi. Convierte a Rocks en un demonio y le ordena matar a su propia esposa y a su hijo.
+3 | ch=1164 bg=black c=0,0,1,0.5 stamp=REY_DEL_MUNDO | Con lo último de su voluntad, Rocks le grita algo que todavía hace temblar al fandom. Davy D. Jones fue una vez el rey del mundo.
+9 | ch=1164 bg=speed:#7a3cff c=0,0,1,0.75 gif=anime-angry-fist_1 | Rocks, ya sin control, aplasta a Kaido, a Big Mom y a Barbablanca. Su propia tripulación cree que los traicionó.
+13 | ch=1164 bg=paper c=0,0.3,1,0.7 stamp=TEACH_SOBREVIVE | Cuando está a punto de matar a Teach y a su madre, Kuma los salva. Sí. Kuma le salvó la vida a Barbanegra.
+@ Roger y Garp
+17 | ch=1164 bg=black punch c=0,0,1,0.45 stamp=MÁTAME | Y entonces Roger y Garp escuchan la voz de Rocks dentro de su cabeza. Mátenme.
+7 | ch=1165 bg=paper c=0,0.72,1,0.28 stamp=¿EQUIPO? | Garp había venido a arrestarlos a los dos. Pero Roger le propone algo. ¿Hacemos equipo un minuto?
+14 | ch=1165 bg=black c=0,0,1,0.6 | Roger y Garp entienden que solo una masa enorme de Haki del Rey puede hacerle daño. Todo o nada.
+16 | ch=1165 bg=speed:#e3262e punch c=0,0,1,1 stamp=ACE gif=anime-jaw-drop_2 | El ataque de Roger se llama Ace. Sí, como el nombre que le dio a su hijo años después.
+17 | ch=1165 bg=speed:#ffd23d punch c=0,0,1,1 stamp=¡EXPLOSIÓN! | Garp golpea al mismo tiempo. Y Rocks cae.
+@ El final que el Gobierno borró
+4 | ch=1166 bg=black c=0,0,1,0.4 | Rocks recupera la razón. Llegan los caballeros sagrados. Garling, Maffey y Sommers.
+4 | ch=1166 bg=black punch c=0,0.62,1,0.38 stamp=GRACIAS gif=anime-tears-streaming_2 alt=1166:5:0,0,1,0.4 | Y antes de que Garling le dé el golpe final, Rocks solo dice una palabra. Gracias. Y muere sonriendo. Como Roger, años después.
+8 | ch=1166 bg=aura:#ff4fa3 punch c=0,0.5,1,0.5 stamp=¡SHANKS! gif=anime-hiding-treasure-chest_1 alt=1166:7:0,0.3,1,0.5 | En el barco de Roger abren un cofre del tesoro. Adentro hay un bebé. Shanks. Así fue como Shanks terminó creciendo con los Piratas de Roger.
+13 | ch=1165 bg=black c=0,0,1,0.6 stamp=SECRETO_NIVEL_S | Imu ordena borrar todo. Ubicación, población, lista de participantes, muertos. Todo, secreto de nivel S.
+12 | ch=1165 bg=paper c=0,0.72,1,0.28 stamp=NUNCA_EXISTIÓ | Y la isla desaparece en el mar. Para el mundo, God Valley nunca existió.
+9 | ch=1166 bg=paper c=0,0,1,0.55 stamp=EL_HÉROE_GARP | ¿Y la versión oficial? Garp, el héroe de la Marina, derrotó a Rocks. Y a Garp esa mentira nunca le gustó.
+14 | ch=1166 bg=black c=0,0.45,1,0.55 stamp=ME_VOY | Dragon renuncia a la Marina después de ver lo que hacen los nobles. Ahí nace el futuro Ejército Revolucionario.
+16 | ch=1166 bg=aura:#e3262e c=0,0,1,0.6 alt=1166:15:0,0,1,0.5;1166:14:0,0,1,0.45 | Y Harald, el rey de Elbaph, se culpa por no haber ayudado a su amigo. Se rompe los cuernos y jura unirse al Gobierno, aunque tenga que ser un esclavo.
+@ Mi teoría
+11 | ch=1160 bg=speed:#e3262e c=0,0,1,0.6 stamp=5_EMPERADORES | Piénsalo. En una sola isla estaban cinco futuros emperadores. Barbablanca, Kaido, Big Mom, un bebé Shanks, y Teach con dos años.
+4 | ch=1164 bg=aura:#ffd23d c=0,0,1,0.5 stamp=TEORÍA alt=1164:3:0,0,1,0.5;1163:5:0,0.5,1,0.5;1158:10:0,0,1,0.6;1164:2:0,0.4,1,0.6 | Ahora, mi teoría. Ojo, es teoría. Rocks dijo que Davy D. Jones fue una vez el rey del mundo. Yo creo que Jones fue el rey antes que Imu, y que Imu le quitó el trono hace ochocientos años.
+3 | ch=1164 bg=aura:#7a3cff c=0,0.5,1,0.5 stamp=¿EL_HEREDERO? alt=1163:16:0,0,1,0.5;1164:13:0,0.4,1,0.6;1162:17:0,0.4,1,0.6;1159:17:0,0.5,1,0.5 | Fíjate. Imu llamó a Rocks Davy Jones, no Xebec. No le habló a un pirata, le habló a un linaje. Y el único Davy que sobrevivió esa noche hoy tiene dos frutas del diablo. Si eso es cierto, el heredero que Imu más debería temer no es Luffy. Es Barbanegra.
+11 | ch=1163 bg=speed:#e3262e c=0,0,1,0.6 stamp=¿1_O_2? gif=anime-evil-smirk_1 | Ahora tú. ¿Quién es el verdadero enemigo de Imu? Escribe uno si es Luffy, o dos si es Barbanegra. Te leo en los comentarios.
+6 | ch=1166 bg=black c=0,0,1,1 stamp=JUMP_FESTA alt=1160:15:0,0,1,0.6;1161:1:0,0,1,1 | Y si en la Jump Festa del diecinueve y veinte de diciembre sale el tráiler de la película, lo analizo aquí. Activa la campanita.
+11 | ch=1166 bg=black c=0,0.5,1,0.5 stamp=SUSCRÍBETE alt=1162:17:0,0,1,0.5 | Y si quieres saber más de Imu, el que ordenó todo esto, mira mi video sobre quién es Imu. Suscríbete, y nos vemos en el próximo capítulo.

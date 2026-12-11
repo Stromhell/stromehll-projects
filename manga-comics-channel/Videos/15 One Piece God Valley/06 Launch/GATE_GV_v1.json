@@ -1,0 +1,32 @@
+{
+ "gate100": {
+  "fact": 14, "trend": 13, "hook": 12, "retention": 10, "packaging": 12, "technical": 11, "value": 8,
+  "total": 80,
+  "notes": [
+   "fact 14/15: pages correct, theory labelled; -1 because Gemini l1 flags VO saying 'Hoy confirmó' for 'Toei confirmó' (0:34) and dropping 'no' in 'Los piratas no van por los esclavos' (~2:23). These are not truncation claims, so check them with whisper; if confirmed, the plot point is reversed on air.",
+   "trend 13/15: film news + Jump Festa slot 4 days out is strong timing; but the film was announced in Aug, so the news is not fresh and the hook leans on it.",
+   "hook 12/15: line 1 is dense and strong (erased island + 6 vs Imu + cinema) on a red speed-bg 1163 splash with ESTO LO BORRARON. The opening frame still shows English SFX/text ('DIVINE DEPARTURE', 'IMPACT') and is busy. The first comment ask arrives at 0:40, before the story starts.",
+   "retention 10/15: 3.5 s cuts, stamps and GIFs keep it moving. Mid-video stretches (0:44-1:53, 3:55-4:12) are many near-identical crops in a row with big empty white balloons, which look unfinished and read as dead space. Climaxes (Mátenme, Gracias) are delivered flat. -2 synthetic narrator.",
+   "packaging 12/15: thumb is clean, with Roger/Garp tinted split, PELÍCULA 2027 chip and huge GOD VALLEY, and it reads at 160 px. But there is no Imu, no conflict object and no curiosity gap; it looks like a news card. The title is good but long, and the 'IMU' payoff is not visible in the thumb.",
+   "technical 11/15: qa_auto passes, -14..-15 LUFS ok, mix 7.5-8.5. Listen naturalness 5.5-6/10 (-2). No impact SFX on hits/explosions (-1). Possible TTS misreads at 0:34 and 2:23 (-1).",
+   "value 8/10: the full arc 1158-1166 told chronologically on real pages, plus a labelled Jones/Imu theory and payoffs (Kuma saves Teach, Ace attack name, Shanks chest). For hardcore readers who already read it, it is a recap."
+  ],
+  "verdict": "DRAFT (<85)"
+ },
+ "viral": {
+  "video": 6.2,
+  "panel": [
+   {"viewer": "casual 16-yo from Shorts", "click": 7, "hook": 7, "retention": 5, "engagement": 5, "share": 5, "weighted": 5.8, "reason": "Clicks for 'Roger y Garp vs Imu'. B&W pages with empty white balloons and a robotic voice lose him around 1:30, before the fight."},
+   {"viewer": "hardcore manga reader", "click": 6, "hook": 6, "retention": 6, "engagement": 7, "share": 4, "weighted": 5.8, "reason": "Accurate, but a recap of chapters he read weeks ago. Comments only on the Jones theory and to correct small TTS misreads."},
+   {"viewer": "theory lover", "click": 7, "hook": 7, "retention": 6, "engagement": 8, "share": 6, "weighted": 6.8, "reason": "The Jones-before-Imu / Barbanegra-heir theory is the reason to stay, but it lands at ~7:00 and isn't teased early enough. The 1-or-2 poll is easy to answer."},
+   {"viewer": "RayXaX/DonTmaui viewer", "click": 6, "hook": 6, "retention": 5, "engagement": 6, "share": 5, "weighted": 5.6, "reason": "Used to a charismatic human host with an opinion. A flat AI voice on the 'Mátenme' and 'Gracias' beats feels hollow."},
+   {"viewer": "lapsed anime fan", "click": 8, "hook": 7, "retention": 7, "engagement": 6, "share": 7, "weighted": 7.0, "reason": "'Película 2027' + Roger/Garp is exactly his re-entry point, and the chronological story with pages is easy to follow. Would send it to a friend before the movie."}
+  ]
+ },
+ "fixes": [
+  "Run whisper on 0:30-0:40 and 2:20-2:28. If 'Hoy confirmó' or the missing 'no' is confirmed, regenerate those two Chatterbox lines (spell 'Toei' as 'To-ei', and give 'no' its own emphasis) and splice them in.",
+  "Fill the blank balloons: drop short Spanish translations into the biggest empty balloons on the long static runs (0:44-1:53, 3:55-4:12). At minimum, tighten the crops so no shot is more than ~30% empty white bubbles, and cut or replace the back-to-back duplicate crops (e.g. 0:08/0:09.8, 4:08.9/4:11.7, 4:55.8/4:57.5).",
+  "Add 5-8 impact SFX (whoosh/boom on 6 CONTRA IMU, ACE, EXPLOSIÓN, MÁTAME, Imu reveal) and a 0.5 s music dip + silence before 'Mátenme' and 'Gracias' to fake emotional weight the TTS can't deliver.",
+  "Make a thumb v3 with Imu's silhouette/eyes in the center gap between Roger and Garp, a short '¿LO BORRARON?' or 'VS IMU' tag, and the title payoff visible. Also tease the Barbanegra-heir theory in the first 20 s (one line + 'TEORÍA al final' stamp) so theory viewers stay."
+ ]
+}

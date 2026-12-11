@@ -1,0 +1,37 @@
+{
+  "gate100": {
+    "fact": 13,
+    "trend": 11,
+    "hook": 12,
+    "retention": 10,
+    "packaging": 12,
+    "technical": 12,
+    "value": 7,
+    "total": 77,
+    "notes": {
+      "fact": "13/15. No hard fail against the verified list, and the theory is clearly labelled. Points lost: the timeline is loose ('hace cuarenta años' vs 'hace treinta y ocho años' with no bridge); a few details are not on the verified list (Dragon almost killed by a holy knight, 'Imu se regenera', 'más de quinientas personas', Rocks 'muere sonriendo como Roger'); 'treinta años de One Piece' counts from the manga's 1997 start, so say 'del manga'.",
+      "trend": "11/15. The film news is 4 months old (announced 23 Aug) and chapters 1158-1166 are not fresh. The Jump Festa run-up helps, but nothing new is promised before 19-20 Dec, and the film is mostly a hook for a recap that RayXaX/DonTmaui already covered. Capped at 11 (late to the trend).",
+      "hook": "12/15. Strong 1st second ('borró una isla entera') and Imu vs legends plus the Shanks baby as an open loop by 15 s. Points lost: hook line 1 says 'contra Roger, Garp y Rocks' but six attacked (it undersells it, and Rocks later attacks the others, which is confusing); the film is not named until about 20 s, so a click from the title sees no film in the first 5 s.",
+      "retention": "10/15 after -2 for the synthetic narrator. Visuals change every 2-4 s and open loops land every ~60 s (Kuma, 'pidiéndole que lo mataran', 'la razón real'). Weak spots: the Garling/hunt setup (about 35 s) is pure exposition; more than 50% of lines start with 'Y', which a TTS voice flattens into one drone; the payoff (Ace attack, Rocks says 'gracias') comes at about 5:30, and then a recap-like 60 s (secret records, Garp, Dragon, Harald) sags before the theory.",
+      "packaging": "12/15. The title fits the 'SERIE | HOOK' pattern and is under 100 chars. 'lo que el Gobierno borró' matches the hook. The thumb is busy (silhouette plus 2 faces plus text, so 3 elements against the max of 2 faces) and 'LO BORRARON' is vague at 160 px. Description and chapters are not checked at the script stage.",
+      "technical": "12/15 (assumed, per the brief).",
+      "value": "7/10. Real manga pages and the full God Valley timeline in one video are useful. But the theory (Jones was king before Imu, Teach is the heir) is the most common fandom take since ch1164, and no humour or angle is unique to the channel."
+    }
+  },
+  "viral": {
+    "script": 5.9,
+    "panel": [
+      {"viewer": "casual 16-yo from Shorts", "click": 7, "hook": 8, "retention": 5, "engagement": 5, "share": 5, "score": 6.0, "reason": "'Imu vs todos' and the Shanks baby grab them. The Garling/points setup and the long list of names lose them around 2-3 min, and the AI voice makes it worse."},
+      {"viewer": "hardcore manga reader", "click": 5, "hook": 5, "retention": 5, "engagement": 6, "share": 4, "score": 5.0, "reason": "Read 1158-1166 weekly, so there is nothing new. Will only comment to argue the 1-or-2 vote. The theory is stock."},
+      {"viewer": "theory lover", "click": 6, "hook": 6, "retention": 6, "engagement": 8, "share": 6, "score": 6.4, "reason": "The Davy Jones / Blackbeard heir vote is bait they will answer. The theory is too thin (2 lines, no evidence chain) to share."},
+      {"viewer": "RayXaX/DonTmaui viewer", "click": 5, "hook": 6, "retention": 6, "engagement": 6, "share": 5, "score": 5.6, "reason": "Already watched a 20-min God Valley breakdown from a channel they trust, with a human voice. This adds the film label and the real pages, nothing else."},
+      {"viewer": "lapsed anime fan", "click": 7, "hook": 7, "retention": 6, "engagement": 4, "share": 6, "score": 6.0, "reason": "'There's a movie?' gets the click, and Roger+Garp, the Ace name and Shanks in the chest pay off. Too many new names (Garling, Shamrock, Maffey, Harald) and no reason to comment."}
+    ]
+  },
+  "fixes": [
+    "HOOK, line 1. Replace with: 'El Gobierno Mundial borró una isla entera para esconder esto. Imu, el verdadero rey del mundo, contra Roger, Garp, Barbablanca, Kaido y Big Mom al mismo tiempo. Y en dos mil veintisiete lo vas a ver en el cine.' (correct line-up plus the film inside the first 5 s)",
+    "FILM section, add a debatable question after the teaser line: '¿Tú crees que Toei se va a atrever a mostrar una cacería de personas en el cine, o la va a suavizar? Dímelo abajo.' (comment bait tied to the news, refreshes the trend angle)",
+    "SETUP, merge the two Garling lines plus the 'Valle de Dios' line into one: 'Un noble, San Garling, quiere una isla del West Blue que se niega al Gobierno. Su solución: convertirla en el coto de caza de los Dragones Celestiales. Cazar personas por puntos.' Then cut 3-4 sentence-initial 'Y's in the Invasión/Batalla sections (start with the subject: 'Kaido le roba...', 'Garp golpea...') so the TTS breathes.",
+    "THEORY, add one evidence beat before the vote: 'Fíjate: Imu llamó a Rocks Davy Jones, no Xebec. No le habló a un pirata, le habló a un linaje. Y el único Davy que sobrevivió esa noche... tiene dos frutas del diablo.' (turns the stock take into a shareable line; plays the earlier Kuma loop on Teach)"
+  ]
+}
