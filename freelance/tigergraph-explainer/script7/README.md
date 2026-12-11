@@ -55,3 +55,7 @@ Pushpam: "too many textures in the bg, put only neural network texture". `build/
 
 ## v7 (11 Dec 2026): 20 slides again
 Pushpam: "do as no. of slides as of v4". Same clean v6 frames (network-only background), key frames only: `build/scenes_v7.json` (20), `client-deck/s7_client_format_v7.pptx/.pdf`, `frames_png_v7/` + `s7_frames_v7_png.zip`, page `build/page_v7.py` -> `site_v7/`. Scores: 20 of 20 pass, lowest 8.55.
+
+
+## v8 (11 Dec 2026): top text lower and aligned (CURRENT)
+Pushpam: "put the text on the top little down and well aligned". `build/frames_v8.py`: every top headline sits at y 112 (was 60 to 90), size 72, centred ones on x 960 and left ones on x 110; chapter 3 kicker and headline moved down together. 20 frames: `frames_v8/`, `scenes_v8.json`, `client-deck/s7_client_format_v8.*`, `frames_png_v8/` + zip, `page_v8.py` -> `site_v8/`. Scores: 20 of 20 pass.
