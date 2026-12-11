@@ -24,3 +24,4 @@
 - 2026-12-11 06:32 UTC: gate v6: long videos post at >= 85/100 AND viral >= 7/10 (Pushpam's decision card in the OP 1202 theory thread). Shorts stay > 8/10.
 - 2026-12-11 08:10 UTC | OPT1202 theory video v11d (new hook, Brook cut, -15 LUFS, title 'IMU no vino por los niños, vino por LUFFY') | gate 65 | panel 4.2 | DRAFT (bar now 85 + 7)
 - 2026-12-11 15:25 UTC: gate v7: background music at least 18 dB under the voice; listen flag 'music too loud' must be fixed (Pushpam 11 Dec 15:21 UTC).
+- 2026-12-11 15:25 UTC: gate v7 also: no repeated frames (each image once; callback max 2 s), Pushpam 11 Dec 15:22 UTC.
