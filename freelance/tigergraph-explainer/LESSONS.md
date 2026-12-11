@@ -115,3 +115,5 @@ and Pushpam's notes in the Script 5 thread.
 9. **3D tilt on close shots** (Pushpam, refs): pushed-in camera also rotates in Y/X about its focus point (about 12 deg Y, 7 deg X at full zoom), level on the full slate. Built into `camPath`; keep it subtle so text stays readable, and not on every scene (wide and end-slate shots stay flat).
 
 10. Captions go in the empty part of the frame (v3 review, 1 Dec 2026). "The path is the explanation" was centred under the graph; Pushpam wanted it bottom left, left aligned, where the space was. Do not centre a caption by default when the layout leaves a clear empty side.
+
+11. Client content review of Script 3 v4 (10 Dec 2026): (a) when a later scene recalls an earlier diagram, show it with the same labels and key facts, not an abstract dot version; (b) a result ("Rollback approved") appears only after the action that causes it; (c) check every edge label for domain meaning with the script, and keep labels identical in every diagram of the same graph; (d) anything a card cites (a policy id) must be visible in the diagram and highlighted when cited.
