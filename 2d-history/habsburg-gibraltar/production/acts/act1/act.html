@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><title>HB act 1 - The gallery</title>
+<style>@font-face{font-family:Anton;src:url(../../../../shared/fonts/Anton.ttf)}@font-face{font-family:Oswald;src:url(../../../../shared/fonts/Oswald.ttf)}@font-face{font-family:Caveat;src:url(../../../../shared/fonts/Caveat.ttf)}@font-face{font-family:SourceSerif;src:url(../../../../shared/fonts/SourceSerif4.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../../../shared/rig_v5.js"></script><script src="../../../../shared/rig_leo.js"></script><script>window.RIGSTYLE = "gumball";</script><script src="../../../../shared/kit.js"></script><script src="../../../../shared/anim.js"></script>
+<script src="../../../../whatnot/production/tw_kit.js"></script><script src="../../../../whatnot/production/xu_kit.js"></script><script src="../../../../whatnot/production/jh_kit.js"></script><script src="../../../../whatnot/production/pr_kit.js"></script><script src="../../../../whatnot/production/wn_kit.js"></script>
+<script src="../../../../jack-doherty/production/jd_kit.js"></script><script src="../../../../linus-tech-tips/production/lt_kit.js"></script><script src="../../../../ksi-sidemen/production/ks_kit.js"></script><script src="../../../../logan-janko/production/lj_kit.js"></script><script src="../../../../gulf-monarchies/production/gm_kit.js"></script><script src="../../hb_kit.js"></script>
+<script src="timing.js"></script>
+<script>
+const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // EK: short dissolves (long ones double-expose characters)
+const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
+const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
+const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
+const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.shots.length - 1]; T.shots.push({ i: T.shots.length, start: last.end, end: last.end + secs, vo_start: last.end, vo_end: last.end, text: '' }); T.dur = last.end + secs; };
+// HB act 1 - The gallery. Plates: mansion, map_europe.
+for (const n of ['mansion', 'map_europe']) K.load(n, PL + n + '.jpg');
+const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
+// word anchor with a fallback estimated from the word's place in the VO text
+const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
+const card = (c, t, lt, o = {}) => K.card(c, t, lt, Object.assign({}, o, { px: Math.min(52, o.px ?? 42), until: o.until ?? (o.at ?? 0) + 3.6 }));
+const dateTag = (c, s, x, y, lt, t0, px = 40, until = 99) => { const a = E.back(K.seg(lt, t0, t0 + .35)) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.rotate(-.03); c.font = `${px}px Anton`; const w = c.measureText(s).width + 36; c.fillStyle = '#f4ead2'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -w / 2, -px * .75, w, px * 1.5, 6); c.fill(); c.stroke(); txt(c, s, 0, 0, px, '#8a2a1a', 'center', 'Anton'); c.restore(); };
+const ntag = (c, name, x, y, lt, t0, px = 36, until = 99) => { const a = pop(lt, t0, .4) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.font = `${px}px Anton`; const w = c.measureText(name).width + px * .9, h = px * 1.45; c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, -w / 2 + 6, -h / 2 + 6, w, h, 10); c.fill(); c.fillStyle = GOLD; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -w / 2, -h / 2, w, h, 10); c.fill(); c.stroke(); txt(c, name, 0, 2, px, INK, 'center', 'Anton'); c.restore(); };
+const dust = (c, lt, n, col, x0, w, y0, h) => { for (let k = 0; k < n; k++) { const x = x0 + (k * 263 + lt * 14 * (1 + k % 3)) % w, y = y0 + (k * 151 + Math.sin(lt * .7 + k) * 40 + 4000) % h; c.fillStyle = `rgba(${col},${.12 + .1 * Math.sin(lt * 2 + k)})`; c.fillRect(x, y, 5, 5); } };
+const unscale = cc => { const m = cc.getTransform(); cc.setTransform(Math.hypot(m.a, m.b), 0, 0, Math.hypot(m.c, m.d), m.e, m.f); };
+const ease = (lt, t0, a, b, d = .8) => a + (b - a) * E.io(K.seg(lt, t0, t0 + d));
+const tint = (c, col) => { c.fillStyle = col; c.fillRect(0, 0, 2560, 1440); };
+// several walk legs for one figure: legs [[x0, x1, t0, dur], ...]; call first inside anim
+const walks = (o, lt, s, legs) => { let x = legs[0][0]; for (const [x0, x1, t0, d] of legs) { if (lt < t0) { o.x = x; return false; } if (lt <= t0 + d) { const w = R.walkX ? R.walkX(lt, x0, x1, t0, d, s) : null; o.x = w ? w.x : x0 + (x1 - x0) * (lt - t0) / d; o.t = w ? w.phase : lt * 3; o.walkPhase = o.t; o.pose = 'walk'; o.facing = Math.sign(x1 - x0); return true; } x = x1; o.facing = Math.sign(x1 - x0) || o.facing; } o.x = x; return false; };
+const sconce = (c, x, y, lt, k = 0) => { c.save(); c.fillStyle = '#a8781e'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(x - 6, y + 40); c.lineTo(x + 6, y + 40); c.lineTo(x + 3, y); c.lineTo(x - 3, y); c.closePath(); c.fill(); c.stroke(); c.restore(); HB.candle(c, x, y + 4, 1, 1, null, lt + k); };
+const smoke = (c, x, y, lt, n = 6, s = 1) => { for (let k = 0; k < n; k++) { const u = ((lt * .35 + k / n) % 1), r = (14 + 40 * u) * s; c.fillStyle = `rgba(210,205,200,${.22 * (1 - u)})`; c.beginPath(); c.arc(x + Math.sin(lt * 1.3 + k * 2) * 26 * u * s, y - u * 260 * s, r, 0, 7); c.fill(); } };
+const CROSS = { near: cc => { cc.save(); unscale(cc); cc.fillStyle = '#e2b23a'; cc.strokeStyle = INK; cc.lineWidth = 3; cc.fillRect(-5, -60, 10, 80); cc.strokeRect(-5, -60, 10, 80); cc.fillRect(-22, -42, 44, 10); cc.strokeRect(-22, -42, 44, 10); cc.restore(); } };
+const CANDLE_H = (lt) => ({ near: cc => { cc.save(); unscale(cc); HB.candle(cc, 0, 14, .8, 1, null, lt); cc.restore(); } });
+// gold double thread between two portraits (world coords)
+const thread = (c, x0, x1, y, u, lt) => { if (u <= 0) return; for (const k of [0, 1]) { c.save(); c.beginPath(); c.moveTo(x0, y); c.quadraticCurveTo((x0 + x1) / 2, y - 150 - k * 50, x1, y); c.setLineDash([2000 * u, 9999]); c.shadowColor = 'rgba(255,210,90,.9)'; c.shadowBlur = 14; c.strokeStyle = `rgba(255,214,110,${.8 + .2 * Math.sin(lt * 5 + k)})`; c.lineWidth = 5; c.stroke(); c.restore(); } };
+const seaWindow = (c, x, y, w, h, lt, a) => { if (a <= 0) return; c.save(); c.globalAlpha = a; c.beginPath(); c.rect(x - w / 2 + 18, y - h / 2 + 18, w - 36, h - 36); c.clip(); const g = c.createLinearGradient(0, y - h / 2, 0, y + h / 2); g.addColorStop(0, '#f2c08a'); g.addColorStop(.5, '#8ab4c8'); g.addColorStop(1, '#2a5a7a'); c.fillStyle = g; c.fillRect(x - w / 2, y - h / 2, w, h);
+  HB.galleon(c, x - 40 + ((lt * 12) % 80), y + 70, .28, lt, { chests: 3 }); for (let k = 0; k < 6; k++) TW.glow(c, x - 80 + k * 32, y + 40 + Math.sin(lt * 3 + k) * 8, 14, '255,255,220', .6 * (.5 + .5 * Math.sin(lt * 7 + k * 2))); c.restore(); };
+
+window.SHOTS = [
+  // 1.0 mansion gallery: boy Charles walks with a servant; ancestors' portraits; pairs linked by double gold threads; one frame becomes a sea window with silver galleons; THE MOTTO scroll
+  { plate: 'mansion', cam: { z: [1.12, 1.27], x: [700, 1880], y: [720, 740], ease: u => u }, bed: [['hum_loop', .04], ['footsteps', .03]], light: { dir: 1, key: 'rgba(255,200,130,.12)' },
+    init: S => { const tPo = at(S, 'portraits'), tTw = at(S, 'twice.'), tRi = at(S, 'richest'), tSi = at(S, 'silver'), tAm = at(S, 'Americas.'), tHo = at(S, 'how'), tHe = at(S, 'here?'), tMo = at(S, 'motto.'), D = S.end - S.start, FL = 1210;
+      const PT = [[264, 326, 288, 348, HB.PHILIP_H(), 'PHILIP I'], [620, 338, 224, 260, HB.JOANNA(), 'JOANNA'], [1000, 338, 224, 260, HB.CHARLES5(), 'CHARLES V'], [1660, 338, 224, 260, HB.PHILIP2(), 'PHILIP II'], [1940, 338, 224, 260, HB.ANNA(), 'ANNA'], [2290, 326, 288, 348, HB.PHILIP4(), 'PHILIP IV']];
+      const lit = (i, lt) => K.seg(lt, tPo + i * .25, tPo + i * .25 + .4);
+      S.D.live = [(c, lt) => { tint(c, 'rgba(20,8,6,.18)'); for (const x of [820, 1560, 2140]) sconce(c, x, 560, lt, x);
+          PT.forEach(([x, y, w, h, L, n], i) => { if (i === 4) { HB.portrait(c, x, y, w, h, { look: L.look, label: n, glow: .4 * lit(i, lt) }); seaWindow(c, x, y, w, h, lt, K.seg(lt, tSi - .3, tSi + .3)); } else HB.portrait(c, x, y, w, h, { look: L.look, label: n, glow: .4 * lit(i, lt), alive: .5, t: lt }); });
+          const fo = 1 - K.seg(lt, tSi - .5, tSi); c.save(); c.globalAlpha = fo; thread(c, 264, 620, 150, K.seg(lt, tTw - .3, tTw + .6), lt); thread(c, 1000, 1660, 200, K.seg(lt, tTw, tTw + .8), lt); thread(c, 1940, 2290, 150, K.seg(lt, tTw + .3, tTw + 1), lt); c.restore();
+          dust(c, lt, 30, '255,230,180', 0, 2560, 100, 1000); }];
+      const WL = [[300, 2000, .3, D - 3.2]];
+      S.D.figs = [{ x: 100, y: FL - 30, s: 1.3, ...HB.SERVANT(0), facing: 1, mood: 'neutral', anim: (o, lt) => { walks(o, lt, 1.3, [[100, 1800, .3, D - 3.2]]); o.arms = () => ({ shR: 55, elR: -10, handR: 'open', shL: 15, elL: -20 }); } },
+        { x: 300, y: FL, s: 1.3, ...HB.CHARLES('boy'), facing: 1, mood: 'neutral', anim: (o, lt) => { const w = walks(o, lt, 1.3, WL); if (lt > tTw && lt < tTw + 2) o.mood = 'happy'; if (lt > tHe) o.mood = 'worried'; if (!w && lt > tHe) o.arms = () => ({ shR: 30, elR: -100, shL: 30, elL: -100 }); } }];
+      S.D.over = [(c, lt) => card(c, 'RELATED TWICE', lt, { at: tTw, x: 960, y: 110, px: 44, rot: -2, bg: GOLD, until: tRi - .2 }), (c, lt) => card(c, 'THE RICHEST CROWN ON EARTH', lt, { at: tRi, x: 960, y: 110, px: 46, rot: 2, bg: GOLD, until: tHo }),
+        (c, lt) => card(c, 'SO HOW DID IT END UP HERE?', lt, { at: tHo, x: 960, y: 110, px: 42, rot: -1, bg: '#e2342e', color: '#fff', until: tMo - .2 }),
+        (c, lt) => { if (lt > tMo - .4) HB.scroll(c, 960, 330, 460, K.seg(lt, tMo - .4, tMo + .6), 'HOW IT ALL BEGAN', { h: 260, title: 'THE MOTTO' }); }];
+      S.D.sfx = [[.3, 'footsteps', .2], [5, 'footsteps', .2], [10, 'footsteps', .2], [tPo, 'chime', .15], [tTw, 'swell', .15], [tTw + .3, 'chime', .2], [tRi, 'coins', .3], [tSi, 'ocean_loop', .2], [tAm, 'coins_cascade', .25], [tHo, 'tension', .15], [tMo, 'paper', .35]]; } },
+
+  // 1.1 map_europe: Latin banner + English, then wedding rings drop onto Austria, Bohemia, Hungary, the Netherlands; sword crossed out
+  { plate: 'map_europe', cam: { z: [1.12, 1.32], x: [1380, 1500], y: [700, 680] }, bed: [['wind_loop', .03], ['hum_loop', .03]], light: { dir: -1, key: 'rgba(255,220,160,.1)' },
+    init: S => { const tLe = at(S, 'Let'), tMa = at(S, 'marry.'), tFo = at(S, 'For'), tTw = at(S, 'two'), tWe = at(S, 'weddings'), tAu = at(S, 'Austria,', 0), tBo = at(S, 'Bohemia,'), tHu = at(S, 'Hungary'), tNe = at(S, 'Netherlands'), tBa = at(S, 'battle.'), tWi = at(S, 'without');
+      const tA2 = Math.max(tWe + .4, at(S, 'them') + .3);
+      const R = [[1700, 760, tA2, 'AUSTRIA'], [1600, 590, tBo, 'BOHEMIA'], [1990, 820, tHu, 'HUNGARY'], [1120, 480, tNe, 'NETHERLANDS']];
+      S.D.live = [(c, lt) => { R.forEach(([x, y, t0, n]) => { const f = K.seg(lt, t0, t0 + .5); if (f > 0) { c.fillStyle = `rgba(242,193,74,${.5 * f})`; c.beginPath(); c.ellipse(x, y, 130 * E.out(f), 95 * E.out(f), 0, 0, 7); c.fill(); TW.glow(c, x, y, 200, '255,210,90', .3 * f); }
+            const d = K.seg(lt, t0 - .45, t0); if (d > 0) { HB.ring(c, x, y - 300 * (1 - d) * (1 - d), 1.2, GOLD); if (f > .3) HB.tag(c, x, y + 70, n, (f - .3) / .4, 'dark'); } }); }];
+      S.D.over = [(c, lt) => { const b = 1 - K.seg(lt, tFo - .3, tFo); if (b <= 0) return; c.save(); c.globalAlpha = b * K.seg(lt, 0, .3); c.fillStyle = 'rgba(20,10,6,.55)'; c.fillRect(0, 0, 1920, 1080); c.restore(); if (b > 0) { c.save(); c.globalAlpha = b; HB.scroll(c, 960, 380, 1300, K.seg(lt, .1, .8), 'BELLA GERANT ALII,\nTU FELIX AUSTRIA NUBE', { h: 300, px: 60 }); c.restore(); card(c, 'LET OTHERS WAGE WAR. YOU, HAPPY AUSTRIA, MARRY.', lt, { at: tLe, x: 960, y: 700, px: 40, bg: GOLD, until: tFo }); } },
+        (c, lt) => { const a = pop(lt, tTw, .4); if (a <= 0) return; c.save(); c.globalAlpha = Math.min(1, a); JD.counter(c, 260, 120, 62, ease(lt, tTw, 0, 200, 1)); txt(c, 'YEARS', 360, 124, 38, GOLD, 'left', 'Anton'); c.restore(); },
+        (c, lt) => { const a = pop(lt, tWi, .35); if (a <= 0) return; c.save(); c.translate(1660, 140); c.scale(a, a); c.rotate(.6); c.fillStyle = '#dfe4ea'; c.strokeStyle = INK; c.lineWidth = 4; c.fillRect(-8, -80, 16, 130); c.strokeRect(-8, -80, 16, 130); c.fillStyle = GOLD; c.fillRect(-30, 40, 60, 12); c.strokeRect(-30, 40, 60, 12); c.restore(); const x = K.seg(lt, tBa - .1, tBa + .3); if (x > 0) { c.save(); c.strokeStyle = '#e2342e'; c.lineWidth = 14; c.lineCap = 'round'; c.beginPath(); c.arc(1660, 140, 90, 0, 7 * x); c.stroke(); c.beginPath(); c.moveTo(1600, 80); c.lineTo(1600 + 120 * x, 80 + 120 * x); c.stroke(); c.restore(); } HB.tag(c, 1660, 260, 'NO BATTLES', K.seg(lt, tBa, tBa + .3), 'red'); }];
+      S.D.sfx = [[.1, 'paper', .35], [tLe, 'swell', .12], [tFo, 'whoosh_soft', .2], [tTw, 'tick', .2], ...R.map(r => [r[2] - .1, 'chime', .3]), ...R.map(r => [r[2], 'pop', .2]), [tWi, 'whoosh', .2], [tBa, 'stamp', .35]]; } },
+];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
+const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
+A.build(); K.boot();
+</script></body></html>

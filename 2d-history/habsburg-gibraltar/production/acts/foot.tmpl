@@ -1,0 +1,5 @@
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
+const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
+A.build(); K.boot();
+</script></body></html>
