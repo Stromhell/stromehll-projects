@@ -10,3 +10,15 @@
 - 2026-12-10 18:50 UTC: gate v4 (QUALITY-GATE-v4.md): virality+engagement panel simulation > 8/10 on script AND video required for anime long videos (Pushpam 10 Dec 18:42 UTC).
 - 2026-12-10 18:55 UTC: gate v5 (QUALITY-GATE-v5.md): Shorts must drive to their long video (open loop, spoken 'mira el video completo', related video) and score >8/10 on the virality simulation (Pushpam 10 Dec 18:44 UTC).
 - 2026-12-10 19:05 UTC | Shorts virality v1 (VIRAL_shorts_v1.json): S33 8.2, S34 8.4, S35 8.3, S37 8.4 POST (CTA v10 'mira el video completo'); S39 8.0, S40 7.8, S30 7.9, S31 7.8, S36 7.9, S17 7.6, S18 7.5 -> DRAFT.
+- 2026-12-10 NLA (Naruto live-action) script v1 84/100 viral 7.96 REWRITE; v2 87/100 viral 8.42 PASS
+- 2026-12-10 BO40T v12cbx (Boruto ch40 theory, Chatterbox): 70/100, viral script 7.59 / video 4.93 -> DRAFT, not booked
+- 2026-12-10 BO40T scripts v13/v14/v15 (Boruto ch40 theory rework, proof pages + Spanish captions): viral script 5.98 / 6.22 / 6.50 -> not rendered, DRAFT
+- 2026-12-10 BO40T scripts v16/v17/v18: viral script 6.69 / 6.79 / 6.86 -> stalled (+0.10, +0.07), not rendered, DRAFT
+| 2026-12-10 | DSIC2 Castillo Infinito P2 v13 (video) | gate 62 | viral video 5.2 (script best 7.12) | DRAFT, not booked |
+- 2026-12-10 IMU (One Piece ¿Quién es Imu?) script v4 88/100 viral 7.86; video v8 (Chatterbox, cleaned balloons, ES captions) 85/100 viral video 7.44, listen 6.5 (no real HIGH) -> DRAFT, not booked
+| 2026-12-10 | DSIC2 Castillo Infinito P2 v14 (video) | gate 70 | viral video 5.9 | DRAFT, not booked |
+- 2026-12-10 23:25 UTC | OPT1202 theory video v8c (Chatterbox voice, Spanish re-lettered pages) | gate 0 (62 before edge-exposed hard fail) | panel 4.52 | DRAFT
+- 2026-12-10 NLA (Naruto live action) VIDEO v12: 85/100, viral 8.04 (v11 was 7.7), PASS narrow -> book 13 Dec 23:00 UTC
+- 2026-12-11 00:45 UTC | OPT1202 theory video v10b (no AI art, re-lettered pages, thumb v4) | gate 69 | panel 4.52 | DRAFT
+- 2026-12-11 IMU v8 BOOKED as a test below gate (Pushpam decision 11 Dec 04:50 UTC): long 14 Dec 23:00 UTC (6b1b8136be1c4ef8beaeb14a), Shorts IMU1-3 15-17 Dec 18:30 UTC
+- 2026-12-11 06:32 UTC: gate v6: long videos post at >= 85/100 AND viral >= 7/10 (Pushpam's decision card in the OP 1202 theory thread). Shorts stay > 8/10.
