@@ -1,0 +1,62 @@
+{
+ "id": "NLA_shorts",
+ "stage": "shorts",
+ "version": 2,
+ "date": "2026-12-11",
+ "gate_doc": "QUALITY-GATE-v8.md (v7: music gap + no repeated frames; Shorts viral bar >8)",
+ "replaces": "GATE_NLA_shorts_v1.json",
+ "source": "NLA_ES_v17d.mp4 (gate v2 long, music_gap_db 27.7, 0 repeated frames)",
+ "tools": "make_short_nla_v8.py (make_short_v7 without dynamic loudnorm) + fix_endaudio_v11 (CTA_WAV cta_t_n16s) + CFR encode; spec shorts_spec_nla_v9.json",
+ "shorts": [
+  {
+   "id": "NLA_S1",
+   "file": "SKA_NLA_S1_v12f.mp4",
+   "zernio_post_id": "6b1b3b59c1b6847b3fa56043",
+   "when": "2026-12-14T20:10Z",
+   "len_s": 26.9,
+   "lufs": -14.6,
+   "music_gap_db": 27.7,
+   "repeat_frames": 0,
+   "listen": {
+    "mix_balance": 9,
+    "overall": 8.5,
+    "items": "MEDIUM cold->body join (hard cut into body speech, checked: 0.1 s), no music flag"
+   },
+   "viral": 8.3
+  },
+  {
+   "id": "NLA_S2",
+   "file": "SKA_NLA_S2_v12f.mp4",
+   "zernio_post_id": "6b1b3b5d1cb8ee601eb0ca72",
+   "when": "2026-12-15T20:10Z",
+   "len_s": 50.0,
+   "lufs": -14.6,
+   "music_gap_db": 27.7,
+   "repeat_frames": 0,
+   "listen": {
+    "mix_balance": 5,
+    "overall": 3.5,
+    "items": "AI-voice HIGHs (channel-wide, scored not blocking); 'abrupt end' HIGH false: RMS shows a 1 s fade from -24 to -67 dB under the end card; flash-lite run-to-run swing 3.5-8 on the same voice"
+   },
+   "viral": 8.15
+  },
+  {
+   "id": "NLA_S3",
+   "file": "SKA_NLA_S3_v12f.mp4",
+   "zernio_post_id": "6b1b3b60d36b9da96ce086d6",
+   "when": "2026-12-16T20:10Z",
+   "len_s": 20.0,
+   "lufs": -14.8,
+   "music_gap_db": 27.7,
+   "repeat_frames": 0,
+   "listen": {
+    "mix_balance": 7,
+    "overall": 4,
+    "items": "AI-voice HIGHs only (channel-wide, scored); no music flag"
+   },
+   "viral": 8.13
+  }
+ ],
+ "notes": "Hook frames now come from parts of the long that are NOT in each Short's body (S1 0:00 hook, S2 0:06 Kakashi card, S3 3:26 Team 7), so no picture repeats inside a Short. Hook and CTA lines gained to ~-17 LUFS (were -28 to -32, under the bed) and trimmed after the last word (S1 had a tail glitch and a clipped 'El'). Same open loops and spoken CTA as v1, so viral scores carried; bodies identical in content.",
+ "decision": "POST: swapped on Zernio 11 Dec (zernio_NLA_S*_swap_v12f.json); thumbnails kept"
+}

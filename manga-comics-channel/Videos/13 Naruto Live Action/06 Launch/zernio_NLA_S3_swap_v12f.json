@@ -1,0 +1,24 @@
+{
+ "post_id": "6b1b3b60d36b9da96ce086d6",
+ "video": "SKA_NLA_S3_v12f.mp4",
+ "new_url": "https://media.zernio.com/temp/1797026904630_efba4a2e0998f156_SKA_NLA_S3_v12f.mp4",
+ "old_items": [
+  {
+   "_id": "6b1b3b62d36b9da96ce086dd",
+   "url": "https://media.zernio.com/media/1796946783073_8acd9d9a6c2f2d41_SKA_NLA_S3_fin.mp4",
+   "type": "video",
+   "thumbnail": "https://media.zernio.com/media/1796946783997_3a1b3fd928c9068f_SKA_NLA_S3_cover_v3.jpg"
+  }
+ ],
+ "after_items": [
+  {
+   "_id": "6b1c745a145f4e5e50733898",
+   "url": "https://media.zernio.com/media/1797026904630_efba4a2e0998f156_SKA_NLA_S3_v12f.mp4",
+   "type": "video",
+   "filename": "SKA_NLA_S3_v12f.mp4",
+   "thumbnail": "https://media.zernio.com/media/1796946783997_3a1b3fd928c9068f_SKA_NLA_S3_cover_v3.jpg"
+  }
+ ],
+ "status": "scheduled",
+ "scheduledFor": "2026-12-16T20:10:00.000Z"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "NLA",
+ "stage": "video",
+ "version": 2,
+ "file": "NLA_ES_v17d.mp4 (7:37, Chatterbox ES voice, -15.0 LUFS, -2.0 dBTP)",
+ "date": "2026-12-11",
+ "gate_doc": "QUALITY-GATE-v8.md (v7 rules: music gap + no repeated frames; v6 long viral bar >=7)",
+ "replaces": "GATE_NLA_video_v1.json (NLA_ES_v12b, booked file)",
+ "points": {
+  "fact": 14,
+  "trend": 10,
+  "hook": 14,
+  "retention": 13,
+  "packaging": 13,
+  "technical": 13,
+  "value": 9
+ },
+ "total": 86,
+ "music_gap_db": 27.7,
+ "music_gap_method": "separate stems through the same mix chain (VO +12.4 dB vs ducked bed 0.07), ebur128 integrated: voice -16.0 LUFS, music -43.7 LUFS; mixer mix_nla_v4 (no dynamic loudnorm)",
+ "repeat_frames": 0,
+ "repeat_method": "dHash (16x16) of every shot's source crop (repeat_src_check_v1.py, threshold 20/256) and of each shot's mid-frame in the final render (threshold 12/256): 0 pairs; registry in build_nla_v8 asserts no (image, crop) used twice; each GIF used once; 16 new own-art images (gen_batch_v3)",
+ "notes": "Script v14 = v13 (unique lead art per line, topic-pool panels, English balloons blanked, 13 hand-blacklisted panels) + line 44 no longer says 'hoy, diez de diciembre' (goes live 13 Dec; still no Team 7 actor announced as of 11 Dec web check). Reports (Sanada, Melton) said as reports. qa_auto 'cut leak' flags = white page margins on manga crops (checked frames), 'speech on first frame' = 0.3 s lead-in present in VO, known. Trend -1 vs v1 (posting 3 days later).",
+ "listen": {
+  "model": "gemini-3.5-flash-lite",
+  "scores": {
+   "voice": 7.0,
+   "clarity": 9.0,
+   "mix_balance": 8.5,
+   "sound_design": 6.5,
+   "overall": 7.8
+  },
+  "high_items": [],
+  "medium_items": [],
+  "low_items": "AI-sounding voice (channel-wide, scored), quiet stretches (music kept low on purpose per Pushpam 11 Dec)",
+  "music_flag": false,
+  "unfixed_high": 0
+ },
+ "viral": {
+  "video": 8.1,
+  "bar": 7,
+  "panel": [
+   {
+    "viewer": "casual 16yo from Shorts",
+    "score": 8.2,
+    "why": "same Shogun/Hokage hook in second 1; visuals now change every shot with no repeats, so the mid-video dip is smaller; AI voice still noticeable"
+   },
+   {
+    "viewer": "hardcore manga reader",
+    "score": 8.2,
+    "why": "many more distinct real panels by topic, English balloons blanked, Spanish caption cards"
+   },
+   {
+    "viewer": "theory lover",
+    "score": 7.9,
+    "why": "news-first, little theory; reports clearly labelled"
+   },
+   {
+    "viewer": "RayXaX/DonTmaui regular",
+    "score": 7.9,
+    "why": "tight 7.6 min, re-hooks every minute; synthetic narrator and unknown channel cap it"
+   },
+   {
+    "viewer": "lapsed anime fan",
+    "score": 8.3,
+    "why": "Hollywood casting gossip is the draw; quieter music makes the voice easier to follow"
+   }
+  ]
+ },
+ "decision": "POST (>=85 and viral >=7, music_gap_db >=18, repeat_frames 0): swap into Zernio post 6b1b3972a604b8e4d22ddca8 (Sun 13 Dec 23:00 UTC)",
+ "title": "NARUTO LIVE ACTION | ¿El actor de SHŌGUN será el HOKAGE? Todo lo CONFIRMADO de la PELÍCULA",
+ "zernio_post_id": "6b1b3972a604b8e4d22ddca8",
+ "youtube_id": null,
+ "swapped": "2026-12-11, media + chapters (zernio_NLA_swap_v17d.json, zernio_NLA_chapters_v4.json)"
+}
