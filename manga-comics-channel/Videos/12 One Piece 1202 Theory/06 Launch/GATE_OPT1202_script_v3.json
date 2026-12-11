@@ -1,0 +1,27 @@
+{"stage":"script","version":3,
+"gate100":{"fact":13,"trend":13,"hook":12,"retention":11,"packaging":12,"technical":"n/a script stage (assume 12/15)","value":8,"total":81,
+"notes":"Fact -2: two unsourced lines stated as fact (Imu quería ser Dios / Joy Boy quería ser libre stamp; Garling 'antes comandaba' wording OK). Trend 13: posts in the 1202 search gap, but DonTmaui/RayXaX predictions will exist; 'Shuri' + 'Imu' are rising terms. Hook 12: 0-15 s is strong (claim + Lili quote + #1 tease), but line 1 'Shuri. Qué lástima.' needs the viewer to know who Shuri is; Shorts casuals lose 2 s decoding. Retention 11 (incl. -2 synthetic voice): countdown 9->1 every ~60-80 s works, but predictions 9/8/6 are weak (20-25%, low stakes) and Pista cuatro + Douzan blocks run 40-50 s of narrated letter text with no new open loop; Brook section (best share moment) sits at ~75%, after the likely drop. Packaging 12: title strong and searchable (54 chars); thumbnail overloaded (face + silhouette + strings + glow + text) at 160 px. Value 8: explicit % predictions + Harald/Douzan parallels beat RayXaX recaps; DonTmaui already does predictions so not unique."},
+"viral":{"panel":[
+{"viewer":"casual 16-yo from Shorts","click":7.5,"hook":6.5,"retention":5.5,"engagement":6.5,"share":6,"weighted":6.4,"reason":"Titere + Imu thumb clicks; lost on Lili/Douzan/Galleila names, leaves around minute 4-5 before Brook."},
+{"viewer":"hardcore manga reader","click":7,"hook":7.5,"retention":7,"engagement":8,"share":6.5,"weighted":7.2,"reason":"Accurate, likes Harald link and % numbers; recap of letter is stuff he read twice; low-% predictions feel like filler."},
+{"viewer":"theory lover","click":8.5,"hook":8,"retention":7.5,"engagement":8.5,"share":7.5,"weighted":8.0,"reason":"Puppet theory + Shuri-as-Lili's-fear + Brook age math is meat; wants a bolder single unique claim, #1 is predictable from title."},
+{"viewer":"RayXaX/DonTmaui viewer","click":6.5,"hook":7,"retention":6.5,"engagement":7,"share":6,"weighted":6.6,"reason":"Same week DonTmaui predictions exists with a human voice; synthetic narrator and no personality line make it the second choice."},
+{"viewer":"lapsed anime fan","click":6.5,"hook":6,"retention":5.5,"engagement":5.5,"share":5.5,"weighted":5.8,"reason":"Doesn't know Shuri/Gunko/Imu-possession; 'tres caras y listo' recap too thin; no emotional entry point."}],
+"script":6.8},
+"fact_flags":[
+"'Imu quería ser Dios. Joy Boy quería ser libre' (stamp IMU_QUERÍA_SER_DIOS on 1200 p10): verify it is on the page; if paraphrase, label 'según Lili' or cut.",
+"'Esos tambores suenan en Elbaph desde el 1199, con un ritmo distinto': verify chapter number of the drums panel.",
+"'La niña llorando... todo indica que es Shuri': keep as theory (it is labelled loosely); add 'creo'.",
+"'Imu ya tomó su cuerpo antes, aquí en Elbaph, hace unos cincuenta capítulos': ok per production thread (1149-1150); say 'en el 1150' for precision.",
+"Brook age math: Shuri >60 only if she met him before the Rumbar crash (~50+ years ago); fine as labelled theory."],
+"fixes":[
+"1. Cold open line 1: replace 'Shuri. Qué lástima.' with face-first context: 'Imu acaba de decir dos palabras. Shuri. Qué lástima. Y esa chica ya no va a ser dueña de su cuerpo.' (zero-context casuals, Hook +2).",
+"2. Move the Brook hook up: tease in 0-15 s ('y una princesa que busca a Brook... que tendría más de 60 años') and put the Brook section right after Pista dos (~3:30) — best share moment must land before the mid-video drop.",
+"3. Cut or merge predictions 9, 8 and 6 (20-25%, low stakes) into 6 stronger ones; every prediction should be something a fan would argue about (e.g. 'Shuri muere en el 1202 — 25%', 'Loki libera a Harald's legacy / Loki vs Imu — 30%'). Debatable > safe.",
+"4. Trim Pista cuatro and Douzan by ~40 s: cut 'Lili lo explica. Los niños gigantes tardan tres veces más...' and one of the three 'amigos' lines; insert a re-hook line every 45 s ('y esto conecta con la número uno').",
+"5. Make #1 less guessable from the title: add a twist layer ('...y abre la barrera, pero Imu la usa para llegar a Luffy') so the title promise pays off AND surprises; currently title = #1 = no reveal.",
+"6. Add one meme/personality line per section (only one exists: 'el internet explota'); e.g. Dorry y Brogy 'rebotaron como pelotas de playa, Oda por favor' — fights synthetic-voice flatness.",
+"7. Recap: give casuals one emotional sentence for Shuri ('una niña robada que creció sirviendo a quien destruyó su reino') before the letter clues.",
+"8. Thumbnail: drop the glow+strings clutter or keep strings only; Shuri face 50% frame, Imu eyes only; text 'SU TÍTERE' stays. Test at 160 px.",
+"9. End: replace generic subscribe with a loop to the next upload ('el 20 a las X subo el 1202 y marco cuál acerté') + pin the SHURI/IMU vote.",
+"Realistic ceiling: with fixes 1-5 the script projects ~85-86/100 and ~7.6-8.0 viral; >8.0 likely also needs a human-sounding voice (or much heavier personality writing), since 2 of 5 panelists dock mainly for the synthetic narrator and zero-context entry."]}

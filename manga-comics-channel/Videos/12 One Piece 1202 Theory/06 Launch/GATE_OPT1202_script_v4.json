@@ -1,0 +1,24 @@
+{"stage":"script","version":4,
+"gate100":{"fact":13,"trend":13,"hook":12,"retention":11,"packaging":12,"technical":"n/a script stage (assume 12/15)","value":8,"total":81},
+"viral":{"panel":[
+{"viewer":"casual 16yo from Shorts","click":7,"hook":7,"retention":6,"engagement":7,"share":6,"weighted":6.6,"reason":"Line 1 needs context (who is 'la caballera de Dios'?); 'Tres caras y listo' recap helps, but Lili-letter section at ~1:00 feels like homework."},
+{"viewer":"hardcore manga reader","click":7,"hook":7,"retention":8,"engagement":8,"share":6,"weighted":7.2,"reason":"Garling ships + fake Elbaph warriors and the soldiers line are real catches; Brook math is fun but 'O es otro Brook' undercuts it."},
+{"viewer":"theory lover","click":8,"hook":8,"retention":8,"engagement":9,"share":7,"weighted":8.0,"reason":"Six % predictions, SHURI/IMU vote and the #1 twist (Imu wants the barrier opened) are exactly what I comment on."},
+{"viewer":"RayXaX/DonTmaui viewer","click":6,"hook":7,"retention":6,"engagement":7,"share":5,"weighted":6.2,"reason":"Robotic em_santa voice vs a hype human host; 'puppet like Harald' is the obvious take every channel will title; no big personality."},
+{"viewer":"lapsed anime fan","click":6,"hook":6,"retention":6,"engagement":6,"share":5,"weighted":5.8,"reason":"Too many names (Lili, Douzan, Galleila, Ylva, Garling) with no face anchors; lost by Pista tres."}],
+"script":6.8},
+"fact_flags":[
+"'Su jefe la llamó por su nombre real' - Imu as Shuri's 'jefe' fine, but confirm 'Shuri' is presented as her real name on the page vs Gunko codename.",
+"'La voluntad de su fruta lo maneja como un mono gigante' - verify the 1200/1201 wording (Nika will / monkey form) matches the pages; otherwise say 'su fruta tomó el control'.",
+"'La niña llorando ... que todo indica que es Shuri' - keep hedged; it is inference.",
+"'Imu le congeló el tiempo, como a los Cinco Ancianos' - Elders' immortality is not 'frozen time'; rephrase 'le dio inmortalidad, como a los Cinco Ancianos'.",
+"'Dos leyendas de cien años de pelea' - their duel is ~100+ years, OK; 'frenadas por una fogata' is joke, OK.",
+"'El primero en ver la cara de Luffy dentro del mono' (Sanji) - verify 1200 p? shows Sanji seeing first; else 'Sanji ve la cara de Luffy'."],
+"fixes":[
+"1. Hook first line: lead with the image + payoff in <5 s and a name the casual knows: 'Imu acaba de condenar a la caballera de Dios que amenazaba a Elbaph. Shuri. Qué lástima. Y creo que la va a convertir en su títere, igual que a Harald.' Cut the Brook/six-predictions teaser to one 6-word line ('y Brook esconde algo imposible').",
+"2. Move the Brook math puzzle (strongest share moment) earlier to ~1:30 right after recap, and end it with a firmer stance (drop 'O es otro Brook'; pick one: 'Imu le dio inmortalidad'). Add an on-screen calculation card.",
+"3. Cut Pista uno to 3 lines (letter quote + 'Shuri es lo que Lili temía' + forward pointer); it is a 60+ s explaining stretch. Same for Elbaph pelea: drop the Galleila/Douzan line or merge into one sentence.",
+"4. Add open loops every ~60 s with explicit callbacks ('la predicción uno lo cambia todo, en 2 minutos'), and a mid-video 'pausa: ¿quién creen que es la niña?' comment prompt at ~2:30 besides the SHURI/IMU vote.",
+"5. Make the #1 twist the shareable meme line: 'Imu no vino por los niños. Vino a que Luffy abriera la puerta.' and plant it in the hook as the promise; also replace the weak 'si me equivoco, lo vas a ver tú primero' with a bold dare ('guarda este video el 20').",
+"6. Lengthen to ~9-10 min only with value (1202 spoiler-timeline / Jump break date card, what Loki/Harald arc implies), or accept Retention cap; don't pad.",
+"7. Packaging: title is the expected take; test 'ONE PIECE 1202 | SHURI conoció a BROOK hace 60 AÑOS?? (Imu la va a usar)' as A/B to beat competitor same-topic titles."]}

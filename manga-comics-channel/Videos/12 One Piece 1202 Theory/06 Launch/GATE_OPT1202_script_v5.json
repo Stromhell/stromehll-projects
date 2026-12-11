@@ -1,0 +1,26 @@
+{"stage":"script","version":5,
+"gate100":{"fact":12,"trend":13,"hook":12,"retention":10,"packaging":12,"technical":"n/a script stage (assume 12/15)","value":8,"total":79},
+"gate100_notes":{"fact":"Verified core correct; 4 quoted lines not in the verified list (see fact_flags); 'caballera' reads wrong to LatAm fans.","trend":"Posts in the 1202 search gap, 5 days after 1201; DonTmaui-style predictions slot is proven (97K) but competitors' prediction videos will already be up.","hook":"Line 1 is context, not shock; 'Shuri. Qué lástima' lands at ~6 s; promise + open loop by 15 s is good but the hook stacks 3 promises (puppet, door, Brook math).","retention":"6.5 min fits format, loops every ~60 s (Brook vote, predictions 6->1, 'giro que te prometí'). But Harald + 'por qué Imu vino' blocks (~60 s) are recap-heavy, predictions are hedged by low percentages, -2 synthetic voice.","packaging":"Title 69 chars, correct format; 'TÍTERE' framing clear. Thumb at 160 px: two faces + 1 line OK, but Imu silhouette is a near-generic OP theory thumb; desc/chapters/tags not seen.","value":"Brook age math and Lili-letter-to-Shuri link are genuinely original; rest overlaps what RayXaX/DonTmaui say."},
+"viral":{"panel":[
+{"viewer":"casual 16-yo from Shorts","click":7,"hook":7,"retention":6,"engagement":7,"share":6,"weighted":6.6,"reason":"Doesn't know who Shuri/Harald/Lili are by name; 'Tres caras y listo' helps but Lili/Garling/Seraphim-adjacent names lose him around 3:00; robotic voice."},
+{"viewer":"hardcore manga reader","click":7,"hook":7,"retention":7,"engagement":8,"share":6,"weighted":7.0,"reason":"Likes the Brook 60+ years math and the Lili 'soldados' link; will nitpick 'caballera', and wants to argue the percentages in comments."},
+{"viewer":"theory lover","click":8,"hook":8,"retention":8,"engagement":9,"share":7,"weighted":8.0,"reason":"Imu-wants-Luffy-to-open-the-door twist + Shuri fighting from inside is a real, debatable theory; SHURI/IMU vote is easy to answer."},
+{"viewer":"RayXaX/DonTmaui viewer","click":6,"hook":7,"retention":6,"engagement":7,"share":5,"weighted":6.2,"reason":"Same topic from a 7-sub channel with a TTS voice; no face/personality; would pick DonTmaui's predictions video on the results page."},
+{"viewer":"lapsed anime fan","click":6,"hook":6,"retention":5,"engagement":5,"share":5,"weighted":5.4,"reason":"Never heard of Shuri/Imu masks; needs 'quién es Imu' in one sentence; drops in the Harald/drums block."}],
+"script":6.6},
+"fact_flags":[
+"'caballera' (x3): unusual in LatAm OP fandom; use 'Caballero de Dios' (title) / 'la Caballero de Dios' or 'Caballeros Sagrados' as fans search it.",
+"Quoted line 'abandonen a sus hijos' attributed to Shuri: not in the verified fact list; check page and exact LatAm wording.",
+"'Ahora es mi cuerpo' and 'Luffy le quitó su cuerpo a la fruta por unos segundos' (1201 p7): not in verified list; confirm.",
+"Giant's line 'no podemos tomar la decisión de no salvar a nuestros hijos' (p17) and Ylva 'Creo que nos van a secuestrar' (p11): confirm exact page/wording.",
+"'La inmortalidad... la misma que tienen los Cinco Ancianos': labelled theory, OK, but phrase as 'como la de los Cinco Ancianos' to avoid stating it as canon.",
+"Brook: 'capitán de la guardia' is fine; 'cincuenta años solo' fine. The math assumes she met him BEFORE he became a pirate, i.e. she'd be even older (70+); say 'más de sesenta, probablemente setenta'."],
+"fixes":[
+"Hook: open on the shock, not context. Line 1 = 'Imu le quitó la máscara a Shuri... y la va a convertir en su títere.' over p18 face; drop 'Pero primero, un problema de matemáticas' or make it the ONE secondary loop.",
+"Raise prediction #1 and the 'door' twist confidence and make them bold/quotable (60% reads as hedged); cut the low-% predictions (#6 15%, #2 35%) or merge so every stamp feels like a bet.",
+"Compress Harald + 'por qué Imu vino' (approx 60-70 s of recap) by ~25 s; one line each for Harald puppet and drums, then straight to the twist.",
+"Add one 6-word 'quién es Imu' line for casual/lapsed viewers in 'Dónde estamos'.",
+"Replace 'caballera' with fan-standard term; verify the 4 flagged quotes against pages.",
+"Add a meme/share line at the reveal (e.g. 'Imu no vino por los niños. Vino por el mono.') and pin the SHURI/IMU vote as the single CTA; drop the BROOK comment ask to avoid 3 competing CTAs.",
+"Thumb: make the strings visibly attached to Shuri (puppet read at 160 px), not just floating; consider Luffy-monkey eye in background to separate from generic Imu thumbs."],
+"gap":"both: writing fixes (hook, compression, bolder bets, fact wording) can lift the script panel to roughly 7.3-7.6 and the gate to ~83-84. The rest is structural: synthetic Kokoro voice (-2 retention, drags hook/retention for every viewer) and a 7-sub channel with no face/personality losing Click to RayXaX/DonTmaui on the same search. Passing >8.0 realistically needs a human or much better voice plus a stronger, more unique angle than competitors' 1202 predictions."}

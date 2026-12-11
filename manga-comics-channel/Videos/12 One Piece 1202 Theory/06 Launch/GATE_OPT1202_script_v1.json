@@ -1,0 +1,25 @@
+{"stage":"script",
+"gate100":{"fact":11,"trend":13,"hook":12,"retention":9,"packaging":11,"technical":"n/a script stage (assume 12/15)","value":7,"total":75,
+ "notes":"75/100 incl. assumed 12 technical -> DRAFT (<85). Fact 11: several unverified/likely-wrong specifics (see fact_flags). Trend 13: predictions slot mid-break is right (DonTmaui 97K bar) but RayXaX/DonTmaui will have predictions + 1202 spoilers ~15-16 Dec. Hook 12: strong first line, but first open loop is 'carta de Lili' recap and promise lands at ~25 s. Retention 9: ~9-10 min under 10-20 target, 'Dónde estamos' + Lili letter block is ~90 s of recap, predictions recycle earlier panels, synthetic voice -2. Packaging 11: title 74 chars OK but question+'Mis 7 predicciones' is two hooks; thumb good. Value 7: Lili-letter 'soldados' angle and Brook age math are real differentiators."},
+"viral":{"panel":[
+ {"viewer":"casual 16-yo from Shorts","click":7,"hook":6,"retention":5,"engagement":6,"share":5,"weighted":5.8,"reason":"Doesn't know who Shuri/Gunko/Lili are; 'Dónde estamos' assumes too much; robotic voice for 9 min; would leave around the Lili letter."},
+ {"viewer":"hardcore manga reader","click":6,"hook":7,"retention":7,"engagement":8,"share":6,"weighted":6.8,"reason":"Soldiers angle and Garling/Seraphim/fake-giants detail block are good, but half is recap they read; percentages are safe, #1 at 75% isn't bold."},
+ {"viewer":"theory lover","click":8,"hook":8,"retention":7,"engagement":8,"share":7,"weighted":7.6,"reason":"Best audience: Brook age problem, 'Imu vino por Nika, niños son cebo'. Wants one big swing theory, not 7 mild ones."},
+ {"viewer":"RayXaX/DonTmaui viewer","click":6,"hook":6,"retention":5,"engagement":6,"share":4,"weighted":5.4,"reason":"Picks the 100K-view channel with a human voice on the same title; nothing here they can't get there except Lili soldiers line."},
+ {"viewer":"lapsed anime fan","click":5,"hook":5,"retention":4,"engagement":4,"share":3,"weighted":4.2,"reason":"Imu, Holy Knights, Elbaph, Gunko=Shuri all unexplained; lost in 60 s."}],
+ "script":5.96,
+ "verdict":"FAIL (needs >8.0). Rewrite before render."},
+"fact_flags":[
+ "Page 'Detalles' 2: 'S Croc y S Flamingo' - no Seraphim named S-Flamingo is known (known: S-Hawk, S-Snake, S-Bear, S-Shark); check the actual 1201 panel names before stating.",
+ "Page 5: San Garling called 'jefe de los caballeros de Dios' - Garling left that post when he became one of the Five Elders (ch 1086); check who commands the Holy Knights now / what the panel says.",
+ "Page 7: Zoan awakening 'la voluntad de la fruta intenta devorar al usuario, como las bestias carceleras de Impel Down' - confirm the giant elder actually says this in 1200; the Impel Down comparison may be ours (label as ours if so).",
+ "Page 1 (Brook): 'pasó cincuenta años solo' - his drift is ~50 years total since the Rumbar crew died; fine, but Shuri could have met him BEFORE that (as guard captain); math 'más de sesenta' stands only if she met him as a child pre-drift; phrase as 'teoría'.",
+ "'Imu ya tomó el cuerpo de Gunko antes, aquí mismo en Elbaph' - verify chapter number and say it ('en el 11xx') so it is checkable.",
+ "Gunko=Shuri / crying girl 'todo indica que es Shuri' is inference: keep labelled as theory every time, incl. thumbnail framing.",
+ "Ch 1201/1200 quotes (Lili letter, 'Shuri. Qué lástima', 'te debemos esta, Sanji') could not be verified externally (post-cutoff); verify against pages - any misquote is a hard fail."],
+"fixes":[
+ "1. Merge the first 4 lines into a 10 s cold open that states the shock as a claim: 'Imu no vino por los niños de Elbaph. Vino a convertirlos en soldados... y Shuri es la prueba. Y en el 1202 la va a castigar como a Harald.' Promise the #1 prediction in the 1st 5 s, cut 'Y creo que ya sé lo que significan'.",
+ "2. Cut 'Dónde estamos' to 2 lines (~12 s) and add one-line identity tags for new viewers: 'Gunko, la caballera de Dios de la máscara... su nombre real es Shuri'. Move remaining recap into the clues.",
+ "3. Make predictions bolder and spread them: reveal #7-#4 between sections (one every ~60 s as payoffs) and end with one big swing (#1 at 40% 'Shuri se rebela y Imu la posee frente a Brook'), not a safe 75%. Add a 'si fallo, me rapo/hago X' stake for comments.",
+ "4. Add ~2-3 min of exclusive value to reach 12+ min: Douzan 800-year parallel shown panel by panel, Harald control scene re-read, and a 'qué significa para el final de One Piece' segment; fix/verify all fact_flags.",
+ "5. Title: 'ONE PIECE 1202 | IMU va a CONVERTIR a SHURI en su TÍTERE (como a HARALD)' - one hook, no question mark diluting it; keep 'predicciones' in description/chapters. Pin comment poll 'Shuri: víctima o trampa?' and repeat the comment question once mid-video, not twice before predictions."]}

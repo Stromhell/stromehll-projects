@@ -1,0 +1,39 @@
+{
+  "id": "OPT1202",
+  "item": "ONE PIECE 1202 | IMU va a convertir a SHURI en su TÍTERE (como a HARALD) - long video ES v8c, 8:13",
+  "scored": "2026-12-10",
+  "rubric": "QUALITY-GATE-v5",
+  "hard_fail": {
+    "triggered": true,
+    "reason": "qa_auto has 2 FAILs that are not known false alarms: 'edge exposed (camera past the background)' at 6:31.0 and 6:33.0. Only the cut-leak flags are excused. The 6 s contact sheets do not show a black strip, but the stamp '¡AHORA ES MI CUERPO!' is clipped at the left edge near 6:24-6:30. Per the rubric the score is 0 until someone checks these 2 seconds frame by frame and clears or fixes them. True peak is -1.0 dBTP, right on the limit (not above it)."
+  },
+  "gate_total": 0,
+  "gate_raw_total": 62,
+  "gate_breakdown": {
+    "fact_check": {"score": 11, "max": 15, "reason": "The claims match the shown 1199-1201 pages and theory is labelled. Points lost: the 'Brook' AI image is a human woman with an afro, not Brook; the Harald, landscape and masked-princess art is AI, not manga; several balloons are still in English (NEVER, THEN WHAT?!, WHY NOT?!, SUN GOD?, JOYBOY'S FORCES LOST, CAPTAINS, HEY YOU); the description says 'con porcentaje' and names S-Flamingo, and the video has neither."},
+    "trend_timing": {"score": 10, "max": 15, "reason": "One Piece is top demand, but the video goes up 11 Dec, days after competitors' main 1201 videos (cap 11). A break-week theory slot is fine but not rising; it is 9 days before 1202."},
+    "hook": {"score": 11, "max": 15, "reason": "Shock line and Shuri's crying face in the first second, open loop ('vino a que Luffy le abriera la puerta') by about 15 s. But 0:03-0:10 is AI Harald art with a reaction GIF, and at 0:20 it detours into a 'math problem with Brook' before any payoff."},
+    "retention": {"score": 8, "max": 15, "reason": "Median shot 3.3 s, a 6-to-1 countdown and loops are good. But 8:13 is under the 10-20 min format, the synthetic voice costs -2, the same panels repeat ('Quiero ver a Brook' about 6 times in 2 min, the 'Shuri. Qué lástima' panel about 8 times), the AI landscape holds about 18 s, the AI Brook shows up 3 times, and the CTAs at 1:40 and 4:30 slow the pace."},
+    "packaging": {"score": 10, "max": 15, "reason": "Title format is correct (73 characters). The thumbnail has a big Shuri face and a short line that reads at 160 px. But Imu is a tiny orange blob, the puppet strings are hairline-thin, there is no second face, the description still has the {CHAPTERS} placeholder, and it falsely promises percentages."},
+    "technical": {"score": 6, "max": 15, "reason": "Decodes clean, 1080p30 CFR, -14.9 LUFS. 2 unresolved edge-exposed FAILs. Listen score 6/10 with 3 MEDIUMs left (hum around 1:30, mix/ducking, abrupt end) = -6. End screen is the logo only. The script header still says Kokoro."},
+    "value_vs_competitors": {"score": 6, "max": 10, "reason": "Real theory content: the Brook age math, Lili's 'soldados' line tied to Shuri, the Garling and fake-warrior frame-up, and a countdown with a callback date. Re-lettered Spanish pages are a real plus. Against RayXaX and DonTmaui it loses on voice, depth and length."}
+  },
+  "listen": {"report": "listen_v8c.md", "model": "gemini-3.5-flash-lite (noisy)", "audio_tokens": 12328, "score": 6, "high": 0, "medium_left": ["0:33 ducking", "1:30 hum/noise", "7:51 abrupt end"], "note": "v8 (better model) gave 7.2/10, with MEDIUMs on music masking at 3:25, 4:35 and 7:15 and a deadpan Yohohoho."},
+  "panel": [
+    {"viewer": "casual 16-yo from Shorts", "click": 6, "hold_30s": 5, "watch_to_end": 3, "comment_like": 4, "subscribe_share": 3, "avg": 4.2, "reason": "Likes the crying-Shuri thumbnail, but the Brook math detour and the flat robot voice lose him by minute 2."},
+    {"viewer": "hardcore manga reader", "click": 6, "hold_30s": 6, "watch_to_end": 5, "comment_like": 6, "subscribe_share": 3, "avg": 5.2, "reason": "Values the real pages and the Lili and Garling details. Mocks the AI 'Brook' woman and the leftover English balloons."},
+    {"viewer": "theory lover", "click": 7, "hold_30s": 7, "watch_to_end": 6, "comment_like": 7, "subscribe_share": 4, "avg": 6.2, "reason": "The puppet/Harald theory and the 6-to-1 countdown work, and the SHURI/IMU vote is easy to answer. The video is short on depth to share."},
+    {"viewer": "RayXaX/DonTmaui regular", "click": 4, "hold_30s": 5, "watch_to_end": 3, "comment_like": 4, "subscribe_share": 2, "avg": 3.6, "reason": "Picks the human-voiced 15-min video in the feed. If he clicks, the AI voice and repeated panels make him leave."},
+    {"viewer": "lapsed anime fan", "click": 5, "hold_30s": 4, "watch_to_end": 3, "comment_like": 3, "subscribe_share": 2, "avg": 3.4, "reason": "Does not know Shuri, Gunko, Lili or Ylva. Too much lore at speed and no emotional hook from a person."}
+  ],
+  "panel_avg": 4.52,
+  "verdict": "DRAFT",
+  "top_fixes": [
+    {"fix": "Replace the narrator with a human LatAm voice (or a far more expressive clone) and add acting: Brook's laugh, the giants' 'Ahí viene', the 'Qué lástima' beat. Add music ducking and an EQ pocket, and remove the hum around 1:30.", "expected_panel_gain": "+1.2 to +1.5 (hold, watch to end and subscribe for every viewer; RayXaX regulars stop bouncing)"},
+    {"fix": "Recut the visuals: drop every AI image (especially the human-woman 'Brook'), use real panels only, show no panel more than twice, and re-letter the remaining English balloons.", "expected_panel_gain": "+0.5 to +0.7 (hardcore and theory viewers stop mocking; retention through 1:00-2:00 and 4:30-5:00)"},
+    {"fix": "Hook and structure: open on Imu's face and the 'Qué lástima' panel and tease prediction #1 ('Shuri abre la barrera para atrapar a Luffy') by 0:10. Move the Brook detour after prediction 5. Expand to 10-12 min with one more evidence section (the Imu/Joy Boy friendship, how the black-flame barrier works) and a 20-s 'who is Shuri' recap for lapsed fans.", "expected_panel_gain": "+0.6 to +0.8 (hold past 0:30 and watch to the end)"},
+    {"fix": "Thumbnail v4: two big faces (Shuri crying, plus a close-up of Imu's eye or silhouette taking a third of the frame), thick visible puppet strings, 2-3 word text such as '¿TÍTERE DE IMU?', and A/B test it against v3.", "expected_panel_gain": "+0.4 to +0.6 (click factor for every viewer)"},
+    {"fix": "Clear the hard fail and the cleanup items: fix or verify the edge-exposed frames at 6:31 and 6:33, give the music a 2-s tail, fill {CHAPTERS}, remove 'con porcentaje' and S-Flamingo from the description, fix the script header (Chatterbox), add YouTube end-screen elements, and post 2-3 Shorts with open loops that point to this video.", "expected_panel_gain": "+0.2 to +0.3 (trust and shareability); unlocks the gate (raw 62, needs 85)"}
+  ],
+  "projected_after_fixes": {"panel_avg": "about 7.0-7.8, still under 8.0 without a human voice and a 10+ min cut", "gate_raw": "about 78-84"}
+}

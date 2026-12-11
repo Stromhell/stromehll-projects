@@ -1,0 +1,30 @@
+{"stage":"script","version":2,
+"gate100":{"fact":11,"trend":12,"hook":12,"retention":10,"packaging":11,"technical":"n/a script stage (assume 12/15)","value":8,"total":76,
+ "notes":"76/100 < 85 = DRAFT. Fact: gender error in line 1 + several unverified side claims. Trend: posting in 1202 gap is right, but DonTmaui/RayXaX predictions videos will land same week, so not top-5 rank. Hook: 'Shuri. Qué lástima.' + claim in 1st second is strong, but 'en el mil doscientos' and the 15 s promise list are wordy. Retention: -2 synthetic voice; Pista 4 + 'Lo que nadie vio' + Douzan run ~2.5-3 min between prediction 5 and prediction 4 with no stamp; Sanji/Robin section has no prediction; many ai= stills held for full sentences. Packaging: title 70 chars OK, 'TÍTERE' clear, thumb good but 'QUÉ LÁSTIMA...' does not say the theory; desc/chapters not seen. Value: Douzan parallel and Lili 'soldados' read are real differentiators; Brook age math is good."},
+"viral":{"panel":[
+ {"viewer":"casual 16-yo from Shorts","click":7,"hook":7,"retention":5,"engagement":6,"share":5,"weighted":6.0,"reason":"Puppet thumb clicks, but at minute 4 it becomes letter-reading and robotic voice; leaves before #1."},
+ {"viewer":"hardcore manga reader","click":7,"hook":7,"retention":7,"engagement":7,"share":6,"weighted":6.8,"reason":"Lili 'soldados' and Harald link are real; spots the 'lo' for Shuri and the unsourced 'reino que peleó contra el Gobierno' and trusts it less."},
+ {"viewer":"theory lover","click":8,"hook":8,"retention":7,"engagement":8,"share":7,"weighted":7.6,"reason":"7 numbered predictions with % is exactly the format; #1 mirroring Luffy is shareable, but 50% feels safe, not 'la más loca'."},
+ {"viewer":"RayXaX/DonTmaui viewer","click":6,"hook":7,"retention":6,"engagement":7,"share":5,"weighted":6.2,"reason":"Would pick the big channel's 1202 predictions video first; synthetic voice vs human energy."},
+ {"viewer":"lapsed anime fan","click":6,"hook":6,"retention":5,"engagement":5,"share":5,"weighted":5.4,"reason":"Lili, Douzan, Galleila, Ylva, Serafines in 10 min with 12 s recap = lost by Pista tres."}
+ ],"script":6.4,"verdict":"FAIL (needs > 8.0). Up from 5.96 but not close."},
+"fact_flags":[
+ "Line 1: 'Y lo va a convertir en su títere' -> Gunko/Shuri is female: 'la va a convertir'. Also title/thumb say SHURI while line 1 says Gunko; pick one name in the cold open.",
+ "'una princesa de un reino destruido' / 'de un reino que peleó contra el Gobierno' / 'reino muy al oeste' -> not in the verified list; confirm on 1201 pages or cut.",
+ "'Shuri dice que el Harald que ella vio hace años ya era un esclavo de batalla' and 'con cada herida y cada cicatriz, él siguió sonriendo' -> verify exact 1201 wording.",
+ "'Dorry y Brogy volaron contra la barrera de llamas negras y rebotaron' -> verify page (1201?) before keeping.",
+ "'El que antes comandaba a los caballeros de Dios, y hoy es uno de los Cinco Ancianos' -> correct canon, keep but tag Garling p.5.",
+ "'Imu ya tomó el cuerpo de Gunko ... hace unos cincuenta capítulos' -> 1149-1150 vs 1201 = ~52, OK.",
+ "Brook: 'capitán de la guardia de un reino del West Blue' OK; '50 años solo en el Triángulo Florian' OK; 'la niña ... que todo indica que es Shuri' must stay labelled as theory (it is).",
+ "Lili quotes are paraphrases; keep 'escribió ella' framing; 'joven Imu' and 'Galleila/Douzan' verified."
+],
+"fixes":[
+ "1. Cold open (seg 1): fix gender and cut to one name + stakes in <5 s: 'Shuri. Qué lástima. Con esas dos palabras, Imu acaba de condenarla. Y creo que la va a convertir en su títere, como al rey Harald.' Put the Harald-puppet panel on screen by 2 s.",
+ "2. Close the 2.5-3 min prediction gap: add a stamped prediction at the end of Pista cuatro ('Predicción: Imu nombra a Joy Boy o a Lili en el 1202, 20%') and one at end of Sanji/Robin ('Robin lee una línea nueva de la carta, 35%'), renumber to 9 or merge Ylva into #3 so the cadence is truly ~60 s.",
+ "3. Make #1 actually bold and debatable: raise the % or add a twist ('Shuri usa el cuerpo poseído para liberar a los niños; 50%' reads safe). Tease #1 concretely in the 15 s promise ('la #1 tiene que ver con lo que Luffy dijo: ahora es mi cuerpo').",
+ "4. Cut 'Lo que nadie vio' to 2 details (Garling + fake human warriors) and lead with the conspiracy line ('Esto no es un rescate, es un plan'), move the comment ask right after it as an A/B poll: 'Escribe SHURI si le crees, IMU si es trampa.'",
+ "5. Lapsed/casual retention: replace the 12 s recap with 3 tagged faces (Luffy-mono, Imu, Shuri) and add one re-hook line before Douzan ('Y lo que pasó hace 800 años dice cómo termina esto'). Remove every 'mil doscientos' repetition that is not needed (TTS reads it slowly).",
+ "6. Verify or delete unverified lines (reino destruido / peleó contra el Gobierno / Dorry y Brogy rebotaron) to lift Fact to 14-15.",
+ "7. Shareability: write one meme line for a Short clip, e.g. after Brook math: 'O Shuri tiene sesenta años... o Imu congela el tiempo.' and cut it as the funnel Short pointing to the full video.",
+ "8. Thumbnail text: 'QUÉ LÁSTIMA...' -> 'SU TÍTERE' or 'COMO HARALD' so the thumb sells the theory at 160 px, not the quote everyone already saw."
+]}

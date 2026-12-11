@@ -1,0 +1,65 @@
+# One Piece: ¿Qué pasará en el 1202? Teoría - Stormi Knows Anime, español LatAm v5 (10 Dec 2026)
+# v5 = script-gate v4 fixes (81/100, viral 6.8): first 5 s explain who + promise, quotable twist teased in hook, Brook moved to ~1:00 with a firm take + calc card + BROOK comment ask,
+# Lili + Douzan cut to 2-3 lines with fewer names, fact wording fixes (fruit took control, immortality not frozen time, Sanji sees Luffy's face), dare ending.
+# Format: PAGE | options | narration. ch=NNNN chapter of the page (default 1201). c=x,y,w,h normalised crop; ai=file in 03 Frames/art
+# Voice: Kokoro em_santa 1.1, lang es. No intro. Every theory labelled as theory.
+@ Gancho
+15 | bg=black punch c=0.3,0.66,0.45,0.34 | Imu acaba de condenar a la caballera que amenazaba a los gigantes. Se le cayó la máscara, y la llamó por su nombre real.
+18 | bg=black punch c=0.26,0.68,0.68,0.32 | Shuri. Qué lástima.
+1 | bg=aura:#e3262e ai=giant_king.png gif=anime-puppet_2 | Mi teoría: la va a convertir en su títere, como al rey Harald. Y algo peor. Imu no vino por los niños. Vino a que Luffy le abriera la puerta.
+16 | bg=black c=0.42,0,0.48,0.33 gif=anime-counting-fingers_2 | Te lo explico con seis predicciones para el capítulo del veinte de diciembre. Pero primero, un problema de matemáticas con Brook.
+@ Dónde estamos
+16 | bg=speed:#e3262e ch=1200 c=0.05,0.43,0.48,0.57 stamp=LUFFY | Tres caras y listo. Luffy. Perdió el control de su cuerpo. Su fruta tomó el control y lo convirtió en un mono gigante.
+18 | bg=aura:#7a3cff c=0,0.24,1,0.41 stamp=IMU | Imu. El verdadero rey del mundo. Sus sombras se llevan un barco de niños gigantes a Tierra Santa.
+15 | bg=aura:#7a3cff c=0,0.38,1,0.25 stamp=SHURI | Y Shuri. La caballera de Dios que conocíamos como Gunko. Resultó ser una princesa cuyo reino quedó en ruinas.
+@ El problema de Brook
+16 | bg=black c=0.42,0,0.48,0.33 | En el mil doscientos uno vemos a una niña llorando en un cuarto de Tierra Santa. Todo indica que es Shuri. Y dice: quiero ver a Brook.
+1 | bg=stars ai=a5_skeleton_violin.png | Brook fue capitán de la guardia de un reino del West Blue, antes de ser pirata. Shuri es princesa de un reino muy al oeste. Hasta aquí, todo cuadra.
+1 | bg=paper ai=a4_detective_board.png gif=anime-counting-fingers_1 stamp=50_AÑOS_+_NIÑA_=_60+ | Pero Brook pasó cincuenta años solo en el Triángulo Florian. Si Shuri lo conoció en persona de niña, hoy tendría más de sesenta años.
+15 | bg=paper c=0.28,0,0.53,0.36 | Y no los aparenta. Mi apuesta: es nuestro Brook, y Shuri tiene muchos más años de los que parece. La inmortalidad de los caballeros de Dios, la misma que tienen los Cinco Ancianos. Teoría, ojo.
+2 | bg=paper c=0,0,1,1 gif=anime-skeleton-dance_2 gpos=bl | Y Brook está en Elbaph ahora mismo. Yohohoho. Si crees que es él, escribe BROOK en los comentarios.
+1 | bg=stars ai=a5_skeleton_violin.png stamp=PREDICCIÓN_6 | Predicción número seis. Brook escucha el nombre de Shuri, y la reconoce. Solo quince por ciento. Pero si pasa, me debes un like.
+@ Pista uno: la carta de Lili
+14 | bg=black ch=1200 c=0,0,1,0.3 stamp=LOS_CONVERTIRÁ_EN_SOLDADOS | Ahora, la pista que nadie está comentando. En el capítulo anterior, Lili escribió hace ochocientos años sobre los niños de Elbaph: la próxima vez, sospecho que los convertirá en sus soldados.
+15 | bg=paper c=0,0.38,1,0.25 gif=anime-plot-twist_2 | Y miren a Shuri. Una princesa que llegó a Tierra Santa siendo niña. Y hoy es caballera de Dios. Plot twist con ochocientos años de anticipación.
+16 | bg=aura:#7a3cff c=0,0.36,1,0.29 | Mi teoría: Shuri es exactamente lo que Lili temía. Una niña rehén convertida en soldado. Por eso grita abandonen a sus hijos. No imagina lo que les espera arriba. Lo vivió.
+@ Pista dos: el rey Harald
+16 | bg=black punch c=0,0.68,0.73,0.32 stamp=ESCLAVO_DE_BATALLA | Y eso nos lleva al rey Harald. Shuri dice que el Harald que ella vio hace años ya era un esclavo de batalla.
+17 | bg=paper c=0,0,1,0.28 | Y ya sabemos cómo terminó. Harald entró a los caballeros de Dios para acercar a su pueblo al Gobierno, y aceptó la inmortalidad de Imu.
+1 | bg=aura:#e3262e ai=giant_king.png gif=anime-puppet_1 | Pero esa inmortalidad venía con letra chiquita. Al aceptarla, Imu podía manejarlo como a un títere. Y Loki tuvo que detener a su propio padre.
+1 | bg=black ai=masked_princess.png | Shuri también es caballera de Dios. Y Imu ya tomó su cuerpo antes, aquí en Elbaph, hace unos cincuenta capítulos. Ella sabe lo que se siente.
+18 | bg=black c=0.26,0.68,0.68,0.32 | Entonces ese qué lástima no suena a decepción. Suena a despido. Y en el Gobierno Mundial, el despido no viene con liquidación.
+18 | bg=aura:#7a3cff punch c=0,0.24,1,0.41 stamp=PREDICCIÓN_5 | Predicción número cinco. Imu no castiga a Shuri en público. La deja hablar, y le quita el cuerpo en el peor momento posible. Cuarenta y cinco por ciento.
+@ Pista tres: por qué Imu vino en persona
+18 | bg=speed c=0,0,1,0.21 | Ahora, la puerta. Imu no mandó a nadie. Vino en persona. Ahí viene, gritan los gigantes. El jefe de esos demonios.
+8 | bg=aura:#7a3cff ch=1200 c=0,0.62,1,0.38 | Y Lili lo explica en su carta. ¿Por fin sonaron los tambores de la liberación, que el joven Imu teme tanto?
+6 | bg=speed:#ffd23d ch=1199 c=0,0,1,0.68 gif=anime-nervous_2 | Esos tambores suenan en Elbaph desde el capítulo anterior al de la carta, con un ritmo distinto. Y justo después, Imu aparece. No es casualidad.
+9 | bg=paper ch=1200 c=0.38,0,0.62,0.39 | Y hay algo más. Lili dice que Joy Boy e Imu eran sus amigos. Imu perdió a sus amigos, y desde entonces colecciona personas que no le pueden decir que no. Los Cinco Ancianos. Harald. Shuri.
+1 | bg=halftone:#7a3cff ai=ancient_war.png | Imu no vino por los niños. Para eso bastaban sus sombras. Vino porque sintió a Nika. Los niños son el cebo. Luffy es el objetivo. Teoría, pero guárdala para la número uno.
+16 | bg=speed:#e3262e ch=1200 c=0.05,0.43,0.48,0.57 stamp=PREDICCIÓN_4 | Predicción número cuatro. Imu y el mono quedan cara a cara en la misma página. Y el mono, que no le tiene miedo a nada, lo ataca primero. Cuarenta por ciento.
+@ Lo que nadie vio
+1 | bg=paper ai=a4_detective_board.png gif=anime-thinking-hard_1 | Esto no es un rescate fallido. Es un plan. Y hay dos detalles que lo prueban.
+5 | bg=paper c=0,0,1,0.37 | Uno. Los barcos de la Marina en la costa los mandó el mismísimo San Garling. El que antes comandaba a los caballeros de Dios, y hoy es uno de los Cinco Ancianos.
+5 | bg=paper c=0,0.77,1,0.23 | Dos. Unos humanos vestidos de guerreros de Elbaph salen del bosque rogando que los arresten. Nos obligaron a seguir el juego de los gigantes, dicen. Qué actuación tan mala.
+6 | bg=speed c=0,0.55,1,0.45 | Mi sospecha: con eso, la Marina puede contar que los gigantes atacaron, y declarar a Elbaph enemigo del mundo. Shuri es solo una pieza.
+14 | bg=paper c=0.46,0.7,0.49,0.3 stamp=¿SHURI_O_IMU? | Votación rápida en los comentarios. Escribe SHURI si le crees a ella. Escribe IMU si todo esto es una trampa. La predicción número uno depende de eso.
+@ Elbaph pelea
+12 | bg=black punch ch=1200 c=0,0,1,0.3 | Hace ochocientos años, los gigantes cayeron porque les quitaron a sus hijos. Un martillo y un casco tirados en las ruinas.
+17 | bg=paper c=0,0.62,1,0.38 | Esta vez, un gigante le contesta a Shuri: no podemos tomar la decisión de no salvar a nuestros hijos. Misma trampa, otra respuesta.
+12 | bg=speed:#e3262e c=0,0.5,1,0.5 gif=anime-giant-punch_1 | El problema es que Dorry y Brogy ya volaron contra la barrera de llamas negras, y rebotaron como pelotas. Dos leyendas de cien años de pelea, frenadas por una fogata.
+12 | bg=speed:#e3262e c=0,0.22,1,0.25 stamp=PREDICCIÓN_3 | Predicción número tres. Los gigantes atacan a Imu aunque Shuri les grite que no, y Imu hace algo que no habíamos visto nunca. Sesenta y cinco por ciento.
+@ Ylva, Sanji y Robin
+11 | bg=aura:#ffd23d punch c=0,0.53,1,0.47 stamp=NOS_VAN_A_SECUESTRAR | Ahora, Ylva. La única en ese barco que entendió todo. Creo que nos van a secuestrar. Más clara que medio Gobierno Mundial.
+1 | bg=black ai=shadow_ship.png gif=anime-escape-run_2 | Shuri es la niña rehén que se rindió. Ylva va a ser la niña rehén que no. Oda no pone a dos niñas así por casualidad.
+6 | bg=black ch=1200 c=0,0,1,0.23 | Y abajo, Sanji, que ya vio la cara de Luffy asomarse dentro del mono. Y Robin, con la carta de Lili en las manos.
+8 | bg=aura:#ffd23d ch=1200 c=0.22,0,0.78,0.32 stamp=PREDICCIÓN_2 | Predicción número dos. Robin lee una línea nueva de la carta, y es justo la que Elbaph necesitaba. Treinta y cinco por ciento.
+@ Predicción número uno
+7 | bg=speed:#ffd23d punch c=0,0.3,1,0.7 stamp=¡AHORA_ES_MI_CUERPO! | Y llegamos a la número uno. En el mil doscientos uno, Luffy le quitó su cuerpo a la fruta por unos segundos. Ahora es mi cuerpo, dijo.
+18 | bg=black c=0.26,0.68,0.68,0.32 gif=anime-evil-queen_1 | Y Shuri, si mi teoría es correcta, está a punto de vivir lo mismo. Imu tomando su cuerpo, como con Harald.
+1 | bg=halftone:#7a3cff ai=masked_princess.png | Dos personajes encerrados en su propio cuerpo, en el mismo capítulo. El guerrero de la liberación, y una niña rehén que nunca fue libre.
+18 | bg=black punch c=0.26,0.68,0.68,0.32 stamp=PREDICCIÓN_N°1 | Mi predicción número uno. Imu toma el cuerpo de Shuri. Shuri pelea desde adentro, igual que Luffy, y usa ese segundo de control para abrir la barrera de llamas del barco de los niños.
+10 | bg=aura:#e3262e c=0,0.34,0.95,0.34 gif=anime-betrayal_2 | Y aquí está el giro que te prometí. Imu no vino por los niños. Vino a que Luffy abriera la puerta. Barrera abierta, el mono va directo al barco, y Luffy cae en la trampa con los niños adentro.
+15 | bg=speed:#e3262e c=0.3,0.66,0.45,0.34 | Sesenta por ciento. Si acierto, Shuri deja de ser villana para siempre. Y si me equivoco, lo vas a ver tú primero.
+@ Cierre
+16 | bg=paper c=0.42,0,0.48,0.33 | Guarda este video. El veinte de diciembre subo el capítulo mil doscientos dos, y vemos si acerté. Deja tu predicción, y vota SHURI o IMU.
+1 | bg=halftone:#e3262e c=0,0,1,1 | Suscríbete para que te llegue ese video el mismo día. Nos vemos ahí.
