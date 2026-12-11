@@ -1,0 +1,68 @@
+# Demon Slayer: Castillo Infinito Parte 2 - Stormi Knows Anime, espanol LatAm v12 (10 Dec 2026: gate v11 77/7.12 (7.6 ignoring voice) -> re-hook before #2, logic fix, fewer names; no re-score (5 tries done); v11: gate v10 78/6.8 -> spoiler line in hook, logistics 1 line, fan-made moved to #2, flute silence beat (opt silence = music ducked to 0), title "deben estar"; v10: gate v9 77/6.76 -> emotional cold open, logistics cut, tz fix, Muzan paraphrase, #1 loop; v9: gate v8 77/6.8 -> ranking rule, shorter logistics, Marca fact fix, jabalí joke; v8: gate v7 76/100 viral 6.6 -> COUNTDOWN format: 7 escenas que el tráiler de Jump Festa podría mostrar,
+# each with recap + why + a checkable probability (theory tracker for the 20 Dec follow-up), "2 escenas que jamás saldrán en un tráiler" twist (deaths), Muzan-ending theory, fewer names per minute.
+# Facts: official JF schedule = Demon Slayer, Jump Super Stage LEFT, Sun 20 Dec 14:40-15:10 JST = Sat 19 Dec 23:40 CDMX. Inosuke line printed on page 161-010. Doma end ch 157-163 (7), Kokushibo 164-179 (16), Muzan 180-205 (26). Part 1 = Infinity Castle start to Akaza's end (about 17 chapters, hedged).
+# Format: CCC-PPP | options | narration. 000-000 + img= uses 03 Frames/art.
+@ Gancho
+178-014 | bg=black punch c=0,0,1,0.5 stamp=CERO_PELEAS | Hay una escena de Castillo Infinito Parte dos que va a hacer llorar al cine entero. Y no tiene ni una sola pelea.
+180-019 | bg=aura:#b0122a c=0,0,1,0.75 stamp=EN_UNA_SEMANA | En una semana, en la Jump Festa, puede salir el primer tráiler.
+163-010 | bg=paper c=0,0,1,0.45 stamp=SPOILERS_DEL_MANGA gif=stormi-shock gpos=br | Aviso: spoilers del manga. Si solo ves el anime, vas a llegar al cine sabiendo por qué todos lloran.
+165-002 | bg=black punch c=0.2,0.28,0.8,0.5 gif=stormi-shock gpos=bl | Estas son las siete escenas que creo que van a salir en ese tráiler. Ordenadas de la que menos te va a doler, a la que te va a destrozar. Cada una con su probabilidad, para que el veinte revisemos cuántas acerté.
+179-014 | bg=black c=0,0,1,0.45 stamp=2_ESCENAS_PROHIBIDAS | Y al final, dos escenas que Ufotable jamás va a poner en un tráiler. Porque arruinan todo.
+@ Lo único oficial
+000-000 | bg=halftone:#e3262e img=proof_jumpfesta.jpg stamp=SÁB_19_·_23:40_CDMX gif=anime-popcorn_1 gpos=br | Horario oficial: sábado diecinueve, once y cuarenta de la noche en México. El de tu país, en la descripción.
+@ Número 7: el Ojo Carmesí
+162-017 | bg=black c=0,0.18,1,0.42 punch stamp=7 | ¡Abróchate el cinturón, cazador! Número siete. Kanao y el Ojo Carmesí del Equinoccio.
+157-014 | bg=speed c=0,0.45,1,0.55 | Kanao, la alumna de Shinobu, enfrenta a Doma. Y lo destroza con palabras: tú no sientes nada.
+162-017 | bg=black c=0,0.18,1,0.42 | Y usa su técnica final. Una técnica que puede dejarla ciega para siempre. Un ojo lleno de sangre, en primer plano.
+158-005 | bg=aura:#7a3cff c=0,0,1,0.55 stamp=PROBABILIDAD_60% gif=stormi-think gpos=br | ¿Por qué podría salir? Porque un ojo en primer plano es perfecto para un tráiler. Probabilidad: sesenta por ciento. La pelea de Doma es corta. Le quedan solo siete capítulos.
+@ Número 6: el infierno de Inosuke
+158-018 | bg=speed:#ffd23d punch c=0,0,1,0.5 stamp=6 | Número seis. Inosuke cae del techo. Y Doma reconoce su cara. Es igual a la de una mujer que él mató. Su madre.
+161-010 | bg=speed:#e3262e punch c=0,0,1,0.62 stamp=¡CREARÉ_EL_INFIERNO! | Y Inosuke le grita: si el infierno no existe, yo lo voy a crear para ti.
+161-012 | bg=paper c=0,0,1,0.5 gif=anime-rage_2 gpos=bl stamp=PROBABILIDAD_70% | Es la frase más compartible del arco. Una línea, cara de rabia, corte a negro. Setenta por ciento.
+161-010 | bg=speed:#ffd23d c=0,0.3,1,0.4 gif=stormi-hype gpos=br | Doma, el único demonio de la historia que pierde una discusión contra un niño con cabeza de jabalí.
+@ Número 5: la venganza de Shinobu
+163-008 | bg=black c=0,0,1,0.55 stamp=5 | Número cinco. Doma ya muerto, frente a Shinobu. Por primera vez siente algo. Dice que se enamoró. Y la invita al infierno con él.
+163-010 | bg=black punch c=0,0,1,0.45 stamp=PROBABILIDAD_30% | Y ella, sonriendo, lo manda al infierno solito. La mejor venganza del manga. Pero es el final de la pelea, así que la guardan. Treinta por ciento.
+@ Número 4: mi descendiente
+164-019 | bg=black c=0,0.45,1,0.55 stamp=4 | Número cuatro. Muichiro, el Pilar de la Niebla, abre una puerta. Y encuentra a Kokushibo, la Luna Superior Uno.
+165-006 | bg=paper c=0,0,1,0.5 stamp=MI_DESCENDIENTE | Y Kokushibo le dice: tú eres mi descendiente. Son de la misma sangre.
+165-006 | bg=black c=0,0.5,1,0.5 gif=anime-waiting_1 gpos=bl | O sea, el abuelo de hace cuatrocientos años llegó a la reunión familiar. Con espada.
+165-014 | bg=black punch c=0,0,1,1 stamp=PROBABILIDAD_90% | Seis ojos, la Respiración de la Luna, medias lunas cortando solas. Si hay tráiler, Kokushibo sale. Noventa por ciento.
+165-015 | bg=black punch c=0,0,1,0.5 | Y en segundos, le corta el brazo a Muichiro. Así de fuerte es.
+165-017 | bg=paper c=0,0,1,0.5 gif=stormi-think gpos=br | Y la número uno... casi nadie la tiene en su lista.
+@ Número 3: mi hermanito
+166-004 | bg=speed:#e3262e punch c=0,0,1,0.45 | Número tres. Llega Genya, el hermano menor de Sanemi. No es Pilar. Ni puede usar respiración. Come demonios para robar sus poderes.
+166-007 | bg=black punch c=0,0.4,1,0.6 | Y Kokushibo lo corta por la mitad. Literal. Genya, hermano, la escopeta no era suficiente.
+166-010 | bg=speed:#ffd23d punch c=0,0,1,0.6 stamp=3 | Y llega el viento. Sanemi, su hermano mayor. Y grita: ¿cómo te atreves a cortar a mi hermanito, monstruo de seis ojos?
+166-012 | bg=paper c=0,0,1,0.5 gif=anime-sob_1 gpos=bl stamp=PROBABILIDAD_80% | Sanemi lo trató mal toda su vida, para alejarlo de la pelea. Este grito es su forma de decir te quiero. Ochenta por ciento.
+@ Número 2: el más fuerte
+166-016 | bg=black c=0,0,1,0.6 gif=stormi-shock gpos=br stamp=AÚN_FALTA_LO_MEJOR | Y espera, que todavía faltan la número uno, las dos escenas prohibidas, y mi predicción más polémica.
+169-003 | bg=aura:#e3262e punch c=0,0,1,0.5 stamp=2 | Número dos. Gyomei, el Pilar de la Roca. El cazador más fuerte de todos. Cadena y hacha gigante contra Kokushibo.
+169-016 | bg=black c=0,0,1,0.6 stamp=FAN-MADE | Y no: los adelantos de Gyomei que ves en YouTube son hechos por fans. Todavía no hay nada oficial.
+170-018 | bg=black c=0,0,1,0.5 stamp=MUEREN_ANTES_DE_LOS_25 | Y Kokushibo se lo restriega en la cara. Los que despiertan la Marca mueren antes de los veinticinco. Gyomei tiene veintisiete. Está en tiempo prestado. Lo sabe. Y pelea igual.
+175-011 | bg=black punch c=0,0,1,0.55 stamp=PROBABILIDAD_85% | Y Kokushibo transformado, con espadas saliendo de todo el cuerpo, es la imagen más brutal del arco. Ochenta y cinco por ciento.
+169-016 | bg=speed c=0,0,1,0.6 gif=stormi-think gpos=br | Y aquí va la cuenta. La Parte uno adaptó unos diecisiete capítulos y duró dos horas y media. A la Parte dos le tocan veintitrés. Mi predicción: dura más que la Parte uno.
+@ Número 1: la flauta
+177-003 | bg=paper c=0,0,1,0.5 stamp=1 | Y la número uno. Una flauta. Kokushibo antes se llamaba Michikatsu. Y tenía un hermano gemelo. Yoriichi.
+177-008 | bg=speed:#ffd23d punch c=0,0,1,0.5 | Yoriichi era un genio. La primera vez que tomó una espada, de niño, venció a un samurái adulto. Él creó la Respiración del Sol.
+177-016 | bg=black c=0,0.25,1,0.5 stamp=LA_FLAUTA | Y de niños, Michikatsu le hizo una flauta. Y Yoriichi le dijo: voy a pensar que esta flauta eres tú.
+177-012 | bg=black c=0,0,1,0.5 | Pero la admiración se volvió envidia. Tanta, que Michikatsu aceptó la sangre de Muzan. Para tener tiempo infinito y superarlo.
+174-019 | bg=black punch c=0,0,1,0.75 stamp=MURIÓ_DE_PIE | Décadas después, Yoriichi, con más de ochenta años, lo enfrenta. Lanza un solo ataque. Y antes del segundo, muere de viejo. De pie.
+178-014 | bg=aura:#7a3cff c=0,0,1,0.5 | Kokushibo, furioso, corta su cuerpo. Y del kimono cae la flauta. Yoriichi la guardó toda su vida.
+178-014 | bg=black c=0,0.5,1,0.5 gif=stormi-cry gpos=bl stamp=PROBABILIDAD_50% | ¿Por qué creo que el tráiler termina así? Porque en la Parte uno, el pasado de Akaza fue lo que más hizo llorar. Ufotable sabe lo que funciona.
+178-018 | bg=black c=0,0,1,0.5 silence | Una flauta. Cayendo. Sin música. Sin pelea. Si el tráiler termina así... el cine se rompe. Cincuenta por ciento. Mi apuesta arriesgada.
+@ Las 2 escenas prohibidas
+179-014 | bg=black c=0,0,1,0.45 stamp=PROHIBIDA_1 | Y ahora, las dos escenas que jamás saldrán en un tráiler. La primera. Muichiro, de catorce años, no sobrevive. Del otro lado lo espera su hermano gemelo, llorando.
+179-014 | bg=paper c=0,0.45,1,0.55 | Le dice: vuelve, solo tienes catorce años. Y Muichiro le contesta que vivió para proteger a los demás. Y que fue feliz.
+179-024 | bg=black punch c=0,0,1,0.45 stamp=PROHIBIDA_2 | La segunda. Genya, por comer demonios, empieza a convertirse en ceniza. Como un demonio.
+179-024 | bg=speed:#e3262e c=0,0.45,1,0.55 gif=stormi-cry gpos=br | Y Sanemi, el hermano que siempre lo rechazó, lo abraza gritando su nombre. Genya le pide perdón. Le dice que solo quería protegerlo.
+179-025 | bg=black c=0,0.5,1,0.5 gif=anime-sob_1 gpos=br stamp=PAUSA_Y_COMENTA | Pausa aquí. Comenta: ¿quién te dolió más, Genya o Muichiro?
+@ Dónde termina la película
+163-019 | bg=paper c=0,0,1,0.5 stamp=PREDICCIÓN_POLÉMICA gif=stormi-shock gpos=br | Y mi predicción polémica. La Parte dos no termina con la muerte de Kokushibo.
+180-019 | bg=aura:#b0122a c=0,0,1,0.75 | Termina con Muzan despertando, listo para acabar con todos los cazadores esa misma noche.
+181-010 | bg=black c=0,0,1,1 stamp=26_CAPÍTULOS | Porque la pelea final contra Muzan ocupa veintiséis capítulos. Es una película entera. Pantalla negra. Parte tres.
+@ Tu turno
+000-000 | bg=black img=proof_los40.jpg | ¿Y la fecha de estreno? Todavía ninguna. Solo un registro de Sony Pictures, reportado por la prensa, de una película sin título para el diecisiete de septiembre de dos mil veintisiete. No es oficial.
+165-004 | bg=black c=0,0,1,0.5 stamp=¿2027_O_2028? | Ahora tú. ¿Cuál pondrías en el número uno? Y la fecha: ¿dos mil veintisiete, o dos mil veintiocho? Escríbelo.
+176-014 | bg=aura:#7a3cff c=0,0,1,0.5 gif=stormi-hype gpos=br | El sábado diecinueve en la noche vemos el escenario. Y después vuelvo con el video, a revisar cuántas de mis siete acerté. Si sale la flauta, me debes un like.
+165-001 | bg=halftone:#e3262e c=0,0.035,1,0.45 gif=anime-salute_2 gpos=br | El horario de cada país está en la descripción. Suscríbete para la revisión. Nos vemos, cazadores.
