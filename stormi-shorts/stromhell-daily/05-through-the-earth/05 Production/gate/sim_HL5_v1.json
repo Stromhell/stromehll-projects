@@ -1,0 +1,170 @@
+{
+ "id": "HL5",
+ "version": 1,
+ "format": "short",
+ "title": "I Fell Through the Earth in 38 Minutes. This Is What I Saw 😳",
+ "thumb": null,
+ "script": "/tmp/hl/s/01 Script/script_v1.txt",
+ "duration_s": 60.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 60,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 181,
+   "first_sentence_words": 8,
+   "first_sentence": "I'm falling through the middle of the Earth.",
+   "questions": 2,
+   "wpm": 181.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Script stage: qa_lean_clean, listen_score 9, listen_no_high, loudness_ok, end_screen_clean_5s are PROVISIONAL (render-only, must be re-checked on the render). Science checked: 38 min fall, ~9.7 km/s at centre (PREM ~9.9 OK, 'nearly ten'), core >5,000 C, crust 35 km, core at 2,900 km, UK antipode = sea near NZ, 76 min round trip, 13x1000 km digs ~ 12,742 km diameter - all OK. No gore, no real people."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If You Fell Through the Centre of the Earth?",
+    "channel": "Unveiled",
+    "views": 0
+   },
+   {
+    "title": "What If You Dig A Hole Through Earth and jump in? #shorts",
+    "channel": "Angelo Motion",
+    "views": 0
+   },
+   {
+    "title": "What If You Dig A Hole Through The Earth",
+    "channel": "Cleo Abram",
+    "views": 0
+   }
+  ],
+  "our_rank": 4,
+  "note": "View counts not found in search (0 = unknown). Topic is heavily saturated; we have no thumbnail and no channel authority."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.45,
+   "half": 0.35,
+   "finish": 0.25,
+   "like": 0.03,
+   "comment": 0.005,
+   "share": 0.005,
+   "leaves_at": "0:12",
+   "why": "Strong first line, but 'one pound shovel' magic is kiddy; seen this topic many times."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:25",
+   "why": "Real numbers keep them, but nothing new vs Kurzgesagt/Cleo Abram; blocky kid style reads childish."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.05,
+   "hold30": 0.4,
+   "half": 0.3,
+   "finish": 0.22,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:08",
+   "why": "Hook ok, Roblox look helps, but no joke or shock until the centre; 'car boot sale' means nothing in US."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.02,
+   "comment": 0.03,
+   "share": 0.003,
+   "leaves_at": "0:20",
+   "why": "Ignores air resistance and heat survival; might comment 'you'd burn up' - mild engagement."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.3,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.002,
+   "leaves_at": "0:06",
+   "why": "No money, no person, no stakes - swipes."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.1,
+   "hold30": 0.65,
+   "half": 0.55,
+   "finish": 0.45,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:35",
+   "why": "Same kid-narrator magic-object formula as the dial series; shovel swap feels like a reskin."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true,
+  "note": "Loops: will he survive / where does he come out. Fisherman beat is a weak, unearned rescue; ending CTA is generic."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Evergreen 'fall through the Earth' topic with many big competitors (Unveiled, Cleo Abram, Zack D. Films, Life Noggin, MinutePhysics); no current news hook; saturated, so a tiny channel's share is small.",
+  "same_angle_last2_under_median": true
+ },
+ "lessons": {
+  "G01": false,
+  "G02": false,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Title: lead with the surprising stake, e.g. 'I Jumped Into a Hole Through Earth. 38 Minutes Later I Was in New Zealand' - drop 'This Is What I Saw' filler and emoji.",
+  "Make a thumbnail (kid mid-fall in glowing core, '38 MIN' text) - currently none, which kills click.",
+  "Add a shock/joke every ~15 s for Shorts: e.g. 0:15 'my phone melts', centre 'I weigh nothing - my shovel floats away'; set up the fisherman earlier or cut the rescue for a cleaner loop ending ('...and I'm back in the car boot sale').",
+  "Break the reskin pattern (G02): change the format device (no magic object; real-world 'what if' framing) or rotate subject away from kid-science series.",
+  "Add one skeptic-proof line (air resistance would stop you at the centre) to bait correct comments and pre-empt 'fake'.",
+  "End question is generic; replace with a specific debate prompt ('Would you survive the 5,000 C core? Wrong answers only')."
+ ],
+ "lessons_note": "G01 false: Earth is known but no money/person stake beyond '38 minutes'. G02 false: 3rd+ kid-magic-object daily Short in a row, prior ones under median. G03 n/a for Short (true). G04/G06 provisional, G05 no seated characters."
+}

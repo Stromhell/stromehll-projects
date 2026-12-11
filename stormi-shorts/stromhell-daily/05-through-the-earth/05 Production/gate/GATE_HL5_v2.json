@@ -1,0 +1,42 @@
+{
+ "id": "HL5",
+ "version": 2,
+ "at": "2026-12-11T21:05:14.055021+00:00",
+ "title": "I Jumped Through the Earth for £1 Million. 38 Minutes Later I Was in New Zealand",
+ "youtube_id": null,
+ "score": 7.27,
+ "raw_score": 7.27,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.8,
+  "hook": 1.2,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "hook"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Cut VO to ~170 words: 186 wpm is too fast for cloned voice; drop one number (e.g. crust 35 km) and let the gags breathe",
+  "Make the £1M stake bite later: the billionaire refuses to pay because he 'never landed' at the end (payoff ties money to the loop gag)",
+  "Differentiate thumbnail from the saturated feed: show the fisherman staring at the jumper popping from the sea, keep only '£1,000,000' (title already has 38 min)",
+  "Shorten title (80 chars truncates): e.g. 'I Jumped Through the Earth for £1,000,000'",
+  "Add one surprising fact few know (same 38 min for ANY straight tunnel, not just through the centre) for explainer/skeptic personas"
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/HL5/sim_HL5_v2.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

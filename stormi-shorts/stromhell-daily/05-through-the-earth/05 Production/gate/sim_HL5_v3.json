@@ -1,0 +1,166 @@
+{
+ "id": "HL5",
+ "version": 3,
+ "format": "short",
+ "title": "I Jumped Through the Earth for £1,000,000",
+ "thumb": "PLANNED: jumper in silver fireproof suit bursting out of sea beside stunned fisherman's boat, glowing hole below, big text '£1,000,000' (scored as planned, not yet made)",
+ "script": "/tmp/hl/s/01 Script/script_v3.txt",
+ "duration_s": 58.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 41,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 170,
+   "first_sentence_words": 8,
+   "first_sentence": "I'm falling through the middle of the Earth.",
+   "questions": 1,
+   "wpm": 176.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "PROVISIONAL: qa_lean_clean, listen_score 9, listen_no_high, loudness_ok, end_screen_clean_5s assumed pending render/VO. feedback_lessons_checked + editorial_ok from script: 38-min fall, faster than bullet at core (~7.6 km/s), centre ~Sun surface temp, crust 35 km, core 2,900 km, weightless at centre, UK antipode sea near NZ, 76-min round trip all real; billionaire fictional, no gore."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If You Fell Through the Centre of the Earth?",
+    "channel": "Unveiled",
+    "views": 0
+   },
+   {
+    "title": "What If You Dig A Hole Through Earth and jump in? #shorts",
+    "channel": "Angelo Motion",
+    "views": 0
+   },
+   {
+    "title": "What If You Dig A Hole Through The Earth",
+    "channel": "Cleo Abram",
+    "views": 0
+   }
+  ],
+  "our_rank": 3,
+  "note": "Reused v2/v1 competitors (views unknown). Saturated topic; Cleo Abram/Unveiled authority. £1M dare + planned thumb beats generic #shorts but not named channels."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.06,
+   "hold30": 0.62,
+   "half": 0.5,
+   "finish": 0.4,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "0:22",
+   "why": "£1M dare + phone melting land; mid-section science lull loses some; fisherman/never-landed joke pays."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.05,
+   "hold30": 0.72,
+   "half": 0.62,
+   "finish": 0.52,
+   "like": 0.07,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "0:30",
+   "why": "Real numbers (35 km, 2,900 km, 38 min) satisfy; familiar thought experiment, little new."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.5,
+   "half": 0.38,
+   "finish": 0.3,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.03,
+   "leaves_at": "0:12",
+   "why": "Shock every ~10 s (melting phone, floating crisps) but '£' and pounds feel foreign; seen this premise."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.42,
+   "like": 0.04,
+   "comment": 0.06,
+   "share": 0.01,
+   "leaves_at": "0:25",
+   "why": "Science checks out; will comment air resistance/heat would kill you; 'never landed' loophole earns grudging nod."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.33,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:20",
+   "why": "Money stake is a gag not a money trail; no real billionaire."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.1,
+   "hold30": 0.7,
+   "half": 0.6,
+   "finish": 0.5,
+   "like": 0.09,
+   "comment": 0.03,
+   "share": 0.03,
+   "leaves_at": "0:35",
+   "why": "Fresh angle vs recent creator-drama; blocky style familiar."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Evergreen 'hole through Earth' topic with many multi-million-view competitors (Cleo Abram, Unveiled, What If); saturated, no news hook; views not re-measured (reused v2).",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Hook: open on the money twist visually - 'He owes me £1M. I've fallen through the Earth 57 times' - first frame of the fisherman pop-out, not a generic fall.",
+  "Packaging: thumbnail needs the paradox (arrow loop / 'NEVER LANDED' sticker or the hole + billionaire with cheque) so it differs from the saturated 'what if' competitors.",
+  "Cut to ~155 words / ~165 wpm; trim 'Now the whole planet pulls me back' beat.",
+  "Add one skeptic-bait line (why you don't burn: fictional suit) to drive comments."
+ ]
+}

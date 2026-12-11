@@ -1,0 +1,45 @@
+{
+ "id": "HL5",
+ "version": 1,
+ "at": "2026-12-11T21:04:17.491901+00:00",
+ "title": "I Fell Through the Earth in 38 Minutes. This Is What I Saw 😳",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.03,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.78,
+  "hook": 1.49,
+  "retention": 1.85,
+  "engagement": 0.93,
+  "topic": 0.56,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01, G02"
+ ],
+ "weakest": [
+  "topic",
+  "packaging"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Title: lead with the surprising stake, e.g. 'I Jumped Into a Hole Through Earth. 38 Minutes Later I Was in New Zealand' - drop 'This Is What I Saw' filler and emoji.",
+  "Make a thumbnail (kid mid-fall in glowing core, '38 MIN' text) - currently none, which kills click.",
+  "Add a shock/joke every ~15 s for Shorts: e.g. 0:15 'my phone melts', centre 'I weigh nothing - my shovel floats away'; set up the fisherman earlier or cut the rescue for a cleaner loop ending ('...and I'm back in the car boot sale').",
+  "Break the reskin pattern (G02): change the format device (no magic object; real-world 'what if' framing) or rotate subject away from kid-science series.",
+  "Add one skeptic-proof line (air resistance would stop you at the centre) to bait correct comments and pre-empt 'fake'.",
+  "End question is generic; replace with a specific debate prompt ('Would you survive the 5,000 C core? Wrong answers only')."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/HL5/sim_HL5_v1.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

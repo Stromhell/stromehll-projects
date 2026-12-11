@@ -1,0 +1,168 @@
+{
+ "id": "HL5",
+ "version": 2,
+ "format": "short",
+ "title": "I Jumped Through the Earth for £1 Million. 38 Minutes Later I Was in New Zealand",
+ "thumb": null,
+ "script": "/tmp/hl/s/01 Script/script_v2.txt",
+ "duration_s": 65.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 80,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": false
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 201,
+   "first_sentence_words": 8,
+   "first_sentence": "I'm falling through the middle of the Earth.",
+   "questions": 2,
+   "wpm": 186.0,
+   "ok": false
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Script stage: qa_lean_clean, listen_score 9, listen_no_high, loudness_ok, end_screen_clean_5s set TRUE PROVISIONALLY - must be re-checked on the render. feedback_lessons_checked/editorial_ok from script: science checks out (12,742 km, 38 min, ~9.7 km/s centre, ~7.6 km/s at core boundary > bullet, 5,000+ C, crust ~35 km, core ~2,900 km, NZ antipode, 76-min loop); fictional billionaire, no real person, no gore. Note 'twelve thousand seven hundred' is rounded - fine."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If You Fell Through the Centre of the Earth?",
+    "channel": "Unveiled",
+    "views": 0
+   },
+   {
+    "title": "What If You Dig A Hole Through Earth and jump in? #shorts",
+    "channel": "Angelo Motion",
+    "views": 0
+   },
+   {
+    "title": "What If You Dig A Hole Through The Earth",
+    "channel": "Cleo Abram",
+    "views": 0
+   }
+  ],
+  "our_rank": 3,
+  "note": "Reused v1 competitors (views unknown). Heavily saturated 'hole through Earth' topic; Cleo Abram/Unveiled carry big-channel authority. Our £1M dare + planned thumb beats a generic #shorts upload but loses to the named channels."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "0:25",
+   "why": "£1M dare hooks, but 186 wpm narration over science numbers loses him by the core"
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.42,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "0:40",
+   "why": "Real numbers inside a story; knows the gravity-train fact already, no new fact"
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.5,
+   "half": 0.38,
+   "finish": 0.3,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.03,
+   "leaves_at": "0:20",
+   "why": "Phone melts/crisps float land, but '£' and 'crisps' are UK-coded; scrolls before the loop gag"
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.38,
+   "like": 0.03,
+   "comment": 0.06,
+   "share": 0.01,
+   "leaves_at": "0:45",
+   "why": "Science holds up; will comment on air resistance/heat or 'you would melt' - drives comments"
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.35,
+   "half": 0.22,
+   "finish": 0.15,
+   "like": 0.02,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:12",
+   "why": "The million is just a prop; no money trail or who won"
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.42,
+   "like": 0.07,
+   "comment": 0.03,
+   "share": 0.02,
+   "leaves_at": "0:45",
+   "why": "Finally not a kid with a magic dial, but still a 'what if physics' animated Short; ending loop is fresh"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Evergreen 'fall through the Earth' topic with many competitors (Cleo Abram, Unveiled, numerous #shorts); strong historic demand but saturated, no current news hook; views not retrieved this pass.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Cut VO to ~170 words: 186 wpm is too fast for cloned voice; drop one number (e.g. crust 35 km) and let the gags breathe",
+  "Make the £1M stake bite later: the billionaire refuses to pay because he 'never landed' at the end (payoff ties money to the loop gag)",
+  "Differentiate thumbnail from the saturated feed: show the fisherman staring at the jumper popping from the sea, keep only '£1,000,000' (title already has 38 min)",
+  "Shorten title (80 chars truncates): e.g. 'I Jumped Through the Earth for £1,000,000'",
+  "Add one surprising fact few know (same 38 min for ANY straight tunnel, not just through the centre) for explainer/skeptic personas"
+ ],
+ "thumb_planned": "Planned (not yet made): blocky silver-suited jumper mid-fall over glowing orange core, big '38 MIN' and '£1,000,000' text. Scored as planned; strong contrast but '£1,000,000' + '38 MIN' repeats the title numbers, and 'fall through Earth' thumbs are common in the feed."
+}

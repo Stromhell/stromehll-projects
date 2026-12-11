@@ -1,0 +1,43 @@
+{
+ "id": "HL5",
+ "version": 4,
+ "at": "2026-12-11T22:19:41.134805+00:00",
+ "title": "I Jumped Through the Earth for £1,000,000",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 8.34,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.22,
+  "hook": 1.81,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.35
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "listen score 8 < 9"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Hook: open on the money twist visually - 'He owes me £1M. I've fallen through the Earth 57 times' - first frame of the fisherman pop-out, not a generic fall.",
+  "Packaging: thumbnail needs the paradox (arrow loop / 'NEVER LANDED' sticker or the hole + billionaire with cheque) so it differs from the saturated 'what if' competitors.",
+  "Cut to ~155 words / ~165 wpm; trim 'Now the whole planet pulls me back' beat.",
+  "Add one skeptic-bait line (why you don't burn: fictional suit) to drive comments."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/HL5/sim_HL5_v4.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}
