@@ -1,0 +1,45 @@
+{
+ "id": "SP",
+ "version": 1,
+ "at": "2026-12-11T18:17:42.137885+00:00",
+ "title": "My Brother Made Earth Spin 17x Faster. I Floated Off the Lawn 😳",
+ "youtube_id": null,
+ "score": 7.86,
+ "raw_score": 7.86,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.05,
+  "hook": 1.56,
+  "retention": 1.99,
+  "engagement": 0.9,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Put the garden on the equator, said and shown once ('We live on the equator, in Grandad's village by the sea' or label 'EQUATOR' on the cold open); otherwise -5/-22/-50% and floating are wrong for a UK lawn (at 52 N you'd lose ~60% of that and slide toward the equator).",
+  "Hook 0:03-0:15: cut 'Rewind.' setup to one line and put a gag on screen (brother flicks globe, Sun whips across sky, cat's fur blown flat) before the 1,670 km/h number.",
+  "Replace the 'Gravity only just keeps me going round. Nothing is left to hold me down' passage with one visual line: 'The ground moves as fast as a satellite. I'm in orbit, on my lawn.' over the floating-cat/pond shot, not the empty house front (68 s).",
+  "Fix framing on test sheets: kid's head under labels (st3 30/44 s), giant cropped torso (st2 44 s), kid cut at top (st3 72 s); keep characters' faces fully in the safe area.",
+  "Resolve timing: sheets run to ~97 s vs 88 s declared; trim holds so render <= 88 s.",
+  "Add the flood stake visually: sea at the front door at 3 h, with 'OCEANS PILE UP AT THE EQUATOR' label, to give the skeptic and teen a shock beat at ~0:30.",
+  "Differentiate from the shrink-remote Short: no dial/number-ladder graphic style reused; let the Sun racing and the sea be the visual engine.",
+  "Thumbnail: '1.4 HR DAY' badge is small text; consider 'I FLOATED' or keep two text blocks max and enlarge the cat's floating to read at feed size."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/SP/sim_SP_v2.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

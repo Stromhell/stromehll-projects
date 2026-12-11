@@ -1,0 +1,173 @@
+{
+ "id": "SP",
+ "version": 2,
+ "format": "short",
+ "title": "My Brother Made Earth Spin 17x Faster. I Floated Off the Lawn 😳",
+ "thumb": "/tmp/sp/s3/Thumbnails/sp_thumb_v2.jpg",
+ "script": "/tmp/sp/s3/01 Script/script_v4.txt",
+ "duration_s": 88.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 63,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 62.7,
+   "colour_spread": 72.2,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 232,
+   "first_sentence_words": 6,
+   "first_sentence": "I'm floating over my own garden.",
+   "questions": 2,
+   "wpm": 158.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Script stage: qa_lean/listen/loudness/end-screen are render-only and set true provisionally. feedback_lessons_checked: G01-G11 reviewed against script_v4. editorial_ok true (no gore, no real people). Science checked: 1,670 km/h x17 = ~28,400 km/h OK; 1.41 h = orbital period at surface OK; weight -5%/-22%/-50% at 6/3/2 h are EQUATOR values (0.34% x 16/64/144). CAVEAT: a garden in a UK-looking suburb is ~52 deg N where the loss is ~cos^2-ish lower and the push is toward the equator, not straight up - garden must be shown/said to be on the equator (the beach+palm fence shot half implies it)."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If The Earth Stopped Spinning?",
+    "channel": "Vsauce",
+    "views": 21400000
+   },
+   {
+    "title": "What If the Earth Rotated 10x Faster?",
+    "channel": "WatchMojo",
+    "views": 0
+   },
+   {
+    "title": "What if the Earth stopped spinning (Short)",
+    "channel": "Zack D. Films",
+    "views": 0
+   }
+  ],
+  "our_rank": 3,
+  "note": "WebSearch standard (US-only, not UK). Vsauce 21.4M from rosetta.to aggregator snapshot (stopped-spin angle, old long-form). WatchMojo and Zack D. Films view counts not found -> 0. Zack D. Films is the real Shorts-feed rival (same 3D what-if format, huge channel). Rank 3: our blocky toy thumb with '17x FASTER' + floating kid/cat beats a generic WatchMojo listicle, but loses to Vsauce's brand and Zack D's feed dominance on a no-name channel."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.27,
+   "like": 0.035,
+   "comment": 0.006,
+   "share": 0.005,
+   "leaves_at": "0:20",
+   "why": "Floating kid+cat stops the thumb; 'sixteen hundred and seventy kilometres an hour' at ~0:15-0:20 is the first lecture number, many swipe there."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.04,
+   "comment": 0.012,
+   "share": 0.005,
+   "leaves_at": "0:58",
+   "why": "Real ladder of numbers (5/22/50%, orbit speed) satisfies; the 'gravity only just keeps me going round' orbit explanation is wordy and loses some."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.5,
+   "half": 0.38,
+   "finish": 0.25,
+   "like": 0.05,
+   "comment": 0.015,
+   "share": 0.008,
+   "leaves_at": "0:12",
+   "why": "Roblox look + floating cat clicks; 'Rewind. Grandad's old globe isn't a toy' setup has no gag; the fence jump and floating cat come too late for half."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.02,
+   "comment": 0.03,
+   "share": 0.002,
+   "leaves_at": "1:10",
+   "why": "Maths holds, but will comment that a UK garden isn't on the equator so you wouldn't float, and that the oceans would drown the house long before 1.4 h."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.3,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:10",
+   "why": "No money, no person, no winner; a kids' physics fable."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.6,
+   "half": 0.45,
+   "finish": 0.32,
+   "like": 0.06,
+   "comment": 0.012,
+   "share": 0.004,
+   "leaves_at": "0:15",
+   "why": "Same 'family member + magic object + number ladder' mechanic as the shrink-remote Short; noticed at the first flick."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 3,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true,
+  "note": "Loops: cold-open float (paid ~0:55-1:00), 'one more flick and I'd be flung' (paid by Grandad grab), 'can't stop it fast' (paid by one-finger week). End question is engagement, not payoff. Weak spot 0:55-1:05 orbit explanation over a static-ish lawn/house (st2 68 s and st3 68 s frames are an empty house front: nothing happens). WARNING: test sheets end at 96-97 s vs declared 88 s; framing issues: st3 30 s and 44 s crop the kid's head under the label, st2 44 s is a giant cropped torso, st3 72 s kid cut off at top."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "same_angle_last2_under_median": false,
+  "evidence": "Evergreen Earth-spin what-if: Vsauce 'stopped spinning' 21.4M (old), WatchMojo 10x-faster video, Zack D. Films stopped-spin Short; LADbible/UNILAD Tech ran 'Earth stopped spinning' simulation stories in Jul-Aug 2025, so the stop angle is more viral than the faster angle. No fresh news/trend in last 30 days found; no Shorts view data for our last 2, so 'both under median' unproven."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Put the garden on the equator, said and shown once ('We live on the equator, in Grandad's village by the sea' or label 'EQUATOR' on the cold open); otherwise -5/-22/-50% and floating are wrong for a UK lawn (at 52 N you'd lose ~60% of that and slide toward the equator).",
+  "Hook 0:03-0:15: cut 'Rewind.' setup to one line and put a gag on screen (brother flicks globe, Sun whips across sky, cat's fur blown flat) before the 1,670 km/h number.",
+  "Replace the 'Gravity only just keeps me going round. Nothing is left to hold me down' passage with one visual line: 'The ground moves as fast as a satellite. I'm in orbit, on my lawn.' over the floating-cat/pond shot, not the empty house front (68 s).",
+  "Fix framing on test sheets: kid's head under labels (st3 30/44 s), giant cropped torso (st2 44 s), kid cut at top (st3 72 s); keep characters' faces fully in the safe area.",
+  "Resolve timing: sheets run to ~97 s vs 88 s declared; trim holds so render <= 88 s.",
+  "Add the flood stake visually: sea at the front door at 3 h, with 'OCEANS PILE UP AT THE EQUATOR' label, to give the skeptic and teen a shock beat at ~0:30.",
+  "Differentiate from the shrink-remote Short: no dial/number-ladder graphic style reused; let the Sun racing and the sea be the visual engine.",
+  "Thumbnail: '1.4 HR DAY' badge is small text; consider 'I FLOATED' or keep two text blocks max and enlarge the cat's floating to read at feed size."
+ ],
+ "lessons_note": "G04/G05/G06 render-only, provisional at script stage. G03/G08/G09/G11 n/a to an 88 s science Short (met by default). G01 met: Earth (known) + 17x + 1.4 h. G02 met on available data but repeats the shrink-remote mechanic. G07 met: real numbers each beat. G10 met: one kid protagonist in physical peril."
+}

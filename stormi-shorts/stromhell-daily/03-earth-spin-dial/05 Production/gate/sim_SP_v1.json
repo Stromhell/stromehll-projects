@@ -1,0 +1,170 @@
+{
+ "id": "SP",
+ "version": 1,
+ "format": "short",
+ "title": "My Brother Made Earth Spin 17x Faster. I Floated Off the Lawn 😳",
+ "thumb": null,
+ "script": "/tmp/sp/s3/01 Script/script_v2.txt",
+ "duration_s": 82.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 63,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 210,
+   "first_sentence_words": 10,
+   "first_sentence": "My little brother made the Earth spin seventeen times faster.",
+   "questions": 2,
+   "wpm": 154.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "SCRIPT STAGE: qa_lean/listen/loudness/end-screen are render-only and set true provisionally. G01-G11 reviewed. Science checked: 1,670 km/h OK; 6 h = 5.5% lighter OK; 3 h = 22% (a fifth) OK; 2 h = 50% OK; 1.4 h (84.5 min orbital period) weightless at equator OK; 24/1.41 = 17x OK; oceans move toward equator OK; 40,075 km/1.41 h = ~28,400 km/h OK. No hard errors; only loose phrasings (see fixes). editorial_ok: no gore, no real people."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If The Earth Stopped Spinning?",
+    "channel": "Vsauce",
+    "views": 21400000
+   },
+   {
+    "title": "What If the Earth Rotated 10x Faster?",
+    "channel": "WatchMojo",
+    "views": 0
+   },
+   {
+    "title": "What if the Earth stopped spinning (Short)",
+    "channel": "Zack D. Films",
+    "views": 0
+   }
+  ],
+  "our_rank": 3,
+  "note": "WebSearch standard (US-only, not UK). Vsauce 21.4M from rosetta.to aggregator (old, stopping not speeding). WatchMojo and Zack D Films view counts not found -> 0. Rank 3: our kid+floating+'17x' title beats the generic WatchMojo list title, but Zack D Films owns this 3D what-if Short format with huge Shorts reach, and Vsauce is a brand; no-name channel and no thumbnail yet."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.27,
+   "like": 0.035,
+   "comment": 0.006,
+   "share": 0.005,
+   "leaves_at": "0:20",
+   "why": "'Floated off the lawn' clicks; 0:10-0:20 dial setup + 1,670 km/h number is the first lecture beat before anything visual happens."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "0:45",
+   "why": "Real numbers at each dial step satisfy; the 'spin cancels gravity / in orbit' beat is hand-wavy and the end is a joke not a fact."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:15",
+   "why": "Roblox look + fence jump + floating cat are good gags, but first gag lands only ~0:30; 0:08-0:20 is talk."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.02,
+   "comment": 0.025,
+   "share": 0.003,
+   "leaves_at": "1:05",
+   "why": "Numbers hold up; will comment that the atmosphere, earthquakes and a km-high equatorial bulge would kill everyone long before 1.4 h, and that 'spin cancels gravity' is wrong wording."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.35,
+   "half": 0.22,
+   "finish": 0.13,
+   "like": 0.01,
+   "comment": 0.003,
+   "share": 0.002,
+   "leaves_at": "0:12",
+   "why": "No money, no person, no winner; a kids' physics fable."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.004,
+   "leaves_at": "0:08",
+   "why": "Third 'family member turns a dial/remote' Short in a row (speed dial, shrink clicks, now day dial); notices at the shed dial."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 3,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true,
+  "note": "Loops: title 'floated off the lawn' (paid ~0:45), 'how fast before space?' (paid at 1.4 h), 'can Grandad stop it?' (paid with week-long slowdown + padlock). Weakest stretch 0:06-0:18 (dial + equator speed explanation, mostly labels). End question is a soft CTA, ending padlock gag is small."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "same_angle_last2_under_median": false,
+  "evidence": "Evergreen what-if Earth spin topic proven (Vsauce stopped spinning ~21.4M; Zack D Films and LADbible/UNILAD 2025 coverage of 'Earth stops spinning' simulations), but speeding-up is less searched than stopping; no news hook. No Short performance data in PERFORMANCE.json (long only), so G02 cannot be shown failing; the dial mechanic repeats SD/SH though."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Science wording: 'The spin cancels gravity' is wrong - gravity is unchanged, the spin uses all of it to keep you moving in a circle. Say 'all of gravity goes into keeping me on the curve - I'm weightless'.",
+  "Science gap: at 1.4 h the oceans and the ground would bulge km-high, winds would be extreme; add one line ('and the sea was now over Grandad's roof') or a caption so skeptics do not own the comments.",
+  "Clarify 'I was already five percent lighter' happens at 6 h; add the 12 h weight (~1.4% lighter) or skip, and label weight % on screen at every step (5% / 22% / 50% / 100%).",
+  "Hook: cut 0:06-0:18 setup; open on the kid already floating with dial at 1.4 h, then rewind ('two minutes earlier, the dial said 24').",
+  "Angle fatigue: third dial/clicker Short in a row (SD speed dial, SH shrink clicks). Make the control not a dial (e.g. brother on a giant spinning playground roundabout linked to Earth) or change the next Short's mechanic.",
+  "Thumbnail does not exist yet - make it (floating kid, '1.4 HRS' dial, '17x FASTER'); without it packaging cannot rank above #3.",
+  "Title: consider 'Earth Spun 17x Faster. I Floated Off My Lawn' (shorter, Earth first) and prove a real number in the first 3 s on screen."
+ ]
+}

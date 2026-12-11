@@ -1,0 +1,42 @@
+{
+ "id": "SP",
+ "version": 2,
+ "at": "2026-12-11T18:22:13.039430+00:00",
+ "title": "My Brother Made Earth Spin 17x Faster. I Floated Off the Lawn 😳",
+ "youtube_id": null,
+ "score": 8.17,
+ "raw_score": 8.17,
+ "pass_mark": "> 8.0",
+ "verdict": "PASS",
+ "points": {
+  "packaging": 1.25,
+  "hook": 1.6,
+  "retention": 2.0,
+  "engagement": 0.96,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "mid",
+ "fixes_needed": [
+  "0:12-0:30: cut one of the two back-to-back space-globe shots and show the 12 h beat on the kid (sky whipping, shadow sweeping across him); put a gag in by 0:20 (cat chasing the racing shadow).",
+  "Make the -5% / -22% / -50% scale beats physical: kid stepping on a bathroom scale with the needle dropping, cat bouncing higher each time, instead of the kid standing still on the plate.",
+  "Ending (~1:20-1:35): punch up 'one finger, one week' with a final surprising fact (e.g. 'real Earth's day gets ~2 ms longer per century') before the question, and make the end question binary and comment-bait ('Would you take the 6-hour day?').",
+  "Timing: sheets run ~100 s vs the declared 86 s; trim holds so the cut is <=86 s at 162 wpm.",
+  "Check that the end-card channel name matches the actual channel; optionally show the sea arriving earlier (6 h) to pre-empt skeptic comments."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/SP/sim_SP_v3.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}
