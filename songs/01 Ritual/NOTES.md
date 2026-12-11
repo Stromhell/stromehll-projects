@@ -28,3 +28,8 @@ Judge = qa_listen.py --kind song. g35 = gemini-3.5-flash (main), g38 = gemini-3.
 - Raw A 7 / 5, raw B 7. Humanized (WORLD 25/16 + breaths + mix): A 5.2, B 6.0 -> the WORLD resynth adds metallic tone to these already-natural vocals. Breaths-only light polish: A 6, B 6.5.
 - Lesson: the prompt ("raw human vocal, no autotune...") helped more than DSP. On natural takes, skip humanize.py; at most breaths + light de-ess.
 - Re-score v11/v12 raw on gemini-3.5-flash when demand eases.
+
+## 11 Dec 2026: main-judge result + belt fix test
+- v11 raw (Suno human take A) on gemini-3.5-flash: **7.8/10**, vocal naturalness 8.5 (best ever; before 6.8). Only HIGH: strained, slightly sharp belt ad-lib "Out of service, baby!" at 2:28-2:34; MEDIUM slurred 0:47-0:55, run loses pitch 1:23.
+- v13_belt-fix-test: rubberband -25 c + EQ + -2.5 dB on that 7 s, spliced into the original mix. Lite judge now flags that spot as phasey/distorted -> processing the vocal hurts again. Keep v11 raw.
+- Next route to 9: new Suno takes with the same human prompt plus "no belting, soft head-voice ad-libs, clear diction".
