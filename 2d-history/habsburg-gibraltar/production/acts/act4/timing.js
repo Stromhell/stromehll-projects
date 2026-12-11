@@ -1,1 +1,775 @@
-window.TIMING={"dur": 65.59, "shots": [{"i": 0, "start": 0, "end": 8.91, "vo_start": 0.6, "vo_end": 8.66, "text": "In two thousand and nine, Spanish geneticists rebuilt Charles's family tree: sixteen generations, over three thousand people."}, {"i": 1, "start": 8.91, "end": 17.04, "vo_start": 9.21, "vo_end": 16.79, "text": "Of eleven marriages by the Spanish Habsburg kings, nine were between close relatives. Third cousins, or closer."}, {"i": 2, "start": 17.04, "end": 29.46, "vo_start": 17.34, "vo_end": 29.21, "text": "Each king got an inbreeding number. The first Habsburg king of Spain: zero point zero two five. Then the needle climbs, king after king, all the way to Charles."}, {"i": 3, "start": 29.46, "end": 43.25, "vo_start": 29.76, "vo_end": 43.0, "text": "And the researchers think the babies paid. Only about half the children born to these kings and queens reached their first birthday. In ordinary Spanish villages, around eight in ten did."}, {"i": 4, "start": 43.25, "end": 51.63, "vo_start": 43.55, "vo_end": 51.38, "text": "Plenty of royals married cousins. Queen Victoria married her first cousin, Albert. So why did this family break?"}, {"i": 5, "start": 51.63, "end": 65.59, "vo_start": 51.93, "vo_end": 65.04, "text": "Because one cousin marriage is a risk. The Habsburgs stacked them on top of each other for two hundred years. And then the needle reached the boy who'd decide who got Gibraltar."}], "words": [{"w": "In", "s": 0.6, "e": 0.87}, {"w": "two", "s": 0.92, "e": 1.23}, {"w": "thousand", "s": 1.27, "e": 1.75}, {"w": "and", "s": 1.8, "e": 2.11}, {"w": "nine", "s": 2.16, "e": 2.54}, {"w": "Spanish", "s": 2.58, "e": 3.03}, {"w": "geneticists", "s": 3.08, "e": 3.67}, {"w": "rebuilt", "s": 3.71, "e": 4.16}, {"w": "Charles's", "s": 4.21, "e": 4.72}, {"w": "family", "s": 4.78, "e": 5.19}, {"w": "tree", "s": 5.24, "e": 5.61}, {"w": "sixteen", "s": 5.66, "e": 6.11}, {"w": "generations", "s": 6.16, "e": 6.78}, {"w": "over", "s": 6.83, "e": 7.17}, {"w": "three", "s": 7.21, "e": 7.59}, {"w": "thousand", "s": 7.64, "e": 8.12}, {"w": "people.", "s": 8.17, "e": 8.62}, {"w": "Of", "s": 9.21, "e": 9.48}, {"w": "eleven", "s": 9.54, "e": 9.95}, {"w": "marriages", "s": 10.0, "e": 10.51}, {"w": "by", "s": 10.56, "e": 10.83}, {"w": "the", "s": 10.88, "e": 11.19}, {"w": "Spanish", "s": 11.24, "e": 11.68}, {"w": "Habsburg", "s": 11.73, "e": 12.21}, {"w": "kings", "s": 12.26, "e": 12.67}, {"w": "nine", "s": 12.72, "e": 13.06}, {"w": "were", "s": 13.11, "e": 13.45}, {"w": "between", "s": 13.5, "e": 13.95}, {"w": "close", "s": 14.0, "e": 14.37}, {"w": "relatives.", "s": 14.42, "e": 14.97}, {"w": "Third", "s": 15.02, "e": 15.4}, {"w": "cousins", "s": 15.45, "e": 15.93}, {"w": "or", "s": 15.98, "e": 16.25}, {"w": "closer.", "s": 16.3, "e": 16.74}, {"w": "Each", "s": 17.34, "e": 17.68}, {"w": "king", "s": 17.73, "e": 18.07}, {"w": "got", "s": 18.12, "e": 18.43}, {"w": "an", "s": 18.48, "e": 18.75}, {"w": "inbreeding", "s": 18.8, "e": 19.35}, {"w": "number.", "s": 19.4, "e": 19.84}, {"w": "The", "s": 19.89, "e": 20.2}, {"w": "first", "s": 20.25, "e": 20.62}, {"w": "Habsburg", "s": 20.67, "e": 21.15}, {"w": "king", "s": 21.2, "e": 21.54}, {"w": "of", "s": 21.59, "e": 21.86}, {"w": "Spain", "s": 21.91, "e": 22.32}, {"w": "zero", "s": 22.37, "e": 22.71}, {"w": "point", "s": 22.76, "e": 23.14}, {"w": "zero", "s": 23.19, "e": 23.53}, {"w": "two", "s": 23.58, "e": 23.88}, {"w": "five.", "s": 23.93, "e": 24.31}, {"w": "Then", "s": 24.36, "e": 24.7}, {"w": "the", "s": 24.75, "e": 25.05}, {"w": "needle", "s": 25.1, "e": 25.51}, {"w": "climbs", "s": 25.56, "e": 26.01}, {"w": "king", "s": 26.06, "e": 26.4}, {"w": "after", "s": 26.45, "e": 26.82}, {"w": "king", "s": 26.87, "e": 27.25}, {"w": "all", "s": 27.3, "e": 27.6}, {"w": "the", "s": 27.65, "e": 27.96}, {"w": "way", "s": 28.01, "e": 28.31}, {"w": "to", "s": 28.36, "e": 28.63}, {"w": "Charles.", "s": 28.68, "e": 29.16}, {"w": "And", "s": 29.76, "e": 30.07}, {"w": "the", "s": 30.12, "e": 30.42}, {"w": "researchers", "s": 30.47, "e": 31.06}, {"w": "think", "s": 31.11, "e": 31.48}, {"w": "the", "s": 31.53, "e": 31.84}, {"w": "babies", "s": 31.89, "e": 32.3}, {"w": "paid.", "s": 32.35, "e": 32.72}, {"w": "Only", "s": 32.77, "e": 33.11}, {"w": "about", "s": 33.16, "e": 33.54}, {"w": "half", "s": 33.59, "e": 33.93}, {"w": "the", "s": 33.98, "e": 34.28}, {"w": "children", "s": 34.33, "e": 34.81}, {"w": "born", "s": 34.86, "e": 35.2}, {"w": "to", "s": 35.25, "e": 35.52}, {"w": "these", "s": 35.57, "e": 35.95}, {"w": "kings", "s": 36.0, "e": 36.37}, {"w": "and", "s": 36.42, "e": 36.73}, {"w": "queens", "s": 36.78, "e": 37.19}, {"w": "reached", "s": 37.24, "e": 37.68}, {"w": "their", "s": 37.73, "e": 38.11}, {"w": "first", "s": 38.16, "e": 38.53}, {"w": "birthday.", "s": 38.58, "e": 39.1}, {"w": "In", "s": 39.15, "e": 39.42}, {"w": "ordinary", "s": 39.47, "e": 39.95}, {"w": "Spanish", "s": 40.0, "e": 40.44}, {"w": "villages", "s": 40.49, "e": 41.01}, {"w": "around", "s": 41.05, "e": 41.46}, {"w": "eight", "s": 41.52, "e": 41.89}, {"w": "in", "s": 41.94, "e": 42.21}, {"w": "ten", "s": 42.26, "e": 42.56}, {"w": "did.", "s": 42.61, "e": 42.95}, {"w": "Plenty", "s": 43.55, "e": 43.96}, {"w": "of", "s": 44.01, "e": 44.28}, {"w": "royals", "s": 44.33, "e": 44.74}, {"w": "married", "s": 44.79, "e": 45.24}, {"w": "cousins.", "s": 45.29, "e": 45.77}, {"w": "Queen", "s": 45.82, "e": 46.19}, {"w": "Victoria", "s": 46.24, "e": 46.72}, {"w": "married", "s": 46.77, "e": 47.22}, {"w": "her", "s": 47.27, "e": 47.57}, {"w": "first", "s": 47.62, "e": 48.0}, {"w": "cousin", "s": 48.05, "e": 48.49}, {"w": "Albert.", "s": 48.54, "e": 48.99}, {"w": "So", "s": 49.04, "e": 49.31}, {"w": "why", "s": 49.36, "e": 49.66}, {"w": "did", "s": 49.71, "e": 50.02}, {"w": "this", "s": 50.07, "e": 50.41}, {"w": "family", "s": 50.46, "e": 50.87}, {"w": "break", "s": 50.92, "e": 51.33}, {"w": "Because", "s": 51.93, "e": 52.37}, {"w": "one", "s": 52.42, "e": 52.73}, {"w": "cousin", "s": 52.78, "e": 53.19}, {"w": "marriage", "s": 53.24, "e": 53.72}, {"w": "is", "s": 53.77, "e": 54.04}, {"w": "a", "s": 54.09, "e": 54.32}, {"w": "risk.", "s": 54.37, "e": 54.75}, {"w": "The", "s": 54.8, "e": 55.1}, {"w": "Habsburgs", "s": 55.15, "e": 55.67}, {"w": "stacked", "s": 55.72, "e": 56.16}, {"w": "them", "s": 56.21, "e": 56.55}, {"w": "on", "s": 56.6, "e": 56.87}, {"w": "top", "s": 56.92, "e": 57.23}, {"w": "of", "s": 57.28, "e": 57.55}, {"w": "each", "s": 57.6, "e": 57.94}, {"w": "other", "s": 57.99, "e": 58.36}, {"w": "for", "s": 58.41, "e": 58.72}, {"w": "two", "s": 58.77, "e": 59.07}, {"w": "hundred", "s": 59.12, "e": 59.57}, {"w": "years.", "s": 59.62, "e": 60.03}, {"w": "And", "s": 60.08, "e": 60.38}, {"w": "then", "s": 60.43, "e": 60.77}, {"w": "the", "s": 60.82, "e": 61.13}, {"w": "needle", "s": 61.18, "e": 61.59}, {"w": "reached", "s": 61.64, "e": 62.08}, {"w": "the", "s": 62.13, "e": 62.44}, {"w": "boy", "s": 62.49, "e": 62.79}, {"w": "who'd", "s": 62.84, "e": 63.22}, {"w": "decide", "s": 63.27, "e": 63.68}, {"w": "who", "s": 63.73, "e": 64.03}, {"w": "got", "s": 64.08, "e": 64.39}, {"w": "Gibraltar.", "s": 64.44, "e": 64.99}], "estimated": true}
+window.TIMING={
+"dur": 55.645,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 7.817,
+"text": "In two thousand and nine, Spanish geneticists rebuilt Charles's family tree: sixteen generations, over three thousand people.",
+"end": 8.092
+},
+{
+"i": 2,
+"start": 8.092,
+"vo_start": 8.367,
+"vo_end": 14.843,
+"text": "Of eleven marriages by the Spanish Habsburg kings, nine were between close relatives. Third cousins, or closer.",
+"end": 15.118
+},
+{
+"i": 3,
+"start": 15.118,
+"vo_start": 15.393,
+"vo_end": 25.634,
+"text": "Each king got an inbreeding number. The first Habsburg king of Spain: zero point zero two five. Then the needle climbs, king after king, all the way to Charles.",
+"end": 25.909
+},
+{
+"i": 4,
+"start": 25.909,
+"vo_start": 26.184,
+"vo_end": 36.097,
+"text": "And the researchers think the babies paid. Only about half the children born to these kings and queens reached their first birthday. In ordinary Spanish villages, around eight in ten did.",
+"end": 36.372
+},
+{
+"i": 5,
+"start": 36.372,
+"vo_start": 36.647,
+"vo_end": 44.079,
+"text": "Plenty of royals married cousins. Queen Victoria married her first cousin, Albert. So why did this family break?",
+"end": 44.354
+},
+{
+"i": 6,
+"start": 44.354,
+"vo_start": 44.629,
+"vo_end": 54.695,
+"text": "Because one cousin marriage is a risk. The Habsburgs stacked them on top of each other for two hundred years. And then the needle reached the boy who'd decide who got Gibraltar.",
+"end": 55.645
+}
+],
+"words": [
+{
+"w": "In",
+"s": 0.6,
+"e": 0.756
+},
+{
+"w": "two",
+"s": 0.6,
+"e": 1.436
+},
+{
+"w": "thousand",
+"s": 0.756,
+"e": 2.096
+},
+{
+"w": "and",
+"s": 1.896,
+"e": 2.096
+},
+{
+"w": "nine,",
+"s": 1.896,
+"e": 2.816
+},
+{
+"w": "Spanish",
+"s": 2.096,
+"e": 2.816
+},
+{
+"w": "geneticists",
+"s": 2.096,
+"e": 3.336
+},
+{
+"w": "rebuilt",
+"s": 2.816,
+"e": 3.656
+},
+{
+"w": "Charles's",
+"s": 3.336,
+"e": 4.116
+},
+{
+"w": "family",
+"s": 3.876,
+"e": 4.536
+},
+{
+"w": "tree:",
+"s": 4.116,
+"e": 4.536
+},
+{
+"w": "sixteen",
+"s": 4.116,
+"e": 6.036
+},
+{
+"w": "generations,",
+"s": 5.536,
+"e": 6.036
+},
+{
+"w": "over",
+"s": 5.536,
+"e": 6.736
+},
+{
+"w": "three",
+"s": 6.576,
+"e": 7.296
+},
+{
+"w": "thousand",
+"s": 6.956,
+"e": 7.576
+},
+{
+"w": "people.",
+"s": 7.296,
+"e": 7.576
+},
+{
+"w": "Of",
+"s": 8.367,
+"e": 8.486
+},
+{
+"w": "eleven",
+"s": 8.367,
+"e": 9.086
+},
+{
+"w": "marriages",
+"s": 8.746,
+"e": 9.365
+},
+{
+"w": "by",
+"s": 9.086,
+"e": 9.446
+},
+{
+"w": "the",
+"s": 9.365,
+"e": 9.766
+},
+{
+"w": "Spanish",
+"s": 9.446,
+"e": 10.306
+},
+{
+"w": "Habsburg",
+"s": 9.766,
+"e": 10.306
+},
+{
+"w": "kings,",
+"s": 9.766,
+"e": 10.645
+},
+{
+"w": "nine",
+"s": 10.306,
+"e": 11.346
+},
+{
+"w": "were",
+"s": 11.166,
+"e": 11.686
+},
+{
+"w": "between",
+"s": 11.346,
+"e": 11.906
+},
+{
+"w": "close",
+"s": 11.686,
+"e": 11.906
+},
+{
+"w": "relatives.",
+"s": 11.686,
+"e": 12.285
+},
+{
+"w": "Third",
+"s": 11.906,
+"e": 13.785
+},
+{
+"w": "cousins,",
+"s": 13.246,
+"e": 14.305
+},
+{
+"w": "or",
+"s": 13.785,
+"e": 14.305
+},
+{
+"w": "closer.",
+"s": 13.785,
+"e": 14.606
+},
+{
+"w": "Each",
+"s": 15.393,
+"e": 15.614
+},
+{
+"w": "king",
+"s": 15.393,
+"e": 15.814
+},
+{
+"w": "got",
+"s": 15.614,
+"e": 16.094
+},
+{
+"w": "an",
+"s": 15.814,
+"e": 16.274
+},
+{
+"w": "inbreeding",
+"s": 16.094,
+"e": 16.674
+},
+{
+"w": "number.",
+"s": 16.274,
+"e": 17.114
+},
+{
+"w": "The",
+"s": 16.674,
+"e": 17.114
+},
+{
+"w": "first",
+"s": 16.674,
+"e": 18.294
+},
+{
+"w": "Habsburg",
+"s": 18.054,
+"e": 19.094
+},
+{
+"w": "king",
+"s": 18.574,
+"e": 19.094
+},
+{
+"w": "of",
+"s": 18.574,
+"e": 19.094
+},
+{
+"w": "Spain:",
+"s": 18.574,
+"e": 19.514
+},
+{
+"w": "zero",
+"s": 19.354,
+"e": 19.814
+},
+{
+"w": "point",
+"s": 19.514,
+"e": 20.954
+},
+{
+"w": "zero",
+"s": 20.594,
+"e": 21.754
+},
+{
+"w": "two",
+"s": 20.954,
+"e": 22.674
+},
+{
+"w": "five.",
+"s": 22.634,
+"e": 22.794
+},
+{
+"w": "Then",
+"s": 22.674,
+"e": 23.014
+},
+{
+"w": "the",
+"s": 22.794,
+"e": 23.014
+},
+{
+"w": "needle",
+"s": 22.794,
+"e": 23.354
+},
+{
+"w": "climbs,",
+"s": 23.014,
+"e": 23.714
+},
+{
+"w": "king",
+"s": 23.354,
+"e": 23.914
+},
+{
+"w": "after",
+"s": 23.714,
+"e": 24.234
+},
+{
+"w": "king,",
+"s": 23.914,
+"e": 24.714
+},
+{
+"w": "all",
+"s": 24.554,
+"e": 24.834
+},
+{
+"w": "the",
+"s": 24.714,
+"e": 24.954
+},
+{
+"w": "way",
+"s": 24.834,
+"e": 25.074
+},
+{
+"w": "to",
+"s": 24.954,
+"e": 25.314
+},
+{
+"w": "Charles.",
+"s": 25.074,
+"e": 25.314
+},
+{
+"w": "And",
+"s": 26.184,
+"e": 26.317
+},
+{
+"w": "the",
+"s": 26.184,
+"e": 26.417
+},
+{
+"w": "researchers",
+"s": 26.317,
+"e": 26.697
+},
+{
+"w": "think",
+"s": 26.417,
+"e": 27.057
+},
+{
+"w": "the",
+"s": 26.697,
+"e": 27.197
+},
+{
+"w": "babies",
+"s": 27.057,
+"e": 27.457
+},
+{
+"w": "paid.",
+"s": 27.197,
+"e": 27.797
+},
+{
+"w": "Only",
+"s": 27.457,
+"e": 28.717
+},
+{
+"w": "about",
+"s": 28.557,
+"e": 28.977
+},
+{
+"w": "half",
+"s": 28.717,
+"e": 29.217
+},
+{
+"w": "the",
+"s": 28.977,
+"e": 29.437
+},
+{
+"w": "children",
+"s": 29.217,
+"e": 29.657
+},
+{
+"w": "born",
+"s": 29.437,
+"e": 29.997
+},
+{
+"w": "to",
+"s": 29.657,
+"e": 30.197
+},
+{
+"w": "these",
+"s": 29.997,
+"e": 30.417
+},
+{
+"w": "kings",
+"s": 30.197,
+"e": 30.597
+},
+{
+"w": "and",
+"s": 30.417,
+"e": 30.817
+},
+{
+"w": "queens",
+"s": 30.597,
+"e": 31.077
+},
+{
+"w": "reached",
+"s": 30.817,
+"e": 31.597
+},
+{
+"w": "their",
+"s": 31.077,
+"e": 31.877
+},
+{
+"w": "first",
+"s": 31.597,
+"e": 32.137
+},
+{
+"w": "birthday.",
+"s": 31.877,
+"e": 32.557
+},
+{
+"w": "In",
+"s": 32.137,
+"e": 32.557
+},
+{
+"w": "ordinary",
+"s": 32.137,
+"e": 33.897
+},
+{
+"w": "Spanish",
+"s": 33.577,
+"e": 34.197
+},
+{
+"w": "villages,",
+"s": 33.897,
+"e": 34.577
+},
+{
+"w": "around",
+"s": 34.197,
+"e": 34.997
+},
+{
+"w": "eight",
+"s": 34.577,
+"e": 35.297
+},
+{
+"w": "in",
+"s": 34.997,
+"e": 35.457
+},
+{
+"w": "ten",
+"s": 35.297,
+"e": 35.857
+},
+{
+"w": "did.",
+"s": 35.637,
+"e": 35.857
+},
+{
+"w": "Plenty",
+"s": 36.647,
+"e": 36.893
+},
+{
+"w": "of",
+"s": 36.647,
+"e": 37.073
+},
+{
+"w": "royals",
+"s": 36.893,
+"e": 37.433
+},
+{
+"w": "married",
+"s": 37.073,
+"e": 37.713
+},
+{
+"w": "cousins.",
+"s": 37.433,
+"e": 38.173
+},
+{
+"w": "Queen",
+"s": 37.713,
+"e": 39.473
+},
+{
+"w": "Victoria",
+"s": 39.413,
+"e": 39.953
+},
+{
+"w": "married",
+"s": 39.473,
+"e": 40.293
+},
+{
+"w": "her",
+"s": 39.953,
+"e": 40.533
+},
+{
+"w": "first",
+"s": 40.293,
+"e": 40.773
+},
+{
+"w": "cousin,",
+"s": 40.533,
+"e": 41.653
+},
+{
+"w": "Albert.",
+"s": 41.093,
+"e": 42.793
+},
+{
+"w": "So",
+"s": 42.653,
+"e": 42.953
+},
+{
+"w": "why",
+"s": 42.793,
+"e": 43.093
+},
+{
+"w": "did",
+"s": 42.953,
+"e": 43.293
+},
+{
+"w": "this",
+"s": 43.093,
+"e": 43.533
+},
+{
+"w": "family",
+"s": 43.293,
+"e": 43.853
+},
+{
+"w": "break?",
+"s": 43.533,
+"e": 43.853
+},
+{
+"w": "Because",
+"s": 44.629,
+"e": 45.007
+},
+{
+"w": "one",
+"s": 44.629,
+"e": 45.587
+},
+{
+"w": "cousin",
+"s": 45.007,
+"e": 45.807
+},
+{
+"w": "marriage",
+"s": 45.587,
+"e": 46.147
+},
+{
+"w": "is",
+"s": 45.807,
+"e": 46.447
+},
+{
+"w": "a",
+"s": 46.147,
+"e": 46.447
+},
+{
+"w": "risk.",
+"s": 46.147,
+"e": 46.887
+},
+{
+"w": "The",
+"s": 46.567,
+"e": 47.767
+},
+{
+"w": "Habsburgs",
+"s": 47.667,
+"e": 48.387
+},
+{
+"w": "stacked",
+"s": 47.767,
+"e": 48.627
+},
+{
+"w": "them",
+"s": 48.387,
+"e": 48.927
+},
+{
+"w": "on",
+"s": 48.627,
+"e": 48.927
+},
+{
+"w": "top",
+"s": 48.627,
+"e": 49.147
+},
+{
+"w": "of",
+"s": 48.927,
+"e": 49.307
+},
+{
+"w": "each",
+"s": 49.147,
+"e": 49.487
+},
+{
+"w": "other",
+"s": 49.307,
+"e": 49.827
+},
+{
+"w": "for",
+"s": 49.667,
+"e": 49.827
+},
+{
+"w": "two",
+"s": 49.667,
+"e": 50.027
+},
+{
+"w": "hundred",
+"s": 49.827,
+"e": 50.767
+},
+{
+"w": "years.",
+"s": 50.387,
+"e": 51.687
+},
+{
+"w": "And",
+"s": 51.547,
+"e": 51.887
+},
+{
+"w": "then",
+"s": 51.687,
+"e": 52.027
+},
+{
+"w": "the",
+"s": 51.887,
+"e": 52.267
+},
+{
+"w": "needle",
+"s": 52.027,
+"e": 52.267
+},
+{
+"w": "reached",
+"s": 52.027,
+"e": 52.667
+},
+{
+"w": "the",
+"s": 52.467,
+"e": 52.847
+},
+{
+"w": "boy",
+"s": 52.667,
+"e": 52.847
+},
+{
+"w": "who'd",
+"s": 52.667,
+"e": 53.387
+},
+{
+"w": "decide",
+"s": 53.007,
+"e": 53.767
+},
+{
+"w": "who",
+"s": 53.387,
+"e": 54.007
+},
+{
+"w": "got",
+"s": 53.767,
+"e": 54.327
+},
+{
+"w": "Gibraltar.",
+"s": 54.007,
+"e": 54.327
+}
+]
+}

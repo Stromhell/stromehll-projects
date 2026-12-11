@@ -1,1 +1,770 @@
-window.TIMING={"dur": 64.29, "shots": [{"i": 0, "start": 0, "end": 3.51, "vo_start": 0.6, "vo_end": 3.26, "text": "So the Habsburgs stopped marrying out."}, {"i": 1, "start": 3.51, "end": 18.58, "vo_start": 3.81, "vo_end": 18.33, "text": "Cousins married cousins. Uncles married nieces. Spain and Austria swapped brides back and forth, so the land never left the family. Watch the meter. And hold on to that rock. We're coming back to it."}, {"i": 2, "start": 18.58, "end": 29.8, "vo_start": 18.88, "vo_end": 29.55, "text": "It shows on the walls. Charles the Fifth's jaw stuck out so far his teeth didn't meet. Painters could flatter almost anything, but not that jaw."}, {"i": 3, "start": 29.8, "end": 40.94, "vo_start": 30.1, "vo_end": 40.69, "text": "In twenty nineteen, surgeons scored sixty-six of these portraits. The more inbred the sitter, the worse the jaw. Young Charles had the worst of all."}, {"i": 4, "start": 40.94, "end": 50.69, "vo_start": 41.23, "vo_end": 50.44, "text": "His great-grandfather, Philip the Second, married four times. Child after child died. For wife number four, he married his own niece."}, {"i": 5, "start": 50.69, "end": 64.29, "vo_start": 50.99, "vo_end": 63.74, "text": "Wait, didn't the Church ban that? It did. But the Habsburgs were Rome's biggest defenders against the Ottomans and the Protestants, so every special pass they asked for, they got."}], "words": [{"w": "So", "s": 0.6, "e": 0.87}, {"w": "the", "s": 0.92, "e": 1.23}, {"w": "Habsburgs", "s": 1.27, "e": 1.79}, {"w": "stopped", "s": 1.84, "e": 2.29}, {"w": "marrying", "s": 2.33, "e": 2.81}, {"w": "out.", "s": 2.87, "e": 3.21}, {"w": "Cousins", "s": 3.81, "e": 4.25}, {"w": "married", "s": 4.3, "e": 4.75}, {"w": "cousins.", "s": 4.8, "e": 5.28}, {"w": "Uncles", "s": 5.33, "e": 5.74}, {"w": "married", "s": 5.79, "e": 6.23}, {"w": "nieces.", "s": 6.28, "e": 6.73}, {"w": "Spain", "s": 6.78, "e": 7.15}, {"w": "and", "s": 7.2, "e": 7.51}, {"w": "Austria", "s": 7.56, "e": 8.0}, {"w": "swapped", "s": 8.05, "e": 8.5}, {"w": "brides", "s": 8.54, "e": 8.96}, {"w": "back", "s": 9.01, "e": 9.35}, {"w": "and", "s": 9.4, "e": 9.7}, {"w": "forth", "s": 9.75, "e": 10.16}, {"w": "so", "s": 10.21, "e": 10.48}, {"w": "the", "s": 10.53, "e": 10.84}, {"w": "land", "s": 10.89, "e": 11.23}, {"w": "never", "s": 11.28, "e": 11.65}, {"w": "left", "s": 11.7, "e": 12.04}, {"w": "the", "s": 12.09, "e": 12.4}, {"w": "family.", "s": 12.45, "e": 12.89}, {"w": "Watch", "s": 12.94, "e": 13.32}, {"w": "the", "s": 13.37, "e": 13.67}, {"w": "meter.", "s": 13.72, "e": 14.13}, {"w": "And", "s": 14.18, "e": 14.49}, {"w": "hold", "s": 14.54, "e": 14.88}, {"w": "on", "s": 14.93, "e": 15.2}, {"w": "to", "s": 15.25, "e": 15.52}, {"w": "that", "s": 15.57, "e": 15.91}, {"w": "rock.", "s": 15.96, "e": 16.33}, {"w": "We're", "s": 16.38, "e": 16.76}, {"w": "coming", "s": 16.81, "e": 17.22}, {"w": "back", "s": 17.27, "e": 17.61}, {"w": "to", "s": 17.66, "e": 17.93}, {"w": "it.", "s": 17.98, "e": 18.28}, {"w": "It", "s": 18.88, "e": 19.15}, {"w": "shows", "s": 19.2, "e": 19.58}, {"w": "on", "s": 19.63, "e": 19.9}, {"w": "the", "s": 19.95, "e": 20.25}, {"w": "walls.", "s": 20.3, "e": 20.71}, {"w": "Charles", "s": 20.76, "e": 21.21}, {"w": "the", "s": 21.26, "e": 21.56}, {"w": "Fifth's", "s": 21.61, "e": 22.06}, {"w": "jaw", "s": 22.11, "e": 22.41}, {"w": "stuck", "s": 22.46, "e": 22.84}, {"w": "out", "s": 22.89, "e": 23.19}, {"w": "so", "s": 23.24, "e": 23.51}, {"w": "far", "s": 23.56, "e": 23.87}, {"w": "his", "s": 23.92, "e": 24.22}, {"w": "teeth", "s": 24.27, "e": 24.65}, {"w": "didn't", "s": 24.7, "e": 25.11}, {"w": "meet.", "s": 25.16, "e": 25.53}, {"w": "Painters", "s": 25.58, "e": 26.06}, {"w": "could", "s": 26.11, "e": 26.49}, {"w": "flatter", "s": 26.54, "e": 26.98}, {"w": "almost", "s": 27.03, "e": 27.44}, {"w": "anything", "s": 27.49, "e": 28.01}, {"w": "but", "s": 28.06, "e": 28.36}, {"w": "not", "s": 28.41, "e": 28.72}, {"w": "that", "s": 28.77, "e": 29.11}, {"w": "jaw.", "s": 29.16, "e": 29.5}, {"w": "In", "s": 30.1, "e": 30.37}, {"w": "twenty", "s": 30.42, "e": 30.83}, {"w": "nineteen", "s": 30.88, "e": 31.39}, {"w": "surgeons", "s": 31.44, "e": 31.92}, {"w": "scored", "s": 31.97, "e": 32.38}, {"w": "sixty-six", "s": 32.43, "e": 32.95}, {"w": "of", "s": 33.0, "e": 33.27}, {"w": "these", "s": 33.32, "e": 33.69}, {"w": "portraits.", "s": 33.74, "e": 34.29}, {"w": "The", "s": 34.34, "e": 34.65}, {"w": "more", "s": 34.7, "e": 35.04}, {"w": "inbred", "s": 35.09, "e": 35.5}, {"w": "the", "s": 35.55, "e": 35.85}, {"w": "sitter", "s": 35.9, "e": 36.35}, {"w": "the", "s": 36.4, "e": 36.7}, {"w": "worse", "s": 36.75, "e": 37.13}, {"w": "the", "s": 37.18, "e": 37.48}, {"w": "jaw.", "s": 37.53, "e": 37.87}, {"w": "Young", "s": 37.92, "e": 38.3}, {"w": "Charles", "s": 38.35, "e": 38.79}, {"w": "had", "s": 38.84, "e": 39.15}, {"w": "the", "s": 39.2, "e": 39.5}, {"w": "worst", "s": 39.55, "e": 39.93}, {"w": "of", "s": 39.98, "e": 40.25}, {"w": "all.", "s": 40.3, "e": 40.64}, {"w": "His", "s": 41.23, "e": 41.54}, {"w": "great-grandfather", "s": 41.59, "e": 42.42}, {"w": "Philip", "s": 42.47, "e": 42.88}, {"w": "the", "s": 42.93, "e": 43.23}, {"w": "Second", "s": 43.28, "e": 43.73}, {"w": "married", "s": 43.78, "e": 44.22}, {"w": "four", "s": 44.27, "e": 44.61}, {"w": "times.", "s": 44.66, "e": 45.07}, {"w": "Child", "s": 45.12, "e": 45.5}, {"w": "after", "s": 45.55, "e": 45.92}, {"w": "child", "s": 45.97, "e": 46.35}, {"w": "died.", "s": 46.4, "e": 46.77}, {"w": "For", "s": 46.82, "e": 47.13}, {"w": "wife", "s": 47.18, "e": 47.52}, {"w": "number", "s": 47.57, "e": 47.98}, {"w": "four", "s": 48.03, "e": 48.4}, {"w": "he", "s": 48.45, "e": 48.72}, {"w": "married", "s": 48.77, "e": 49.22}, {"w": "his", "s": 49.27, "e": 49.57}, {"w": "own", "s": 49.62, "e": 49.93}, {"w": "niece.", "s": 49.98, "e": 50.39}, {"w": "Wait", "s": 50.99, "e": 51.36}, {"w": "didn't", "s": 51.41, "e": 51.82}, {"w": "the", "s": 51.87, "e": 52.18}, {"w": "Church", "s": 52.23, "e": 52.64}, {"w": "ban", "s": 52.69, "e": 52.99}, {"w": "that", "s": 53.04, "e": 53.42}, {"w": "It", "s": 53.47, "e": 53.74}, {"w": "did.", "s": 53.79, "e": 54.13}, {"w": "But", "s": 54.18, "e": 54.48}, {"w": "the", "s": 54.53, "e": 54.84}, {"w": "Habsburgs", "s": 54.89, "e": 55.4}, {"w": "were", "s": 55.45, "e": 55.79}, {"w": "Rome's", "s": 55.84, "e": 56.25}, {"w": "biggest", "s": 56.3, "e": 56.75}, {"w": "defenders", "s": 56.8, "e": 57.31}, {"w": "against", "s": 57.36, "e": 57.81}, {"w": "the", "s": 57.86, "e": 58.16}, {"w": "Ottomans", "s": 58.21, "e": 58.69}, {"w": "and", "s": 58.74, "e": 59.05}, {"w": "the", "s": 59.1, "e": 59.4}, {"w": "Protestants", "s": 59.45, "e": 60.07}, {"w": "so", "s": 60.12, "e": 60.39}, {"w": "every", "s": 60.44, "e": 60.82}, {"w": "special", "s": 60.87, "e": 61.31}, {"w": "pass", "s": 61.36, "e": 61.7}, {"w": "they", "s": 61.75, "e": 62.09}, {"w": "asked", "s": 62.14, "e": 62.52}, {"w": "for", "s": 62.57, "e": 62.91}, {"w": "they", "s": 62.96, "e": 63.3}, {"w": "got.", "s": 63.35, "e": 63.69}], "estimated": true}
+window.TIMING={
+"dur": 54.746,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 2.467,
+"text": "So the Habsburgs stopped marrying out.",
+"end": 2.742
+},
+{
+"i": 2,
+"start": 2.742,
+"vo_start": 3.017,
+"vo_end": 15.936,
+"text": "Cousins married cousins. Uncles married nieces. Spain and Austria swapped brides back and forth, so the land never left the family. Watch the meter. And hold on to that rock. We're coming back to it.",
+"end": 16.211
+},
+{
+"i": 3,
+"start": 16.211,
+"vo_start": 16.486,
+"vo_end": 25.138,
+"text": "It shows on the walls. Charles the Fifth's jaw stuck out so far his teeth didn't meet. Painters could flatter almost anything, but not that jaw.",
+"end": 25.413
+},
+{
+"i": 4,
+"start": 25.413,
+"vo_start": 25.688,
+"vo_end": 34.504,
+"text": "In twenty nineteen, surgeons scored sixty-six of these portraits. The more inbred the sitter, the worse the jaw. Young Charles had the worst of all.",
+"end": 34.779
+},
+{
+"i": 5,
+"start": 34.779,
+"vo_start": 35.054,
+"vo_end": 42.865,
+"text": "His great-grandfather, Philip the Second, married four times. Child after child died. For wife number four, he married his own niece.",
+"end": 43.14
+},
+{
+"i": 6,
+"start": 43.14,
+"vo_start": 43.415,
+"vo_end": 53.796,
+"text": "Wait, didn't the Church ban that? It did. But the Habsburgs were Rome's biggest defenders against the Ottomans and the Protestants, so every special pass they asked for, they got.",
+"end": 54.746
+}
+],
+"words": [
+{
+"w": "So",
+"s": 0.6,
+"e": 0.754
+},
+{
+"w": "the",
+"s": 0.6,
+"e": 0.894
+},
+{
+"w": "Habsburgs",
+"s": 0.754,
+"e": 1.774
+},
+{
+"w": "stopped",
+"s": 1.394,
+"e": 2.074
+},
+{
+"w": "marrying",
+"s": 1.774,
+"e": 2.394
+},
+{
+"w": "out.",
+"s": 2.074,
+"e": 2.394
+},
+{
+"w": "Cousins",
+"s": 3.017,
+"e": 3.31
+},
+{
+"w": "married",
+"s": 3.017,
+"e": 3.67
+},
+{
+"w": "cousins.",
+"s": 3.31,
+"e": 4.09
+},
+{
+"w": "Uncles",
+"s": 3.67,
+"e": 5.27
+},
+{
+"w": "married",
+"s": 5.05,
+"e": 5.63
+},
+{
+"w": "nieces.",
+"s": 5.27,
+"e": 6.05
+},
+{
+"w": "Spain",
+"s": 5.63,
+"e": 7.27
+},
+{
+"w": "and",
+"s": 7.21,
+"e": 7.45
+},
+{
+"w": "Austria",
+"s": 7.27,
+"e": 7.75
+},
+{
+"w": "swapped",
+"s": 7.45,
+"e": 8.23
+},
+{
+"w": "brides",
+"s": 7.75,
+"e": 8.63
+},
+{
+"w": "back",
+"s": 8.23,
+"e": 8.85
+},
+{
+"w": "and",
+"s": 8.63,
+"e": 9.01
+},
+{
+"w": "forth,",
+"s": 8.85,
+"e": 9.55
+},
+{
+"w": "so",
+"s": 9.21,
+"e": 9.55
+},
+{
+"w": "the",
+"s": 9.55,
+"e": 9.67
+},
+{
+"w": "land",
+"s": 9.55,
+"e": 9.87
+},
+{
+"w": "never",
+"s": 9.67,
+"e": 10.13
+},
+{
+"w": "left",
+"s": 9.87,
+"e": 10.31
+},
+{
+"w": "the",
+"s": 10.13,
+"e": 10.47
+},
+{
+"w": "family.",
+"s": 10.31,
+"e": 10.75
+},
+{
+"w": "Watch",
+"s": 10.47,
+"e": 11.73
+},
+{
+"w": "the",
+"s": 11.55,
+"e": 11.95
+},
+{
+"w": "meter.",
+"s": 11.73,
+"e": 13.11
+},
+{
+"w": "And",
+"s": 12.21,
+"e": 13.33
+},
+{
+"w": "hold",
+"s": 13.11,
+"e": 13.49
+},
+{
+"w": "on",
+"s": 13.33,
+"e": 13.61
+},
+{
+"w": "to",
+"s": 13.49,
+"e": 13.77
+},
+{
+"w": "that",
+"s": 13.61,
+"e": 14.05
+},
+{
+"w": "rock.",
+"s": 13.77,
+"e": 15.03
+},
+{
+"w": "We're",
+"s": 14.89,
+"e": 15.35
+},
+{
+"w": "coming",
+"s": 15.15,
+"e": 15.59
+},
+{
+"w": "back",
+"s": 15.35,
+"e": 15.77
+},
+{
+"w": "to",
+"s": 15.59,
+"e": 15.89
+},
+{
+"w": "it.",
+"s": 15.77,
+"e": 15.89
+},
+{
+"w": "It",
+"s": 16.486,
+"e": 16.618
+},
+{
+"w": "shows",
+"s": 16.486,
+"e": 16.898
+},
+{
+"w": "on",
+"s": 16.618,
+"e": 17.398
+},
+{
+"w": "the",
+"s": 16.898,
+"e": 17.518
+},
+{
+"w": "walls.",
+"s": 17.398,
+"e": 17.818
+},
+{
+"w": "Charles",
+"s": 17.518,
+"e": 18.858
+},
+{
+"w": "the",
+"s": 18.778,
+"e": 19.058
+},
+{
+"w": "Fifth's",
+"s": 18.858,
+"e": 19.558
+},
+{
+"w": "jaw",
+"s": 19.418,
+"e": 19.778
+},
+{
+"w": "stuck",
+"s": 19.558,
+"e": 19.978
+},
+{
+"w": "out",
+"s": 19.778,
+"e": 20.138
+},
+{
+"w": "so",
+"s": 19.978,
+"e": 20.358
+},
+{
+"w": "far",
+"s": 20.138,
+"e": 20.518
+},
+{
+"w": "his",
+"s": 20.358,
+"e": 20.738
+},
+{
+"w": "teeth",
+"s": 20.518,
+"e": 20.738
+},
+{
+"w": "didn't",
+"s": 20.518,
+"e": 21.118
+},
+{
+"w": "meet.",
+"s": 20.738,
+"e": 21.338
+},
+{
+"w": "Painters",
+"s": 21.118,
+"e": 22.618
+},
+{
+"w": "could",
+"s": 22.198,
+"e": 22.818
+},
+{
+"w": "flatter",
+"s": 22.618,
+"e": 23.118
+},
+{
+"w": "almost",
+"s": 22.818,
+"e": 23.438
+},
+{
+"w": "anything,",
+"s": 23.118,
+"e": 24.318
+},
+{
+"w": "but",
+"s": 23.878,
+"e": 24.518
+},
+{
+"w": "not",
+"s": 24.318,
+"e": 24.738
+},
+{
+"w": "that",
+"s": 24.518,
+"e": 24.978
+},
+{
+"w": "jaw.",
+"s": 24.738,
+"e": 24.978
+},
+{
+"w": "In",
+"s": 25.688,
+"e": 25.824
+},
+{
+"w": "twenty",
+"s": 25.688,
+"e": 26.484
+},
+{
+"w": "nineteen,",
+"s": 25.824,
+"e": 26.964
+},
+{
+"w": "surgeons",
+"s": 26.864,
+"e": 27.864
+},
+{
+"w": "scored",
+"s": 27.424,
+"e": 28.404
+},
+{
+"w": "sixty-six",
+"s": 28.224,
+"e": 28.804
+},
+{
+"w": "of",
+"s": 28.404,
+"e": 28.804
+},
+{
+"w": "these",
+"s": 28.404,
+"e": 30.004
+},
+{
+"w": "portraits.",
+"s": 29.784,
+"e": 30.524
+},
+{
+"w": "The",
+"s": 30.184,
+"e": 30.524
+},
+{
+"w": "more",
+"s": 30.184,
+"e": 30.724
+},
+{
+"w": "inbred",
+"s": 30.524,
+"e": 31.084
+},
+{
+"w": "the",
+"s": 30.724,
+"e": 31.084
+},
+{
+"w": "sitter,",
+"s": 30.724,
+"e": 31.684
+},
+{
+"w": "the",
+"s": 31.484,
+"e": 31.904
+},
+{
+"w": "worse",
+"s": 31.684,
+"e": 32.104
+},
+{
+"w": "the",
+"s": 31.904,
+"e": 32.104
+},
+{
+"w": "jaw.",
+"s": 31.904,
+"e": 33.084
+},
+{
+"w": "Young",
+"s": 32.944,
+"e": 33.324
+},
+{
+"w": "Charles",
+"s": 33.084,
+"e": 33.564
+},
+{
+"w": "had",
+"s": 33.324,
+"e": 33.764
+},
+{
+"w": "the",
+"s": 33.564,
+"e": 33.964
+},
+{
+"w": "worst",
+"s": 33.764,
+"e": 34.144
+},
+{
+"w": "of",
+"s": 33.964,
+"e": 34.324
+},
+{
+"w": "all.",
+"s": 34.144,
+"e": 34.324
+},
+{
+"w": "His",
+"s": 35.054,
+"e": 35.19
+},
+{
+"w": "great-grandfather,",
+"s": 35.054,
+"e": 35.95
+},
+{
+"w": "Philip",
+"s": 35.41,
+"e": 36.27
+},
+{
+"w": "the",
+"s": 35.95,
+"e": 36.63
+},
+{
+"w": "Second,",
+"s": 36.27,
+"e": 37.09
+},
+{
+"w": "married",
+"s": 36.63,
+"e": 37.77
+},
+{
+"w": "four",
+"s": 37.39,
+"e": 37.77
+},
+{
+"w": "times.",
+"s": 37.39,
+"e": 38.69
+},
+{
+"w": "Child",
+"s": 38.63,
+"e": 39.03
+},
+{
+"w": "after",
+"s": 38.69,
+"e": 39.33
+},
+{
+"w": "child",
+"s": 39.03,
+"e": 39.61
+},
+{
+"w": "died.",
+"s": 39.33,
+"e": 40.43
+},
+{
+"w": "For",
+"s": 40.31,
+"e": 40.57
+},
+{
+"w": "wife",
+"s": 40.43,
+"e": 40.79
+},
+{
+"w": "number",
+"s": 40.57,
+"e": 41.13
+},
+{
+"w": "four,",
+"s": 40.79,
+"e": 41.61
+},
+{
+"w": "he",
+"s": 41.55,
+"e": 41.85
+},
+{
+"w": "married",
+"s": 41.61,
+"e": 42.09
+},
+{
+"w": "his",
+"s": 41.85,
+"e": 42.27
+},
+{
+"w": "own",
+"s": 42.09,
+"e": 42.55
+},
+{
+"w": "niece.",
+"s": 42.27,
+"e": 42.55
+},
+{
+"w": "Wait,",
+"s": 43.415,
+"e": 44.261
+},
+{
+"w": "didn't",
+"s": 44.101,
+"e": 44.301
+},
+{
+"w": "the",
+"s": 44.261,
+"e": 44.501
+},
+{
+"w": "Church",
+"s": 44.301,
+"e": 44.761
+},
+{
+"w": "ban",
+"s": 44.501,
+"e": 45.081
+},
+{
+"w": "that?",
+"s": 44.761,
+"e": 46.021
+},
+{
+"w": "It",
+"s": 45.821,
+"e": 46.201
+},
+{
+"w": "did.",
+"s": 46.021,
+"e": 47.061
+},
+{
+"w": "But",
+"s": 46.881,
+"e": 47.201
+},
+{
+"w": "the",
+"s": 47.061,
+"e": 47.461
+},
+{
+"w": "Habsburgs",
+"s": 47.201,
+"e": 47.601
+},
+{
+"w": "were",
+"s": 47.461,
+"e": 47.861
+},
+{
+"w": "Rome's",
+"s": 47.601,
+"e": 48.421
+},
+{
+"w": "biggest",
+"s": 47.861,
+"e": 48.421
+},
+{
+"w": "defenders",
+"s": 48.421,
+"e": 48.901
+},
+{
+"w": "against",
+"s": 48.421,
+"e": 49.301
+},
+{
+"w": "the",
+"s": 48.901,
+"e": 49.521
+},
+{
+"w": "Ottomans",
+"s": 49.301,
+"e": 49.901
+},
+{
+"w": "and",
+"s": 49.521,
+"e": 50.221
+},
+{
+"w": "the",
+"s": 49.901,
+"e": 50.321
+},
+{
+"w": "Protestants,",
+"s": 50.221,
+"e": 50.621
+},
+{
+"w": "so",
+"s": 50.321,
+"e": 51.321
+},
+{
+"w": "every",
+"s": 51.301,
+"e": 51.601
+},
+{
+"w": "special",
+"s": 51.321,
+"e": 51.921
+},
+{
+"w": "pass",
+"s": 51.601,
+"e": 52.181
+},
+{
+"w": "they",
+"s": 51.921,
+"e": 52.381
+},
+{
+"w": "asked",
+"s": 52.181,
+"e": 52.601
+},
+{
+"w": "for,",
+"s": 52.381,
+"e": 52.901
+},
+{
+"w": "they",
+"s": 52.601,
+"e": 53.261
+},
+{
+"w": "got.",
+"s": 53.201,
+"e": 53.481
+}
+]
+}

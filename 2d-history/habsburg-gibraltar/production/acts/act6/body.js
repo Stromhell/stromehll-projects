@@ -67,7 +67,7 @@ window.SHOTS = [
       S.D.front = [(c, lt) => { const f = lt < tSr ? 1 : 0; HB.ship(c, 520, 1150, .6, lt, { fire: f * (Math.sin(lt * 2.5) > .6 ? 1 : 0), flag: null }); HB.ship(c, 2050, 1190, .55, lt, { fire: f * (Math.sin(lt * 2.5 + 2) > .6 ? 1 : 0), flag: null, facing: -1 });
           for (let k = 0; k < 2; k++) { const u = K.seg(lt, tLa - 1.5 + k * .5, tLa + 3.5); HB.boat(c, 820 + k * 700 + (1200 - 820 - k * 400) * u * (k ? -.4 : 1), 1250 - 220 * u - k * 30, .6 - .2 * u, lt, { facing: k ? -1 : 1 }); } }];
       S.D.over = [(c, lt) => dateTag(c, 'GIBRALTAR · AUG 1704', 330, 110, lt, tSu, 42), (c, lt) => card(c, 'ENGLISH + DUTCH FLEET', lt, { at: tFl, x: 1300, y: 140, px: 42, rot: 2, until: tDa }),
-        (c, lt) => { if (lt < tDa) return; const d = 1 + Math.min(2, Math.floor((lt - tDa) * 2)); card(c, 'DAY ' + d, lt, { at: tDa, x: 1300, y: 140, px: 46, rot: -2, until: tSr }); }, (c, lt) => card(c, 'SURRENDER', lt, { at: tSr, x: 1300, y: 140, px: 52, rot: 2, bg: '#fff', until: 99 })];
+        (c, lt) => { if (lt < tDa) return; const d = 1 + Math.min(2, Math.floor((lt - tDa) * 2)); card(c, 'DAY ' + d, lt, { at: tDa, x: 1300, y: 140, px: 46, rot: -2, until: tSr }); }, (c, lt) => card(c, 'SURRENDER', lt, { at: tSr, x: 1300, y: 140, px: 52, rot: 2, bg: '#fff', until: 99 }), (c, lt) => card(c, "IN AUSTRIA'S CLAIMANT'S NAME", lt, { at: tLa, x: 1300, y: 250, px: 32, rot: -1, bg: '#1e1418', color: GOLD, until: 99 })];
       S.D.sfx = [[tSu, 'pop', .2], [tFl, 'thud', .45], [tFl + .4, 'thud', .4], [tFl + .8, 'thud', .4], [tLa, 'run_steps', .15], [tGi, 'drum', .3], [tDa, 'tick', .25], [tDa + .5, 'tick', .25], [tSr, 'swell', .3], [tSr + .3, 'chime', .3]]; } },
 
   // 6.5 Treaty of Utrecht: diplomats sign, quill underlines FOR EVER, Rock + Union flag stamp
@@ -88,7 +88,7 @@ window.SHOTS = [
   // 6.6 the Rock today at sunset: 30,000+, IT'S OURS / NO; then pull back through a gold door into Charles's portrait gallery
   { plate: 'sea', cam: { z: [1.15, 1.3], x: [1300, 1240], y: [860, 880] }, bed: [['ocean_loop', .07], ['birds_loop', .03]], light: { dir: 1, key: 'rgba(255,170,110,.12)' },
     init: S => { const tTh = at(S, 'Three'), tTt = at(S, 'thirty'), tRo = at(S, 'Rock'), tAr = at(S, 'argues'), tHa = at(S, 'Habsburgs'), tMa = at(S, 'marriages'), tWa = at(S, 'war'), tBr = at(S, 'Britain'), tDo = at(S, 'door');
-      const sw = tHa - .1, mz = lt => 3.4 - 2.4 * E.io(K.seg(lt, sw, sw + 5));
+      const sw = tHa - .1, mz = lt => 1.7 - .7 * E.io(K.seg(lt, sw, sw + 5));
       const doorScene = (c, x, y, w, h, lt) => { c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip(); const g = c.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, '#f2a060'); g.addColorStop(.55, '#ffd8a0'); g.addColorStop(.56, '#3a6a9a'); g.addColorStop(1, '#244a72'); c.fillStyle = g; c.fillRect(x, y, w, h); HB.rock(c, x + w / 2, y + h * .56, w / 1700, { era: 'today', flag: 1, t: lt }); c.restore(); };
       S.D.live = [(c, lt) => { const g = c.createLinearGradient(0, 0, 0, 900); g.addColorStop(0, 'rgba(255,120,60,.35)'); g.addColorStop(1, 'rgba(255,190,120,.25)'); c.fillStyle = g; c.fillRect(0, 0, 2560, 900); TW.glow(c, 2100, 820, 260, '255,200,120', .6); HB.rock(c, 1300, 900, 1, { era: 'today', flag: 1, t: lt }); }];
       S.D.front = [(c, lt) => { modernShip(c, 500, 1150, .9, lt); modernShip(c, 2150, 1230, .7, lt + 1);
