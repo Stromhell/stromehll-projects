@@ -25,3 +25,14 @@
 - 2026-12-11 08:10 UTC | OPT1202 theory video v11d (new hook, Brook cut, -15 LUFS, title 'IMU no vino por los niños, vino por LUFFY') | gate 65 | panel 4.2 | DRAFT (bar now 85 + 7)
 - 2026-12-11 15:25 UTC: gate v7: background music at least 18 dB under the voice; listen flag 'music too loud' must be fixed (Pushpam 11 Dec 15:21 UTC).
 - 2026-12-11 15:25 UTC: gate v7 also: no repeated frames (each image once; callback max 2 s), Pushpam 11 Dec 15:22 UTC.
+- 2026-12-11 IMU v9 (gate v7 re-check): 86/100, music gap 20 dB, repeat frames 0, viral long ~7.5 (bar >= 7.0) -> PASS; swapped into 14 Dec booking + Shorts v8
+- 2026-12-11 16:30 UTC | OPT1202 theory v12e (gate v7: music gap 18.9 dB, 0 repeated frames, listen 8.6) | last judged 65 / 4.2 | POSTED AS TEST (Pushpam card) 11 Dec 23:00 UTC, post 6b1c1f77e0f59c593be5a30a
+
+- 2026-12-11 SM Sarada Mangekyo long v8: 70/100, viral video SM_ES_v8b.mp4 (9:32), Drive 1EhMc5Eai3aDrxq7dlbjmTTsK5u5LjX_j, listen 7.3, music gap 23 dB, DRAFT (Videos/15 Boruto Sarada Mangekyo/06 Launch/GATE_SM_v1.json)
+- 2026-12-11 NST Naruto sellado TBV long v8 (gate v7: music gap 24.9 dB, 0 repeated frames, listen 8.8): 63/100, viral video 3.92 (Shorts 3.3-4.2) -> DRAFT (Videos/15 Naruto Sellado TBV/06 Launch/GATE_NST_video_v1.json)
+- 2026-12-11 GV One Piece God Valley long v9c (7:52; gate v7: music gap ~19 dB, repeats 1 per judge, listen 7.5): 63/100, viral 5.4 -> DRAFT (Videos/15 One Piece God Valley/06 Launch/GATE_GV_v2.json; Drive Renders/GV_ES_v9c.mp4 1OFQqaukVNuUh6qQ_1SGYLl4AkvhD19-J)
+- 2026-12-11 NST Naruto sellado TBV v9 rework (recap cut, fixed script clashes, art-under-caption cards, thumb v3b): 65/100, viral video 4.36 (v8 3.92), Shorts 3.8-4.3 -> DRAFT, decision card (GATE_NST_video_v2.json)
+- 2026-12-11 18:45 UTC NST v9 BOOKED AS TEST (Pushpam: all decisions ours) 16 Dec 23:00 UTC, post 6b1c447928f12dc99a1584b7 (65/100, viral 4.36); Shorts 17-19 Dec 20:10 UTC
+- 2026-12-11 GV v10 (v9c + repeated panel/white frame/logo page swapped, 0 repeats) BOOKED AS TEST 15 Dec 23:00 UTC (6b1c4c4661fb1a50a3d50f21), all decisions delegated by Pushpam 18:43 UTC
+- 2026-12-11 SM Sarada Mangekyo long v9 (rework): 67/100, viral SM_ES_v9.mp4 (9:33), Drive 1InAOQ9Jg3lhLLgj110f14f8TSor2A6hP, listen 7.0 no HIGH, repeats 0; booked as TEST 17 Dec 23:00 UTC (6b1c4e42e2a13d11a897c6f2)
+- 2026-12-11 20:30 UTC: v8. Gate files carry title + youtube_id + zernio_post_id; gate_link_v1.py backfilled links for 16 longs + 46 Shorts (lessons-hub U03).
