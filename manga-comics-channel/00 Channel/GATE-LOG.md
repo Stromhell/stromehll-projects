@@ -21,3 +21,8 @@
 - 2026-12-10 NLA (Naruto live action) VIDEO v12: 85/100, viral 8.04 (v11 was 7.7), PASS narrow -> book 13 Dec 23:00 UTC
 - 2026-12-11 00:45 UTC | OPT1202 theory video v10b (no AI art, re-lettered pages, thumb v4) | gate 69 | panel 4.52 | DRAFT
 - 2026-12-11 IMU v8 BOOKED as a test below gate (Pushpam decision 11 Dec 04:50 UTC): long 14 Dec 23:00 UTC (6b1b8136be1c4ef8beaeb14a), Shorts IMU1-3 15-17 Dec 18:30 UTC
+- 2026-12-11 06:32 UTC: gate v6: long videos post at >= 85/100 AND viral >= 7/10 (Pushpam's decision card in the OP 1202 theory thread). Shorts stay > 8/10.
+- 2026-12-11 08:10 UTC | OPT1202 theory video v11d (new hook, Brook cut, -15 LUFS, title 'IMU no vino por los niños, vino por LUFFY') | gate 65 | panel 4.2 | DRAFT (bar now 85 + 7)
+- 2026-12-11 15:25 UTC: gate v7: background music at least 18 dB under the voice; listen flag 'music too loud' must be fixed (Pushpam 11 Dec 15:21 UTC).
+- 2026-12-11 15:25 UTC: gate v7 also: no repeated frames (each image once; callback max 2 s), Pushpam 11 Dec 15:22 UTC.
+- 2026-12-11 IMU v9 (gate v7 re-check): 86/100, music gap 20 dB, repeat frames 0, viral long ~7.5 (bar >= 7.0) -> PASS; swapped into 14 Dec booking + Shorts v8

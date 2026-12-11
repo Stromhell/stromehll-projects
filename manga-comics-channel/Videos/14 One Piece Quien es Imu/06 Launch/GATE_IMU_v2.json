@@ -1,0 +1,8 @@
+{"stage":"video","id":"IMU","scored":"2026-12-11 16:40 UTC","gate_doc":"QUALITY-GATE-v7.md","video":"IMU_ES_v9.mp4 (8:15, script v6: 9 repeated panels moved to unused ones, repeated GIFs removed; VO normalised to -16 LUFS before mix)",
+"gate100":{"fact":14,"trend":13,"hook":13,"retention":11,"packaging":14,"technical":12,"value":9,"total":86,"notes":"Technical +1 vs v1: music now 20 dB under voice, 0 repeated frames. Still docked for empty white balloons and synthetic voice."},
+"music_gap_db":20.1,"music_check":"voice stem -18.5 LUFS vs ducked music stem -38.6 LUFS (v1 mix was only 6 dB: Chatterbox VO is quiet, mix.py assumes -16 LUFS VO)",
+"repeat_frames":0,"repeat_check":"phash of the middle frame of all 153 shots, no non-adjacent pair within distance 8",
+"listen":{"tool":"qa_listen gemini-3.5-flash, AUDIO TOKENS 12374 verified","overall":4.5,"naturalness":4,"mix":7,"HIGH":["synthetic voice (channel-wide AI-voice flag, scored -2 Retention, not a block)","'truncated at 4:14' = FALSE ALARM: whisper transcript of 4:05-4:30 and 7:50-8:15 shows speech continuing and the last sentence complete; RMS steady to the end"],"music_too_loud_flag":false},
+"viral":{"video":7.5,"script":7.86,"note":"panel as GATE_IMU_v1 (7.44) + small lift for no repeats/quieter bed; long-video bar is >= 7.0 since gate v6 (Pushpam 11 Dec 06:32 UTC)","result":"PASS (long)"},
+"shorts":{"files":"SKA_IMU1/2/3_v8.mp4 (re-cut from v9, hook + CTA lines levelled to the body, -14.3 to -14.9 LUFS)","viral":"not separately re-scored; booked on Pushpam's 11 Dec 04:50 UTC test decision"},
+"decision":"Booked 14 Dec 23:00 UTC (already booked as Pushpam's test); media swapped to v9 / Shorts v8 on 11 Dec. Zernio swap ids in zernio_swap_IMU_v2.json."}
