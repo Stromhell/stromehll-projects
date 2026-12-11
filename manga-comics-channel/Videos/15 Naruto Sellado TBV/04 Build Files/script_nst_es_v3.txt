@@ -1,0 +1,69 @@
+# ¿Dónde está Naruto en Two Blue Vortex? (Stormi Knows Anime, español LatAm) v3 (video QA v2: Hinata respelled Jinata for the Spanish voice) v2 (script gate v1: + ch40 urgency in hook, + re-hook before Jura section), 11 Dec 2026
+# Format: PAGE | options | narration. PAGE = CCCC-PPP (TBV, scans-hot.planeptune.us) or NCCCC-PPP (Naruto). Pages re-lettered in Spanish (00 Source/pages_es).
+# Facts (checked on pages): ch38 p2-7 Kawaki in Daikokuten; ch39 p2-6 Himawari dinner; ch5 p19 Jura target Naruto; ch7 p29 Hidari 'why did you kill Lord Seventh'; ch7 p41 + ch8 p30 Jura looks for Naruto; ch10 p16 Kurama in Himawari; ch39 p12 Koji two futures; ch38 p18 Shikamaru = Lord Eighth.
+# Sealing = Boruto ch 77 (Jan 2023, press). Theories always said as theory. Respell: Jokague, Jimawari, Yura, Ótsutsuki, Daikokúten, Kóyi.
+@ Gancho
+0039-004 | bg=black punch c=0,0.42,1,0.56 stamp=¿VIVOS? sy=0.12 | Jimawari dice que sus padres siguen vivos. Que lo puede sentir.
+0039-002 | bg=black c=0.25,0.03,0.75,0.45 gif=anime-guilty-sweat_1 | Lo que ella no sabe es que el chico que está comiendo su curry es el que los encerró.
+0038-002 | bg=black punch c=0.22,0.37,0.76,0.58 stamp=CAPÍTULO_38 sy=0.1 | Naruto y Jinata llevan más de tres años atrapados en una dimensión de cubos. Y en el capítulo treinta y ocho, Kawaki entró a verlos.
+0038-004 | bg=black c=0,0.45,1,0.53 | Y ahí dijo algo que cambia todo: Naruto no está ahí solo para estar a salvo.
+0038-006 | bg=halftone:#ff8a1e c=0,0.03,1,0.56 move=out | Hoy te explico dónde está Naruto, por qué Kawaki lo encerró de verdad, y las tres formas en que puede volver antes del capítulo cuarenta. La tercera es la más triste.
+@ Cómo pasó
+N0700-015 | bg=paper c=0,0.03,0.55,0.27 | Primero, el contexto rápido. Naruto era el séptimo Jokague. El ninja más fuerte del mundo.
+N0700-016 | bg=paper c=0,0.03,1,0.31 | Pero al final de la primera parte de Boruto, en el capítulo setenta y siete, todo se rompió.
+0038-003 | bg=black c=0.33,0.03,0.67,0.57 stamp=DAIKOKÚTEN sy=0.12 | Kawaki entró a la casa de Naruto sin que nadie lo notara, y usó el Daikokúten, una técnica que heredó de Isshiki Ótsutsuki.
+0038-002 | bg=black c=0,0.16,1,0.17 gif=anime-trapped-box_1 | Con ella metió a Naruto y a Jinata dentro de un espacio de cubos. Sellados. Sin salida.
+0038-002 | bg=aura:#ff8a1e c=0.42,0.45,0.56,0.5 | Isshiki usaba ese espacio para guardar cosas sin que el tiempo las tocara. Por eso, en el capítulo treinta y ocho, se ven exactamente igual que hace tres años.
+0007-029 | bg=black c=0,0.42,1,0.56 stamp=OMNIPOTENCIA sy=0.12 | Y después vino algo peor. Con la Omnipotencia de Eida, el mundo cambió sus recuerdos. Ahora casi todos creen que Boruto mató al séptimo.
+0007-029 | bg=paper c=0,0.42,1,0.56 move=out | Mira esto. Se lo preguntan a Boruto en la cara: ¿por qué mataste al señor séptimo?
+0039-012 | bg=black c=0.45,0.5,0.55,0.48 gif=anime-awkward-silence_1 | Y Sasuke, el otro pilar, terminó convertido en árbol. Konoha se quedó sin sus dos héroes. Hoy el Jokague es Shikamaru.
+@ Dónde está Naruto
+0038-002 | bg=black c=0,0.03,1,0.32 | Entonces, ¿dónde está Naruto exactamente? En el Daikokúten. Parado, con los ojos cerrados, junto a Jinata.
+0038-002 | bg=aura:#7a5cff c=0.22,0.37,0.76,0.58 move=out gif=anime-time-stop_1 | No pelea, no habla, no envejece. Y el único que puede entrar y sacarlo de ahí es Kawaki.
+0038-002 | bg=black c=0,0.37,0.24,0.58 stamp="PERDÓN..." sy=0.1 | Y la primera frase de Kawaki en el capítulo treinta y ocho es esta: perdón, está tardando tanto.
+0038-003 | bg=paper c=0,0.03,1,0.57 | Kawaki le habla a Naruto como si pudiera escucharlo. Le dice: la paz que tú construiste está en peligro.
+0038-003 | bg=black c=0,0.62,1,0.35 | Los árboles divinos. Momoshiki. Coud. Los Ótsutsuki y sus sirvientes. Mientras existan, el mundo nunca va a estar tranquilo.
+@ La verdadera razón
+0038-004 | bg=black punch c=0,0.03,1,0.26 stamp=¿KAWAKI_TAMBIÉN? sy=0.12 | Y ahora viene la parte que casi nadie comentó. Kawaki dice: incluidos los que nos convertimos en Ótsutsuki. Él y Boruto.
+0038-004 | bg=aura:#e3262e c=0.4,0.03,0.6,0.26 move=out gif=anime-pointing-accusing_2 | Lee bien eso. Kawaki se incluye a sí mismo en la lista de los que tienen que desaparecer.
+0038-004 | bg=black c=0,0.45,1,0.53 | Y luego le dice a Naruto: en realidad, no estás aquí solo porque sea seguro.
+0038-005 | bg=black punch c=0,0.03,1,0.64 stamp=MODO_BARIÓN sy=0.1 | Entonces aparece este recuerdo. Naruto en el Modo Barión, la pelea contra Isshiki. La pelea donde Naruto perdió a Kurama.
+0038-005 | bg=black c=0.33,0.68,0.67,0.3 | Naruto casi muere ahí, quemando su propia vida para salvar a todos.
+0038-006 | bg=black c=0,0.03,1,0.56 stamp="NUNCA_MÁS" sy=0.1 | Y Kawaki le dice: no quiero que tengas que ver algo así nunca más.
+0038-006 | bg=aura:#ff8a1e c=0,0.03,1,0.56 move=out | O sea, Kawaki no lo encerró solo para protegerlo de los enemigos. Lo encerró para que Naruto no se vuelva a sacrificar.
+0038-006 | bg=black punch c=0,0.58,1,0.4 stamp=MATAR_A_BORUTO sy=0.12 | Y después dice la frase más fuerte: no me estoy echando atrás. Lo decidí hace mucho. Esta vez voy a matar a Boruto de verdad.
+0038-007 | bg=black c=0,0.03,1,0.27 | Y cierra con una promesa. Juro proteger a tu única otra hija, Jimawari.
+0038-007 | bg=aura:#e3262e c=0,0.28,1,0.7 move=out | Cueste lo que cueste. Fíjate en esas palabras: tu única otra hija. Para Kawaki, Boruto ya no cuenta.
+0038-007 | bg=paper c=0,0.28,1,0.7 gif=anime-big-brain-theory_2 | Y aquí va mi primera teoría. Si Kawaki de verdad piensa que él también tiene que desaparecer, el sello de Naruto depende de alguien que planea morir.
+@ Quién busca a Naruto
+0008-030 | bg=black c=0,0.03,1,0.43 | Pero Kawaki no es el único que piensa en Naruto. Hay alguien más buscándolo, y no es para salvarlo.
+0005-019 | bg=black c=0,0.03,0.6,0.55 stamp=OBJETIVO:_NARUTO sy=0.12 | Cuando los árboles divinos eligieron a quién cazar, Yura, el más fuerte de todos, eligió a Uzumaki Naruto.
+0005-019 | bg=paper c=0,0.03,0.6,0.55 move=out | Hasta Matsuri se sorprende: ¿Uzumaki Naruto? Si no es un Ótsutsuki.
+0007-041 | bg=black punch c=0,0.27,1,0.7 | Y al final del capítulo siete, Yura cierra un libro y dice: vamos a visitar a Uzumaki Naruto.
+0008-030 | bg=paper c=0,0.03,1,0.43 | Yura llegó hasta Konoha, hasta una tienda de libros viejos, buscando a Naruto.
+0008-030 | bg=black c=0,0.45,1,0.53 gif=anime-awkward-silence_2 | Y no lo encontró. Porque Naruto no está en ningún lugar de este mundo.
+0010-016 | bg=aura:#ff8a1e punch c=0,0.25,1,0.73 stamp=KURAMA sy=0.12 | Lo que sí encontró fue esto. Kurama volvió, pero dentro de Jimawari, no de Naruto.
+0011-014 | bg=black punch c=0,0.03,1,0.6 | Y Jimawari ya puede lanzar una bomba de bestia con cola. La hija de Naruto está cargando con su herencia.
+@ Jimawari no sabe
+0039-002 | bg=paper c=0.25,0.03,0.75,0.45 gif=anime-family-dinner_2 | Ahora volvamos a la escena del capítulo treinta y nueve. Kawaki cenando con Jimawari. Ella hizo curry.
+0039-003 | bg=paper c=0.35,0.45,0.65,0.53 | Ella dice: ojalá le pudiera dar un poco a Boruto. Me pregunto si está comiendo bien.
+0039-004 | bg=black c=0,0.03,1,0.4 | Y le pregunta a Kawaki: ¿todavía crees en él?
+0039-004 | bg=black punch c=0,0.42,0.6,0.56 stamp=¿VIVOS? sy=0.12 | Y entonces lo dice: papá y mamá siguen vivos en algún lugar. Lo puedo sentir.
+0039-004 | bg=aura:#e3262e c=0,0.42,1,0.56 move=out gif=anime-guilty-sweat_2 | Kawaki no dice nada. Está sentado frente a la hija de las dos personas que él mismo encerró.
+0039-005 | bg=black c=0,0.42,1,0.56 | Y le responde frío: me estoy aliando con Boruto para acabar con los árboles divinos. Voy a eliminar a todos los Ótsutsuki. Y Boruto es uno.
+0039-006 | bg=black c=0,0.03,1,0.3 | Y deja claro algo más. Si Momoshiki sale, el trato se acaba, y va a pelear para matarlos a los dos.
+0039-006 | bg=paper c=0,0.64,1,0.34 stamp=¿DE_QUÉ_LADO? sy=0.12 | Y Jimawari le dice a Kawaki que tiene que decidir: ¿te vas a enfrentar a él como defensor de Konoha, o vas a estar a su lado?
+@ ¿Volverá Naruto?
+0038-002 | bg=halftone:#ff8a1e c=0.22,0.37,0.76,0.58 stamp=3_FORMAS sy=0.12 | Entonces, ¿va a volver Naruto? Te dejo las tres formas que veo posibles. Todas son teorías.
+0038-003 | bg=black c=0.33,0.03,0.67,0.57 stamp=TEORÍA_1 sy=0.1 | Teoría uno: Kawaki cumple su plan. Mata a Yura, a Coud y a Momoshiki, y abre el Daikokúten con el mundo en paz. Es lo que él promete.
+0038-002 | bg=black c=0,0.37,0.24,0.58 | Él mismo dijo que quiere terminar rápido. Pero en el capítulo treinta y nueve, Boruto tuvo que huir de Yura.
+0039-012 | bg=black c=0.45,0.03,0.55,0.47 stamp=TEORÍA_2 sy=0.1 | Teoría dos: Kawaki pierde. Kóyi Kashin vio dos futuros. En uno, todos vuelven a Konoha. En el otro, Yura regresa y Boruto muere en sus manos.
+0039-012 | bg=paper c=0.45,0.03,0.55,0.47 move=out gif=anime-big-brain-theory_1 | Y si Kawaki cae, nadie sabe qué pasa con el sello. El manga nunca lo explicó. Ese silencio no es casualidad.
+0010-016 | bg=black c=0,0.25,1,0.73 stamp=TEORÍA_3 sy=0.1 | Teoría tres, la más triste: Naruto vuelve, pero sin Kurama. Sin el poder de antes. A un mundo donde todos creen que su hijo lo mató.
+N0700-016 | bg=paper c=0,0.03,1,0.31 gif=anime-reunion-hug_2 | Y ahí está la clave. Naruto vivo es la única prueba que limpia el nombre de Boruto en un segundo. Por eso creo que va a volver al final, no antes.
+@ Capítulo 40
+0038-006 | bg=black c=0,0.58,1,0.4 stamp=CAPÍTULO_40 sy=0.1 | El capítulo cuarenta sale alrededor del veinte de diciembre. Y Kawaki ya dijo que va a matar a Boruto esta vez.
+0039-006 | bg=black c=0,0.03,1,0.3 | Mi predicción: Kawaki no va a liberar a Naruto mientras Boruto tenga a Momoshiki dentro. Esa es la condición real.
+0039-004 | bg=paper c=0,0.42,1,0.56 gif=anime-sorry-apology_2 | Y Jimawari, que siente que sus padres están vivos, va a ser la que lo descubra. Guarda este video para cuando pase.
+0038-002 | bg=black punch c=0.22,0.37,0.76,0.58 | Ahora dime tú en los comentarios: ¿quieres que Naruto vuelva ya, o que Boruto gane esta guerra sin su papá?
+0038-007 | bg=halftone:#e3262e c=0,0.28,1,0.7 | Si quieres el análisis del capítulo cuarenta apenas salga, suscríbete. Nos vemos en el próximo.

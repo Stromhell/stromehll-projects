@@ -1,0 +1,15 @@
+{
+ "id": "NST", "stage": "script", "version": "script_nst_es_v2.txt", "gate": "QUALITY-GATE-v6", "date": "2026-12-11T12:55Z",
+ "hard_fails": "none (facts checked on TBV ch5 p19, ch7 p29/p41, ch8 p30, ch10 p16, ch11 p14, ch38 p2-7, ch39 p2-6/p12; sealing ch77 Jan 2023 from press; theories labelled)",
+ "points": {"fact": 14, "trend_timing": 12, "hook": 13, "retention": 12, "packaging": 13, "technical": 12, "value": 9},
+ "total": 85,
+ "notes": {"fact": "-1: 'time does not pass in Daikokuten' is from press summaries of Isshiki's technique, phrased as such", "trend_timing": "ch38/39 are 4-7 weeks old; video lands ~4 days before ch40 (~20 Dec) with ch40 prediction; 'donde esta Naruto' is an evergreen search", "hook": "1st line = Himawari 'parents alive' over the dinner page, 2nd line = the boy eating her curry sealed them; loop by 0:20", "retention": "re-hooks at 1:00 (Omnipotence), 2:30 (Kawaki includes himself), 3:40 (someone else is hunting Naruto), 4:30 (Himawari scene), 5:40 (3 theories); synthetic voice -2", "value": "Spanish re-lettered pages; 'tu única otra hija' + Kawaki listing himself as a target are points the big ES channels skipped"},
+ "viral": {"script": 7.5, "panel": [
+   {"viewer": "casual 16yo from Shorts", "click": 8, "hook": 8.5, "retention": 7, "engagement": 7, "share": 7, "score": 7.5, "why": "curry hook lands instantly; middle recap is dense"},
+   {"viewer": "hardcore manga reader", "click": 7, "hook": 7.5, "retention": 7.5, "engagement": 8, "share": 7, "score": 7.4, "why": "knows ch38, but 'única otra hija' + Kawaki-in-his-own-list reading is new"},
+   {"viewer": "theory lover", "click": 8.5, "hook": 8, "retention": 8, "engagement": 8.5, "share": 8, "score": 8.2, "why": "3 labelled theories + seal held by someone planning to die"},
+   {"viewer": "RayXaX/DonTmaui regular", "click": 6.5, "hook": 7, "retention": 7, "engagement": 7, "share": 6, "score": 6.7, "why": "ch38 news is weeks old; AI voice"},
+   {"viewer": "lapsed fan", "click": 8.5, "hook": 8, "retention": 7, "engagement": 7, "share": 7.5, "score": 7.6, "why": "exact question they search; recap gets them up to speed"}],
+  "fixes_applied_v2": ["ch40 urgency in the hook promise", "re-hook 'alguien más lo busca, y no es para salvarlo' before the Jura section"]},
+ "result": "PASS script stage (85/100, viral 7.5 >= 7) -> render"
+}

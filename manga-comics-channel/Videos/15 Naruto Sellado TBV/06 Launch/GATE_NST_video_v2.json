@@ -1,0 +1,7 @@
+{"id":"NST","version":"video v9 (NST_ES_v9h.mp4, 7:15) + Shorts v3","date":"2026-12-11","gate":"QUALITY-GATE-v7",
+"gate100":{"fact":11,"trend":10,"hook":10,"retention":8,"packaging":10,"technical":11,"value":5,"total":65},
+"viral":{"video":4.36,"shorts":{"S1":3.81,"S2":4.32,"S3":3.98},"previous":{"video_v8":3.92},"judge":"fresh Opus agent, same harsh 5-viewer panel"},
+"listen":{"overall":5.1,"note":"fallback listen model (gemini flash failed); its 'music too loud' MEDIUM is false: music stem measured 24.9 dB under voice during speech, same chain as v8 (listen 8.8). Jinata/Jimawari are intended respellings."},
+"technical":{"loudness_lufs":-14.7,"true_peak_dbtp":-1.5,"music_gap_db_during_speech":24.9,"qa_auto":"only style cut-leak flags","repeat_frames":0},
+"result":"DRAFT (below 85 and viral below 7); decision card to Pushpam",
+"top_fixes":["fill the frame (panels at ~1/3 width)","cut the duplicated dinner beat (lines 1-2 vs 35-39)","title: curiosity gap first","re-angle on ch40 timing","mark interpretations as opinion; line 4 visual shows Boruto's panel","replace unrelated reaction gifs"]}

@@ -1,0 +1,7 @@
+{"id":"NST","version":"video v8 (NST_ES_v8h.mp4, 7:44)","date":"2026-12-11","gate":"QUALITY-GATE-v7",
+"gate100":{"fact":11,"trend":9,"hook":11,"retention":7,"packaging":10,"technical":10,"value":5,"total":63},
+"viral":{"script":7.5,"video":3.92,"shorts":{"S1":3.53,"S2":3.34,"S3":4.21},"judge":"fresh Opus agent, harsh 5-viewer LatAm panel, 11 Dec ~17:30 UTC"},
+"listen":{"tool":"qa_lean v8 listen","overall":8.8,"naturalness":7.5,"high":0},
+"technical":{"loudness_lufs":-14.7,"true_peak_dbtp":-1.6,"music_gap_db_during_speech":24.9,"qa_auto":"only style-inherent cut-leak flags","repeat_frames":0},
+"result":"DRAFT (below 85 and viral below 7)",
+"top_fixes":["line 5 'antes del capitulo cuarenta' contradicts line 52; line 29 'primera teoria' collides with Teoria 1-3","too many blurred caption-only cards; keep art under captions, fill 16:9","cut 0:38-1:48 recap to ~30 s","thumbnail: add Kawaki + cubes, more contrast","one concrete ch40 prediction in first 30 s; title under 70 chars"]}

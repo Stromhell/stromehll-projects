@@ -1,0 +1,134 @@
+{
+ "video": "/tmp/nst/r/NST_ES_v9h.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 66.5,
+   "at": "1:06.5",
+   "detail": "camera still for 3.3 s"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 3.17,
+   "at": "0:03.2",
+   "detail": "25% of the frame unchanged across the cut while 72% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 6.17,
+   "at": "0:06.2",
+   "detail": "25% of the frame unchanged across the cut while 75% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 8.5,
+   "at": "0:08.5",
+   "detail": "19% of the frame unchanged across the cut while 56% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 10.83,
+   "at": "0:10.8",
+   "detail": "25% of the frame unchanged across the cut while 75% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 28.83,
+   "at": "0:28.8",
+   "detail": "22% of the frame unchanged across the cut while 56% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 32.17,
+   "at": "0:32.2",
+   "detail": "22% of the frame unchanged across the cut while 66% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 90.0,
+   "at": "1:30.0",
+   "detail": "16% of the frame unchanged across the cut while 81% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 139.67,
+   "at": "2:19.7",
+   "detail": "25% of the frame unchanged across the cut while 75% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 154.17,
+   "at": "2:34.2",
+   "detail": "25% of the frame unchanged across the cut while 72% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 156.83,
+   "at": "2:36.8",
+   "detail": "34% of the frame unchanged across the cut while 47% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 192.67,
+   "at": "3:12.7",
+   "detail": "19% of the frame unchanged across the cut while 72% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 202.67,
+   "at": "3:22.7",
+   "detail": "19% of the frame unchanged across the cut while 72% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 205.83,
+   "at": "3:25.8",
+   "detail": "19% of the frame unchanged across the cut while 66% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 208.83,
+   "at": "3:28.8",
+   "detail": "28% of the frame unchanged across the cut while 59% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 231.5,
+   "at": "3:51.5",
+   "detail": "25% of the frame unchanged across the cut while 50% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 301.67,
+   "at": "5:01.7",
+   "detail": "25% of the frame unchanged across the cut while 75% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 426.17,
+   "at": "7:06.2",
+   "detail": "19% of the frame unchanged across the cut while 69% changed"
+  }
+ ],
+ "still_share": 0.105,
+ "shots": 125,
+ "median_shot_s": 3.17
+}
