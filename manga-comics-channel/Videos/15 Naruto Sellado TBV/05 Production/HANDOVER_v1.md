@@ -1,0 +1,7 @@
+# 15 Naruto Sellado TBV: handover v1 (11 Dec 2026, DRAFT, waiting on Pushpam's card)
+Long: "¿Dónde está Naruto en Two Blue Vortex?" (Stormi Knows Anime, Spanish LatAm, Chatterbox voice). Target slot was Wed 16 Dec 23:00 UTC (Zernio YouTube account 6b00ba86a42f4cf9f57677a1). NOT booked.
+- Best render: Renders/NST_ES_v9h.mp4 (7:15, -14.7 LUFS, -1.5 dBTP) on Drive AI/Stormi Knows Anime/15 Naruto Sellado TBV/Renders (v8h 7:44 also there). Thumb 06 Launch/thumb/NST_thumb_ES_v3b.jpg. Launch kit 06 Launch/NST_launch_ES_v4.md (title, desc, chapters, tags, credits).
+- Shorts (cut from v9h): Reels/SKA_NST_S{1,2,3}_v3cut.mp4 + covers; titles in 04 Build Files/shorts_spec_nst_v3.json. Post 1-3 days after the long, related video + desc line 1 + pinned comment = long link (pattern: NLA book_shorts_nla.py).
+- Gate: v8 63/100 viral 3.92; v9 65/100 viral 4.36 (Shorts 3.8-4.3). Files 06 Launch/GATE_NST_video_v1/v2.json. Judge's next fixes are in v2 (fill frame, cut duplicated dinner beat, ch40 angle, title curiosity first).
+- Build: script 04 Build Files/script_nst_es_v8.txt -> NST_VER=v9 NST_SCRIPT=script_nst_es_v8.txt python3 build_nst_v6b.py -> mangacut_v5.py -> mix_nst_v3.py (music 0.05, back up under end card) -> master volume=9.5dB,alimiter limit 0.72 + faststart. Shorts: make_short_v7 + fix_endaudio_v12 (CTA_WAV Chatterbox).
+- Pushpam rules applied (11 Dec 15:22 UTC): music 24.9 dB under the voice during speech, 0 frames repeated across lines.
