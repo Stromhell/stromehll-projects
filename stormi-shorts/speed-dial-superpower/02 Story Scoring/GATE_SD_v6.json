@@ -1,0 +1,52 @@
+{
+ "id": "SD",
+ "version": 6,
+ "at": "2026-12-11T16:45:13.044962+00:00",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.77,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.97,
+  "hook": 1.57,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.27
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "hard check listen_no_high not true",
+  "listen score 7 < 9",
+  "lessons not met/unchecked: G06"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "AUDIO (blocks the gate, G06): regenerate Mia's line 'Eleven thousand two hundred!' with real panic/strain (shouted take, pitch-up after, add wind), retake 'Fighter pilots black out at nine' (heard as 'Pider pilots'), fix the abrupt music chop at 1:10-1:14 with a fade or a final boom/button. Re-run qa_listen on gemini-3.8-flash until no HIGH and 9+; do not count the flash-lite 10/10.",
+  "G04 check: verify the ungated VO stem has no hiss in pauses (PESQ ~3+); if the agate in mix_script_v8.py is what hides hiss, re-voice the noisy lines from the denoised reference instead of gating.",
+  "Ending: cut the static 'STOP AT 343? OR GO FOR 11,200?' card (0:65-0:70) to ~3 s and give it motion (dial flicking 343 <-> 11,200, Mia pointing at camera), so the last 9 s before/with the fixed end card are not dead air for teens.",
+  "0:52-0:60: break the 9 s single shot: make the g-meter big and slam it to 1,140 then red-flash, cut to Mia's hand on the dial, and fix Kai's glowing jacket reading as a flat peach blob.",
+  "0:26-0:32 shock-wave shot: push in on Kai and show the rings blowing out a shop window (pays off the cold open) or cut it to ~4 s.",
+  "0:05-0:11: compress the belt-dial set-up to ~4 s (one close-up with numbers ticking fast) - it is the first swipe point after the cold open.",
+  "Spin-down: show a '2:00' timer counting down beside the 9,582 -> 0.0 dial so the skeptic sees the two minutes, not 4 s.",
+  "Thumbnail: push the faces to extreme (eyes huge, mouth wide, hair/cheeks blown back), make the shock cone and flying glass clearly visible; test a bigger escalation number (e.g. '11,200 m/s = LEAVE EARTH') against '343 m/s' since competitors sell Mach 10 / light speed.",
+  "End card is fixed branding, so mitigate the cross-channel mismatch elsewhere: put the @handle link to Stormi Explain Everything in the description and pinned comment, and set the Short's Related video to a Stormi long video.",
+  "Launch kit v3: header still says 'Launch kit v1', and the booking line says both 'Booked on Stromhell 13 Dec 14:30 UTC' and 'Not booked: waiting for Pushpam's OK' - fix before sharing.",
+  "Next Stromhell stories: drop the 'kid + little sister + device that sets a number' template (twins, speed dial, cat shrink remote) to avoid the repeat penalty with returning viewers."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/SD/sim_SD_v7.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}
