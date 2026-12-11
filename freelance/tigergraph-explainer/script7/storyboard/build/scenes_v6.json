@@ -1,0 +1,281 @@
+[
+ {
+  "id": "f01a",
+  "ch": 1,
+  "t": "0:00",
+  "visual": "Start of the scene. The headline is up first. Name tiles fly in from depth one by one: Neo4j has landed, TigerGraph is arriving, Amazon Neptune is still a faint ghost. Camera starts off to the left and begins its slow orbit.",
+  "vo": "Neo4j. Amazon Neptune. TigerGraph.",
+  "ost": "Which graph database for AI?",
+  "motion": "",
+  "kind": "build",
+  "key": "f01"
+ },
+ {
+  "id": "f01",
+  "ch": 1,
+  "t": "0:00",
+  "visual": "Logo tiles shuffle in 3D depth: TigerGraph, Neo4j, Amazon Neptune and others swap places in open 3D space.",
+  "vo": "Choosing a graph database for AI used to be a developer's call. Now it's an AI infrastructure decision. So what should enterprises evaluate when choosing a graph database for AI and ML workloads?",
+  "ost": "Which graph database for AI?",
+  "motion": "Tiles orbit and swap depth (Z shuffle), camera slow push. Name tiles are placeholders: final uses the official logos."
+ },
+ {
+  "id": "f02",
+  "ch": 1,
+  "t": "0:17",
+  "visual": "The tiles freeze and fall back out of focus; a line of light cuts across.",
+  "vo": "Start with your workload, not the brand. Before you shortlist anyone, find the answers to these questions.",
+  "ost": "Match the workload, not the brand",
+  "motion": "Tiles freeze, rack-focus back in Z; light line draws left to right; 'workload' lights orange."
+ },
+ {
+  "id": "f03a",
+  "ch": 1,
+  "t": "0:25",
+  "visual": "The staircase is half built. Slabs 1, 2 and 3 have risen from below, slab 4 is fading in and slab 5 has not arrived yet. Each slab lands on its spoken question.",
+  "vo": "How deep do your queries go? How big will your graph get, and how fast does it change? Will AI models retrieve from it?",
+  "ost": "1. Query depth 2. Size and change 3. AI retrieval 4. Query language 5. Governance",
+  "motion": "",
+  "kind": "build",
+  "key": "f03"
+ },
+ {
+  "id": "f03",
+  "ch": 1,
+  "t": "0:25",
+  "visual": "Five questions stack up one at a time as glass slabs on a staircase going back into depth.",
+  "vo": "Who writes the queries, and in what language? And what do your security and audit rules demand?",
+  "ost": "1. Query depth 2. Size and change 3. AI retrieval 4. Query language 5. Governance",
+  "motion": "Each slab rises from below on its spoken line; camera cranes up the stairs."
+ },
+ {
+  "id": "f04",
+  "ch": 2,
+  "t": "0:50",
+  "visual": "A vendor's demo chart, all green, on a tilted screen, stamped 'Synthetic test'. It dissolves to dust.",
+  "vo": "Which capabilities matter most for both analytics and AI workloads? Start with performance. Every vendor has a fast benchmark. Most of them test simple lookups on small data.",
+  "ost": "Synthetic ≠ your workload",
+  "motion": "Bars grow, stamp drops with a small shake, then the screen breaks into particles to the right."
+ },
+ {
+  "id": "f05",
+  "ch": 2,
+  "t": "1:03",
+  "visual": "Latency chart on a 3D panel: query depth 2, 5, 10, 15 steps; grey 'Typical database' climbs steeply, blue 'Built for depth' stays low. A 15-hop chain runs along the bottom.",
+  "vo": "So benchmark the queries your business actually runs. The key test is depth. Most databases are quick one or two steps out. The question is what happens at five, ten or fifteen steps, across billions of connections.",
+  "ost": "Test at depth: 5, 10, 15 steps",
+  "motion": "Illustrative only: no measured numbers until the client runs the same transfer-tracing query on each platform. Hops light up at 2, 5, 10, 15 as each line draws."
+ },
+ {
+  "id": "f06a",
+  "ch": 2,
+  "t": "1:18",
+  "visual": "Dials arrive one at a time. Concurrency and Live updates are in and their needles are swinging; the Latency dial is still fading in from depth.",
+  "vo": "Then add real conditions. Hundreds of users at once. Data changing while you query it.",
+  "ost": "Concurrency · Live updates · Latency under load",
+  "motion": "",
+  "kind": "build",
+  "key": "f06"
+ },
+ {
+  "id": "f06",
+  "ch": 2,
+  "t": "1:18",
+  "visual": "Three speedometer dials in a curved 3D row: concurrency, live updates, latency under load.",
+  "vo": "Latency under production load, not on an idle server.",
+  "ost": "Concurrency · Live updates · Latency under load",
+  "motion": "Dials rise in turn, needles swing on each spoken condition; no numbers on the dials."
+ },
+ {
+  "id": "f07",
+  "ch": 2,
+  "t": "1:30",
+  "visual": "The evaluation checklist panel, line 1 ticks.",
+  "vo": "That's where purpose-built, distributed graph platforms separate from the rest.",
+  "ost": "✓ Fast at depth, at your scale",
+  "motion": "Tick draws, row glows; the same panel returns at the end of every chapter."
+ },
+ {
+  "id": "f08a",
+  "ch": 3,
+  "t": "1:40",
+  "visual": "The row of database tiles is still arriving from the left. Neo4j and Amazon Neptune are in with their 'Vector search' badges; TigerGraph and the others are faint and still moving forward.",
+  "vo": "So what separates an AI-ready graph database from a traditional one?",
+  "ost": "AI-ready vs traditional?",
+  "motion": "",
+  "kind": "build",
+  "key": "f08"
+ },
+ {
+  "id": "f08",
+  "ch": 3,
+  "t": "1:40",
+  "visual": "A row of database tiles going back into depth, each with a 'Vector search ✓' badge.",
+  "vo": "Today, most graph databases offer vector search. So \"does it have vectors?\" isn't the right question.",
+  "ost": "AI-ready vs traditional?",
+  "motion": "Badges pop on one after another down the row; camera tracks along it."
+ },
+ {
+  "id": "f09a",
+  "ch": 3,
+  "t": "1:52",
+  "visual": "Before the engine appears. Only the two inputs are on screen: the vector cloud (Similarity) and the graph path (Connections), with dotted orange streams starting to flow toward the empty centre where the cube will form.",
+  "vo": "Ask how vectors and graph work together.",
+  "ost": "One query? · Updated together? · Connected context?",
+  "motion": "",
+  "kind": "build",
+  "key": "f09"
+ },
+ {
+  "id": "f09",
+  "ch": 3,
+  "t": "1:52",
+  "visual": "One query flows through one glass engine (3D cube), combining a vector cloud and a graph path, and returns an answer with its path.",
+  "vo": "Like, can one query combine similarity with multi-step connections? Do they update together?",
+  "ost": "One query? · Updated together? · Connected context?",
+  "motion": "Both streams pour into the cube, the cube turns, the answer card slides out with its path."
+ },
+ {
+  "id": "f10",
+  "ch": 3,
+  "t": "2:05",
+  "visual": "Split in depth: a messy pile of similar text on the left, a connected 3D subgraph on the right.",
+  "vo": "Or does the AI get connected context, or just a pile of similar text?",
+  "ost": "Connected context?",
+  "motion": "Left pile enters from the left and slumps; right graph links up node by node from the right."
+ },
+ {
+  "id": "f11",
+  "ch": 3,
+  "t": "2:12",
+  "visual": "Checklist, line 2 ticks.",
+  "vo": "That's what makes a graph database AI-ready, rather than a traditional graph with a vector index attached.",
+  "ost": "✓ Native hybrid graph + vector",
+  "motion": "Same panel, second tick."
+ },
+ {
+  "id": "f12",
+  "ch": 4,
+  "t": "2:20",
+  "visual": "A tilted review screen: Customer 48213 flagged. The screen asks: 'Why did the system flag this customer?'",
+  "vo": "In banking, healthcare, or government, someone at some point will ask why the system made a certain decision.",
+  "ost": "\"Why did it decide that?\"",
+  "motion": "Question types on, cursor blinks; sector pills land on each word."
+ },
+ {
+  "id": "f13a",
+  "ch": 4,
+  "t": "2:30",
+  "visual": "The path is being traced. The orange line is drawn between the pads and the first cards stand up along it: Alert A-1187 and Customer 48213 are in, Transfer is fading in, the last two pads are still empty.",
+  "vo": "So check whether the database can show the path behind each answer:",
+  "ost": "The path behind every answer",
+  "motion": "",
+  "kind": "build",
+  "key": "f13"
+ },
+ {
+  "id": "f13",
+  "ch": 4,
+  "t": "2:30",
+  "visual": "Mock: last month's saved alert replayed. The answer expands into a path of linked records standing on glass pads in 3D space, each with source, time and the rule version.",
+  "vo": "which records, which connections, and when the data changed.",
+  "ost": "The path behind every answer",
+  "motion": "Mock data (no real customer). Camera flies along the path from the alert back to the watchlist record; each card stands up as the line reaches it."
+ },
+ {
+  "id": "f14a",
+  "ch": 4,
+  "t": "2:44",
+  "visual": "Icon tiles float in one by one. Access control and Encryption have landed; Audit logs is still faint and drifting forward.",
+  "vo": "Then check the basics: role-based access, encryption,",
+  "ost": "Access control · Encryption · Audit logs",
+  "motion": "",
+  "kind": "build",
+  "key": "f14"
+ },
+ {
+  "id": "f14",
+  "ch": 4,
+  "t": "2:44",
+  "visual": "Lock, key and audit-log glass icons float in 3D.",
+  "vo": "and full audit logs.",
+  "ost": "Access control · Encryption · Audit logs",
+  "motion": "Icons rise on each word, slow idle float and rim glow."
+ },
+ {
+  "id": "f15",
+  "ch": 4,
+  "t": "2:52",
+  "visual": "Checklist, line 3 ticks.",
+  "vo": "If a platform can't explain its answers, it can't be trusted with regulated AI.",
+  "ost": "✓ Explainable and auditable",
+  "motion": "Same panel, third tick."
+ },
+ {
+  "id": "f16",
+  "ch": 5,
+  "t": "3:00",
+  "visual": "A 'PROOF' stamp slams onto a pile of slide decks.",
+  "vo": "Finally, ask for proof. Not slides: production customers running workloads like yours, at your scale.",
+  "ost": "Production proof at your scale",
+  "motion": "Decks drop onto the pile, stamp slams down in Z with a camera shake."
+ },
+ {
+  "id": "f17a",
+  "ch": 5,
+  "t": "3:10",
+  "visual": "Case cards fan in. The global bank card and the Jaguar Land Rover card are up with their numbers; the Xandr card is still fading in behind them.",
+  "vo": "For TigerGraph, that means a top global bank analysing 50 million transactions a day for fraud. For example, Jaguar Land Rover cutting supply chain analysis from three weeks to 45 minutes.",
+  "ost": "Global bank: 50M transactions/day · JLR: 3 weeks → 45 min · Xandr: 15 properties",
+  "motion": "",
+  "kind": "build",
+  "key": "f17"
+ },
+ {
+  "id": "f17",
+  "ch": 5,
+  "t": "3:10",
+  "visual": "Three case cards fan out in 3D: a top global bank, Jaguar Land Rover, Xandr.",
+  "vo": "And Xandr connecting customer data across 15 properties.",
+  "ost": "Global bank: 50M transactions/day · JLR: 3 weeks → 45 min · Xandr: 15 properties",
+  "motion": "Cards flip in one by one; numbers count up. Source: TigerGraph customer examples (client link). Company names as text until logos are approved."
+ },
+ {
+  "id": "f18a",
+  "ch": 5,
+  "t": "3:32",
+  "visual": "Scorecard columns rise one after another. Neo4j is up, Amazon Neptune is fading in, the TigerGraph column is only a ghost on its pad. All three get the same empty checklist.",
+  "vo": "Give every platform the same scorecard.",
+  "ost": "Same scorecard for every platform: Correct result? · Latency target met? · Original alert reproduced?",
+  "motion": "",
+  "kind": "build",
+  "key": "f18"
+ },
+ {
+  "id": "f18",
+  "ch": 5,
+  "t": "3:32",
+  "visual": "Three neutral columns standing on glass pads: Neo4j, Amazon Neptune, TigerGraph, each with the same empty scorecard.",
+  "vo": "Does it return the correct result? Does it meet your latency target? Can it reproduce the original alert?",
+  "ost": "Same scorecard for every platform: Correct result? · Latency target met? · Original alert reproduced?",
+  "motion": "Neutral: same colour, same size, no ticks filled. Rows light across all three columns together on each question."
+ },
+ {
+  "id": "f19",
+  "ch": 5,
+  "t": "3:47",
+  "visual": "The full checklist: four lines ticked, then a fifth: 'Tested on your own data'.",
+  "vo": "Then test your shortlist on your own data. Because that's the only benchmark that counts.",
+  "ost": "✓ Tested on your own data",
+  "motion": "Line 4 (production proof) ticks, then line 5 slides in and ticks with the strongest glow."
+ },
+ {
+  "id": "f20",
+  "ch": 5,
+  "t": "3:56",
+  "visual": "End card: TigerGraph logo on TG Blue. CTA: Start free.",
+  "vo": "Match the platform to the workload. TigerGraph.",
+  "ost": "Match the platform to the workload.",
+  "motion": "Clean hold, soft glow only."
+ }
+]

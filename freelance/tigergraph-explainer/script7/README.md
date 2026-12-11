@@ -44,3 +44,10 @@ Pushpam sent the client's deck (Slides 1rvvbeYjtDT_u0GGc24JZLMMaD_iOMKDojB080q61
 - Client format: `python3 build/fill_client_template_s7_v1.py TEMPLATE.pptx OUT.pptx build/scenes_v5.json build/frames_v5` -> `client-deck/s7_client_format_v5.pptx/.pdf` (v4 = 20 frames). Uploaded with conversion as Google Slides in Drive Script 7/02 Storyboard.
 - PNG pack: `frames_png_v5/` + `s7_frames_v5_png.zip`. Page: `build/page_v5.py` -> `site_v5/`.
 - Attention simulation: 29 of 29 pass, lowest 8.50 (f09a), mean 9.19. In-between frames use their key frame's focal boxes.
+
+
+## v6 (11 Dec 2026): neural network background only
+Pushpam: "too many textures in the bg, put only neural network texture". `build/frames_v6.py`: decor() (beams, bokeh, HUD marks, glass shards), floor() grids and arc() horizon now return nothing; the network is a little stronger (60 nodes, 3 links each). Checklist frames got a real depth plane (big N/5 number forward, soft glow behind).
+- Rebuild: `python3 frames_v6.py frames_v6 && node shoot_v1.js frames_v6 --layers && node boxes_v1.js frames_v6`, in-betweens `node inbetween_v1.js /abs/frames_v6 IDS --still 0.75`, all 29 in `build/frames_v6_all/`, text `scenes_v6.json`, page `page_v6.py` -> `site_v6/`.
+- Client format: `client-deck/s7_client_format_v6.pptx/.pdf`; PNG pack `frames_png_v6/` + `s7_frames_v6_png.zip`; AE layers `s7_layers_v6.zip` (Drive only).
+- Attention simulation: 29 of 29 pass, lowest 8.55, mean 9.08.
