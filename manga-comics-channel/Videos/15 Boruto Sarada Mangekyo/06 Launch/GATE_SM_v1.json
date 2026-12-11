@@ -1,0 +1,109 @@
+{
+ "id": "SM",
+ "version": "v1",
+ "video": "SM_ES_v8b.mp4 (9:32), Drive 1EhMc5Eai3aDrxq7dlbjmTTsK5u5LjX_j",
+ "gate_doc": "QUALITY-GATE-v7",
+ "date": "2026-12-11",
+ "score": 70,
+ "breakdown": {
+  "fact_check_15": 12,
+  "fact_check_notes": "Core claims match the pages shown: Boruto's 'Sabías que Yodo iba a morir... me lo ocultaste', Koji's 'Decidí que era mejor no decírtelo', 'Su sacrificio fue clave', the translator's Ohirume=Amaterasu note, 'solo afecta lo que puedo ver con mis propios ojos', the 'si mueres antes de lanzarlo' line, Sakura's blindness warning, the single earring with Sakura's chakra, and Rasengan Uzuhiko. Deductions: the line 'capítulo ochenta' plays over pages badged 'BORUTO TBV · CAP. 10'. The 'cuántos dedos' panel reappears around 7:00 under the Itachi/Sasuke line, which does not match the narration. 'Kóyi... responde sin dudar' is an editorial reading. The database numbers (5 cm to 2.5 m, 4 spheres) cannot be checked on screen.",
+  "trend_timing_15": 10,
+  "trend_timing_notes": "A pre-ch40 explainer posted 3 days before release with an evergreen Sarada topic is good. But the central event (ch20-21) is about 1.5 years old, and Thu 17 Dec is roughly when ch40 spoilers/leaks start, which will drown search and suggested traffic. 23:00 UTC is fine for LatAm.",
+  "hook_15": 11,
+  "hook_notes": "The cold open 'alguien tenía que morir' plus Boruto confronting Koji on the real page is strong, and it opens a loop (the earring) about 30 s in. But it crams 4 promises into 30 s (death, Ohirume, blindness, earring), the AI delivery flattens the impact, and lines 3-4 restate line 2.",
+  "retention_structure_15": 10,
+  "retention_notes": "The visual changes every 3-6 s (many 6 s holds on one crop, no dead stretch over 20 s). Loops land at about 4:14 (hero/traitor), 5:5x (how to beat her), 6:5x (Sasuke's eye), 7:11 (earring payoff) and 8:33 (ch40). The payoff is delivered and 9:32 is the right length. Deducted 2 for the synthetic narrator, and the middle (4:22-6:07, stats list) is a list with no story.",
+  "packaging_15": 10,
+  "packaging_notes": "The title is 93 characters (100 or fewer) and front-loads the drama, but it puts 3 proper nouns before the hook word and 'BORUTO TWO BLUE VORTEX' gets truncated. The thumbnail has one big face and a short line readable at 160 px, but the left 45% is a flat black circle with tiny 'OHIRUME' text that is unreadable at 160 px, and 'LA' (who?) is ambiguous with no Koji or Yodo face. The description still contains a literal 'CHAPTERS_PLACEHOLDER'. Tags are good. Naming is inconsistent: Koji/Kóyi, Code/Coud.",
+  "technical_15": 11,
+  "technical_notes": "Assumed pass on qa_auto at -15.4 LUFS. Music down 10 dB and SFX halved fix the earlier mix complaints. Deductions: at least 5 pieces of English art text left visible (see english_left), some captions were patched with a subtitle bar instead of re-lettering, there was an earlier 'Kochi' mispronunciation risk on Koji, and the end-card music cut needs a check.",
+  "value_vs_competitors_10": 6,
+  "value_notes": "Real pages re-lettered in Spanish, with chapter badges and official database numbers, are a real edge over the reaction-style competitors. But a faceless AI narrator against human personalities is a big gap, and the topic has already been covered by all three competitors."
+ },
+ "viral": {
+  "script": "v1 5.80 / v2 5.04 (earlier versions)",
+  "video": 4.28,
+  "panel": [
+   {
+    "viewer": "Casual 16-year-old (came from the Sarada Mangekyo Short)",
+    "click": 7,
+    "hook": 6,
+    "retention": 4,
+    "engagement": 5,
+    "share": 3,
+    "weighted": 5.0,
+    "reason": "Recognizes Sarada's red eyes from the Short and the 'LA DEJÓ MORIR' bait works, but the flat AI voice and 9.5 min of black-and-white page pans lose them by about the 3-minute mark."
+   },
+   {
+    "viewer": "Hardcore manga reader",
+    "click": 5,
+    "hook": 5,
+    "retention": 5,
+    "engagement": 5,
+    "share": 3,
+    "weighted": 4.6,
+    "reason": "Chapters 20-21 are about 1.5 years old. The database numbers and the earring payoff in ch37 to ch39 are solid, but there is nothing new, and leftover English bubbles ('AT ALL.', 'FLYING RAIJIN!') look sloppy."
+   },
+   {
+    "viewer": "Theory lover",
+    "click": 6,
+    "hook": 6,
+    "retention": 5,
+    "engagement": 6,
+    "share": 4,
+    "weighted": 5.4,
+    "reason": "Hero-or-traitor, Sasuke giving his eye and 'Ohirume vs Yura' are good comment bait, but each theory gets only one or two lines before moving on, so it is shallow."
+   },
+   {
+    "viewer": "Regular RayXaX/DonTmaui viewer",
+    "click": 5,
+    "hook": 4,
+    "retention": 3,
+    "engagement": 3,
+    "share": 2,
+    "weighted": 3.4,
+    "reason": "Hears the synthetic narrator in the first 5 seconds. Without the human energy and personality of the creators they follow, they leave for a 100K-view video on the same topic."
+   },
+   {
+    "viewer": "Lapsed anime fan",
+    "click": 4,
+    "hook": 4,
+    "retention": 3,
+    "engagement": 2,
+    "share": 2,
+    "weighted": 3.0,
+    "reason": "Does not know Koji, Yodo, Ohirume or 'Two Blue Vortex'. The title is 3 unknown names, and the context lines ('Árboles Divinos son...') come too late and too fast."
+   }
+  ],
+  "fixes": [
+   "1. Re-letter every leftover English bubble in Spanish (ch26 'AT ALL.', the ch21 note's English line, ch37 'UNBELIEVABLE...PRECIOUS!!', ch39 'RESIST IT/I C-CAN'T', 'FLYING RAIJIN!'). Re-lettered real pages are the channel's only edge, and English bubbles break it.",
+   "2. Replace the thumbnail's flat black 'OHIRUME' circle with Koji's face (the accused) or Yodo dying, so there are 2 faces + red-eyed Sarada, and make the line say who: '¡KOJI LA DEJÓ MORIR!'. Delete the tiny 'OHIRUME' text, which is unreadable at 160 px.",
+   "3. Fix the launch kit before upload: put the 9 real chapters in place of 'CHAPTERS_PLACEHOLDER', use one spelling for Code/Coud and Koji, and tighten the title to about 70 characters, e.g. '¡KOJI dejó MORIR a Yodo para despertar el MANGEKYO de Sarada! | Boruto TBV'.",
+   "4. Tighten the first 30 s: cut line 3 or 4 (redundant), show Koji's 'Su sacrificio fue clave' panel and the hero-or-traitor question inside the first 20 s, and keep only one open loop (the earring). Also fix the desyncs (the 'cuántos dedos' panel around 7:00 under the Itachi line, the CAP.10 badge under the 'capítulo 80' claim) and the repeated ch31 p19 panel.",
+   "5. Move the publish to Mon 14 or Tue 15 Dec, before ch40 leaks flood the feed. Pin a 30-45 s Short cut from the 7:11 earring payoff that links to the video, and reply to every hero/traitor comment in the first 2 hours. Longer term, replace or blend the AI narrator with a human-sounding voice, since that is what most limits retention."
+  ]
+ },
+ "listen": {
+  "overall": 7.3,
+  "voice": 6.5,
+  "mix": 7.0,
+  "high": [
+   "8:15 'Code' misread"
+  ],
+  "audio_tokens": 14284
+ },
+ "music_gap_db": 23.2,
+ "loudness_lufs": -15.4,
+ "repeat_frames_builder": 0,
+ "repeat_frames_judge": 3,
+ "english_left": [
+  "Ch21 Ohirume translator note (~3:09): an English line ('...SUN GODDESS AND CHIEF DEITY OF THE SHINTO PANTHEON') visible under the Spanish note",
+  "Ch26 bubble 'AT ALL.' (~6:03-6:09)",
+  "Ch37 Eida bubbles 'UNBELIEVABLE! YOU BOTH ARE SO... PRECIOUS!!' (~7:51; a Spanish caption bar sits under it, but the English art stays visible)",
+  "Ch39 'RESIST IT!!' / 'I...I C-CAN'T...' (~8:12; covered by a caption bar only from ~8:15)",
+  "Ch39 'FLYING RAIJIN!' (~8:30)",
+  "Minor: English SFX FLICKER, WHEEN, BOOM, BLUR, SHK, PLOP, TRKL; an English-subtitled reaction GIF around 4:03"
+ ],
+ "result": "DRAFT (needs >=85 and viral >=7)"
+}
