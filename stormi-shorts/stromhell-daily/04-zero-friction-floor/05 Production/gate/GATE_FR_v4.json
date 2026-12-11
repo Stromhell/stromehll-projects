@@ -1,0 +1,44 @@
+{
+ "id": "FR",
+ "version": 4,
+ "at": "2026-12-11T21:08:12.706700+00:00",
+ "title": "Trapped on a 0% Friction Floor. Newton's 3rd Law Got Me Out",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.74,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.82,
+  "hook": 1.65,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "G01: put a concrete stake in the title, e.g. 'I Had 2 Minutes to Cross a 0% Friction Floor' (time stake) instead of abstract 'Newton's 3rd Law Got Me Out'.",
+  "Show, don't tell, at 0:20-0:30: replace the narrated car-on-ice line with a visual (Grandad's car sliding past the window with '100 m' vs '∞' labels) and keep the screw/door drop on the same beat.",
+  "Plug skeptic holes in one line: the spray can/door hinge/how Grandad stops (he grabs the kettle handle, which stays unsprayed) so comments argue for fun, not to debunk.",
+  "Replace the generic end question with a contested one tied to the science, e.g. 'Could you stop Biscuit? Wrong answers only' or 'What would you throw: shoe or phone?'.",
+  "Add a gag every ~10 s in 0:25-0:45 for the teen persona (Biscuit stealing toast is good; add one more at the 'astronauts' line)."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/FR/sim_FR_v3.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

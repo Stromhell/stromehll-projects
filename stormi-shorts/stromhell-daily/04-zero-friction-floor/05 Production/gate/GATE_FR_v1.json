@@ -1,0 +1,44 @@
+{
+ "id": "FR",
+ "version": 1,
+ "at": "2026-12-11T21:05:44.721289+00:00",
+ "title": "I Sprayed 0% Friction on Our Kitchen Floor. Now I Can't Walk 😳",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.35,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.85,
+  "hook": 1.5,
+  "retention": 1.67,
+  "engagement": 0.86,
+  "topic": 1.05,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01, G09, note"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Fix toast physics: kid must be sliding (or flick the toast) - a dropped toast falls straight down and would not slide to the wall.",
+  "Close the Biscuit loop and land a bigger twist ending (e.g. Biscuit still drifting / Grandad walks in and slides) instead of 'locked box'.",
+  "Add one surprise 'you didn't know' number mid-video (e.g. ice mu 0.1 vs zero, or knots untie / nails pop out with zero friction) to hold the explainer and skeptic personas at 0:25-0:40.",
+  "Make the thumbnail before any render: keep '0% FRICTION' to 2 words, show kid's shocked face large; test vs Zack D. Films style for click.",
+  "Title: drop the emoji hedge and add a concrete stake, e.g. 'I Sprayed 0% Friction on My Kitchen. It Took 20 Seconds to Reach the Fridge'."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/FR/sim_FR_v1.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

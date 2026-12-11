@@ -1,0 +1,166 @@
+{
+ "id": "FR",
+ "version": 2,
+ "format": "short",
+ "title": "I Sprayed 0% Friction on Our Floor. It Took 20 Seconds to Escape",
+ "thumb": null,
+ "script": "/tmp/fr/01 Script/script_v2.txt",
+ "duration_s": 70.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 64,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 188,
+   "first_sentence_words": 3,
+   "first_sentence": "I can't walk.",
+   "questions": 1,
+   "wpm": 161.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Script stage: render-only checks set provisionally."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If Friction Disappeared? (estimate from knowledge, not live search)",
+    "channel": "What If",
+    "views": 2500000
+   },
+   {
+    "title": "What If Friction Suddenly Disappeared? #shorts (estimate)",
+    "channel": "Zack D. Films-style 3D explainer",
+    "views": 8000000
+   },
+   {
+    "title": "What Would Happen If Friction Disappeared (estimate)",
+    "channel": "Kurzgesagt-style / Vsauce-adjacent explainer Shorts",
+    "views": 1500000
+   }
+  ],
+  "our_rank": 3
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.4,
+   "finish": 0.28,
+   "like": 0.04,
+   "comment": 0.005,
+   "share": 0.01,
+   "leaves_at": "0:25",
+   "why": "Slapstick dog slide keeps them briefly; no name/money hook, car-on-ice fact is the slow bit."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.6,
+   "half": 0.48,
+   "finish": 0.35,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:30",
+   "why": "Real numbers help, but kid-cartoon framing reads as children's content."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.6,
+   "half": 0.45,
+   "finish": 0.33,
+   "like": 0.06,
+   "comment": 0.01,
+   "share": 0.02,
+   "leaves_at": "0:22",
+   "why": "Dog sliding with legs spinning lands; laugh gaps between 0:20-0:40 (car/knots facts)."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.03,
+   "comment": 0.03,
+   "share": 0.005,
+   "leaves_at": "0:35",
+   "why": "Physics checks out (100 m, 0.1 m/s); will nitpick 'friction would stop you breathing/standing at all' and air drag on toast."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.4,
+   "half": 0.28,
+   "finish": 0.18,
+   "like": 0.02,
+   "comment": 0.005,
+   "share": 0.005,
+   "leaves_at": "0:15",
+   "why": "No money trail or person; pure mechanism."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.07,
+   "hold30": 0.65,
+   "half": 0.52,
+   "finish": 0.4,
+   "like": 0.07,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:40",
+   "why": "New format vs money/drama long-forms; Grandad ending is a weak button."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 1,
+  "open_loops": 2,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": false
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Estimates from knowledge (no live search): 'what if friction disappeared' is an evergreen Shorts topic with multi-million-view entries, but saturated; no news hook; zero channel history for kid-story Shorts (our TOP list is money/drama long-form).",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": false,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Ending: Grandad entering in socks is a setup with no payoff; show him sliding into the fridge/kid and land a final punchline + loop back to 'I can't walk.'",
+  "Cut or compress the car-on-ice + knots/nails block (0:20-0:40): one beat, shown as the cupboard door collapsing, so no 20 s explaining stretch.",
+  "Add a stake by 0:05 (e.g. 'and Grandad is coming home in 20 seconds') so the 20 s escape is a ticking clock, not just a fact.",
+  "Title: drop the double claim; e.g. '0% Friction Floor: It Took 20 Seconds to Escape' with the timer in thumb, and put a known reference (ice rink / astronauts) up front to partly meet G01.",
+  "Fix logic holes skeptics will flag: how she stands still / how the toast was 'flicked' with no grip; add one line acknowledging air resistance."
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "FR",
+ "version": 6,
+ "at": "2026-12-11T23:22:21.394356+00:00",
+ "title": "I Had 2 Minutes to Cross a 0% Friction Floor. Newton Saved Me",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.32,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.93,
+  "hook": 1.47,
+  "retention": 1.74,
+  "engagement": 0.89,
+  "topic": 0.94,
+  "craft": 1.35
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "listen score 8 < 9",
+  "lessons not met/unchecked: G06"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Listen score is 8, below the 9 rule (G06): re-run the VO from the denoised reference, re-time pauses and rebalance music under the VO until a listen run reaches 9+",
+  "Fix the countdown: start it at about 1:10 so it actually reaches 0:00 when he grabs the fridge, or say 'one minute' in the hook; 2:00 in a 74 s Short with jumps reads as fake",
+  "Cut or speed the 0:28-0:34 car/ice cutaway (static white set, '6x speed' tag visible) to under 3 s, staying in the kitchen",
+  "Pay off the physics: show Grandad's socks/kettle stop with a grip mat or wall bump so 'zero friction' is consistent and skeptics don't win the comments",
+  "Thumbnail/title: add the shoe-throw or Newton cue (e.g. a flying shoe + 'NEWTON SAVED ME') so the payoff is promised visually, not only the problem"
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/FR/sim_FR_v5.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "FR",
+ "version": 3,
+ "at": "2026-12-11T21:07:07.764028+00:00",
+ "title": "I Sprayed 0% Friction on Our Floor. It Took 20 Seconds to Escape",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.66,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.92,
+  "hook": 1.68,
+  "retention": 1.7,
+  "engagement": 1.0,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01, G09"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Ending: Grandad entering in socks is a setup with no payoff; show him sliding into the fridge/kid and land a final punchline + loop back to 'I can't walk.'",
+  "Cut or compress the car-on-ice + knots/nails block (0:20-0:40): one beat, shown as the cupboard door collapsing, so no 20 s explaining stretch.",
+  "Add a stake by 0:05 (e.g. 'and Grandad is coming home in 20 seconds') so the 20 s escape is a ticking clock, not just a fact.",
+  "Title: drop the double claim; e.g. '0% Friction Floor: It Took 20 Seconds to Escape' with the timer in thumb, and put a known reference (ice rink / astronauts) up front to partly meet G01.",
+  "Fix logic holes skeptics will flag: how she stands still / how the toast was 'flicked' with no grip; add one line acknowledging air resistance."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/FR/sim_FR_v2.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

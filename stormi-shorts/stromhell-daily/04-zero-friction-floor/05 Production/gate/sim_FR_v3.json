@@ -1,0 +1,168 @@
+{
+ "id": "FR",
+ "version": 3,
+ "format": "short",
+ "title": "Trapped on a 0% Friction Floor. Newton's 3rd Law Got Me Out",
+ "thumb": null,
+ "script": "/tmp/fr/01 Script/script_v3.txt",
+ "duration_s": 70.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 59,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 193,
+   "first_sentence_words": 3,
+   "first_sentence": "I can't walk.",
+   "questions": 1,
+   "wpm": 165.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Script stage: render-only checks set provisionally."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If Friction Disappeared? (estimate from knowledge)",
+    "channel": "What If",
+    "views": 3000000
+   },
+   {
+    "title": "What if there was no friction? #shorts (estimate from knowledge)",
+    "channel": "Zack D. Films",
+    "views": 20000000
+   },
+   {
+    "title": "A world without friction (estimate from knowledge)",
+    "channel": "Kurzgesagt-style / Veritasium Shorts tier",
+    "views": 1500000
+   }
+  ],
+  "our_rank": 3,
+  "note": "Views are estimates from knowledge, not a live UK search. No thumbnail yet; ranked on planned thumb + title. Zack D. Films owns this exact premise in Shorts."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.005,
+   "share": 0.01,
+   "leaves_at": "0:22",
+   "why": "Hook + countdown work, but ice/screws fact block at 0:20-0:30 is a lecture; no drama or money."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.02,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.05,
+   "comment": 0.008,
+   "share": 0.01,
+   "leaves_at": "0:35",
+   "why": "Real numbers help, but it's a kids' cartoon and not their genre."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.5,
+   "half": 0.38,
+   "finish": 0.28,
+   "like": 0.06,
+   "comment": 0.01,
+   "share": 0.02,
+   "leaves_at": "0:20",
+   "why": "Biscuit slide and splits are laughs; fact stretch 0:20-0:32 has no gag, swipe risk."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.62,
+   "half": 0.5,
+   "finish": 0.42,
+   "like": 0.04,
+   "comment": 0.03,
+   "share": 0.005,
+   "leaves_at": "0:45",
+   "why": "Will comment: spray can, door hinges, Grandad stopping at kettle all need friction; 'how did you spray it' nitpicks."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.4,
+   "half": 0.28,
+   "finish": 0.18,
+   "like": 0.02,
+   "comment": 0.003,
+   "share": 0.003,
+   "leaves_at": "0:15",
+   "why": "No money, no person, no winner; pure physics story."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.6,
+   "half": 0.48,
+   "finish": 0.36,
+   "like": 0.06,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:40",
+   "why": "Story-Short format differs from the money/drama long-forms they subscribed for."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 3,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": true,
+  "note": "Loops: 2-min countdown, how does he escape, Grandad arrival. Weak spot 0:20-0:30 car-on-ice + screws facts are told not shown (planned cupboard door helps; ice car is narration only). Ending question is generic."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Estimate from knowledge: \"what if no friction\" is an evergreen Shorts premise with multi-million view competitors (Zack D. Films, What If), so demand exists but is saturated; no news/Trends spike. Channel has no physics story-Short track record.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "G01: put a concrete stake in the title, e.g. 'I Had 2 Minutes to Cross a 0% Friction Floor' (time stake) instead of abstract 'Newton's 3rd Law Got Me Out'.",
+  "Show, don't tell, at 0:20-0:30: replace the narrated car-on-ice line with a visual (Grandad's car sliding past the window with '100 m' vs '∞' labels) and keep the screw/door drop on the same beat.",
+  "Plug skeptic holes in one line: the spray can/door hinge/how Grandad stops (he grabs the kettle handle, which stays unsprayed) so comments argue for fun, not to debunk.",
+  "Replace the generic end question with a contested one tied to the science, e.g. 'Could you stop Biscuit? Wrong answers only' or 'What would you throw: shoe or phone?'.",
+  "Add a gag every ~10 s in 0:25-0:45 for the teen persona (Biscuit stealing toast is good; add one more at the 'astronauts' line)."
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "FR",
+ "version": 1,
+ "format": "short",
+ "title": "I Sprayed 0% Friction on Our Kitchen Floor. Now I Can't Walk 😳",
+ "thumb": null,
+ "script": "/tmp/fr/01 Script/script_v1.txt",
+ "duration_s": 68.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 62,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 171,
+   "first_sentence_words": 3,
+   "first_sentence": "I can't walk.",
+   "questions": 1,
+   "wpm": 151.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Script stage: render-only checks set provisionally."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If Friction Disappeared? (estimate)",
+    "channel": "What If",
+    "views": 2500000
+   },
+   {
+    "title": "What If Friction Disappeared For 5 Seconds? #shorts (estimate)",
+    "channel": "Zack D. Films-style animation",
+    "views": 8000000
+   },
+   {
+    "title": "What happens with zero friction? #shorts (estimate)",
+    "channel": "Vsauce/Kurzgesagt-style explainer short",
+    "views": 900000
+   }
+  ],
+  "our_rank": 3,
+  "note": "Competitor titles/views are estimates from knowledge, not a live UK search."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.45,
+   "half": 0.3,
+   "finish": 0.2,
+   "like": 0.03,
+   "comment": 0.005,
+   "share": 0.005,
+   "leaves_at": "0:20",
+   "why": "Kid+dog slip gag is fun but no big name/money; drifts at the ice-stopping-distance fact."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.005,
+   "share": 0.005,
+   "leaves_at": "0:30",
+   "why": "Wants a known fact; gets 2 real numbers, but story is kid-centric."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.5,
+   "half": 0.35,
+   "finish": 0.25,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:25",
+   "why": "Dog sliding is a laugh at ~0:15; 20 s gap until shoe-throw beat."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.35,
+   "like": 0.02,
+   "comment": 0.02,
+   "share": 0.002,
+   "leaves_at": "0:33",
+   "why": "Numbers check out, but dropped toast would not slide with no sideways push; zero friction would also unlace/strip everything — comments to nitpick."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.3,
+   "half": 0.15,
+   "finish": 0.1,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.002,
+   "leaves_at": "0:12",
+   "why": "No money, no person, no winner."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.6,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.06,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "0:40",
+   "why": "Fresh angle vs drama/money long-forms, but off-brand for what they subscribed to."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": false,
+  "note": "Loops: how does he get out / does the dog stop. Ending 'can's in a locked box' is a flat payoff; dog loop never closed. 171 words at 151 wpm fill ~68 s with room for gags."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "'What if friction disappeared' is an evergreen Shorts format with multi-million-view competitors (estimates); no news hook; no Trends check run. Channel history: drama/money long-forms win, mechanism topics flop (G09). Lessons: G01: no known person/thing, '0%' is a number but no real stake. G09: mechanism-only science topic without a named person. G03-G06 N/A or provisional at script stage. Science checked: 50 km/h mu 0.1 -> v^2/(2*mu*g)=98 m OK; 0.4*10/40=0.1 m/s OK; 2 m/0.1 = 20 s OK.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": false,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Fix toast physics: kid must be sliding (or flick the toast) - a dropped toast falls straight down and would not slide to the wall.",
+  "Close the Biscuit loop and land a bigger twist ending (e.g. Biscuit still drifting / Grandad walks in and slides) instead of 'locked box'.",
+  "Add one surprise 'you didn't know' number mid-video (e.g. ice mu 0.1 vs zero, or knots untie / nails pop out with zero friction) to hold the explainer and skeptic personas at 0:25-0:40.",
+  "Make the thumbnail before any render: keep '0% FRICTION' to 2 words, show kid's shocked face large; test vs Zack D. Films style for click.",
+  "Title: drop the emoji hedge and add a concrete stake, e.g. 'I Sprayed 0% Friction on My Kitchen. It Took 20 Seconds to Reach the Fridge'."
+ ]
+}

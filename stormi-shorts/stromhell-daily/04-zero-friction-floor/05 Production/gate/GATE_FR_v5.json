@@ -1,0 +1,44 @@
+{
+ "id": "FR",
+ "version": 5,
+ "at": "2026-12-11T21:09:24.157621+00:00",
+ "title": "I Had 2 Minutes to Cross a 0% Friction Floor",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.74,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.82,
+  "hook": 1.56,
+  "retention": 1.89,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01, G09"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Make the 2:00 stake real: say WHY Grandad must not see (e.g. it's his can / his kitchen) and show the countdown hitting 0:00 at the end.",
+  "Show the payoff: kid actually reaching the fridge/door at 0:00 before the Grandad reveal; currently 'twenty seconds to the fridge' is told, not resolved.",
+  "Cut the physics block 0:25-0:38 to one punchy line plus the car-on-ice visual; move the screws/cupboard gag as a visual-only beat.",
+  "Fix Grandad logic: he 'walked in' on a frictionless floor; have him slide in from the doorway after pushing off the frame.",
+  "Thumbnail/title: put a recognisable hook (e.g. 'Zero Friction Spray') and the 0% FRICTION + 2:00 timer; title lacks a known thing per G01/G09."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/FR/sim_FR_v4.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}
