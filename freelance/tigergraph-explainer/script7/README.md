@@ -51,3 +51,7 @@ Pushpam: "too many textures in the bg, put only neural network texture". `build/
 - Rebuild: `python3 frames_v6.py frames_v6 && node shoot_v1.js frames_v6 --layers && node boxes_v1.js frames_v6`, in-betweens `node inbetween_v1.js /abs/frames_v6 IDS --still 0.75`, all 29 in `build/frames_v6_all/`, text `scenes_v6.json`, page `page_v6.py` -> `site_v6/`.
 - Client format: `client-deck/s7_client_format_v6.pptx/.pdf`; PNG pack `frames_png_v6/` + `s7_frames_v6_png.zip`; AE layers `s7_layers_v6.zip` (Drive only).
 - Attention simulation: 29 of 29 pass, lowest 8.55, mean 9.08.
+
+
+## v7 (11 Dec 2026): 20 slides again
+Pushpam: "do as no. of slides as of v4". Same clean v6 frames (network-only background), key frames only: `build/scenes_v7.json` (20), `client-deck/s7_client_format_v7.pptx/.pdf`, `frames_png_v7/` + `s7_frames_v7_png.zip`, page `build/page_v7.py` -> `site_v7/`. Scores: 20 of 20 pass, lowest 8.55.
