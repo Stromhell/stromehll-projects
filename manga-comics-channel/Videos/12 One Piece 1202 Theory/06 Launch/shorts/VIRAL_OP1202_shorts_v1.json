@@ -1,0 +1,75 @@
+{
+  "judge": "independent harsh judge, QUALITY-GATE-v7 (100-pt gate + Shorts v5 panel + v7 music/repeat rules)",
+  "date": "2026-12-11",
+  "long_video": "ONE PIECE 1202 | IMU no vino por los niños, vino por LUFFY (y SHURI es la trampa)",
+  "evidence": ["sheet_OP2T1.jpg", "sheet_OP2T2.jpg", "SKA_OP2T1_cover_v7.jpg", "SKA_OP2T2_cover_v7.jpg", "c.jpg", "spoken scripts from brief"],
+  "not_evidenced": "No qa_auto/qa_lean LISTEN output, loudness, music_gap_db or phash report was provided. Per rubric, LISTEN not run = hard fail; must be attached before any POST.",
+  "shorts": [
+    {
+      "id": "OP2T1",
+      "title": "Imu controla a sus caballeros como TÍTERES 😨 One Piece 1202 #shorts",
+      "length_s": 42,
+      "gate": {
+        "fact_check": {"score": 11, "max": 15, "note": "Harald/immortality/Loki line is canon; cold open states 'Imu puede manejar a un caballero de Dios como a un títere' as fact for all knights (theory, not labelled); 'cuando ella todavía era Gunko' is confusing (Shuri/Gunko identity not explained); 1201 details not checked against pages here."},
+        "trend_timing": {"score": 11, "max": 15, "note": "Imu/Shuri is live 1201 topic, 9 days before 1202; no competitor data shown; capped as not proven rising."},
+        "hook": {"score": 10, "max": 15, "note": "Shock line in 1st second is good, but first image is Harald, not Imu; zero-context viewer must know Harald, Shuri, Loki, Gunko; second line 'Y eso nos lleva al rey Harald' is a long-video transition, not a Short line."},
+        "retention": {"score": 9, "max": 15, "note": "Changes ~every 4 s, length fits; but Harald panel and 'Esta fue su respuesta' panel return later (repeat), panel sits in a thin middle band over a blurred bg, Shuri/Gunko image only at ~30 s, synthetic voice -2."},
+        "packaging": {"score": 11, "max": 15, "note": "Title 66 chars, cover big red-band text + big Harald face readable at 160 px; but no Imu on cover though Imu is the claim; '1202' in title while every panel is 1201."},
+        "technical": {"score": 8, "max": 15, "note": "Logo, end card, persistent 'VIDEO COMPLETO EN EL CANAL' bar OK; repeated frames break v7 (Shorts: once); unexplained photo/face inset at ~22-26 s; no LISTEN/loudness/music_gap evidence."},
+        "value": {"score": 7, "max": 10, "note": "Linking Harald's puppet immortality to Shuri as a ready-made trap is a real theory angle competitors may not lead with."},
+        "total": 67
+      },
+      "repeat_frames": "at least 2 panels repeated (Harald 'Veo a mis hijos' at 0,10-12 s; 'Esta fue su respuesta' at 2,14-16 s)",
+      "viral": {
+        "factors": {"hook_0_1s": 0.25, "retention_end": 0.25, "click_to_full": 0.25, "engagement": 0.15, "shareability": 0.10},
+        "panel": [
+          {"viewer": "casual 16-yo from Shorts", "hook": 6, "retention": 5, "click_to_full": 4, "engagement": 4, "share": 4, "score": 4.75, "reason": "Imu line grabs, then names he doesn't know and a small manga strip; swipes before Shuri."},
+          {"viewer": "hardcore manga reader", "hook": 7, "retention": 6, "click_to_full": 6, "engagement": 6, "share": 5, "score": 6.15, "reason": "Knows Harald arc; repeated panels and recap feel slow; Shuri-trap tease is the only new thing."},
+          {"viewer": "theory lover", "hook": 8, "retention": 7, "click_to_full": 7, "engagement": 7, "share": 6, "score": 7.15, "reason": "Good open loop (Shuri already possessed once); would click, but no direct question to argue in comments."},
+          {"viewer": "RayXaX/DonTmaui viewer", "hook": 6, "retention": 5, "click_to_full": 5, "engagement": 5, "share": 4, "score": 5.15, "reason": "AI voice and static panels vs. animated/face-cam competitors; same Harald recap they saw last week."},
+          {"viewer": "lapsed anime fan", "hook": 5, "retention": 4, "click_to_full": 3, "engagement": 3, "share": 3, "score": 3.75, "reason": "Imu, Harald, Loki, Shuri, Gunko in 40 s with no faces explained: lost."}
+        ],
+        "panel_average": 5.39
+      },
+      "verdict": "DRAFT",
+      "fixes": [
+        "Rebuild the visuals: Imu silhouette/eyes in frame 0, Shuri/Gunko possession panel by 5 s, every panel used once (fix v7 repeat), panel filling the frame instead of a thin band; burned-in word captions.",
+        "Rewrite to stand alone: cut 'Y eso nos lleva al rey Harald', label the claim as theory ('¿Y si Imu puede...?'), explain Shuri = Gunko in one clause, and end on a direct question ('¿Shuri es la próxima títere?') that the long video answers.",
+        "Cover/title: put Imu (or Imu + Shuri) face on the cover, match chapter number to content or say 'antes del 1202'; attach qa_lean LISTEN, -14 LUFS, music_gap_db >= 18 and phash report."
+      ]
+    },
+    {
+      "id": "OP2T2",
+      "title": "Los 'guerreros de Elbaph' eran HUMANOS disfrazados 😳 One Piece 1201 #shorts",
+      "length_s": 43,
+      "gate": {
+        "fact_check": {"score": 12, "max": 15, "note": "Garling ex-God Knights commander now Gorosei is correct; 'Lo dijo el mismísimo San Garling' panel supports the ships line; final claim is labelled 'Mi sospecha'. 1201 specifics not checked against pages here."},
+        "trend_timing": {"score": 11, "max": 15, "note": "1201 detail still discussed; no competitor/trend data shown."},
+        "hook": {"score": 10, "max": 15, "note": "Cold open is a clean reveal, but first image is a dense full page with tiny text and no face; 'Esto no es un rescate fallido' assumes the viewer knows which rescue."},
+        "retention": {"score": 8, "max": 15, "note": "Listicle 'Uno/Dos' helps; but visuals don't match narration (Gear 5 Luffy, KABOOM explosions, seraphim caption, black-flame photo inset while talking about Garling and disguised humans); same page returns at 14-18 s; synthetic voice -2."},
+        "packaging": {"score": 9, "max": 15, "note": "Title is strong and under 100 chars; cover is a small dense manga page, no big face, unreadable at 160 px."},
+        "technical": {"score": 8, "max": 15, "note": "Logo, end card, CTA bar OK; repeated page breaks v7; odd real-photo inset at ~6 s; no LISTEN/loudness/music_gap evidence."},
+        "value": {"score": 6, "max": 10, "note": "Detail-catch is useful but the main competitors covered the disguised humans in their 1201 reviews."},
+        "total": 64
+      },
+      "repeat_frames": "at least 2 shots repeated ('Vicealmirante, hay humanos' page at 0,14-16 s; 'Sun God' page at 2-4,18 s)",
+      "viral": {
+        "factors": {"hook_0_1s": 0.25, "retention_end": 0.25, "click_to_full": 0.25, "engagement": 0.15, "shareability": 0.10},
+        "panel": [
+          {"viewer": "casual 16-yo from Shorts", "hook": 7, "retention": 5, "click_to_full": 3, "engagement": 4, "share": 4, "score": 4.75, "reason": "Disguise reveal is fun; then Garling/Marina politics over unrelated explosion panels."},
+          {"viewer": "hardcore manga reader", "hook": 6, "retention": 5, "click_to_full": 4, "engagement": 6, "share": 4, "score": 5.05, "reason": "Already read it; the 'enemy of the world' guess is decent but given away in full."},
+          {"viewer": "theory lover", "hook": 7, "retention": 6, "click_to_full": 5, "engagement": 7, "share": 5, "score": 6.05, "reason": "Likes the false-flag theory, but the Short resolves itself and never points to Imu/Luffy/Shuri of the long."},
+          {"viewer": "RayXaX/DonTmaui viewer", "hook": 6, "retention": 5, "click_to_full": 4, "engagement": 5, "share": 4, "score": 4.9, "reason": "Same point their 1201 review made, with a flatter voice and mismatched art."},
+          {"viewer": "lapsed anime fan", "hook": 6, "retention": 4, "click_to_full": 3, "engagement": 3, "share": 3, "score": 4.0, "reason": "Doesn't know Garling or why Elbaph matters; leaves before the end card."}
+        ],
+        "panel_average": 4.95
+      },
+      "verdict": "DRAFT",
+      "fixes": [
+        "Bridge to the long video: the payoff ('declarar a Elbaph enemigo') is given in full and the long is about Imu/Luffy/Shuri; end instead on 'pero esto es solo la cortina... el verdadero objetivo es otro' + question, then the CTA.",
+        "Match every visual to its line: disguised humans begging arrest, Marine ships, Garling face when named; drop Gear 5/explosion/seraphim/photo inserts; no shot repeated; face or key image in the first second.",
+        "New cover with a big face (Garling or a disguised 'warrior') and 2-3 words readable at 160 px; give 'rescate fallido' one clause of context; attach LISTEN, loudness, music_gap_db and phash evidence."
+      ]
+    }
+  ]
+}

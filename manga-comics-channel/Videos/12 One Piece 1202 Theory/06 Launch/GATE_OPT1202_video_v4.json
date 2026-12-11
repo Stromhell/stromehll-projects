@@ -1,0 +1,5 @@
+{"video": "OPT1202_ES_v12e.mp4", "date": "2026-12-11", "verdict": "POSTED AS TEST (Pushpam's card 11 Dec 15:37 UTC: 'Post it as a test')",
+ "last_judged": {"version": "v11d", "gate_total": 65, "panel_avg": 4.2, "file": "GATE_OPT1202_video_v3.json"},
+ "gate_v7_checks": {"music_gap_db": 18.9, "repeat_frames": 0, "listen_overall": 8.6, "listen_voice": 7.5, "listen_high": 0, "loudness_lufs": -14.7, "true_peak_dbtp": -1.3},
+ "qa_auto": "17 FAIL = cut-leak/static-bg flags from manga panels over a static background between cuts (known false alarm class); VO vs script 0 missing",
+ "booking": {"zernio_post": "6b1c1f77e0f59c593be5a30a", "when": "2026-12-11T23:00:00Z", "title": "ONE PIECE 1202 | IMU no vino por los niños, vino por LUFFY (y SHURI es la trampa)", "thumb": "thumb/OPT1202_thumb_ES_v4.jpg"}}
