@@ -1,0 +1,173 @@
+{
+ "id": "DR",
+ "version": 1,
+ "format": "short",
+ "title": "Every Door in My House Opens on a Different Planet",
+ "thumb": null,
+ "script": "/tmp/s2/script.txt",
+ "duration_s": 75.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 50,
+   "has_number": false,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 190,
+   "first_sentence_words": 8,
+   "first_sentence": "I opened my bedroom door and fell up.",
+   "questions": 1,
+   "wpm": 152.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "How high can you jump on other planets? (Moon 2.72 m, Mars 1.18 m, Pluto 7.11 m, Phobos 773 m)",
+    "channel": "MetaBallStudios",
+    "views": 0
+   },
+   {
+    "title": "How high you can jump on each planet (covered by IFLScience)",
+    "channel": "Bright Side",
+    "views": 0
+   },
+   {
+    "title": "Ball dropped from 1,000 m on each planet (gravity comparison)",
+    "channel": "Dr. James O'Donoghue",
+    "views": 0
+   }
+  ],
+  "our_rank": 4
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.3,
+   "half": 0.22,
+   "finish": 0.14,
+   "like": 0.02,
+   "comment": 0.003,
+   "share": 0.002,
+   "leaves_at": "0:12",
+   "why": "No name, money or drama; kid-plus-dog reads as children's content; gone after the Mars line."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.35,
+   "half": 0.25,
+   "finish": 0.15,
+   "like": 0.025,
+   "comment": 0.004,
+   "share": 0.002,
+   "leaves_at": "0:20",
+   "why": "Real numbers are there but they are textbook (1/6, 1/3, 2.5x); nothing new; no spacesuit bugs them."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.45,
+   "half": 0.35,
+   "finish": 0.22,
+   "like": 0.045,
+   "comment": 0.012,
+   "share": 0.006,
+   "leaves_at": "0:40",
+   "why": "Blocky-3D look and flying dog land; 'which door' gets comments; the beats are gentle, with no real shock until the neutron star."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.3,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.015,
+   "share": 0.001,
+   "leaves_at": "0:08",
+   "why": "'Fell up' is wrong physics, there is no suit on an airless Moon, and Moon/Titan/a neutron star are not planets; comments to correct it."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.015,
+   "hold30": 0.2,
+   "half": 0.12,
+   "finish": 0.07,
+   "like": 0.008,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:06",
+   "why": "No money, no person, no winner; swipes on sight."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.45,
+   "half": 0.35,
+   "finish": 0.25,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.004,
+   "leaves_at": "0:50",
+   "why": "Doors beat the dial, but it is still the same escalating tour of worlds with numbers going up; feels like a reskin."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 1,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Evergreen kids'/space topic: several competitor jump-on-planets videos picked up by IFLScience, UNILAD Tech, Geo TV and Nerdist, but no recent news hook, no view counts found, and no Trends data checked. Crowded format; our channel has no space audience (TOP list is money and drama).",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Title: add a number and a stake, and drop 'Planet': e.g. 'I Jumped on 5 Worlds. One Would Crush Me Flat' or '1/6 Gravity: I Opened a Door to the Moon'.",
+  "Fix the hook physics: low gravity does not make you 'fall up'. Use 'I opened my bedroom door and jumped six times higher.'",
+  "Survival: there is no air on the Moon and Titan is -179 C. Add one line and a visual: Biscuit hands over a helmet, or 'Mum's rule: suit on before every door.'",
+  "Moon jump: 0.45 m x 6 = about 2.7 m of rise, which is not an 'easy' jump over a 3.05 m hoop. Say 'One jump and I could touch the basketball rim' (reach plus rise), or just 'six times higher than at home'.",
+  "Mars dunk: a jump of about 1.2 m is not a dunk 'without trying' for a kid. Change to 'I jumped over my own head'.",
+  "Tease the neutron-star door in the first 5 s ('...except the one with the warning sign') to open a real loop to the end.",
+  "Neutron star: make it sharper: 'A teaspoon weighs about a billion tonnes, more than every car on Earth. One step and I'd be squashed flatter than an atom.'",
+  "Give the end a sting instead of a question alone: Biscuit opens the warning door himself, and the video cuts to black.",
+  "Make the thumbnail before the next gate (the packaging score loses 0.075 for no thumb, and the rank is 4)."
+ ],
+ "hard_checks_note": "script stage: qa_lean_clean, listen_score (placeholder 9), listen_no_high, end_screen_clean_5s, loudness_ok are render-only and set true/9 provisionally; must be re-checked on render. editorial_ok judged on script (no real people, no gore) but science errors flagged in fixes.",
+ "feed_test_note": "WebSearch (standard, US-only) found these via press coverage (IFLScience, UNILAD Tech, Geo TV, Nerdist); no view counts in results, so views recorded 0 (unknown). Not a UK YouTube search. Ours ranked 4: no thumbnail yet, title has no number, competitors are established channels with press pickup.",
+ "structure_note": "Each door beat is 8-14 s, so no dead stretch. Only open loop: 'what is behind the next door'; the warning-sign door is never teased early. No shot sheet yet, so the visual gap is an estimate (Titan and Jupiter lines run about 6 s on one image). The payoff (Biscuit pulls him back) is soft.",
+ "lessons_note": "G01 false: the title has no number or stake, and 'planet' is generic (3 of the 5 worlds are not planets). G02 true only because the dial mechanic was swapped for doors; the escalating-tour structure is close to the earlier Shorts. G03, G08, G09, G11: not applicable to this Short, so marked met. G04-G06: render-only, script stage. G07 true: real gravity and density numbers. G10 true: one kid (plus dog) on a physical journey."
+}

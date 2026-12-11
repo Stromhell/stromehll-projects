@@ -1,0 +1,41 @@
+{
+ "id": "HL",
+ "version": 5,
+ "at": "2026-12-09T06:15:31.161744+00:00",
+ "title": "Compound Interest: Same Job as My Twin. He Gets £700K, I Get £0",
+ "youtube_id": null,
+ "score": 8.42,
+ "raw_score": 8.42,
+ "pass_mark": "> 8.0",
+ "verdict": "PASS",
+ "points": {
+  "packaging": 1.37,
+  "hook": 1.6,
+  "retention": 2.0,
+  "engagement": 0.9,
+  "topic": 1.05,
+  "craft": 1.5
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "mid",
+ "fixes_needed": [
+  "Fix the title/payoff mismatch: the title says 'I Get £0' but the narrator ends at £342k. Either say in VO + on screen that £0 is 'if I'd kept buying trainers', or retitle to the real gap, e.g. 'Same Job as My Twin. He Started 10 Years Earlier: £366K More'. Move 'Compound Interest' to the end of the title or drop it.",
+  "Cut line 3 ('Our chests show what we'll have at sixty-five'): it restates the hook at ~0:07 and is the first swipe point. Shorten the textbook definition (~0:20) to one punchy line over the 1-2-4-8-16-32 coins, so no beat runs over ~3 s without a new visual.",
+  "Make it UK-specific and harder to nitpick: say 'a Stocks and Shares ISA index fund' (or pension), keep the 7%-after-inflation footnote big enough to read, and add a mid-video shock around 0:30-0:35 (e.g. 'Leo paid in only £24k more') to hold the US/casual viewers.",
+  "Make the first frame (it plays instead of the thumbnail in the Shorts feed) match the thumbnail: both counters plus '£0 VS £700K' readable in the first second."
+ ],
+ "evidence_file": "sim_HL_v5.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

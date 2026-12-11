@@ -1,0 +1,43 @@
+{
+ "id": "SD",
+ "version": 2,
+ "at": "2026-12-10T18:26:08.128743+00:00",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "youtube_id": null,
+ "score": 8.03,
+ "raw_score": 8.03,
+ "pass_mark": "> 8.0",
+ "verdict": "PASS",
+ "points": {
+  "packaging": 0.97,
+  "hook": 1.6,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.5
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "mid",
+ "fixes_needed": [
+  "Break the repeat with the compound-interest Short: move the speed dial off the chest (wrist watch, sneaker dial or a hand-held remote Mia controls) and change its look; on the thumbnail put the number on that device or as a big floating speedometer, not on the chest.",
+  "Thumbnail: in the 3D render make the face extreme (eyes wide, mouth wide, hair/cheeks blown back), put cracked glass and shock rings behind him, and drop the stray caption word; consider '343 m/s' with a tiny 'Bolt: 12.4' tag to tie title and image.",
+  "Ending: cut 'So she turned it down, one click at a time' to one fast beat (dial spinning down with labels flashing 2,000 - 343 - 1.5) and end on a sharper question with a concrete choice (e.g. 'Would you stop at 343 or go for 11,200?') to drive comments.",
+  "Close the skeptic holes on screen: a small label at 2,000+ 'real life: you would burn up in this air' and one line on why Mia can reach the dial (she is riding with him / it is a remote), so the top comment is not a correction.",
+  "Shorten the two ~8-9 s talk stretches (343 shock wave, 1,000 g) to ~5 s each or add a new visual inside them (pressure-wave diagram, g-meter jumping to 1,140).",
+  "Bring the adult hook earlier or into the title/thumb (Concorde or 'escape velocity') if you want business/explainer viewers; otherwise accept a teen-skewed ceiling."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/SD/sim_SD_v3.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

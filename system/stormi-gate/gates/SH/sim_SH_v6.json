@@ -1,0 +1,171 @@
+{
+ "id": "SH",
+ "version": 5,
+ "format": "short",
+ "title": "My Cat Shrank Me to 1.7 mm. Then a Water Drop Trapped Me",
+ "thumb": "/tmp/sh/thumb/sh_thumb_v2.jpg",
+ "script": "/tmp/sh/script_v5.txt",
+ "duration_s": 75.25,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 56,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 59.3,
+   "colour_spread": 61.7,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 237,
+   "first_sentence_words": 9,
+   "first_sentence": "My cat shrank me to one point seven millimetres.",
+   "questions": 1,
+   "wpm": 164.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 8,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Final render v5 (86.5 s). qa_auto PASS 0 fail/0 warn; ffmpeg freezedetect + blackdetect clean. Listen (gemini) v3 8/10 with one HIGH (sneeze overlap) fixed; v5 8/10, no HIGH (MEDIUM: clone artefacts on 'twitch', 'clicks back up'). Loudness -13.9 LUFS, peak -2.3 dBFS. NO EYES label now over the mite's face (v4). 170 um card at 78 s is the correct first step of the five-click count-up. Final upload v6 = v5 at 1.15x (75.25 s), listen 8.5 overall, no HIGH, -14.1 LUFS."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What Would Happen if You Were Shrunk? (ft. Paul Rudd)",
+    "channel": "Vsauce3",
+    "views": 3400000
+   },
+   {
+    "title": "How to Make an Elephant Explode - The Size of Life 2",
+    "channel": "Kurzgesagt - In a Nutshell",
+    "views": 9100000
+   },
+   {
+    "title": "Could You Really Survive Being Shrunk?!",
+    "channel": "It's Okay To Be Smart (PBS)",
+    "views": 0
+   }
+  ],
+  "our_rank": 3,
+  "note": "No new search this round; competitors carried from v4 panel (US WebSearch, PBS views unknown). Rank 3: cat + 1.7 mm + TRAPPED! in a drop is a clear, readable thumb, but no-name channel vs Paul Rudd/Kurzgesagt. In the Shorts feed the thumbnail barely matters; first frame does, and first frame (cat + tiny man + 1.7 mm SMALLER THAN AN ANT) is decent."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.006,
+   "share": 0.005,
+   "leaves_at": "0:31",
+   "why": "Cat/drop open hooks; leaves in the 31-37 s rice-log section where the shot barely changes and the line is a physics rule."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.004,
+   "leaves_at": "1:05",
+   "why": "Real numbers every beat satisfy; synthetic-sounding narrator and kid-toy look lower trust; drifts at the red blood cell float."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.012,
+   "share": 0.008,
+   "leaves_at": "0:31",
+   "why": "LEGO look + paw-tap and THWACK land; cloned voice reads AI-slop to this crowd; rice lift is not a laugh."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.5,
+   "half": 0.42,
+   "finish": 0.32,
+   "like": 0.02,
+   "comment": 0.025,
+   "share": 0.002,
+   "leaves_at": "1:26",
+   "why": "Science holds now; will comment that the 'NO EYES' label sits on the hero's forehead at 0:56, the 170 um 'five clicks back up' flash at 1:18, and that a cat's sneeze would not hit a button 'by luck'."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.3,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:15",
+   "why": "No money, no person, no winner; kids' science fable."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.004,
+   "leaves_at": "0:10",
+   "why": "Same x1/10-per-click remote mechanic and same LEGO hero as earlier Shorts; 'x1/10 PER CLICK' graphic at 9-11 s repeats the old style."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true,
+  "note": "Loops: title drop trap (paid 38-49), dust twitch 'remember that' (paid sneeze 71-75), mite threat (paid 60-61 shrink away, but the escape is a tiny dot, weak visually), end question. Longest near-static: 31-37 (log + 1.7 mm card, slow push-in) and 62-67 RBC float. 86.5 s is long for a Short; 75 s target missed."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "same_angle_last2_under_median": false,
+  "evidence": "Evergreen shrink/size physics proven by big brands (Vsauce3 ~3.4M, Kurzgesagt 9.1M) but old long-form; no fresh trend found. No Short view data to prove last 2 under median; the click/remote mechanic repeats earlier Shorts."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": false,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Audio: re-run VO through the denoised reference (ChatterboxVC, pushpam_ref_denoised.wav), check PESQ >= 3, then get a 9/10 listen score; synthetic voice is the biggest swipe trigger for teen/casual.",
+  "56 s: move the 'NO EYES' label off the hero's forehead onto the mite (it reads as if HE has no eyes).",
+  "78 s: drop or relabel the '170 um FIVE CLICKS BACK UP' flash (reads like an error); use a count-up '17 um -> 1.7 m' or only the 1.7 m card.",
+  "Trim to <= 75 s: cut 31-37 rice-log hold by ~3 s and RBC float 62-67 by ~3 s; tighten the 84-86 end card.",
+  "Mite escape 60-61: show the mite leg swiping and missing as he shrinks (he is just a dot now; payoff is invisible).",
+  "Repeat-angle risk: replace the 'x1/10 PER CLICK' graphic at 9-11 s with the cat's paw stomping the button (no new graphic style)."
+ ],
+ "lessons_note": "G06 false: voice is a cloned narrator that sounds somewhat synthetic and listen_score is not yet filled (0); cannot claim 9/10 audio. G04 marked met on trust of the voice pipeline, unverified (hard check pending). G03/G08/G09/G11 n/a to a short (met by default). G05 n/a (no seated shot). G01: cat + 1.7 mm + trapped. G07: real numbers each beat. G10: one hero, physical peril."
+}

@@ -1,0 +1,163 @@
+{
+ "id": "HL",
+ "version": 4,
+ "format": "short",
+ "title": "Same Job, Same Pay. At 65 My Twin Has \u00a3700,000. I Have \u00a30",
+ "thumb": null,
+ "script": "/tmp/lt/script_v4.txt",
+ "duration_s": 58.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 57,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 148,
+   "first_sentence_words": 8,
+   "first_sentence": "My chest says I'll have zero at sixty-five.",
+   "questions": 2,
+   "wpm": 153.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 10,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage"
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "Why Millennials Should NOT Invest",
+    "channel": "Graham Stephan",
+    "views": 344000
+   },
+   {
+    "title": "Compound interest: How to turn $1 into $10",
+    "channel": "Graham Stephan",
+    "views": 302000
+   },
+   {
+    "title": "There's Something Really Messed Up About This Finance Quiz",
+    "channel": "George Kamel",
+    "views": 0
+   }
+  ],
+  "our_rank": 2,
+  "note": "Near matches: web search (standard) surfaced no indexed Short with view counts for this exact twin/start-early angle. Graham Stephan videos are long-form on the same 20-vs-30 compounding idea (views from transcript-index pages, rough). George Kamel video is the 25-vs-35 '$426K more' example (per 24/7 Wall St, May 2026); views not found, 0 = unknown, likely 100K+. Big Think twin-sisters clip (188 views) also exists. Ours ranks 2: the title is more concrete and story-led than all three, but Graham Stephan's face and name win the click for trust; our thumbnail does not exist yet."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.07,
+   "hold30": 0.5,
+   "half": 0.52,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.008,
+   "share": 0.006,
+   "leaves_at": "0:07",
+   "why": "\u00a30 vs \u00a3700K twin hook works on the sofa, but 'In our town, your chest shows...' is a rule explanation at 0:06-0:10; the trainers joke keeps some, the rest swipe."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.05,
+   "hold30": 0.6,
+   "half": 0.62,
+   "finish": 0.4,
+   "like": 0.05,
+   "comment": 0.008,
+   "share": 0.006,
+   "leaves_at": "0:40",
+   "why": "Likes the clear story and the counter device; already knows compound interest, so the 'fact I did not know' is only the \u00a324K-in, \u00a3360K-out gap at 0:38-0:45."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.04,
+   "hold30": 0.35,
+   "half": 0.37,
+   "finish": 0.18,
+   "like": 0.03,
+   "comment": 0.005,
+   "share": 0.004,
+   "leaves_at": "0:12",
+   "why": "Pounds, age 65 and index funds are far away; the trainers gag is the only laugh, no shock after 0:15. Swipes when it turns into a lesson."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.57,
+   "finish": 0.4,
+   "like": 0.03,
+   "comment": 0.025,
+   "share": 0.003,
+   "leaves_at": "0:45",
+   "why": "Will watch to check the maths (it holds); comments on 7% real return, fees, ignoring the State Pension and that '\u00a30' title only applies to the hypothetical counter; the footnote helps."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.06,
+   "hold30": 0.55,
+   "half": 0.57,
+   "finish": 0.38,
+   "like": 0.04,
+   "comment": 0.012,
+   "share": 0.008,
+   "leaves_at": "0:30",
+   "why": "Wants numbers and gets them, but the start-early lesson is the most repeated idea in finance content; no money trail, no villain, no winner beyond the twin."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.6,
+   "half": 0.62,
+   "finish": 0.42,
+   "like": 0.06,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "0:45",
+   "why": "New angle (personal finance, not scandal) and new look so no repeat fatigue, but it is off-brand from the Logan Paul / collapse stories they followed for."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Evergreen and proven: Graham Stephan compounding videos ~300K+, George Kamel 25-vs-35 example written up by 24/7 Wall St (May 2026), many 2026 articles (MoneyLion Jul 2026, GoBankingRates) on starting early. But saturated: thousands of near-identical Shorts, low novelty; our channel's winners are famous-person money drama, not personal finance; no news hook. Google Trends UK not checked (no access).",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true
+ },
+ "fixes_needed": [
+  "Title (G01): add a known thing, e.g. 'Same Job, Same Pay. Compound Interest Gave My Twin \u00a3700K. I Have \u00a30' or name the ISA/index fund.",
+  "Hook 0:00-0:10: cut 'In our town, your chest shows what you'll have at sixty-five...' to ~6 words over a visual of passers-by with counters; show both chest counters (\u00a30 red / \u00a3700,000 gold) in the first 1 s.",
+  "Make the thumbnail (auto check fails, costs packaging points): blocky twins, \u00a30 red vs \u00a3700,000 gold, 'SAME JOB. \u00a30 vs \u00a3700K', readable at 160 px.",
+  "Comments/teens: add one shock or laugh beat around 0:20-0:30 (e.g. trainer pile collapses on him) and end on a specific prompt ('Comment your age, I'll tell you your number') that loops back to the first frame.",
+  "Pre-empt the skeptic: one on-screen line 'excludes State Pension, before fees' next to the 7% footnote."
+ ],
+ "lessons_note": "G01 false: concrete stake (\u00a3700,000/\u00a30) is strong, but the title names no person or thing UK viewers already know (an unnamed twin; no 'compound interest', 'ISA', 'index fund' or known name). G02 true: new angle vs last videos. G03 true: Short, not applicable. G04-G06 met at script stage, pending-final (denoised clone VO, seat poses, listen 9/10 must be checked on the render)."
+}

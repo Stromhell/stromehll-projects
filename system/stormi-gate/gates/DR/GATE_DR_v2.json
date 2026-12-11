@@ -1,0 +1,45 @@
+{
+ "id": "DR",
+ "version": 2,
+ "at": "2026-12-11T18:12:27.462727+00:00",
+ "title": "My Dog Opened Door 5. A Teaspoon of It Weighs 1 Billion Tonnes",
+ "youtube_id": null,
+ "score": 7.48,
+ "raw_score": 7.48,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.37,
+  "hook": 1.32,
+  "retention": 1.63,
+  "engagement": 0.8,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "topic",
+  "hook"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Hook visual: the static '1 TEASPOON' card holds for 0-8 s. Show the dog's paw on the handle, the door cracking and light spilling out by 0:02, then cut to the 'Every door...' flashback.",
+  "Titan VO: say 'minus one hundred seventy-nine degrees Celsius'; the unit is missing in the VO. Add '1.5 times Earth's air, one seventh of its gravity' on screen, so the flying claim has its numbers.",
+  "Neutron star physics: you cannot 'step' onto one; gravity about 100 billion times Earth's would stretch and crush you long before. Change to 'Get anywhere near it and gravity would squash me flatter than an atom.' Add a comparison: 'a teaspoon weighs more than every car on Earth' (or Mount Everest).",
+  "Neutron-star frame at 1:08 is a blurry white-out: replace it with a clear squash gag (suit flattened to a sticker) so the payoff reads.",
+  "Jupiter beat (0:52-1:02): add action, such as Biscuit pinned flat by 2.5x gravity, or the kid sinking into the clouds; right now it is about 10 s of orange haze.",
+  "Mars: say 'less than one percent of Earth's air' in the VO, and keep the 0.6% card; spit boiling at body temperature is correct.",
+  "Ending: the kid shuts door 5 but Biscuit reopens it; one line acknowledging the danger (the house starts tilting toward the door) would make it a real sting rather than a cut.",
+  "Angle fatigue: this is the 3rd escalating 'tour of worlds' Short in a row (Shrink, Speed Dial, Doors). Plan the next one with a different shape, such as a single-incident story."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/DR/sim_DR_v2.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

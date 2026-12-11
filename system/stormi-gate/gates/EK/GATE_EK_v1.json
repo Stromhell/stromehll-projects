@@ -1,0 +1,55 @@
+{
+ "id": "EK",
+ "version": 1,
+ "at": "2026-12-08T18:29:28.696457+00:00",
+ "title": "Ethan Klein Broke 5 of His Own 6 Rules",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 5.81,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.15,
+  "hook": 1.66,
+  "retention": 1.4,
+  "engagement": 0.93,
+  "topic": 0.67,
+  "craft": 0.0
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "hard check qa_lean_clean not true",
+  "hard check listen_no_high not true",
+  "hard check feedback_lessons_checked not true",
+  "hard check editorial_ok not true",
+  "hard check end_screen_clean_5s not true",
+  "hard check loudness_ok not true",
+  "listen score 0 < 9",
+  "lessons not met/unchecked: G02"
+ ],
+ "weakest": [
+  "craft",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "G02 angle repeat (blocks pass): Linus (8) and KSI (14) were creator-downfall and both under median. Either publish a different subject/angle before EK, or reframe EK away from 'collapse' (e.g. the fair-use precedent he won being used against him). Decide consciously; story freshness is decaying each day.",
+  "Fact/legal risk, fix before recording: (a) TMZ 'his divorce filing asked the judge to deny her spousal support' - not found; reports say Hila filed 2 Nov and SHE asked for spousal support. Cite the exact TMZ article on screen or cut. (b) Hila's post is reported as Fri 23 Oct, script says 22nd. (c) Rule 2 ('with an employee is worse') counts as broken only if the affair partner was an employee; outlets say the partner is unconfirmed. Inferring it from 'I was the boss and the elder' is risky. Either source it or drop rule 2, which makes it 4 of 6 and changes the title. (d) Verify the 23 Nov show ending, the 7 Oct 'pathetic' quote, the May 2026 'most pathetic man alive' quote, the 'I don't care' quote, the June 2026 fair-use ruling, the 'Game of Thrones' line and the $170k figure, each with an on-screen source card.",
+  "Cut the fair-use detour 0:48-1:49 to about 20 s and drop 'rule zero' (it breaks the 6-rule count and stalls the story). Keep only: 'He won a famous fair-use case. Remember it.' Then pay it off at 4.00-4.01.",
+  "First 30 s: name Hila and the affair in the first two sentences. Suggested open: 'In October, Hila Klein checked her husband's phone. It had been wiped. For years, Ethan Klein had told cheaters on camera exactly what they should do. Six rules. This year he broke five.' Then the 24 Nov 'Selfish. Dishonest. Pathetic.' list as the second beat.",
+  "Title options that add the missing context: 'Ethan Klein's 6 Rules for Cheaters (He Broke 5)', 'Ethan Klein Broke 5 of the 6 Rules He Set for Cheaters', 'He Judged Cheaters for Years. Then Ethan Klein Broke 5 Rules'. Thumbnail: change notebook header to 'HIS CHEATING RULES', add a cracked wedding ring or Hila silhouette, make the cartoon more recognisably Ethan.",
+  "Move the rule-four 'the one he kept' reveal to the last 20-30 s so the main loop pays at the end; cut or shorten the 6.5 karma moralising.",
+  "Close or drop the $170k fair-use fund loop (what happened to the money is exactly what a business viewer and a skeptic will ask in comments).",
+  "Fairness: add one line with Ethan's side of the streamer lawsuit (his claim was full re-streams, not commentary); say 'by Hila's account' on the crew/HR beat; 'the crew lost their jobs' should be 'the show ended' unless sourced; drop 'Mr Fair Use himself' sneer or keep it clearly as opinion.",
+  "Split shot 5.05 (22 s, money + divorce + show end) into 2 shots with separate visuals."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/EK/sim_EK_v1.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

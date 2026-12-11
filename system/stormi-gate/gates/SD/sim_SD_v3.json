@@ -1,0 +1,171 @@
+{
+ "id": "SD",
+ "version": 3,
+ "format": "short",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "thumb": "/tmp/sd/thumb_mock_v2.jpg",
+ "script": "/tmp/sd/script_v2.txt",
+ "duration_s": 66.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 49,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 71.3,
+   "colour_spread": 70.7,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 182,
+   "first_sentence_words": 7,
+   "first_sentence": "Every window on my street just exploded.",
+   "questions": 1,
+   "wpm": 165.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 10,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage"
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What it looks like to travel around the Earth at the speed of light (simulation)",
+    "channel": "Airplane Mode",
+    "views": 25000000
+   },
+   {
+    "title": "Usain Bolt vs Cheetah vs Average Person - 100m race 3D simulation",
+    "channel": "Reigarw Comparisons",
+    "views": 16000000
+   },
+   {
+    "title": "What Mach 10 looks like (simulation)",
+    "channel": "Airplane Mode",
+    "views": 1700000
+   }
+  ],
+  "our_rank": 4,
+  "note": "View counts are secondhand from press coverage (UNILAD/LADbible/SportBible/Supercar Blondie, 2024-2026), not live YouTube pages; WebSearch is US-only so no true UK feed. Vertical layout now fixes the v2 crop problem and '343 m/s FASTER THAN SOUND' reads at shelf size. Still rank 4: competitors sell pure real-scale spectacle; ours is a minifig with a mildly surprised face and a number on its chest. Mock has a stray 'thousand' caption and flat background (to be replaced by 3D render with streaks, rings, cracked glass); even rendered, the face needs to be extreme. Title 'I Beat Usain Bolt' is a good named hook but 13 vs 12.4 m/s is a thin 'beat'."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.33,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:20",
+   "why": "Cold-open window shatter + 'That boom was me' holds him past 0:05; Bolt beat at ~0:12 lands; drifts during the 343 shock-wave explanation (8 s of talk) and again at the slow click-down ending. No money, no drama."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.4,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:48",
+   "why": "Real labelled numbers (Bolt 12.4, Concorde 605, escape 11,200, ~1,140 g) are a plus; hypersonic heating and the g-force fact are the only new things to him. LEGO kid styling reads as children's content."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.08,
+   "hold30": 0.65,
+   "half": 0.55,
+   "finish": 0.45,
+   "like": 0.08,
+   "comment": 0.04,
+   "share": 0.03,
+   "leaves_at": "0:52",
+   "why": "Best fit: shatter cold open, Bolt, cheetah, boom every few seconds, glowing jacket and darkening sky give a shock every ~10 s through 0:47. Last 15 s (g-force maths, one click at a time) has no laugh or shock, and he swipes before the question."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.5,
+   "finish": 0.45,
+   "like": 0.02,
+   "comment": 0.08,
+   "share": 0.0,
+   "leaves_at": "0:58",
+   "why": "Numbers now check out (Bolt 12.4 shown, Concorde 605, 11,190 m/s / 1 s = ~1,140 g). Will still comment: at 11 km/s in sea-level air he would burn up long before 11,200, and how does Mia reach a dial on someone moving 11 km a second? Escape velocity ignores drag."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.3,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.0,
+   "share": 0.0,
+   "leaves_at": "0:10",
+   "why": "No money, company or winner; swipes once he sees the LEGO kid. Concorde is the only adult hook and it arrives at 0:30."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:12",
+   "why": "Sees 'my chest dial' and a number on the chest straight after the compound-interest twins' chest money counters: same device, second Short in a row. Feels like a template, not a new idea; better visuals do not hide it."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 9,
+  "payoff_at_end": true,
+  "note": "Loops: how was the boom me (0:02), where does the climbing stop (0:06), Mia's 11,200 warning (~0:42), how to stop without being crushed (~0:50). Numbers land every 2-6 s until 0:39; longest gaps are the 343 shock-wave explanation (~0:20-0:28) and the 1,000 g explanation into the click-down (~0:50-0:59), each ~8-9 s with only one new visual. Payoff: sky darkens at 11,190 (top visual now in the second half) and the 1,000 g fact; but 'turned it down one click at a time' is still a soft landing and the closing question is generic."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Speed what-if sims are evergreen and huge: Airplane Mode speed-of-light ~25M, Mach 10 ~1.7M, Mach 50 ~2M; Reigarw Bolt vs cheetah ~16M; RED SIDE Mach 100 covered by UNILAD/Supercar Blondie Aug 2025; Concorde ground-level sim covered 2025. All press-reported, not last-30-day counts; Google Trends UK not checked; no news hook. Saturated and teen-skewed, and off our channel's proven UK adult creator-drama/money audience.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Break the repeat with the compound-interest Short: move the speed dial off the chest (wrist watch, sneaker dial or a hand-held remote Mia controls) and change its look; on the thumbnail put the number on that device or as a big floating speedometer, not on the chest.",
+  "Thumbnail: in the 3D render make the face extreme (eyes wide, mouth wide, hair/cheeks blown back), put cracked glass and shock rings behind him, and drop the stray caption word; consider '343 m/s' with a tiny 'Bolt: 12.4' tag to tie title and image.",
+  "Ending: cut 'So she turned it down, one click at a time' to one fast beat (dial spinning down with labels flashing 2,000 - 343 - 1.5) and end on a sharper question with a concrete choice (e.g. 'Would you stop at 343 or go for 11,200?') to drive comments.",
+  "Close the skeptic holes on screen: a small label at 2,000+ 'real life: you would burn up in this air' and one line on why Mia can reach the dial (she is riding with him / it is a remote), so the top comment is not a correction.",
+  "Shorten the two ~8-9 s talk stretches (343 shock wave, 1,000 g) to ~5 s each or add a new visual inside them (pressure-wave diagram, g-meter jumping to 1,140).",
+  "Bring the adult hook earlier or into the title/thumb (Concorde or 'escape velocity') if you want business/explainer viewers; otherwise accept a teen-skewed ceiling."
+ ],
+ "lessons_note": "G01 met (Usain Bolt + 343 m/s; 13 > 12.4 now correct). G02 not triggered (no last-2 Shorts data under median) but the chest-number device repeats the previous Short - see Returning subscriber. G03/G08/G11 n/a to a Short -> met. G04/G05/G06 unverifiable at script stage, met on condition they are enforced at render. G07 met (real speeds, labelled). G09 n/a. G10 met (one first-person protagonist, physical escalating stake)."
+}

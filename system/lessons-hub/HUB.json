@@ -1,0 +1,404 @@
+{
+ "note": "append-only",
+ "lessons": [
+  {
+   "id": "H01",
+   "channels": [
+    "stormi"
+   ],
+   "area": "packaging",
+   "rule": "Title names a person or thing UK viewers already know AND a concrete stake (money, number, count). Abstract or 'explained' SEO titles flop.",
+   "evidence": "WIN: 'Logan Paul Lost $100M by Refusing to Sell' 1,352 views/17 d; 'He Owned the World's Silver Mountain. He Went Bankrupt 4 Times' 375. LOSE: 'The Six Kings Who Refused to Fall' 11, 'Adolf Hitler's early life explained, from his birth...' 28, 'Why Thomas Edison Tried to Destroy Nikola Tesla' 2 (8 Dec pull)",
+   "source": "performance",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G01"
+  },
+  {
+   "id": "H02",
+   "channels": [
+    "stormi"
+   ],
+   "area": "story",
+   "rule": "Do not run the same angle a 3rd time in a row: check the last 2 videos of the same format; if both are under the channel median, change the angle or the subject.",
+   "evidence": "Creator-collapse run fell each time: Jack Doherty 82, Linus Tech Tips 8, KSI/Sidemen 14 after Logan Paul/Prime 1,352 (8 Dec pull)",
+   "source": "performance",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G02"
+  },
+  {
+   "id": "H03",
+   "channels": [
+    "stormi"
+   ],
+   "area": "story",
+   "rule": "Long videos stay 6-10 min unless the story truly needs more; anything over 12 min must show why in the simulation (each part earns its minute).",
+   "evidence": "GTA 6 story 17:39 got 38 views/15 d; winners were 7:26 (Prime) and 8:00 (Silver Mountain) (8 Dec pull)",
+   "source": "performance",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G03"
+  },
+  {
+   "id": "H04",
+   "channels": [
+    "stormi"
+   ],
+   "area": "audio",
+   "rule": "Clone narration must come from the DENOISED reference voice (ChatterboxVC to voice_vc/pushpam_ref_denoised.wav), PESQ about 3 or more, no hiss in pauses; never fix noise later with EQ/room tone.",
+   "evidence": "Gaza v3 + Ethan Klein v11 'very noisy' (Pushpam 8 Dec 12:16, 16:04 UTC); root cause noisy pushpam.wav ref, PESQ 1.34; FEEDBACK L113",
+   "source": "qa",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G04",
+   "active": false,
+   "retired_why": "merged into all-channel H15"
+  },
+  {
+   "id": "H05",
+   "channels": [
+    "stormi"
+   ],
+   "area": "animation",
+   "rule": "Every seated character really sits: hips on the seat (rig_v5: seatY = y - 47.6*s), feet on the floor, pose 'sit' kept for the whole shot.",
+   "evidence": "Ethan Klein v12 + Gaza act2/act6 (Pushpam 8 Dec 16:24 UTC); checklist v3.3 #98, FEEDBACK L114",
+   "source": "qa",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G05",
+   "active": false,
+   "retired_why": "merged into all-channel H17"
+  },
+  {
+   "id": "H06",
+   "channels": [
+    "stormi"
+   ],
+   "area": "audio",
+   "rule": "Audio must score 9/10 or better on the listen check before sharing (VO + music).",
+   "evidence": "Pushpam 8 Dec 12:15-12:17 UTC on Gaza and Ethan Klein: rework VO and music until the audio check scores 9/10",
+   "source": "pushpam",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G06"
+  },
+  {
+   "id": "H07",
+   "channels": [
+    "stormi"
+   ],
+   "area": "story",
+   "rule": "Story Shorts on Stormi must explain a real thing with real numbers (money, science, history) inside the story; a pure kids' fable scores ~7 because the explainer/UK/business personas swipe.",
+   "evidence": "HL 9 Dec: head-light fable v1 7.01, v3 6.88; same blocky style as a compound-interest twins story with real maths v4 8.45 raw, v5 PASS 8.42 (GATE_HL_v1-v5)",
+   "source": "qa",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G07"
+  },
+  {
+   "id": "H08",
+   "channels": [
+    "stormi"
+   ],
+   "area": "packaging",
+   "rule": "Search-style 'explained' titles work only for ONE specific, named, searched event (a flight number, an assassination, a named fall); whole-era or whole-life overviews ('entire history of Rome', 'early life 1889-1919') flop. Refines G01.",
+   "evidence": "10 Dec pull: WIN 'flydubai FZ1073 hijacking explained' 361/38 d, 'How did World War 1 start? The assassination in Sarajevo' 329/44 d, 'The Fall of Muslim Spain' 100/36 d; LOSE 'The entire history of Rome explained' 5/45 d, 'Adolf Hitler's early life explained' 28/39 d",
+   "source": "performance",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G08"
+  },
+  {
+   "id": "H09",
+   "channels": [
+    "stormi"
+   ],
+   "area": "story",
+   "rule": "Tech, infrastructure and 'system' explainers need a named person plus a secret, fight or money stake; a mechanism-only topic ('why X crashes', 'cut this cable', 'systems collapsed') flops. Score topic pull low unless a known person drives the story.",
+   "evidence": "10 Dec pull: LOSE 'Why Tesla Screens Are Crashing Cars' 3/14 d, 'Why America's Biggest Systems Collapsed in 2 Days' 6/25 d, 'The High-Stakes Gamble Behind Nvidia's Rise' 8/24 d, 'Cut This Cable...' 1/4 d (young); WIN same space with a person + secret op: 'The Secret Chinese Operation to Target Jensen Huang' 243/30 d",
+   "source": "performance",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G09"
+  },
+  {
+   "id": "H10",
+   "channels": [
+    "stormi"
+   ],
+   "area": "story",
+   "rule": "Stories with one protagonist in a physical, high-stakes journey or incident (hijack, 5,000 km quest) beat ensemble or idea stories; in the brief, name the one person the viewer follows from minute 1.",
+   "evidence": "10 Dec pull: WIN 'He Traveled 5,000 km Across 3 Empires to Find One Man' 191/31 d, flydubai hijacking 361/38 d; LOSE ensemble 'The Six Kings Who Refused to Fall' 11/15 d. Views only (no retention data), so cause is inferred from titles",
+   "source": "performance",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G10"
+  },
+  {
+   "id": "H11",
+   "channels": [
+    "stormi"
+   ],
+   "area": "story",
+   "rule": "Creator-drama is not dead: the collapse series sits at or above median (Jack Doherty 8.4/day, KSI 3.1/day, Linus 1.3/day vs median 1.7). Keep G02's cap on 3 in a row, but do not mark the angle as a loser; philosophy/self-help (Osho) is the weaker bet (1 sample).",
+   "evidence": "10 Dec pull: Jack Doherty 82/10 d WIN, KSI 18/6 d WIN (young), Linus 10/8 d mid; Osho on the Ego 6/21 d LOSE. Corrects the 8 Dec read behind G02",
+   "source": "performance",
+   "from": "Stormi gate",
+   "added": "2026-12-11 20:09 UTC",
+   "ref": "stormi-gate:G11"
+  },
+  {
+   "id": "H12",
+   "channels": [
+    "all"
+   ],
+   "area": "packaging",
+   "rule": "A topic that wins as a Short wins as a long too, and vice versa: when a Short is in a channel's top 3, make or push the long on the same topic within days.",
+   "evidence": "anime 11 Dec: Shorts Tanjiro Demon King 1,344 / Sarada Mangekyo 852 were also the top 2 anime longs (150, 146 views)",
+   "source": "performance",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H13",
+   "channels": [
+    "all"
+   ],
+   "area": "packaging",
+   "rule": "On a young channel, a fresh news event or upcoming release with a named company/person beats evergreen advice or old recaps.",
+   "evidence": "finance: outage 80, Nvidia crash 70, GTA 6 Take-Two 39 vs Rat Race/Retire/Terrifying Shift 0; dumdown: Doomsday trailer 293, Doctor Doom 116 vs Ironheart 5, Secret Invasion 1, Agatha 8 (pull 11 Dec)",
+   "source": "performance",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H14",
+   "channels": [
+    "all"
+   ],
+   "area": "packaging",
+   "rule": "'Entire history of X explained' titles flop; a question people search about ONE famous event works ('How did World War 1 start?').",
+   "evidence": "stormi: Rome entire history 5 views, Hitler early life 28 vs WW1 start 329, FZ1073 hijacking 361 (pull 11 Dec); stormi gate G08",
+   "source": "performance",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H15",
+   "channels": [
+    "all"
+   ],
+   "area": "audio",
+   "rule": "Any cloned voice (Stormi narrator, DumDown Spider-Man voice, freelance) must be generated from a DENOISED reference and scored with squim_score.py (PESQ ~3); never fix hiss later with EQ/compression/room tone (it makes PESQ worse).",
+   "evidence": "Gaza + Ethan Klein 'very noisy' (Pushpam 8 Dec); root cause noisy pushpam.wav ref PESQ 1.34; stormi G04, FEEDBACK L113",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H16",
+   "channels": [
+    "all"
+   ],
+   "area": "audio",
+   "rule": "Chatterbox swallows words in comma lists and some words ('stake', respelled names): whisper-check every take against the script and reword instead of respelling.",
+   "evidence": "Ethan Klein 'mocked' lost, 'stake' unsayable; Gaza 'Gah-zuh' became 'Gazo' (8 Dec)",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H17",
+   "channels": [
+    "all"
+   ],
+   "area": "animation",
+   "rule": "Seated characters really sit (hips on seat, feet on floor, chair not above knee height) for the whole shot; props are gripped, not glued on.",
+   "evidence": "Pushpam: Ethan Klein v12 + Gaza (8 Dec), DumDown Secret Invasion (21 Nov); checklist #98, stormi G05",
+   "source": "pushpam",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H18",
+   "channels": [
+    "all"
+   ],
+   "area": "animation",
+   "rule": "Characters must ACT the verb in the VO (a punch is a real animated punch); no slide-show stills; nothing over characters or shoved to frame edges.",
+   "evidence": "DumDown Agatha v1 'slide show' (15 Nov), The Marvels static (21 Nov); DumDown-NEXT-VIDEO-RULES-v1.md",
+   "source": "pushpam",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H19",
+   "channels": [
+    "finance",
+    "dumdown",
+    "stormi"
+   ],
+   "area": "script",
+   "rule": "Weave short character skits/jokes between narration beats; a pure narration explainer loses people. Check new scripts against the best past script before storyboard.",
+   "evidence": "Finance formula (Pushpam 14 Nov: Two Thursdays, Frozen Market); DumDown gags inside acts (22 Nov)",
+   "source": "pushpam",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H20",
+   "channels": [
+    "all"
+   ],
+   "area": "script",
+   "rule": "Shorts: first line must make sense with zero context (no 'And then', 'Meanwhile'), shock line in second 1, subject face in 3 s, 20-45 s, no long-video intro line as the ending.",
+   "evidence": "anime gate 6 Dec: 28 of 29 Shorts drafted for these misses; Stormi shorts rules",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "H21",
+   "channels": [
+    "all"
+   ],
+   "area": "process",
+   "rule": "When two video threads book at the same time, one shifts the queue first and the other waits, then shifts again; never both edit the calendar at once.",
+   "evidence": "Gaza + Ethan Klein bookings 8 Dec",
+   "source": "thread",
+   "from": "",
+   "added": "2026-12-11 20:09 UTC"
+  }
+ ],
+ "upgrades": [
+  {
+   "id": "U01",
+   "target": "system/qa/qa_lean.py",
+   "change": "Run tools/audio-listen/squim_score.py on the dry VO stem automatically and flag HIGH if PESQ < 2.5",
+   "why": "H-lesson cloned voice noise; Gaza/EK",
+   "status": "open",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "U02",
+   "target": "system/stormi-gate/stormi_gate.py",
+   "change": "Add --channel profiles (dumdown, finance) with their own personas and pass marks so every long-video channel runs the same viral simulation",
+   "why": "Pushpam 11 Dec: learn across threads; DumDown/Finance have no gate",
+   "status": "open",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "U03",
+   "target": "manga-comics-channel/00 Channel/QUALITY-GATE (gate json writer)",
+   "change": "Store title and youtube_id in every GATE_<ID>_vN.json so hub.py perf can match gate score to real views",
+   "why": "hub perf join found 0 anime matches 11 Dec",
+   "status": "open",
+   "added": "2026-12-11 20:09 UTC"
+  },
+  {
+   "id": "U04",
+   "target": "system/qa/groundcheck_2d.cjs",
+   "change": "Add a seat check for rig_v5 engines: seated figure hip y must equal chair seatY (y - 47.6*s) within 3 px",
+   "why": "seat pose lesson, checklist #98",
+   "status": "open",
+   "added": "2026-12-11 20:09 UTC"
+  }
+ ],
+ "perf": {
+  "stormi": {
+   "long": {
+    "at": "2026-12-11 20:09 UTC",
+    "judged": 23,
+    "median_vpd": 1.3,
+    "top": [
+     "Logan Paul Lost $100M by Refusing to Sell",
+     "He Owned the World's Silver Mountain. He Went Bankrupt 4 Times",
+     "The flydubai FZ1073 hijacking explained: how a co-pilot turned on his own flight at 34,000 feet."
+    ],
+    "bottom": [
+     "Cut This Cable and 99% of the Internet Reroutes",
+     "Why Thomas Edison Tried to Destroy Nikola Tesla",
+     "The entire history of Rome explained, from the founding in 753 BC to the fall of Constantinople in 1453."
+    ]
+   }
+  },
+  "anime": {
+   "long": {
+    "at": "2026-12-11 20:09 UTC",
+    "judged": 9,
+    "median_vpd": 2.2,
+    "top": [
+     "¡ASÍ TERMINA DEMON SLAYER! Tanjiro se CONVIERTE en el REY DEMONIO | Historia Completa del Manga",
+     "El verdadero poder del Mangekyo de Sarada",
+     "El golpe de Imu que sentenció a Elbaph | One Piece 1198"
+    ],
+    "bottom": [
+     "¡LUFFY MONO ATACA A DORRY Y BROGY! Y la CARTA de Lili revela a NEFERTARI | One Piece 1199",
+     "¡JULIUS NUNCA EXISTIÓ! Toda la HISTORIA de Black Clover EXPLICADA | Parte 2 (Cap. 151-334)",
+     "ONE PIECE 1201 | ¡GUNKO NO ES DRAGÓN CELESTIAL! El secreto de SHURI e IMU"
+    ]
+   },
+   "short": {
+    "at": "2026-12-11 20:09 UTC",
+    "judged": 48,
+    "median_vpd": 6.35,
+    "top": [
+     "¡TANJIRO se convierte en el REY DEMONIO! 😱 El final de Demon Slayer #shorts",
+     "¡SARADA despierta su MANGEKYO y es BRUTAL! 🔥 Boruto Two Blue Vortex #shorts",
+     "\"MASÁCRALO\" 😨 La orden más OSCURA de Boruto Two Blue Vortex #shorts"
+    ],
+    "bottom": [
+     "GTA 6 mein bhi MEHNGAI 😭 Fast travel $100 #shorts",
+     "PUBG player GTA 6 mein bhi LOOT nahi chhodta 😂 #shorts",
+     "What if you could see one minute ahead? #Shorts"
+    ]
+   }
+  },
+  "finance": {
+   "long": {
+    "at": "2026-12-11 20:09 UTC",
+    "judged": 13,
+    "median_vpd": 0.1,
+    "top": [
+     "Why did Outlook, US flights and Workday payroll all go down in the same 48 hours? The Microsoft outage, the FAA ground stop and the Workday outage explained.",
+     "Why did Nvidia stock crash? Nvidia lost $400 billion in one morning, and a week later Jensen Huang stepped down as CEO.",
+     "How much money will GTA 6 make, and what happens to Take-Two stock? GTA 6 could cost the US economy a billion dollars in sick days."
+    ],
+    "bottom": [
+     "Most Terrifying Financial Shift in the World Right Now",
+     "This Time the Stock Market Crash Hits Everything",
+     "Escaping the Rat Race: What School Failed to Teach You About Money"
+    ]
+   }
+  },
+  "dumdown": {
+   "long": {
+    "at": "2026-12-11 20:09 UTC",
+    "judged": 12,
+    "median_vpd": 3.75,
+    "top": [
+     "Dumbing Down ENTIRE Doomsday Trailer (All Secrets)",
+     "Doctor Doom's Entire Life Explained (Funny Recap)",
+     "Dumbing Down ENTIRE Loki: Season 1 & 2 (Animated Breakdown)"
+    ],
+    "bottom": [
+     "Dumbing Down Agatha All Along For You (Agatha All Along Explained)",
+     "Secret Invasion But It Makes Sense Now (Funny Recap)",
+     "Dumbing Down ENTIRE Ironheart (Animated Breakdown)"
+    ]
+   },
+   "short": {
+    "at": "2026-12-11 20:09 UTC",
+    "judged": 1,
+    "median_vpd": 0.1,
+    "top": [
+     "Deleted video"
+    ],
+    "bottom": [
+     "Deleted video"
+    ]
+   }
+  }
+ }
+}

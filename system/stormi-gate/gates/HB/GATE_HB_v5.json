@@ -1,0 +1,42 @@
+{
+ "id": "HB",
+ "version": 5,
+ "at": "2026-12-11T19:39:40.346283+00:00",
+ "title": "Spain's Most Inbred King Died at 38. Britain Got Gibraltar.",
+ "youtube_id": null,
+ "score": 7.41,
+ "raw_score": 7.41,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.0,
+  "hook": 1.78,
+  "retention": 1.34,
+  "engagement": 0.82,
+  "topic": 1.05,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "retention"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Make the thumbnail exist and test it; '0.254 = BROTHER + SISTER' is 4+ words and the number is meaningless at feed size: use 'BROTHER + SISTER' on the jaw face",
+  "Cut acts 2-3 (Joanna, Philip II, dispensations) by ~40%; these are the dead stretches where casual/teen viewers leave",
+  "Move the silver-fleet/empire money stake up to act 1 for the business persona",
+  "Label the inbreeding->illness link as the scientists' best estimate (skeptic persona)",
+  "Title differentiation vs 1M+ competitors: lead harder on Gibraltar payoff (e.g. 'Why Britain Owns Gibraltar: Spain's Most Inbred King')"
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/HB/sim_HB_v6.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

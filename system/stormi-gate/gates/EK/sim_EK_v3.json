@@ -1,0 +1,170 @@
+{
+ "id": "EK",
+ "version": 3,
+ "format": "long",
+ "title": "Ethan Klein Broke 5 of His Own 6 Cheating Rules",
+ "thumb": "launch/EK_Thumbnail_v4.jpg",
+ "script": "01 Script/EK_script_v4.md",
+ "duration_s": 390.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 47,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 74.5,
+   "colour_spread": 73.5,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 866,
+   "first_sentence_words": 12,
+   "first_sentence": "[6.4] In November, Ethan Klein admitted to cheating on his wife, Hila.",
+   "questions": 1,
+   "wpm": 133.0,
+   "ok": false
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": false,
+  "listen_score": 0,
+  "listen_no_high": false,
+  "feedback_lessons_checked": false,
+  "editorial_ok": false,
+  "end_screen_clean_5s": false,
+  "loudness_ok": false
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "H3's Hila Klein Speaks Out for First Time Since Revealing Ethan's Betrayal",
+    "channel": "Entertainment Tonight",
+    "views": 400000,
+    "views_verified": false,
+    "note": "unverified estimate; YouTube page blocked, title/channel verified via oEmbed (DxvQ12HcD60)"
+   },
+   {
+    "title": "Hila Klein DESTROYS Ethan's Lies With SHOCKING Affair Details!",
+    "channel": "Mask Off with Def Noodles",
+    "views": 250000,
+    "views_verified": false,
+    "note": "unverified estimate; title/channel verified via oEmbed (l2DDiZmKJXI)"
+   },
+   {
+    "title": "Ethan Klein's Cheating Scandal Keeps Getting Worse...",
+    "channel": "ByteHound",
+    "views": 150000,
+    "views_verified": false,
+    "note": "unverified estimate; title/channel verified via oEmbed (4F8c2my68tI)"
+   }
+  ],
+  "our_rank": 3,
+  "note": "Competitors carried over from v2 (title/channel verified via oEmbed earlier; view counts are unverified estimates, not re-searched today). v4 thumb is better than v3: Hila now present (frowning, right), 6-box checklist reads at 160 px, 'BROKE 5 OF 6' is the clearest hook in the set. Still 3/4: the cartoon man does not read as Ethan Klein (no full beard, no H3 cues), the 'ETHAN KLEIN' tag does the identification work alone, and competitors show real faces and tears. Beats ByteHound only."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.25,
+   "finish": 0.12,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "1:00",
+   "why": "Knows the drama vaguely; hook is decent but rules list from 0:50 is talk-heavy and the fair-use court detour (~2:55-3:50) loses him."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.01,
+   "hold30": 0.5,
+   "half": 0.3,
+   "finish": 0.2,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "0:40",
+   "why": "YouTuber gossip is not his lane; the fair-use ruling is the only 'fact he did not know'."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.45,
+   "half": 0.18,
+   "finish": 0.08,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:25",
+   "why": "Knows H3 well but has already seen Def Noodles etc.; no laugh/shock every 20 s, 7 weeks late."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.65,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.08,
+   "share": 0.005,
+   "leaves_at": "5:30",
+   "why": "Stays for the rule tally; will comment that the 'rule kept' verdict is shaky (he swiped at his crew = not fully accepting criticism) and that 'six days later' now follows the fair-use ruling, not 7 Oct."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.015,
+   "hold30": 0.5,
+   "half": 0.3,
+   "finish": 0.18,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "3:00",
+   "why": "Wants the money trail; the lawsuit and ownership/divorce beats are thin, no numbers ($ value of H3, settlement)."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.7,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.08,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "4:00",
+   "why": "Third YouTuber-downfall/hypocrisy in a row (LTT, KSI, Logan Paul); same cartoon set and mic visuals."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 1,
+  "open_loops": 4,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": true,
+  "note": "At 133 wpm: hook 0:00-0:30 (good, 'seven weeks earlier' line is a strong cold open); Hila brand 0:30-0:48; rules 1-6 ~0:48-2:55; fair-use + streamer lawsuit ~2:55-3:50 (about 55 s with no cheating rule: still the dead stretch, now mid-video instead of early); affair 3:50-5:00; apology/broken rules 5 and 6 ~5:00-5:30; kept rule 5:30; opinion + CTA to 6:30. Open loops: which rule kept (0:25->5:30), who paid (0:25->6:00), 'remember this one' rule 4 (1:30->5:30), 'remember that ruling' (3:10->3:45). No qa_lean shot sheets found in the project folder; max_visual_gap_s is an estimate. Continuity bug: [5.01] 'Six days later' now follows the summer-2026 ruling instead of the 7 Oct rule-6 beat, so it reads as six days after the ruling."
+ },
+ "topic": {
+  "demand_0_10": 4,
+  "evidence": "Peak 22-24 Oct 2026 (Hila post, crew statement, hiatus); bumps on divorce filing (late Oct, TMZ) and 24 Nov apology. Feed saturated with reaction videos (ET, Def Noodles, ByteHound, many smaller). By 8 Dec, ~2 weeks after the last news bump and no new hook. Low UK awareness of Ethan Klein vs KSI/Logan. Google Trends UK and last-30-day competitor views not checked today (no access) - v2 estimates reused. Dropped from 5 to 4 for decay.",
+  "same_angle_last2_under_median": true
+ },
+ "lessons": {
+  "G01": true,
+  "G02": false,
+  "G03": true,
+  "G04": null,
+  "G05": null,
+  "G06": null
+ },
+ "fixes_needed": [
+  "1. Fix the timeline bug: move the fair-use/streamer-lawsuit block (2.00-4.01) to before rule 1 as a 20 s aside, or after the affair, so [5.01] 'Six days later' directly follows rule 6 on 7 Oct (or say 'Six days after that show, on 13 October'). Cut the block to <=25 s - it is the dead stretch.",
+  "2. Rework the 'one rule kept' verdict: rule 4 = accept criticism fully AND talk openly, but his apology swiped at the crew and said 'the rest will come in time'. Either pick a rule he plainly kept (e.g. he did not blame Hila) and define it that way when it is set, or say 'half-kept'. A skeptic will tear the current call apart and the title rests on it.",
+  "3. G02 angle: 3rd YouTuber-downfall in a row with the last 2 under median. Either reposition (lead with the fair-use irony / 'Mr Fair Use' lawsuit as the money story with numbers) or ship knowingly as DRAFT; add numbers for the business persona (H3 size, ownership share).",
+  "4. Thumbnail likeness: give Ethan his full beard and an H3 cue so he reads without the tag; make Hila's reaction stronger (tears/hurt) - current frown is mild.",
+  "5. Retention: add a visual/laugh beat every ~20 s in the rules section (on-air quote cards with dates, a running 6-box scorecard that ticks live), and hold the green tick reveal until 5:30 - the thumbnail already gives away that one rule survived, so tease WHICH one."
+ ],
+ "lessons_note": "G01 met (named person + '5 of 6' count). G02 NOT met: last two in the YouTuber downfall/hypocrisy lane (LTT 8, KSI 14) are under the 28 median, so this is the 3rd in a row -> DRAFT. G03 met (6:30). G04-G06 are craft/audio checks the panel cannot verify from script+thumb; left null for the video thread's QA evidence."
+}

@@ -1,0 +1,170 @@
+{
+ "id": "SD",
+ "version": 4,
+ "format": "short",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "thumb": "/tmp/sd/thumb/speed-dial_thumb_v1.jpg",
+ "script": "/tmp/sd/script.txt",
+ "duration_s": 69.4,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 49,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 75.2,
+   "colour_spread": 77.5,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 194,
+   "first_sentence_words": 7,
+   "first_sentence": "Every window on my street just exploded.",
+   "questions": 1,
+   "wpm": 168.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 7,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "final render v2/v3. 1 fps watch clean after fixes (label/logo, text over heads, piggyback overlap fixed). Listen check 3 passes on mix v6: overall 7/7/(mix 8), no HIGH; remaining notes are clone-voice artefacts. -14.1 LUFS, peak -2.4 dBFS."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What it looks like to travel around the Earth at the speed of light (simulation)",
+    "channel": "Airplane Mode",
+    "views": 25000000
+   },
+   {
+    "title": "Usain Bolt vs Cheetah vs Average Person - 100m race 3D simulation",
+    "channel": "Reigarw Comparisons",
+    "views": 16000000
+   },
+   {
+    "title": "What Mach 10 looks like (simulation)",
+    "channel": "Airplane Mode",
+    "views": 1700000
+   }
+  ],
+  "our_rank": 4,
+  "note": "Competitors reused from sim_SD_v3 (researched today, press-reported counts, no true UK feed). Final thumb is a real step up from the mock: rendered 3D street, flying glass, '343 m/s FASTER THAN SOUND' reads at shelf size, 'BOLT: 12.4 m/s' tag ties to the title, dial moved to the belt. Still rank 4: face is only a mild 'oh' (not extreme), Mia is hidden behind his head, no visible shock cone or cracked windows at the focal point, and the toy look sells less spectacle than real-scale sims. Title's 'beat' is still a thin 13 vs 12.4."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.5,
+   "half": 0.42,
+   "finish": 0.32,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:07",
+   "why": "Cold open in the render is weaker than the script: 0:00 is an empty hazy street, glass shards are small, and Kai appears at 0:03 with a worried face, not a proud 'that boom was me'. Then 0:05-0:11 is a static front shot explaining the dial at 0.0. Those who stay get Bolt at 0:13 and the shock-wave rings at 0:24. No money, no drama."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.42,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:50",
+   "why": "Real numbers labelled on screen every few seconds (Bolt 12.4, cheetah 29, 343, Concorde ~600, escape 11,200, 1,140 G, 9 G) and the burn-up caveat is now shown. Hypersonic heating and the G fact are the only new things to him; blocky kid styling still reads as children's content."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.08,
+   "hold30": 0.62,
+   "half": 0.55,
+   "finish": 0.47,
+   "like": 0.08,
+   "comment": 0.05,
+   "share": 0.03,
+   "leaves_at": "0:53",
+   "why": "Best fit: shock rings 0:24-0:31, Concorde overhead 0:32, red-hot jacket 0:39, dial close-up at 11,190 with a darkening sky 0:48-0:51. Dips at 0:52-0:59: the same running shot for 6 s with a dark-faced Kai while the G maths is read. Sharper 'Stop at 343 or go for 11,200?' card gives him something to comment."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.5,
+   "finish": 0.47,
+   "like": 0.02,
+   "comment": 0.08,
+   "share": 0.0,
+   "leaves_at": "0:60",
+   "why": "Numbers check out and the 'Real life: you'd burn up long before this' label plus Mia riding on his back close the v3 holes. Remaining comments: the burn-up label is tiny and only on 0:39-0:41; 'spun it down fast' from 11,190 m/s is still lethal G unless it takes minutes; 1,140 G vs VO 'over a thousand' is fine."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.3,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.0,
+   "share": 0.0,
+   "leaves_at": "0:08",
+   "why": "No money, company or winner. Sees the blocky kid and a static dial explanation at 0:05 and swipes; Concorde (the only adult hook) arrives at 0:32."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:30",
+   "why": "Dial moved from chest to belt and the street/shock-wave visuals are new, so it no longer reads as the compound-interest twins template. Still a number-counter-on-the-body device two Shorts running; mild fatigue, not a swipe trigger."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 7,
+  "payoff_at_end": true,
+  "note": "Loops: how was the boom me (0:03), where does the dial stop (0:08), Mia's 11,200 warning (~0:44), how to stop without being crushed (~0:52). The v3 343 gap is fixed (shock rings change every second 0:24-0:31). Longest gaps now: 0:05-0:11 static front shot of Kai with only the dial digits changing (~7 s), and 0:52-0:56 the same dark running shot before the 1,140 G label appears at 0:57 (~5 s). Payoff: dial close-up 11,180 to 11,190 with darkening sky, the 1,140 G vs 9 G fact, fast spin-down and a concrete choice question. End screen 0:66-0:68 is clean."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Reused from sim_SD_v3 (researched today): speed what-if sims are evergreen and huge (Airplane Mode speed of light ~25M, Mach 10 ~1.7M, Mach 50 ~2M; Reigarw Bolt vs cheetah ~16M; RED SIDE Mach 100 covered by UNILAD/Supercar Blondie Aug 2025). Press-reported totals, not last-30-day counts; Google Trends UK not checked; no news hook. Saturated, teen-skewed, off our proven UK adult creator-drama/money audience.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Cold open (0:00-0:03): frame 0 is an empty hazy street and the shards are small. Open on Kai already in frame with a shock ring bursting and big shattering shop windows behind him. On 'That boom was me' give him a proud or shocked grin, not the worried face.",
+  "0:05-0:11 static front shot: cut to a dial close-up as the digits tick 0.0 > 0.7 > 1.5, or start him walking by 0:07. This is the casual/business swipe point.",
+  "0:52-0:56: same dark running shot for 5 s and Kai's face reads almost black (looks like a different character). Light the face, and bring the '1,140 G' label in on 'Stopping' (0:55), or cut to a G-meter shooting up.",
+  "Thumbnail: make the face extreme (eyes and mouth wide, hair blown back), show Mia's face screaming over his shoulder, and put a visible shock cone or cracked window right behind his head. The current mild 'oh' keeps it at rank 4.",
+  "Make the 'Real life: you'd burn up long before this' label bigger (it is tiny at phone size) so the skeptic's top comment is not a correction. Consider 'spun it down over a few minutes' so the safe-stop claim holds."
+ ],
+ "lessons_note": "G01 met (Usain Bolt + 343 m/s). G02 met: no last-2 Shorts under-median data, and the dial now sits on the belt, not the chest. G03/G08/G11 n/a to a Short -> met. G04 and G06 cannot be judged from frames/script: marked met ON CONDITION the maker's hard_checks confirm denoised-ref VC and listen_score 9+; if not, they flip to false. G05 met: no seated character in any frame. G07 met (real speeds labelled on screen). G09 n/a. G10 met (one first-person protagonist, physical escalating stake)."
+}

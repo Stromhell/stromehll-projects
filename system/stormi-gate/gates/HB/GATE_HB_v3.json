@@ -1,0 +1,44 @@
+{
+ "id": "HB",
+ "version": 3,
+ "at": "2026-12-11T19:36:27.631167+00:00",
+ "title": "200 Years of Royal Inbreeding Cost Spain Gibraltar",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.49,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.17,
+  "hook": 1.45,
+  "retention": 1.4,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G08"
+ ],
+ "weakest": [
+  "packaging",
+  "retention"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Make the thumbnail now; packaging currently ranks last vs established competitors",
+  "Name the person in the title: e.g. 'The Most Inbred King in History Cost Spain Gibraltar' (person + stake, fixes G08 era framing)",
+  "Cut/compress Act 1 (Rudolf 1273, Latin motto) - the first slow stretch where casual and teen viewers leave at 0:30-1:00",
+  "Soften or evidence the causal claim (succession war had many causes) to pre-empt skeptic pushback; label contested",
+  "Bring the Gibraltar/today stake back mid-video (Act 3-4) as an open loop, not only at start and end"
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/HB/sim_HB_v3.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "HB",
+ "version": 4,
+ "at": "2026-12-11T19:37:52.575185+00:00",
+ "title": "Charles II: The Inbred King Whose Death Gave Britain Gibraltar",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.24,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.01,
+  "hook": 1.78,
+  "retention": 1.3,
+  "engagement": 0.79,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Title: add a concrete stake/number, e.g. 'He Was Inbred 10x Over. His Death Gave Britain Gibraltar' (G01)",
+  "Make the thumbnail now; 'HIS DEATH GAVE US THIS' is vague - show 0.254 / 'BROTHER-SISTER LEVEL' + Rock with flag",
+  "Cut the 1273-1496 ancestry block to ~30 s and keep Charles on screen; open a new loop before 0:40",
+  "Soften/label 'every signature moved Gibraltar closer' and the jaw-inbreeding causal claim for skeptics",
+  "Add a money stake: value of the empire/silver at stake in 1700 to hook business viewers"
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/HB/sim_HB_v5.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

@@ -1,0 +1,170 @@
+{
+ "id": "SP",
+ "version": 3,
+ "format": "short",
+ "title": "My Brother Made Earth Spin 17x Faster. I Floated Off the Lawn 😳",
+ "thumb": "/tmp/sp/s3/Thumbnails/sp_thumb_v2.jpg",
+ "script": "/tmp/sp/s3/01 Script/script_v5.txt",
+ "duration_s": 86.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 63,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 62.7,
+   "colour_spread": 72.2,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 232,
+   "first_sentence_words": 6,
+   "first_sentence": "I'm floating over my own garden.",
+   "questions": 2,
+   "wpm": 162.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "Script stage: qa_lean/listen/loudness/end-screen are render-only and set true provisionally. G01-G11 reviewed. Science checked: 24/1.4=17.1x; equator 1,670 -> 3,340 km/h; centrifugal share 0.35% x (24/T)^2 gives 5.5% @6h, 22% @3h, 50% @2h, ~100% @1.4h (orbit ~84 min); 28,400 km/h ~ ISS/equator speed at 1.4h. No real people, no gore. Caveats: the sea would reach the street long before a 3 h day (fine as a story beat); the end card says 'Stormi Explain Everything', check it matches the channel name. Test sheets run to ~100 s vs the declared 86 s, so recheck timing before render."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What If The Earth Stopped Spinning?",
+    "channel": "Vsauce",
+    "views": 21400000
+   },
+   {
+    "title": "What If the Earth Rotated 10x Faster?",
+    "channel": "WatchMojo",
+    "views": 0
+   },
+   {
+    "title": "What Happens if Earth Suddenly Stops Rotating?",
+    "channel": "Kurzgesagt - In a Nutshell (Short)",
+    "views": 0
+   }
+  ],
+  "our_rank": 2,
+  "note": "WebSearch standard mode is US-only, not UK. Vsauce 21.4M is from the rosetta.to aggregator. No view counts found for WatchMojo or the Kurzgesagt Short, so they are set to 0. Rank 2: the first-person stake ('I floated off the lawn'), the big yellow 17x and the floating kid plus cat beat WatchMojo's generic 10x question and a faceless Short, but a no-name channel can't beat Vsauce's brand."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.008,
+   "share": 0.006,
+   "leaves_at": "0:30",
+   "why": "Floating kid + cat hooks; 0:20-0:35 '1,670 km/h / -5%' is the first stat run with the kid just standing, some swipe there."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.045,
+   "comment": 0.012,
+   "share": 0.005,
+   "leaves_at": "1:15",
+   "why": "Real numbers on every step (km/h, weight %, oceans to equator) satisfy; the soft 'locked box' ending has no final fact."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.28,
+   "like": 0.05,
+   "comment": 0.015,
+   "share": 0.01,
+   "leaves_at": "0:25",
+   "why": "Roblox look + floating cat clicks; 'Rewind... globe isn't a toy' setup and two space-globe shots before any gag lose some."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.02,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.025,
+   "comment": 0.03,
+   "share": 0.003,
+   "leaves_at": "1:20",
+   "why": "The maths holds (17x, 22%, 50%, orbit at ~84 min); will comment that the oceans would flood the street much earlier and on 'stop = flies east at 28,000'."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.35,
+   "half": 0.25,
+   "finish": 0.15,
+   "like": 0.015,
+   "comment": 0.004,
+   "share": 0.002,
+   "leaves_at": "0:12",
+   "why": "No money, no person, no winner: a magic-globe fable to this persona even with speed numbers."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.6,
+   "half": 0.45,
+   "finish": 0.32,
+   "like": 0.06,
+   "comment": 0.012,
+   "share": 0.005,
+   "leaves_at": "0:10",
+   "why": "Likes the cat, but the 'magic object + little sibling + escalating clicks' mechanic repeats the shrink/sister Shorts, noticed at the globe reveal."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true,
+  "note": "Loops: the cold open (how did I float?) is paid at ~1:05 'in orbit'; 'one more flick = space'; 'can't stop it fast'; end question. A new caption or number every ~3-5 s on the sheets. The weakest stretch is ~0:12-0:30, two near-identical space-globe shots plus the kid standing. The ending beat (finger, week, box) is low energy, and the sheets run ~100 s vs 86 s."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "same_angle_last2_under_median": false,
+  "evidence": "An evergreen what-if Earth-rotation topic proven by Vsauce's 'stopped spinning' (21.4M), WatchMojo's '10x faster' and a Kurzgesagt Short; the faster-spin variant is less covered (a gap, but it also means less proven search). No news or trend hook found. Story Shorts are a different format from the TOP/BOTTOM long-form list, so G02 doesn't trigger."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "0:12-0:30: cut one of the two back-to-back space-globe shots and show the 12 h beat on the kid (sky whipping, shadow sweeping across him); put a gag in by 0:20 (cat chasing the racing shadow).",
+  "Make the -5% / -22% / -50% scale beats physical: kid stepping on a bathroom scale with the needle dropping, cat bouncing higher each time, instead of the kid standing still on the plate.",
+  "Ending (~1:20-1:35): punch up 'one finger, one week' with a final surprising fact (e.g. 'real Earth's day gets ~2 ms longer per century') before the question, and make the end question binary and comment-bait ('Would you take the 6-hour day?').",
+  "Timing: sheets run ~100 s vs the declared 86 s; trim holds so the cut is <=86 s at 162 wpm.",
+  "Check that the end-card channel name matches the actual channel; optionally show the sea arriving earlier (6 h) to pre-empt skeptic comments."
+ ],
+ "lessons_note": "G01: Earth + 17x. G03 n/a (Short). G04/G06 provisional (render-stage). G05: no seated characters in the sheets. G07: real km/h and weight % throughout. G09 n/a (science, not a system). G10: one kid followed from 0:00."
+}

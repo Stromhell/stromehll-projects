@@ -1,0 +1,173 @@
+{
+ "id": "DR",
+ "version": 2,
+ "format": "short",
+ "title": "My Dog Opened Door 5. A Teaspoon of It Weighs 1 Billion Tonnes",
+ "thumb": "/tmp/dr/out/Thumbnails/dr_thumb_v1.jpg",
+ "script": "/tmp/dr/script.txt",
+ "duration_s": 78.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 62,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 61.1,
+   "colour_spread": 65.3,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 194,
+   "first_sentence_words": 12,
+   "first_sentence": "Behind door number five, one teaspoon of ground weighs a billion tonnes.",
+   "questions": 1,
+   "wpm": 149.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "How heavy is a teaspoon of neutron star? (Erika Hamden)",
+    "channel": "Museum of Science, Boston",
+    "views": 0
+   },
+   {
+    "title": "Astronomy 101: Neutron Stars (teaspoon ~ a billion tons)",
+    "channel": "unknown (via Lifeboat blog)",
+    "views": 0
+   },
+   {
+    "title": "How high can you jump on other planets?",
+    "channel": "MetaBallStudios",
+    "views": 0
+   }
+  ],
+  "our_rank": 2
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.35,
+   "half": 0.27,
+   "finish": 0.18,
+   "like": 0.025,
+   "comment": 0.004,
+   "share": 0.003,
+   "leaves_at": "0:20",
+   "why": "The billion-tonne hook stops the thumb, but the flashback to door one at 0:08 drops the tension; there is no money or drama."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.05,
+   "hold30": 0.45,
+   "half": 0.35,
+   "finish": 0.24,
+   "like": 0.03,
+   "comment": 0.006,
+   "share": 0.003,
+   "leaves_at": "0:35",
+   "why": "Mars spit-boils and Titan flight are facts they half know; the neutron-star payoff is a single line with no comparison."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.08,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.28,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.008,
+   "leaves_at": "0:45",
+   "why": "Blocky look, a flying dog and the dog opening the door land; Jupiter (0:52-0:62) is a slow, dark stretch."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.04,
+   "hold30": 0.4,
+   "half": 0.3,
+   "finish": 0.2,
+   "like": 0.012,
+   "comment": 0.02,
+   "share": 0.002,
+   "leaves_at": "0:30",
+   "why": "Says '-179' with no unit; you cannot 'step' onto a neutron star (you would be torn apart from far away), and an open door would wreck the house; comments to correct it."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.22,
+   "half": 0.14,
+   "finish": 0.08,
+   "like": 0.008,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:06",
+   "why": "No person, money or winner; the number hooks for a second, then it is a kids' story."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.012,
+   "share": 0.005,
+   "leaves_at": "0:50",
+   "why": "Third escalating 'worlds tour' in a row after Shrink and Speed Dial; the numbers-climb shape feels like a reskin, but the cliffhanger ending is new."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Evergreen space-facts topic: neutron-star teaspoon and planet-jump videos exist (Museum of Science, Astronomy 101, MetaBallStudios), but no view counts were found, there is no news hook, and Trends was not checked. Our channel's TOP list is money and drama, not space.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Hook visual: the static '1 TEASPOON' card holds for 0-8 s. Show the dog's paw on the handle, the door cracking and light spilling out by 0:02, then cut to the 'Every door...' flashback.",
+  "Titan VO: say 'minus one hundred seventy-nine degrees Celsius'; the unit is missing in the VO. Add '1.5 times Earth's air, one seventh of its gravity' on screen, so the flying claim has its numbers.",
+  "Neutron star physics: you cannot 'step' onto one; gravity about 100 billion times Earth's would stretch and crush you long before. Change to 'Get anywhere near it and gravity would squash me flatter than an atom.' Add a comparison: 'a teaspoon weighs more than every car on Earth' (or Mount Everest).",
+  "Neutron-star frame at 1:08 is a blurry white-out: replace it with a clear squash gag (suit flattened to a sticker) so the payoff reads.",
+  "Jupiter beat (0:52-1:02): add action, such as Biscuit pinned flat by 2.5x gravity, or the kid sinking into the clouds; right now it is about 10 s of orange haze.",
+  "Mars: say 'less than one percent of Earth's air' in the VO, and keep the 0.6% card; spit boiling at body temperature is correct.",
+  "Ending: the kid shuts door 5 but Biscuit reopens it; one line acknowledging the danger (the house starts tilting toward the door) would make it a real sting rather than a cut.",
+  "Angle fatigue: this is the 3rd escalating 'tour of worlds' Short in a row (Shrink, Speed Dial, Doors). Plan the next one with a different shape, such as a single-incident story."
+ ],
+ "hard_checks_note": "script stage: qa_lean_clean, listen_score (placeholder 9), listen_no_high, end_screen_clean_5s, loudness_ok are render-only and set true/9 provisionally; must be re-checked on render. editorial_ok judged on script (no real people, no gore); science nits in fixes.",
+ "feed_test_note": "One standard WebSearch (US-only, not a UK YouTube search) found neutron-star-teaspoon explainers mostly as articles; no view counts, so views 0 (unknown). The planet-jump competitor is carried from v1. Ranked 2: the thumbnail is strong (DON'T OPEN DOOR 5 in yellow, plus a 1 TEASPOON = 1 BILLION TONNES badge, high contrast) but it repeats the title's number word for word, and the kid-plus-dog look reads as children's content next to real-space thumbnails.",
+ "structure_note": "Loops: what is behind door 5 (opened at 0:00, paid at 1:08), and the dog opening it (paid at 1:15 with BISCUIT!). The longest visual gap is 0-8 s: the same '1 TEASPOON' card holds across three frames of the hook, which is a static open on a Short. Jupiter (0:52-1:02) runs about 10 s of orange clouds with weak action. The 1:08 neutron-star frame is a blurry white-out; the payoff visual needs a clear image of the squash. The end is a cliffhanger rather than a resolution; acceptable.",
+ "lessons_note": "G01 true: a concrete number (1 billion tonnes) and a known thing (a teaspoon, a dog); weak on 'UK viewers know', since there is no named person. G02 true provisionally: the last two story Shorts scored 7.94 and 8.03 at the gate, with no view data below the median, but this is the 3rd escalating-tour structure in a row (flagged). G03, G08, G09, G11: not applicable to a Short, so marked met. G04-G06: render-stage, marked true provisionally. G07 true: real gravity, pressure, temperature and density numbers. G10 true: one kid plus dog on a physical journey."
+}

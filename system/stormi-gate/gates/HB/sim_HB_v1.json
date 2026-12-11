@@ -1,0 +1,169 @@
+{
+ "id": "HB",
+ "version": 1,
+ "format": "long",
+ "title": "The Inbred King Who Gave Britain Gibraltar",
+ "thumb": null,
+ "script": "/mnt/project-files/2d-history/habsburg-gibraltar/01 Script/HB_script_v1.md",
+ "duration_s": 510.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 42,
+   "has_number": false,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 1230,
+   "first_sentence_words": 12,
+   "first_sentence": "Protagonist: Charles II of Spain (the viewer follows him from line 1).",
+   "questions": 3,
+   "wpm": 145.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage"
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "How King Charles II's Health Problems Plunged Europe Into War",
+    "channel": "Weird History",
+    "views": 872000
+   },
+   {
+    "title": "Charles II of Spain: The Most Inbred Monarch in History (approx.)",
+    "channel": "Biographics",
+    "views": 3000000
+   },
+   {
+    "title": "The Habsburg Jaw / Inbreeding of the Habsburgs (approx.)",
+    "channel": "Fern / Wendover-style doc channel (approx.)",
+    "views": 2000000
+   }
+  ],
+  "our_rank": 4,
+  "note": "Only Weird History count verified via search (aggregator snapshot); others approximate from memory. No thumbnail exists; concept judged."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.22,
+   "finish": 0.1,
+   "like": 0.03,
+   "comment": 0.005,
+   "share": 0.005,
+   "leaves_at": "1:30",
+   "why": "Gibraltar hook is decent but Act 1 jumps to a Swiss castle 1,000 years ago; slow medieval bit loses them."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.09,
+   "hold30": 0.8,
+   "half": 0.55,
+   "finish": 0.38,
+   "like": 0.08,
+   "comment": 0.02,
+   "share": 0.015,
+   "leaves_at": "4:30",
+   "why": "Seen Habsburg jaw videos many times; Gibraltar link is the only new angle and it is held back to the last minute."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.02,
+   "hold30": 0.35,
+   "half": 0.1,
+   "finish": 0.04,
+   "like": 0.02,
+   "comment": 0.005,
+   "share": 0.005,
+   "leaves_at": "0:40",
+   "why": "Gibraltar means nothing to them; no laugh/shock every 20 s after the cold open."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.06,
+   "hold30": 0.75,
+   "half": 0.5,
+   "finish": 0.35,
+   "like": 0.05,
+   "comment": 0.06,
+   "share": 0.01,
+   "leaves_at": "5:00",
+   "why": "Title overclaims: Charles didn't 'give' Gibraltar, the war and Utrecht did; will comment on that and on Joanna 'mad' and exorcism framing."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.4,
+   "half": 0.15,
+   "finish": 0.07,
+   "like": 0.02,
+   "comment": 0.005,
+   "share": 0.003,
+   "leaves_at": "1:00",
+   "why": "No money trail, no numbers on the inheritance or what Gibraltar is worth."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.07,
+   "hold30": 0.65,
+   "half": 0.35,
+   "finish": 0.2,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "2:30",
+   "why": "Not a repeat angle, but a whole-dynasty history like the Rome/Edison flops."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 3,
+  "open_loops": 2,
+  "max_visual_gap_s": 25,
+  "payoff_at_end": true,
+  "note": "Dead: Act 1 Rudolf/electors, Act 2 Joanna detour, Act 3.6-3.7 dispensations. Protagonist absent ~0:50-4:30. Script stage, no shot sheets."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Evergreen topic with million-view competitors (Weird History 872K+), so saturated; no news hook; channel history topics flop (Rome 5, Edison 2). Gibraltar adds a UK angle.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": false,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Title with concrete stake: e.g. 'His Parents Were Uncle and Niece. Britain Got Gibraltar' or 'The Most Inbred King Cost Spain an Empire (and Gibraltar)'; avoid the overclaim that he 'gave' it.",
+  "Make the thumbnail: Charles's jaw close-up + Blood Meter maxed at 0.25 + Gibraltar; 3 words max; test at 160 px.",
+  "Cut Act 1 (Rudolf/electors) to 2 lines and trim Joanna to 3 lines; keep Charles on screen and return to him every 60 s (G10).",
+  "Bring Gibraltar forward: foreshadow the 1704 landing mid-video and add numbers (empire size, Gibraltar today: 34,000 people, UK-Spain dispute) as a stake.",
+  "Add a shock/visual beat every 20-30 s in Acts 3-4 (autopsy legend, 50% infant deaths visualised) to stop dead stretches."
+ ],
+ "lessons_notes": "G01: known thing (Gibraltar) but no concrete number/stake. G10: named protagonist but script leaves Charles for ~4 min of dynasty overview. G04/G05/G06: script stage. G07/G09/G11 n/a, true."
+}

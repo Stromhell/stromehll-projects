@@ -1,0 +1,171 @@
+{
+ "id": "DR",
+ "version": 3,
+ "format": "short",
+ "title": "My Dog Opened Door 5. A Teaspoon of It Weighs 1 Billion Tonnes",
+ "thumb": "/tmp/dr/out/Thumbnails/dr_thumb_v2.jpg",
+ "script": "/tmp/dr/script.txt",
+ "duration_s": 88.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 62,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 61.1,
+   "colour_spread": 65.3,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 211,
+   "first_sentence_words": 12,
+   "first_sentence": "Behind door number five, one teaspoon of ground weighs a billion tonnes.",
+   "questions": 1,
+   "wpm": 144.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "hard_checks_note": "SCRIPT stage: render-only checks (qa_lean, listen 9, loudness, end screen, editorial) set provisionally true; must be re-verified on the render."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "How heavy is a teaspoon of neutron star?",
+    "channel": "Museum of Science, Boston",
+    "views": 0
+   },
+   {
+    "title": "Astronomy 101: Neutron Stars (teaspoon ~1 billion tons)",
+    "channel": "Lifeboat / Astronomy 101",
+    "views": 0
+   },
+   {
+    "title": "What If You Fell Into a Neutron Star? (genre staple)",
+    "channel": "What If / Kurzgesagt-style",
+    "views": 0
+   }
+  ],
+  "our_rank": 2,
+  "note": "Views unknown from web search (0). Our story frame + dog beats dry explainers on click; loses to big-channel what-if packaging."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:20",
+   "why": "Hook number lands, but 'Mum's rule' setup at 0:08-0:20 is slow and kiddish."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.03,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.42,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:45",
+   "why": "Real numbers (1/6 g, 0.6%, -179C) keep them; kid narrator and toy look feel aimed at children."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.55,
+   "half": 0.42,
+   "finish": 0.33,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "0:25",
+   "why": "Teaspoon punch-through and dog flying are good gags; Moon/Mars section has no laugh for ~15 s."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.65,
+   "half": 0.55,
+   "finish": 0.48,
+   "like": 0.04,
+   "comment": 0.05,
+   "share": 0.01,
+   "leaves_at": "0:70",
+   "why": "Science checks out (2e9 t vs ~5e8 t humans, 1e11 g, Titan 0.14 g); may nitpick 'spit boils' and teaspoon range 0.1-10 bn t."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.4,
+   "half": 0.25,
+   "finish": 0.18,
+   "like": 0.02,
+   "comment": 0.01,
+   "share": 0.0,
+   "leaves_at": "0:15",
+   "why": "No money, no person, no winner; pure science story."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.07,
+   "hold30": 0.7,
+   "half": 0.58,
+   "finish": 0.5,
+   "like": 0.08,
+   "comment": 0.03,
+   "share": 0.02,
+   "leaves_at": "0:55",
+   "why": "Third kid-narrator 'what if' Short in a row; same suit/house visuals as previous episodes."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": true,
+  "note": "Loops: door 5 (opened at 0:00, paid at 0:68-0:80) and Biscuit reopening it. Weakest: 0:08-0:20 rules setup; Jupiter 0:56-0:64 similar crouch frames. Ending hug not in sheets; reopened door is a cliffhanger not a payoff of 'my dog opened it'."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Neutron-star teaspoon is an evergreen Shorts fact (MoS Boston Short Nov 2025, many what-if videos); no current news spike. Competitor views unknown.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Cut 'Mum's rule' / Biscuit intro (0:08-0:20) to one line; go to door 1 by 0:10.",
+  "Pay off the cold open: show Biscuit with the teaspoon and the floor hole again at the end, plus the hug, before the question.",
+  "Thumbnail: sharpen/de-haze the kid and make Biscuit + the glowing spoon big; it is washed out and the dog is tiny.",
+  "Jupiter: vary shots (failed jump 'JUMP: 0 CM', flattened dog, dive) so 0:56-0:68 is not the same crouch.",
+  "Add one laugh in Moon/Mars stretch (dog bounce, rim dunk fail) for teens.",
+  "Trim to ~60-70 s; 88 s is long for a 211-word Short."
+ ],
+ "lessons_note": "G04/G05/G06 render-stage, provisionally true. G01 met by 'Door 5 / 1 billion tonnes' number stake (no famous name). G02: 3rd kid-science Short in a row, but subject/angle differs each time and last two not proven under median; watch it. G03 n/a for Shorts."
+}

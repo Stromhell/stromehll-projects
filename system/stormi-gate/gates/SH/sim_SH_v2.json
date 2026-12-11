@@ -1,0 +1,171 @@
+{
+ "id": "SH",
+ "version": 2,
+ "format": "short",
+ "title": "I Shrank to 1.7 mm, Smaller Than an Ant. My Cat Kept Clicking",
+ "thumb": null,
+ "script": "/tmp/sh/script.txt",
+ "duration_s": 66.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 61,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 188,
+   "first_sentence_words": 10,
+   "first_sentence": "One drop of water just pinned me to the floor.",
+   "questions": 1,
+   "wpm": 171.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage"
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What Would Happen if You Were Shrunk? (ft. Paul Rudd)",
+    "channel": "Vsauce3",
+    "views": 3400000
+   },
+   {
+    "title": "What Happens If We Throw an Elephant From a Skyscraper? Life & Size 1",
+    "channel": "Kurzgesagt - In a Nutshell",
+    "views": 18500000
+   },
+   {
+    "title": "How to Make an Elephant Explode - The Size of Life 2",
+    "channel": "Kurzgesagt - In a Nutshell",
+    "views": 9100000
+   }
+  ],
+  "our_rank": 4,
+  "note": "WebSearch standard (US results, not UK). Views are third-party snapshots of unknown date (Vsauce3 via mirror site, Kurzgesagt via rosetta.to). No ant-size What If episode found. Rank 4: competitors carry Paul Rudd / Kurzgesagt brand trust; ours is a no-name channel, thumb not made."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.45,
+   "half": 0.38,
+   "finish": 0.25,
+   "like": 0.02,
+   "comment": 0.003,
+   "share": 0.002,
+   "leaves_at": "0:22",
+   "why": "Hook drop is a decent visual shock, but no names, money or drama; '1.7 mm, lift fifty times my weight' is a fact list and they swipe."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.05,
+   "hold30": 0.62,
+   "half": 0.55,
+   "finish": 0.42,
+   "like": 0.04,
+   "comment": 0.006,
+   "share": 0.004,
+   "leaves_at": "0:48",
+   "why": "Real scaling facts (surface tension, square-cube, viscosity) but all already in Vsauce3/Kurzgesagt; nothing they did not know."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.55,
+   "half": 0.48,
+   "finish": 0.33,
+   "like": 0.05,
+   "comment": 0.015,
+   "share": 0.008,
+   "leaves_at": "0:24",
+   "why": "Blocky Roblox look + cat chaos is their lane; the 0:20-0:35 middle is facts with no gag; sneeze ending is a cheap laugh, end question invites comments."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.015,
+   "comment": 0.02,
+   "share": 0.002,
+   "leaves_at": "0:52",
+   "why": "Will contest 'Tiny things barely fall' (they fall, just slowly) and '50x weight' (an ant stat pinned on a scaled human); comments to correct, not to praise."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.3,
+   "half": 0.25,
+   "finish": 0.15,
+   "like": 0.008,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:12",
+   "why": "No money, no person, no winner; kids' sci-fi premise; swipes after the remote setup."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.05,
+   "hold30": 0.6,
+   "half": 0.52,
+   "finish": 0.4,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.004,
+   "leaves_at": "0:40",
+   "why": "Notices the 3rd 'kid + magic dial/remote breaks physics' Short in a row (speed dial, now shrink remote); cat-as-rescue is new but the sneeze is a deus ex machina."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 3,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true,
+  "note": "Loops: drop pinning him (hook, but resolved by 0:25 and not the peak), cat on button/how low will it go, virus threat (3 clicks). No shot sheet at script stage; 3-sentence lines (1.7 cm, 1.7 mm) run ~6 s on one size. Payoff exists but sneeze rescue is unearned luck; 'remote in locked box' is flat."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "same_angle_last2_under_median": false,
+  "evidence": "Evergreen proven topic (Vsauce3 shrink ~3.4M since 2015, Kurzgesagt size-of-life 9-18M since 2017) but no fresh news/trend found in last 30 days; crowded by big science brands; no Ant-Man film hook now. Last 2 Shorts (HL, SD) have no view data in PERFORMANCE.json, so 'both under median' unproven -> false; but the magic-dial mechanic is a 3rd repeat."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Packaging (weakest): title stake is a size, not a consequence. Try 'My Cat Shrank Me to 1.7 mm. A Water Drop Nearly Killed Me' - cause + danger + number.",
+  "Thumbnail: drop must visibly trap/wrap the boy (face in water, arms out), not stand beside him; cut the red arrow; '1.7 mm' + 'HELP' max 2 words.",
+  "Fix contested science: replace 'Tiny things barely fall. The air holds them up.' with 'I fell a metre and landed fine. At my size, air resistance beats weight.'; replace '50x my weight' with 'Strength drops slower than weight, so I lifted a grain of rice 20 times my size' (no ant stat).",
+  "Earn the rescue: plant the cat's sneeze early (dust mite/pollen at 0:10 makes it twitch) so the sneeze at the end pays off a setup instead of luck.",
+  "Add a gag beat around 0:25-0:35 (cat bats at him / sniffs him into a nostril-gale) so teens and casuals have a laugh before the fact run.",
+  "Differentiate from the speed-dial Short: drop 'remote/clicks' framing in the title; lead with the cat as the villain."
+ ],
+ "thumb_concept": "Not made yet: tiny blocky-3D boy beside a giant glossy water drop, giant cat paw on remote behind, huge yellow '1.7 mm', red arrow to boy.",
+ "lessons_note": "G04/G05/G06 render-only: script stage. G03/G08/G09/G11 n/a to a 66 s science Short (met by default). G01 met only weakly: 'ant'/'cat' + 1.7 mm number, no money stake. G02 met on available data (no Short view data)."
+}

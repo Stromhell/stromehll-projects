@@ -1,0 +1,176 @@
+{
+ "id": "HB",
+ "version": 5,
+ "format": "long",
+ "title": "Charles II: The Inbred King Whose Death Gave Britain Gibraltar",
+ "thumb": null,
+ "script": "/mnt/project-files/2d-history/habsburg-gibraltar/01 Script/HB_vo_v3.txt",
+ "duration_s": 400.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 62,
+   "has_number": false,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 948,
+   "first_sentence_words": 9,
+   "first_sentence": "This is the King of Spain in sixteen ninety-nine.",
+   "questions": 3,
+   "wpm": 142.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "How King Charles II's Health Problems Plunged Europe Into War",
+    "channel": "Weird History",
+    "views": 872000,
+    "note": "~872K via third-party aggregator snapshot, date unknown; unconfirmed"
+   },
+   {
+    "title": "Why were the Habsburgs so inbred? (short animated)",
+    "channel": "History Matters",
+    "views": 3000000,
+    "note": "estimate from memory, UNCONFIRMED"
+   },
+   {
+    "title": "Why Was Charles II of Spain Called the Bewitched King?",
+    "channel": "unknown (glasp summary)",
+    "views": 500000,
+    "note": "count not shown; rough estimate, UNCONFIRMED"
+   }
+  ],
+  "our_rank": 3
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.25,
+   "finish": 0.12,
+   "like": 0.03,
+   "comment": 0.005,
+   "share": 0.004,
+   "leaves_at": "1:10",
+   "why": "Inbred king + Gibraltar is a hook, but Habsburg ancestry gallery at ~0:40 is the slow bit"
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.07,
+   "hold30": 0.78,
+   "half": 0.5,
+   "finish": 0.33,
+   "like": 0.05,
+   "comment": 0.012,
+   "share": 0.006,
+   "leaves_at": "5:30",
+   "why": "Clear story, 2009 study numbers; but topic is heavily covered, little new beyond Gibraltar twist"
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.03,
+   "hold30": 0.45,
+   "half": 0.15,
+   "finish": 0.07,
+   "like": 0.02,
+   "comment": 0.004,
+   "share": 0.003,
+   "leaves_at": "0:45",
+   "why": "Exorcism + jaw shock works, then 13th-century Switzerland kills it; Gibraltar means nothing to US"
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.05,
+   "hold30": 0.7,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.03,
+   "comment": 0.02,
+   "share": 0.003,
+   "leaves_at": "end",
+   "why": "'every signature moved Gibraltar closer' is a stretch; jaw/inbreeding causal claim contested - will comment"
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.025,
+   "hold30": 0.5,
+   "half": 0.2,
+   "finish": 0.1,
+   "like": 0.02,
+   "comment": 0.004,
+   "share": 0.002,
+   "leaves_at": "1:30",
+   "why": "No money trail or numbers on empire value; marriage-as-merger angle underplayed"
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.65,
+   "half": 0.4,
+   "finish": 0.25,
+   "like": 0.04,
+   "comment": 0.008,
+   "share": 0.004,
+   "leaves_at": "4:00",
+   "why": "Fresh angle vs recent money/creator videos, but channel history videos (Rome, Edison) flopped"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 2,
+  "open_loops": 3,
+  "max_visual_gap_s": 8,
+  "payoff_at_end": true,
+  "notes": "Dead: founding/marriage-expansion block ~0:40-1:30 and Charles's childhood illness list ~4:00; loops: why the family broke, who gets Gibraltar, does Spain get it back"
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Evergreen, competitor videos 0.5-3M+ (unconfirmed counts) but saturated; no current news hook; Gibraltar UK interest modest. Channel history videos (Rome 5, Edison/Tesla 2 views) flopped.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Title: add a concrete stake/number, e.g. 'He Was Inbred 10x Over. His Death Gave Britain Gibraltar' (G01)",
+  "Make the thumbnail now; 'HIS DEATH GAVE US THIS' is vague - show 0.254 / 'BROTHER-SISTER LEVEL' + Rock with flag",
+  "Cut the 1273-1496 ancestry block to ~30 s and keep Charles on screen; open a new loop before 0:40",
+  "Soften/label 'every signature moved Gibraltar closer' and the jaw-inbreeding causal claim for skeptics",
+  "Add a money stake: value of the empire/silver at stake in 1700 to hook business viewers"
+ ],
+ "lessons_notes": {
+  "G01": "Named subject (Charles II) is not widely known to UK casuals and no concrete number/money stake in title",
+  "G04": "render-stage",
+  "G05": "render-stage",
+  "G06": "render-stage",
+  "G10": "Charles followed from 0:00, but he vanishes for ~90 s of ancestry"
+ }
+}

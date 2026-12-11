@@ -1,0 +1,42 @@
+{
+ "id": "SH",
+ "version": 4,
+ "at": "2026-12-11T15:47:40.064786+00:00",
+ "title": "My Cat Shrank Me to 1.7 mm. A Water Drop Nearly Killed Me",
+ "youtube_id": null,
+ "score": 7.49,
+ "raw_score": 7.49,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.78,
+  "hook": 1.61,
+  "retention": 2.0,
+  "engagement": 0.74,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Resolve the title's water-drop peril on screen: add one line on how he escapes (e.g. the next shrink click makes him small enough to slip through / cat licks the drop) - currently a plot hole and the title's promise is unpaid.",
+  "Move the drop earlier or re-title around the sneeze/virus so the title promise sits at the climax, not at 0:28.",
+  "Add a gag or shock in the 0:30-0:50 stretch (mite eye-to-eye, cat breath hurricane) - it reads as a list of sizes.",
+  "Feed rank 4 vs Vsauce3/Kurzgesagt: make the thumbnail drop face very close-up and test 'My Cat Shrank Me' as first 3 words in title (already) plus a sharper stake ('1.7 mm' + 'HELP').",
+  "Change the remote mechanic look (not a dial) so returning viewers do not see a repeat."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/SH/sim_SH_v3.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

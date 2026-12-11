@@ -1,0 +1,169 @@
+{
+ "id": "EK",
+ "version": 1,
+ "format": "long",
+ "title": "Ethan Klein Broke 5 of His Own 6 Rules",
+ "thumb": "launch/EK_Thumbnail_v3.jpg",
+ "script": "01 Script/EK_script_v2.md",
+ "duration_s": 405.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 38,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 75.4,
+   "colour_spread": 74.6,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 962,
+   "first_sentence_words": 13,
+   "first_sentence": "[6.4] On the twenty-fourth of November, Ethan Klein posted a list about himself.",
+   "questions": 1,
+   "wpm": 143.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": false,
+  "listen_score": 0,
+  "listen_no_high": false,
+  "feedback_lessons_checked": false,
+  "editorial_ok": false,
+  "end_screen_clean_5s": false,
+  "loudness_ok": false
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "H3H3 IS OVER! (youtube.com/watch?v=3EFVOhv9hwc; channel and views unverified, estimate)",
+    "channel": "unverified (commentary channel)",
+    "views": 300000
+   },
+   {
+    "title": "Ethan Klein's Cheating Scandal Keeps Getting Worse... (youtube.com/watch?v=4F8c2my68tI; channel and views unverified, estimate)",
+    "channel": "unverified (commentary channel)",
+    "views": 250000
+   },
+   {
+    "title": "H3 Crew KNEW About Ethan Klein's Affair?! (youtube.com/watch?v=bDzX78x3bjA; channel and views unverified, estimate)",
+    "channel": "unverified (drama/news channel)",
+    "views": 150000
+   }
+  ],
+  "our_rank": 3,
+  "note": "Search found many commentary videos (also Noah Samsen breakdown, Denims, 'Ethan Klein Gets Fully EXPOSED'). Competitors use real faces, the words affair/cheating/OVER and a named fresh beat. Ours is the cleanest and most readable at 160 px (BROKE 5 OF 6 is legible) but says nothing about cheating or Hila; a cold viewer does not know what 'rules' means. Beats crew-knew video only on clarity."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.3,
+   "finish": 0.15,
+   "like": 0.03,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "0:48",
+   "why": "Moderate name recognition in UK; hook is clever but the affair is only implied, and at 0:48 the video jumps to a 2016 fair-use lawsuit, which is the first slow bit."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.02,
+   "hold30": 0.5,
+   "half": 0.3,
+   "finish": 0.2,
+   "like": 0.03,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "2:40",
+   "why": "Creator gossip is off-brand for them; the court-case precedent is the one 'fact I did not know', but the rule list of podcast quotes feels like tabloid."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.45,
+   "half": 0.2,
+   "finish": 0.1,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:50",
+   "why": "Knows H3 and has already seen 5 bigger reaction videos with real clips; a cartoon recap with no new info and a 60 s legal detour loses them."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.05,
+   "hold30": 0.7,
+   "half": 0.55,
+   "finish": 0.4,
+   "like": 0.02,
+   "comment": 0.12,
+   "share": 0.01,
+   "leaves_at": "5:00",
+   "why": "Stays to count the rules and will contest them: 'rule zero' muddles the count, rule 2 implies the partner was an employee, the TMZ spousal-support line and the $170k fund are not sourced on screen."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.35,
+   "finish": 0.2,
+   "like": 0.02,
+   "comment": 0.01,
+   "share": 0.005,
+   "leaves_at": "1:50",
+   "why": "Hoped for the money trail (H3/Teddy Fresh stakes, $170k fund, lawsuits); the fund is never followed up and the business split gets one line."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.6,
+   "half": 0.4,
+   "finish": 0.25,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.01,
+   "leaves_at": "3:20",
+   "why": "Third creator-downfall video in a row after Linus Tech Tips and KSI; notices the same 'collapse' angle and same cartoon studio setup."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 2,
+  "open_loops": 4,
+  "max_visual_gap_s": 12,
+  "payoff_at_end": true,
+  "note": "Timings at 143 wpm (~392 s VO). Dead: 0:48-1:32 fair-use 2016 lawsuit/fundraiser/ruling (~44 s, no rule counted, story leaves the affair); 4:57-5:18 shot 5.05 money/divorce (22 s single paragraph). Loops: 'the one rule he kept' (0:25 -> paid 5:18, not at the end), 'a judge would use it against him' (1:32 -> 2:07), 'seven weeks earlier... pathetic' (0:06 -> 3:39), 'what it cost the people around him' (0:25 -> 6:05). Unclosed: what happened to the $170k fair-use fund. Payoff exists but the reveal lands at ~80%; last 60 s is moralising."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Big story: Hila's affair post 23 Oct 2026 syndicated across US TV sites (WZTV/Sinclair), TheWrap, Dexerto, Tubefilter, IBTimes UK; divorce filed 2 Nov (USA Today/TMZ/Page Six); dozens of YouTube commentary videos in the last 2-6 weeks. But peak was late Oct; feed is saturated by large drama channels with real clips; UK interest lower than US. Show-ending 23 Nov only confirmed via Wikipedia in my search.",
+  "same_angle_last2_under_median": true,
+  "angle_note": "Last 2 long videos: '28M Subscribers, Half the Views: Linus Tech Tips' Collapse' (8 views) and 'KSI's Two Stories Behind the Sidemen Breakup' (14 views), both under the 28 median and both creator-downfall/drama. EK is the same angle a 3rd time (from PERFORMANCE.json)."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": false,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true
+ },
+ "fixes_needed": [
+  "G02 angle repeat (blocks pass): Linus (8) and KSI (14) were creator-downfall and both under median. Either publish a different subject/angle before EK, or reframe EK away from 'collapse' (e.g. the fair-use precedent he won being used against him). Decide consciously; story freshness is decaying each day.",
+  "Fact/legal risk, fix before recording: (a) TMZ 'his divorce filing asked the judge to deny her spousal support' - not found; reports say Hila filed 2 Nov and SHE asked for spousal support. Cite the exact TMZ article on screen or cut. (b) Hila's post is reported as Fri 23 Oct, script says 22nd. (c) Rule 2 ('with an employee is worse') counts as broken only if the affair partner was an employee; outlets say the partner is unconfirmed. Inferring it from 'I was the boss and the elder' is risky. Either source it or drop rule 2, which makes it 4 of 6 and changes the title. (d) Verify the 23 Nov show ending, the 7 Oct 'pathetic' quote, the May 2026 'most pathetic man alive' quote, the 'I don't care' quote, the June 2026 fair-use ruling, the 'Game of Thrones' line and the $170k figure, each with an on-screen source card.",
+  "Cut the fair-use detour 0:48-1:49 to about 20 s and drop 'rule zero' (it breaks the 6-rule count and stalls the story). Keep only: 'He won a famous fair-use case. Remember it.' Then pay it off at 4.00-4.01.",
+  "First 30 s: name Hila and the affair in the first two sentences. Suggested open: 'In October, Hila Klein checked her husband's phone. It had been wiped. For years, Ethan Klein had told cheaters on camera exactly what they should do. Six rules. This year he broke five.' Then the 24 Nov 'Selfish. Dishonest. Pathetic.' list as the second beat.",
+  "Title options that add the missing context: 'Ethan Klein's 6 Rules for Cheaters (He Broke 5)', 'Ethan Klein Broke 5 of the 6 Rules He Set for Cheaters', 'He Judged Cheaters for Years. Then Ethan Klein Broke 5 Rules'. Thumbnail: change notebook header to 'HIS CHEATING RULES', add a cracked wedding ring or Hila silhouette, make the cartoon more recognisably Ethan.",
+  "Move the rule-four 'the one he kept' reveal to the last 20-30 s so the main loop pays at the end; cut or shorten the 6.5 karma moralising.",
+  "Close or drop the $170k fair-use fund loop (what happened to the money is exactly what a business viewer and a skeptic will ask in comments).",
+  "Fairness: add one line with Ethan's side of the streamer lawsuit (his claim was full re-streams, not commentary); say 'by Hila's account' on the crew/HR beat; 'the crew lost their jobs' should be 'the show ended' unless sourced; drop 'Mr Fair Use himself' sneer or keep it clearly as opinion.",
+  "Split shot 5.05 (22 s, money + divorce + show end) into 2 shots with separate visuals."
+ ],
+ "lessons_note": "G01 met on the letter (named person + 5 of 6) but Ethan Klein is weaker UK recognition than Logan Paul. G02 FAILS: 3rd creator-downfall in a row after two under-median videos. G03: ~6:45. G04-G06: script stage, not checkable, set true per instruction."
+}

@@ -1,0 +1,172 @@
+{
+ "id": "SH",
+ "version": 1,
+ "format": "short",
+ "title": "I Shrank Smaller Than an Ant. It Kept Clicking",
+ "thumb": null,
+ "script": "/tmp/sh/script.txt",
+ "duration_s": 68.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 46,
+   "has_number": false,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 186,
+   "first_sentence_words": 10,
+   "first_sentence": "One drop of water just pinned me to the floor.",
+   "questions": 1,
+   "wpm": 164.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage: all render-dependent checks set true by instruction (qa_lean, listen 9, loudness, end screen, lessons). Must be re-checked on the render. editorial_ok true (no gore, no real people) BUT the script has 2 factual errors (virus size, click count) - see fixes_needed."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What Would Happen if You Were Shrunk? (with Paul Rudd, Ant-Man promo)",
+    "channel": "Vsauce3",
+    "views": 3400000
+   },
+   {
+    "title": "What If We Shrunk Humanity?",
+    "channel": "What If",
+    "views": 0
+   },
+   {
+    "title": "Shrinking (It's Okay to Be Smart)",
+    "channel": "PBS Terra / It's Okay to Be Smart",
+    "views": 0
+   }
+  ],
+  "our_rank": 4,
+  "note": "WebSearch (standard, US-only) found these as the strongest same-premise videos. Vsauce3 ~3.4M from a third-party mirror (not verified on YouTube). What If (8.65M subs, 1.63B channel views per vidIQ Jun 2025) and PBS views not found -> recorded 0 = unknown, NOT zero. No live UK Shorts feed checked; no viral Short on this exact premise surfaced. Our rank 4: no thumbnail exists yet and the title has no number; concept (tiny boy vs giant drop, '1.7 mm') is decent but unproven against a Paul Rudd/Vsauce3 package."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.33,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.008,
+   "leaves_at": "0:22",
+   "why": "Hook line 1 is a real grabber and the giant cat lands at 0:08, but 'muscles shrink slower than weight does' is a lecture beat; no money/drama."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.05,
+   "hold30": 0.62,
+   "half": 0.55,
+   "finish": 0.45,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:45",
+   "why": "Square-cube, surface tension, mite and red-cell scale are real facts at a good pace; but it's familiar Vsauce/Ant-Man ground and 'thinner than a hair' at 170 um is shaky."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.08,
+   "hold30": 0.66,
+   "half": 0.55,
+   "finish": 0.45,
+   "like": 0.08,
+   "comment": 0.04,
+   "share": 0.02,
+   "leaves_at": "0:50",
+   "why": "Shock every ~8 s (cat, glue drop, dust mite, blood cell) fits Shorts; the sister/pin rescue reads kiddy and flat, so some swipe before the end."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.48,
+   "finish": 0.4,
+   "like": 0.02,
+   "comment": 0.1,
+   "share": 0.0,
+   "leaves_at": "0:55",
+   "why": "Will comment: one more click = 1.7 um, still ~10x BIGGER than most viruses; and he went down 5 clicks, not 6. Clickbait-adjacent errors dent trust."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.3,
+   "half": 0.18,
+   "finish": 0.1,
+   "like": 0.01,
+   "comment": 0.0,
+   "share": 0.0,
+   "leaves_at": "0:08",
+   "why": "No person, money or winner; a kids' science fable. Swipes after the cat."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.04,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.005,
+   "leaves_at": "0:20",
+   "why": "Third 'kid + gadget number keeps climbing + Mia steps in' Short in a row (head light, speed dial, now wristband); feels like a template."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true,
+  "note": "Loops: why is a water drop pinning me (0:00, paid at ~0:27), will the clicking stop (0:05), how small does it go (running), Mia's 'smaller than a virus' threat (0:55). New size + new creature every 7-9 s, no dead stretch. Likely gaps: 'Muscles shrink slower than weight' line and 'six clicks back up, one at a time' (~6 s, same shot). Payoff is soft: rescue by a pin is 1 line, the cold-open drop is resolved mid-video, not at the end."
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "evidence": "Evergreen premise (Vsauce3 'What Would Happen if You Were Shrunk?' ~3.4M via mirror; What If 'What If We Shrunk Humanity?'; PBS It's Okay to Be Smart 'Shrinking'; Ant-Man physics coverage e.g. FiveThirtyEight). Leaders are 2015-2019; no last-30-day counts found, Google Trends UK not checked, no news hook. Kid/teen-skewed, off the channel's proven UK adult creator-drama/money audience.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": false,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Title fails G01 (no number): use 'I Shrank to 1.7 mm, Smaller Than an Ant. It Kept Clicking' so title, thumb '1.7 mm' and the water-drop scene match.",
+  "Fix factual error: 'One more click and you're smaller than a virus' is wrong (1.7 um is ~10x a flu virus). Use 'Three more clicks and you're smaller than a virus!' (17 nm).",
+  "Fix count error: he went down 5 clicks (17 cm, 1.7 cm, 1.7 mm, 170 um, 17 um), so 'Six clicks back up' -> 'Five clicks back up'.",
+  "Fix '170 micrometres. Thinner than a hair' -> 'About as tall as a hair is thick' (hair is ~20-180 um wide).",
+  "End question must match the fix: 'Would you stop at ant size, or click three more times to meet a virus?'",
+  "Stronger payoff: give the rescue a visual beat (Mia's pin + size counter racing back up, cat/mite now tiny) instead of one spoken line.",
+  "Break the template: 3rd gadget-number-climbs-then-Mia Short in a row; vary the device or drop the sister rescue so returning viewers don't see a repeat.",
+  "Make the thumbnail before render: tiny blocky boy, giant glossy drop, huge '1.7 mm', red arrow; add a giant ant leg or dust mite edge for scale vs Vsauce3."
+ ],
+ "lessons_note": "G01 false: title names a known thing (ant) but has no concrete number/stake. G02 true only because no Shorts performance data shows HL/SD under median - but it is the 3rd gadget-escalation Short in a row. G03 n/a (Short). G04-G06 script stage. G07 true (real scaling numbers) but 2 numbers are wrong. G08/G09/G11 n/a. G10 true (one kid, physical shrinking journey)."
+}

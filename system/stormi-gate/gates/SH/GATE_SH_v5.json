@@ -1,0 +1,44 @@
+{
+ "id": "SH",
+ "version": 5,
+ "at": "2026-12-11T16:06:36.893282+00:00",
+ "title": "My Cat Shrank Me to 1.7 mm. A Water Drop Nearly Killed Me",
+ "youtube_id": null,
+ "score": 7.94,
+ "raw_score": 7.94,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.07,
+  "hook": 1.6,
+  "retention": 2.0,
+  "engagement": 0.91,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Fix wrong overlay at 85.9 s: '170 um FIVE CLICKS BACK UP' -> '1.7 m - FIVE CLICKS BACK UP' (17 um x 10^5 = 1.7 m).",
+  "Resolve timing: sheets run to 95 s vs declared 75 s; cut holds so the render is <= 75 s and recheck max visual gap.",
+  "Pay off or cut the dust mite: 'Eight legs. No eyes. It found me anyway.' -> add 'It sniffed me with its legs, then the cat's breath blew us both away.' (links to hurricane beat).",
+  "Teen/casual dip 0:15-0:25: put a gag on the 17 cm beat (cat carries him in her mouth like a toy) instead of 'She thinks I'm a toy.'",
+  "Hair overlay at 61 s: 'A HAIR IS AS THICK AS HE IS TALL' -> 'A THICK HAIR IS AS WIDE AS HE IS TALL'.",
+  "Make the title's 'nearly killed me' concrete in the drop beat: 'The water's grip was about 500 times my weight. I could not break out.' (0.072 N/m x ~5 mm perimeter = ~3.6e-4 N vs ~7e-7 N body weight at 1/1000 scale).",
+  "Differentiate from earlier dial Shorts: show the remote once, then keep the cat (paw, tongue, breath, sneeze) as the visual engine; avoid repeating the 'x1/10 per click' graphic style of prior Shorts."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/SH/sim_SH_v4.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

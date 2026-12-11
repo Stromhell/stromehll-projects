@@ -1,0 +1,176 @@
+{
+ "id": "HB",
+ "version": 6,
+ "format": "long",
+ "title": "Spain's Most Inbred King Died at 38. Britain Got Gibraltar.",
+ "thumb": null,
+ "script": "/mnt/project-files/2d-history/habsburg-gibraltar/01 Script/HB_vo_v4.txt",
+ "duration_s": 390.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 59,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 942,
+   "first_sentence_words": 9,
+   "first_sentence": "This is the King of Spain in sixteen ninety-nine.",
+   "questions": 4,
+   "wpm": 145.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "How King Charles II's Health Problems Plunged Europe Into War",
+    "channel": "Weird History",
+    "views": 872000,
+    "note": "count from a Rosetta mirror page, undated"
+   },
+   {
+    "title": "Charles II of Spain: The Most Inbred Royal (approx title)",
+    "channel": "Biographics",
+    "views": 3000000,
+    "note": "UNCONFIRMED, from memory"
+   },
+   {
+    "title": "The Habsburg Jaw / How Inbreeding Ended a Dynasty (approx title)",
+    "channel": "Weird History Food/RealLifeLore-tier (unconfirmed)",
+    "views": 2000000,
+    "note": "UNCONFIRMED, from memory"
+   }
+  ],
+  "our_rank": 3
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.25,
+   "finish": 0.12,
+   "like": 0.03,
+   "comment": 0.004,
+   "share": 0.003,
+   "leaves_at": "1:10",
+   "why": "Inbred king is a known hook but no thumbnail and no money/drama star; leaves in the ancestor gallery"
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.07,
+   "hold30": 0.78,
+   "half": 0.5,
+   "finish": 0.33,
+   "like": 0.05,
+   "comment": 0.012,
+   "share": 0.006,
+   "leaves_at": "5:30",
+   "why": "Gibraltar twist is the new fact; Joanna/Philip II section is well-trodden ground"
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.02,
+   "hold30": 0.4,
+   "half": 0.15,
+   "finish": 0.06,
+   "like": 0.02,
+   "comment": 0.003,
+   "share": 0.002,
+   "leaves_at": "0:40",
+   "why": "Exorcism and jaw shock work, but Utrecht/Gibraltar means nothing to them"
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.05,
+   "hold30": 0.7,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.004,
+   "leaves_at": "4:00",
+   "why": "Inbreeding->health is contested (wiki/genetics caution); script states it flat; Gibraltar 'for ever' bait for comments"
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.2,
+   "finish": 0.1,
+   "like": 0.02,
+   "comment": 0.004,
+   "share": 0.002,
+   "leaves_at": "2:30",
+   "why": "Silver-fleet stake arrives only at 5:20; little money trail"
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.7,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.004,
+   "leaves_at": "4:30",
+   "why": "New angle (history) vs last 5 creator/money videos; history overviews underperform on channel"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 2,
+  "open_loops": 3,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Evergreen topic with several 1M+ competitor videos (one ~872K confirmed via mirror); no current news; saturated angle. Gibraltar adds UK hook.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Make the thumbnail exist and test it; '0.254 = BROTHER + SISTER' is 4+ words and the number is meaningless at feed size: use 'BROTHER + SISTER' on the jaw face",
+  "Cut acts 2-3 (Joanna, Philip II, dispensations) by ~40%; these are the dead stretches where casual/teen viewers leave",
+  "Move the silver-fleet/empire money stake up to act 1 for the business persona",
+  "Label the inbreeding->illness link as the scientists' best estimate (skeptic persona)",
+  "Title differentiation vs 1M+ competitors: lead harder on Gibraltar payoff (e.g. 'Why Britain Owns Gibraltar: Spain's Most Inbred King')"
+ ],
+ "lessons_notes": {
+  "G01": "Charles/Spain + 38 + Gibraltar; stake is a territory not money, weak but met",
+  "G03": "6.5 min",
+  "G04": "render-stage",
+  "G05": "render-stage",
+  "G06": "render-stage",
+  "G10": "Charles followed from 0:00, but acts 2-3 drift to ancestors"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "id": "HB",
+ "version": 4,
+ "format": "long",
+ "title": "Charles II: The Inbred King Whose Death Gave Britain Gibraltar",
+ "thumb": null,
+ "script": "/mnt/project-files/2d-history/habsburg-gibraltar/01 Script/HB_vo_v3.txt",
+ "duration_s": 470.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 62,
+   "has_number": false,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 948,
+   "first_sentence_words": 9,
+   "first_sentence": "This is the King of Spain in sixteen ninety-nine.",
+   "questions": 3,
+   "wpm": 121.0,
+   "ok": false
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": false,
+  "listen_score": 0,
+  "listen_no_high": false,
+  "feedback_lessons_checked": false,
+  "editorial_ok": false,
+  "end_screen_clean_5s": false,
+  "loudness_ok": false
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "",
+    "channel": "",
+    "views": 0
+   },
+   {
+    "title": "",
+    "channel": "",
+    "views": 0
+   },
+   {
+    "title": "",
+    "channel": "",
+    "views": 0
+   }
+  ],
+  "our_rank": null
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "US teen 14-19",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": null,
+   "hold30": null,
+   "half": null,
+   "finish": null,
+   "like": null,
+   "comment": null,
+   "share": null,
+   "leaves_at": "",
+   "why": ""
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": null,
+  "open_loops": null,
+  "max_visual_gap_s": null,
+  "payoff_at_end": null
+ },
+ "topic": {
+  "demand_0_10": null,
+  "evidence": "",
+  "same_angle_last2_under_median": null
+ },
+ "lessons": {
+  "G01": null,
+  "G02": null,
+  "G03": null,
+  "G04": null,
+  "G05": null,
+  "G06": null,
+  "G07": null,
+  "G08": null,
+  "G09": null,
+  "G10": null,
+  "G11": null
+ },
+ "fixes_needed": []
+}

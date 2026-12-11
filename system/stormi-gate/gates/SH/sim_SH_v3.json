@@ -1,0 +1,168 @@
+{
+ "id": "SH",
+ "version": 3,
+ "format": "short",
+ "title": "My Cat Shrank Me to 1.7 mm. A Water Drop Nearly Killed Me",
+ "thumb": null,
+ "script": "/tmp/sh/script.txt",
+ "duration_s": 68.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 57,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 196,
+   "first_sentence_words": 9,
+   "first_sentence": "My cat shrank me to one point seven millimetres.",
+   "questions": 1,
+   "wpm": 173.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage"
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What Would Happen if You Were Shrunk? (ft. Paul Rudd)",
+    "channel": "Vsauce3",
+    "views": 3400000
+   },
+   {
+    "title": "What Happens If We Throw an Elephant From a Skyscraper? Life & Size 1",
+    "channel": "Kurzgesagt - In a Nutshell",
+    "views": 18500000
+   },
+   {
+    "title": "What If ANTS Were BIGGER?",
+    "channel": "AntsCanada",
+    "views": 0
+   }
+  ],
+  "our_rank": 4,
+  "note": "WebSearch standard (US-only, not UK). Vsauce3 3.4M from a third-party mirror, Kurzgesagt 18.5M from rosetta.to, both undated snapshots; AntsCanada views not found -> 0. No fresh ant-size Short found. Rank 4: no-name channel vs Paul Rudd/Kurzgesagt brands; thumbnail concept (boy in drop, cat eye, '1.7 mm' HELP) is strong for a Short but not made yet."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.03,
+   "comment": 0.004,
+   "share": 0.003,
+   "leaves_at": "0:25",
+   "why": "Cat + 1.7 mm hook lands in 3 s, puck gag helps; but no money/drama, swipes once it turns into a size list around 0:25."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.62,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.04,
+   "comment": 0.006,
+   "share": 0.004,
+   "leaves_at": "0:45",
+   "why": "Real physics each beat (drag, square-cube, surface tension, viscosity); wants the drop escape explained and gets nothing."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.32,
+   "like": 0.05,
+   "comment": 0.012,
+   "share": 0.006,
+   "leaves_at": "0:40",
+   "why": "Cat gag and sneeze payoff work; virus bait question drives comments; mid-section is line-after-line facts with no laugh 0:28-0:50."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.02,
+   "comment": 0.012,
+   "share": 0.002,
+   "leaves_at": "0:30",
+   "why": "Numbers check out (mite ~250 um, RBC ~8 um), but title says a drop nearly killed him and the script never says how he got out: will comment 'plot hole'."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.35,
+   "half": 0.25,
+   "finish": 0.15,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:12",
+   "why": "No money, no person, no winner; kids-science vibe; swipes early."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.05,
+   "comment": 0.008,
+   "share": 0.004,
+   "leaves_at": "0:50",
+   "why": "Sister + dial gone, good; but remote 'clicks' is still the same shrink-by-tens mechanic as the last Shorts; notices."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 5,
+  "same_angle_last2_under_median": false,
+  "evidence": "Evergreen shrink/size-physics topic proven by big brands (Vsauce3 ~3.4M since 2015, Kurzgesagt Size of Life ~18.5M since 2017) but no fresh trend/news found in last 30 days and no Ant-Man hook now; crowded by big science channels. Last 2 Shorts have no view data, so 'both under median' unproven."
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Resolve the title's water-drop peril on screen: add one line on how he escapes (e.g. the next shrink click makes him small enough to slip through / cat licks the drop) - currently a plot hole and the title's promise is unpaid.",
+  "Move the drop earlier or re-title around the sneeze/virus so the title promise sits at the climax, not at 0:28.",
+  "Add a gag or shock in the 0:30-0:50 stretch (mite eye-to-eye, cat breath hurricane) - it reads as a list of sizes.",
+  "Feed rank 4 vs Vsauce3/Kurzgesagt: make the thumbnail drop face very close-up and test 'My Cat Shrank Me' as first 3 words in title (already) plus a sharper stake ('1.7 mm' + 'HELP').",
+  "Change the remote mechanic look (not a dial) so returning viewers do not see a repeat."
+ ],
+ "lessons_note": "G04/G05/G06 render-only: script stage. G03/G08/G09/G11 n/a to a 68 s science Short (met by default). G01 met weakly: cat + 1.7 mm number, no money stake. G02 met on available data (no Short view data), but the shrink-click mechanic repeats earlier Shorts. G07 met: real numbers each beat. G10 met: one boy, physical peril."
+}

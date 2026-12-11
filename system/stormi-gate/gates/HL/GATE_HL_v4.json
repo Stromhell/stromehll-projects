@@ -1,0 +1,44 @@
+{
+ "id": "HL",
+ "version": 4,
+ "at": "2026-12-09T06:10:35.553958+00:00",
+ "title": "Same Job, Same Pay. At 65 My Twin Has £700,000. I Have £0",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 8.45,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.32,
+  "hook": 1.6,
+  "retention": 2.0,
+  "engagement": 0.98,
+  "topic": 1.05,
+  "craft": 1.5
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Title (G01): add a known thing, e.g. 'Same Job, Same Pay. Compound Interest Gave My Twin £700K. I Have £0' or name the ISA/index fund.",
+  "Hook 0:00-0:10: cut 'In our town, your chest shows what you'll have at sixty-five...' to ~6 words over a visual of passers-by with counters; show both chest counters (£0 red / £700,000 gold) in the first 1 s.",
+  "Make the thumbnail (auto check fails, costs packaging points): blocky twins, £0 red vs £700,000 gold, 'SAME JOB. £0 vs £700K', readable at 160 px.",
+  "Comments/teens: add one shock or laugh beat around 0:20-0:30 (e.g. trainer pile collapses on him) and end on a specific prompt ('Comment your age, I'll tell you your number') that loops back to the first frame.",
+  "Pre-empt the skeptic: one on-screen line 'excludes State Pension, before fees' next to the 7% footnote."
+ ],
+ "evidence_file": "sim_HL_v4.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

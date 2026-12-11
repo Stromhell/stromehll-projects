@@ -1,0 +1,171 @@
+{
+ "id": "HL",
+ "version": 3,
+ "format": "short",
+ "title": "Your Followers Glow Above Your Head. I Have 0",
+ "thumb": null,
+ "script": "/tmp/lt/script_v3.txt",
+ "duration_s": 55.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 45,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 158,
+   "first_sentence_words": 5,
+   "first_sentence": "My head light says zero.",
+   "questions": 1,
+   "wpm": 172.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 10,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage"
+ },
+ "feed_test": {
+  "mode": "standard",
+  "competitors": [
+   {
+    "title": "In This World, Everyone Is Born With a Number... Mine Was 0 #roblox #shorts",
+    "channel": "unverified (search showed URL only: youtube.com/shorts/kI-6YKvPqPY)",
+    "views": 500000
+   },
+   {
+    "title": "In This Town, everyone has a NUMBER above their head...#roblox #rblx #stories",
+    "channel": "unverified (youtube.com/shorts/S0UuEwsKxlw; '#rblx #stories' tag style of a large daily story channel)",
+    "views": 2000000
+   },
+   {
+    "title": "In My Town, Everyone Has a POWER LEVEL... Mine Was 0 #roblox #rblx #stories",
+    "channel": "unverified (youtube.com/watch?v=P4vZmS7HFTM, ~2 weeks old, has an Episode 2)",
+    "views": 1000000
+   }
+  ],
+  "our_rank": 3,
+  "note": "Web search returned real titles and URLs but no channel names or view counts; views are rough estimates for this genre, not measured. Near matches: the 'In This Town / In This World, everyone has a number above their head... mine was 0' format is heavily saturated (10+ near-identical Shorts in one search). Ours is the same premise in different words. It reads cleaner than the hashtag-stuffed competitors, but it lacks the 'In This Town' trigger phrase and the emoji the genre's audience swipes on. It comes from a channel with no Shorts history in this genre and has no finished thumbnail yet (auto check fails), so it ranks 3rd."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.42,
+   "half": 0.4,
+   "finish": 0.28,
+   "like": 0.03,
+   "comment": 0.003,
+   "share": 0.003,
+   "leaves_at": "0:09",
+   "why": "A kid's Roblox story isn't their feed. The 0-vs-1,012 opener stops the scroll for a second, but the 'bigger bulb' gag is soft and they swipe before the blackout turn."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.01,
+   "hold30": 0.25,
+   "half": 0.24,
+   "finish": 0.15,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:05",
+   "why": "Fiction with no fact to learn. They swipe once they see it's a toy-town fable, not an explainer."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.09,
+   "hold30": 0.55,
+   "half": 0.55,
+   "finish": 0.4,
+   "like": 0.06,
+   "comment": 0.012,
+   "share": 0.008,
+   "leaves_at": "0:20",
+   "why": "Core audience and they know the format, but they've seen 50 'mine was 0' Shorts this month. The dog-unfollow gag lands. The blackout turn at about 0:20 is the drop point for anyone wanting the 'he was secretly OP' reveal. If they stay, the river rescue and the bulb click pay off and the loop helps."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.01,
+   "hold30": 0.22,
+   "half": 0.22,
+   "finish": 0.14,
+   "like": 0.01,
+   "comment": 0.004,
+   "share": 0.001,
+   "leaves_at": "0:07",
+   "why": "Sees a kids' morality tale. If they stay, they may comment on logic ('why could only he see in the dark?') or the preachy last line."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.01,
+   "hold30": 0.2,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.002,
+   "share": 0.001,
+   "leaves_at": "0:05",
+   "why": "No money, numbers or real people. Off-topic for them; instant swipe."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.03,
+   "hold30": 0.4,
+   "half": 0.38,
+   "finish": 0.28,
+   "like": 0.04,
+   "comment": 0.008,
+   "share": 0.002,
+   "leaves_at": "0:12",
+   "why": "A big brand jump from real-world money and collapse explainers to a Roblox fable, so it reads as off-channel. Some stay out of curiosity, but the explainer subscriber isn't this genre's viewer."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 4,
+  "payoff_at_end": true,
+  "note": "Script stage. Loops: will his bulb ever light (0:03 to 0:47) and will Benny survive the ice (0:22 to 0:40). One-word captions and gags on the bulb lines keep visual changes at 5 s or less. The payoff (click, 'One. Twelve. The whole street.') plus the loop back to the two-bulb frame is strong. Weak spot: 0:08-0:16 is two soft gags before the turn, and the 'see in the dark' power is set up at 0:06 but never shown until 0:30."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Web search (standard, Dec 2026) found 10+ 'In This Town/World everyone has a number above their head... mine was 0' Roblox Shorts, one about 2 weeks old with a sequel. Demand is proven and ongoing, but the genre is saturated with daily-upload channels. Our channel has no Shorts history here; its proven audience (median 28 views) watches money/drama explainers, so the feed has no seed audience. No Google Trends UK data checked.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true
+ },
+ "fixes_needed": [
+  "Packaging: make the real thumbnail (the auto check fails without one) and borrow the genre trigger. Title like 'In This Town, Your Followers Glow Above Your Head... Mine Is 0' so the swipe-stop phrase is in the first words.",
+  "Hook 0:06-0:16: cut or tighten one of the two soft gags. Move the stakes up by teasing the blackout in the first 5 s (for example, a flash-forward of the town going black, or 'until the night every light died'). Pay off the 'I can see in the dark' power visually at least once before the blackout (him reading in the dark while everyone else squints).",
+  "Retention/engagement: add a comment bait (on-screen 'What would yours say?' or Zara's reaction at the end) and keep the final shot the exact opening frame so the loop rewatch counts. Consider an 'Episode 2' hook in the last second, as genre leaders do.",
+  "Channel fit: publish as a Shorts-only test and don't promote to the long-form subscriber base. The current audience isn't this genre's viewer, so judge it on Shorts feed stop-rate, not subscriber views."
+ ],
+ "lessons_notes": {
+  "G01": "Met (marginal): no famous person, but it names a universally known thing (followers) with a concrete count (0 vs 1,012 in the thumb). Fits the genre's packaging.",
+  "G02": "Met: new format and angle (fiction Short), not a 3rd same-angle run after two flops.",
+  "G03": "Met / n.a.: a 55 s Short, not a long video.",
+  "G04": "Met at script stage, pending final: the denoised clone reference voice must be verified on the render.",
+  "G05": "Met at script stage, pending final: check any seated shots (lunch table) for real sit poses.",
+  "G06": "Met at script stage, pending final: listen check must be 9/10+ (VO + music)."
+ }
+}

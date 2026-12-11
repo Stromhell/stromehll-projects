@@ -1,0 +1,173 @@
+{
+ "id": "SD",
+ "version": 2,
+ "format": "short",
+ "title": "I Outran Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "thumb": "/tmp/sd/thumb_mock_v1.jpg",
+ "script": "/tmp/sd/script_v1.txt",
+ "duration_s": 62.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 51,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 71.3,
+   "colour_spread": 73.5,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 163,
+   "first_sentence_words": 6,
+   "first_sentence": "My chest dial sets my speed.",
+   "questions": 2,
+   "wpm": 158.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 10,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "script stage"
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What it looks like to travel around the Earth at the speed of light (simulation)",
+    "channel": "Airplane Mode (@airplanemode101)",
+    "views": 25000000
+   },
+   {
+    "title": "Usain Bolt vs Cheetah vs Average Person - 100m race 3D simulation",
+    "channel": "Reigarw Comparisons",
+    "views": 16000000
+   },
+   {
+    "title": "What Mach 50 looks like at ground level (simulation)",
+    "channel": "Airplane Mode (@airplanemode101)",
+    "views": 2000000
+   }
+  ],
+  "our_rank": 4,
+  "note": "View counts from press coverage (UNILAD/LADbible/SportBible/Supercar Blondie), not live YouTube pages; UK YouTube search not directly accessible. Competitors win on pure spectacle (real-scale 3D sim, instant visual). Our mock is a 16:9 landscape thumb for a Short: in the vertical Shorts shelf the centre crop loses most of the '343 m/s FASTER THAN SOUND' text, leaving a mildly surprised minifig with '343' on its chest. '343' means nothing to a casual viewer without the unit."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.45,
+   "half": 0.35,
+   "finish": 0.25,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:08",
+   "why": "No celebrity drama or money; 'chest dial' premise is clear by 0:04 and the 1-12-30 count is quick, but '343 m/s' means nothing to him and the slow click-down ending loses him if he gets there."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:40",
+   "why": "Real numbers (343, escape velocity 11,200) are a plus, but it reads as a kids' cartoon; nothing he did not already know except maybe aerodynamic heating at 2,000 m/s."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.55,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.02,
+   "leaves_at": "0:45",
+   "why": "Best-fit audience: escalating number plus shattering windows at ~0:20 is the shock beat; but the second half (jacket smoke, sister, turn down one click at a time) has no laugh and the ending deflates instead of topping 343."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.45,
+   "finish": 0.4,
+   "like": 0.02,
+   "comment": 0.06,
+   "share": 0.0,
+   "leaves_at": "0:55",
+   "why": "Catches '12 m/s outran Usain Bolt' (Bolt peaked ~12.4 m/s, so 12 does not beat him; the title repeats the claim), dial '1' = 1.5 m/s unit mismatch, and escape velocity at ground level ignores drag. Comments to correct, not to praise."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.25,
+   "half": 0.15,
+   "finish": 0.1,
+   "like": 0.01,
+   "comment": 0.0,
+   "share": 0.0,
+   "leaves_at": "0:10",
+   "why": "No money, no company, no winner. Pure kids' physics what-if; swipes once he sees the LEGO kid."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.06,
+   "hold30": 0.5,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:35",
+   "why": "Notices the same gimmick as the last Short (a number on my body / device controls my life - HL head light); also a jarring format change from the channel's business/creator-drama long-form."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 3,
+  "max_visual_gap_s": 12,
+  "payoff_at_end": true,
+  "note": "Loops: where does the climbing stop (0:03), Mia's 11,200 warning (~0:42), how do you stop without being crushed (~0:50). Longest gap without a new number label: 343 -> 2,000 (~0:18-0:30) carried by the shock-wave explanation. Payoff exists but is weak: peak is 11,000 (an anticlimax below the stated 11,200 threshold) and the resolution is a slow click-down; the biggest visual (window shatter) is at ~0:20, so the second half never tops it."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Speed-comparison/what-if sims do huge numbers: Airplane Mode speed-of-light ~25M, Mach 10 ~1.7M, Mach 50 ~2M; Reigarw Bolt vs cheetah ~16M; RED SIDE Mach 100 (Aug 2025) covered by UNILAD/Supercar Blondie. Evergreen but saturated and kid/teen-skewed; no news hook; Google Trends UK not checked directly. Our channel's proven audience is UK adult business/creator-drama, which this does not serve.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Fix the Bolt fact: make the beat 'Thirteen' (or '12.5') - Bolt peaked ~12.4 m/s; 12 does not outrun him and the title repeats the error. Add a small 'Bolt 12.4 m/s' label beside the dial.",
+  "Fix dial units: say 'One and a half. Walking pace.' or define the dial in m/s from the first line ('My chest dial shows my speed in metres per second').",
+  "Rebuild the thumbnail as vertical 9:16 (or check the 9:16 centre crop): '343' and 'FASTER THAN SOUND' must survive in the Shorts shelf; make the face extreme (eyes wide, hair blown back, shock-wave rings / shattered glass behind) rather than mildly surprised.",
+  "Give the second half a bigger visual than the window shatter: show the jacket glowing/plasma, and at 11,000 a vivid near-orbit moment (sky going black, street shrinking) before Mia grabs the dial.",
+  "Sharpen the ending: replace the slow 'one click at a time' with a punchier payoff line plus the real fact (e.g. stopping from 11,000 m/s in one second = over 1,000 g), then the question.",
+  "Open on the most visual moment as a cold flash (window shatter + '343' label, 1 s) before 'My chest dial sets my speed', so the first frame is a shock, not a static kid.",
+  "Avoid repeating the HL 'number on my body' gimmick back-to-back; space this Short away from the head-light Short or change the device framing.",
+  "Business/explainer personas swipe regardless: accept a lower ceiling or add one adult-facing number (what a Mach 1 jet costs per hour, Concorde's 2,180 km/h) to widen appeal."
+ ],
+ "lessons_note": "G01 met (Usain Bolt + 343 m/s) though the Bolt claim is factually wrong at 12 m/s. G02: no published Shorts data under median, so not triggered. G03/G08/G11 not applicable to this Short -> met. G04/G05/G06 cannot be verified at script stage; marked met on the condition they are enforced at render (no seated shots in script). G07 met (real speeds). G09 not a tech/system explainer. G10 met (one protagonist, physical escalating stake)."
+}

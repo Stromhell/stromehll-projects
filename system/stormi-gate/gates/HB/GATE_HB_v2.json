@@ -1,0 +1,44 @@
+{
+ "id": "HB",
+ "version": 2,
+ "at": "2026-12-11T19:34:38.182868+00:00",
+ "title": "The Inbred King Who Gave Britain Gibraltar",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.25,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.9,
+  "hook": 1.73,
+  "retention": 1.26,
+  "engagement": 1.0,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01, G10"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Title with concrete stake: e.g. 'His Parents Were Uncle and Niece. Britain Got Gibraltar' or 'The Most Inbred King Cost Spain an Empire (and Gibraltar)'; avoid the overclaim that he 'gave' it.",
+  "Make the thumbnail: Charles's jaw close-up + Blood Meter maxed at 0.25 + Gibraltar; 3 words max; test at 160 px.",
+  "Cut Act 1 (Rudolf/electors) to 2 lines and trim Joanna to 3 lines; keep Charles on screen and return to him every 60 s (G10).",
+  "Bring Gibraltar forward: foreshadow the 1704 landing mid-video and add numbers (empire size, Gibraltar today: 34,000 people, UK-Spain dispute) as a stake.",
+  "Add a shock/visual beat every 20-30 s in Acts 3-4 (autopsy legend, 50% infant deaths visualised) to stop dead stretches."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/HB/sim_HB_v1.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

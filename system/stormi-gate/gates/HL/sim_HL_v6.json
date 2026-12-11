@@ -1,0 +1,173 @@
+{
+ "id": "HL",
+ "version": 5,
+ "format": "short",
+ "title": "Compound Interest: Same Job as My Twin. He Gets \u00a3700K, I Get \u00a30",
+ "thumb": "/tmp/lt/thumb/thumb_v2.jpg",
+ "script": "/tmp/lt/script_v5.txt",
+ "duration_s": 58.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 63,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 70.7,
+   "colour_spread": 72.3,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 141,
+   "first_sentence_words": 8,
+   "first_sentence": "My chest says I'll have zero at sixty-five.",
+   "questions": 2,
+   "wpm": 146.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 7,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "final render compound-twins_reel_v4.mp4 (9 Dec ~09:50 UTC): 1 fps watch clean, overlap scan 0, -14.0 LUFS / -3.2 dBTP; 3 listening passes 7, 7.5, 7 (median 7), no HIGH; only gripe is the clone voice sounding synthetic. Story/packaging sims unchanged from v5."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "Why aren't we all getting rich from compound interest?",
+    "channel": "Gary's Economics",
+    "views": 1900000
+   },
+   {
+    "title": "Start investing at 25 vs 35 (the $426,000 difference)",
+    "channel": "George Kamel",
+    "views": 500000,
+    "note": "near match: the 25-vs-35 early-start video covered by 24/7 Wall St (May 2026); exact title and views not found, views a rough estimate"
+   },
+   {
+    "title": "Compound interest explained in one minute",
+    "channel": "unknown (aggregator-listed Short)",
+    "views": 433000,
+    "note": "near match: 433K plays listed by a third-party aggregator; not confirmed as a YouTube Short, channel unknown"
+   }
+  ],
+  "our_rank": 2,
+  "note": "Searched with web search, standard mode (US-only; YouTube UK search not directly available). Ours beats the generic one-minute explainer and the Kamel near match on the thumbnail (\u00a30 vs \u00a3700K, twins, clear faces) but loses to Gary's Economics: a known UK name with a contrarian angle. In the Shorts feed the first frame plays more than the thumbnail is seen, so the first frame (both counters) carries most of the click."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.5,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.03,
+   "comment": 0.006,
+   "share": 0.004,
+   "leaves_at": "0:22",
+   "why": "\u00a30 vs \u00a3708k twins hooks; line 3 repeats line 1 and the textbook definition at ~0:20-0:25 is the slow bit where the swipe happens."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.55,
+   "finish": 0.4,
+   "like": 0.04,
+   "comment": 0.008,
+   "share": 0.004,
+   "leaves_at": "0:50",
+   "why": "Clear story but no fact they did not know; compound interest is common knowledge, so some leave once the 'started first' moral is obvious."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.03,
+   "hold30": 0.3,
+   "half": 0.27,
+   "finish": 0.17,
+   "like": 0.025,
+   "comment": 0.005,
+   "share": 0.004,
+   "leaves_at": "0:08",
+   "why": "Pounds, pensions and age 65 feel far away; LEGO look buys a few seconds, the redundant third line loses them before any laugh or shock."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.5,
+   "finish": 0.4,
+   "like": 0.02,
+   "comment": 0.025,
+   "share": 0.002,
+   "leaves_at": "0:55",
+   "why": "Stays to check the maths (it holds up, footnote shown), but comments that the title says 'I get \u00a30' while he ends at \u00a3342k, that 7% real is optimistic, and that no ISA/pension is mentioned."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.06,
+   "hold30": 0.55,
+   "half": 0.5,
+   "finish": 0.38,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.006,
+   "leaves_at": "0:24",
+   "why": "Likes the hard numbers (\u00a324k more paid in, \u00a3366k more out) but already knows compound interest; the definition line is filler for them."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.07,
+   "hold30": 0.65,
+   "half": 0.6,
+   "finish": 0.45,
+   "like": 0.06,
+   "comment": 0.012,
+   "share": 0.005,
+   "leaves_at": "0:58",
+   "why": "Fresh angle and new 3D look vs recent money-drama about real people; no repeat fatigue, but the channel has few such subscribers."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true,
+  "note": "Loops: why \u00a30 vs \u00a3708k (paid off ~0:20) and can he catch up after copying at 30 (paid off ~0:50). Visual gap is an estimate from the described beats; ~5 s risk on the compound-interest definition line and the 'Our chests show' line. Ending is a viewer question plus the 'he just started first' moral: payoff present."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Evergreen and proven: Gary's Economics compound-interest video ~1.9M views, many early-vs-late investing comparisons (George Kamel 25 vs 35, credit union 'twins' examples). But heavily saturated, and the twins/start-early angle is a cliche; no news hook found; no Google Trends UK data pulled.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true
+ },
+ "fixes_needed": [
+  "Fix the title/payoff mismatch: the title says 'I Get \u00a30' but the narrator ends at \u00a3342k. Either say in VO + on screen that \u00a30 is 'if I'd kept buying trainers', or retitle to the real gap, e.g. 'Same Job as My Twin. He Started 10 Years Earlier: \u00a3366K More'. Move 'Compound Interest' to the end of the title or drop it.",
+  "Cut line 3 ('Our chests show what we'll have at sixty-five'): it restates the hook at ~0:07 and is the first swipe point. Shorten the textbook definition (~0:20) to one punchy line over the 1-2-4-8-16-32 coins, so no beat runs over ~3 s without a new visual.",
+  "Make it UK-specific and harder to nitpick: say 'a Stocks and Shares ISA index fund' (or pension), keep the 7%-after-inflation footnote big enough to read, and add a mid-video shock around 0:30-0:35 (e.g. 'Leo paid in only \u00a324k more') to hold the US/casual viewers.",
+  "Make the first frame (it plays instead of the thumbnail in the Shorts feed) match the thumbnail: both counters plus '\u00a30 VS \u00a3700K' readable in the first second."
+ ],
+ "lessons_notes": {
+  "G01": "Met, narrowly: 'compound interest' is a thing UK viewers know, stake \u00a3700K / \u00a30 is concrete. Not a famous person, so weaker than the channel's best titles.",
+  "G02": "Met: first compound-interest/personal-finance story Short; not a 3rd same-angle run after the real-people money-drama videos.",
+  "G03": "Met / n.a.: 58 s Short; the 6-10 min rule is for long videos.",
+  "G04": "Marked met at script stage; pending the final render (denoised clone reference, PESQ ~3+).",
+  "G05": "Marked met at script stage; pending the final render (any seated shots, e.g. Leo in bed / shoe-box scene, must hold real seat poses).",
+  "G06": "Marked met at script stage; pending the final render (listen check 9/10+)."
+ }
+}

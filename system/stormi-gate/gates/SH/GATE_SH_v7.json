@@ -1,0 +1,46 @@
+{
+ "id": "SH",
+ "version": 7,
+ "at": "2026-12-11T18:58:51.230333+00:00",
+ "title": "My Cat Shrank Me to 1.7 mm. Then a Water Drop Trapped Me",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.79,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.07,
+  "hook": 1.56,
+  "retention": 1.99,
+  "engagement": 0.88,
+  "topic": 0.94,
+  "craft": 1.35
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "listen score 8 < 9",
+  "lessons not met/unchecked: G06"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Audio: re-run VO through the denoised reference (ChatterboxVC, pushpam_ref_denoised.wav), check PESQ >= 3, then get a 9/10 listen score; synthetic voice is the biggest swipe trigger for teen/casual.",
+  "56 s: move the 'NO EYES' label off the hero's forehead onto the mite (it reads as if HE has no eyes).",
+  "78 s: drop or relabel the '170 um FIVE CLICKS BACK UP' flash (reads like an error); use a count-up '17 um -> 1.7 m' or only the 1.7 m card.",
+  "Trim to <= 75 s: cut 31-37 rice-log hold by ~3 s and RBC float 62-67 by ~3 s; tighten the 84-86 end card.",
+  "Mite escape 60-61: show the mite leg swiping and missing as he shrinks (he is just a dot now; payoff is invisible).",
+  "Repeat-angle risk: replace the 'x1/10 PER CLICK' graphic at 9-11 s with the cat's paw stomping the button (no new graphic style)."
+ ],
+ "evidence_file": "gates/SH/sim_SH_v5.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "SD",
+ "version": 3,
+ "at": "2026-12-10T20:52:58.236079+00:00",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.79,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.97,
+  "hook": 1.59,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.27
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "listen score 7 < 9"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Cold open (0:00-0:03): frame 0 is an empty hazy street and the shards are small. Open on Kai already in frame with a shock ring bursting and big shattering shop windows behind him. On 'That boom was me' give him a proud or shocked grin, not the worried face.",
+  "0:05-0:11 static front shot: cut to a dial close-up as the digits tick 0.0 > 0.7 > 1.5, or start him walking by 0:07. This is the casual/business swipe point.",
+  "0:52-0:56: same dark running shot for 5 s and Kai's face reads almost black (looks like a different character). Light the face, and bring the '1,140 G' label in on 'Stopping' (0:55), or cut to a G-meter shooting up.",
+  "Thumbnail: make the face extreme (eyes and mouth wide, hair blown back), show Mia's face screaming over his shoulder, and put a visible shock cone or cracked window right behind his head. The current mild 'oh' keeps it at rank 4.",
+  "Make the 'Real life: you'd burn up long before this' label bigger (it is tiny at phone size) so the skeptic's top comment is not a correction. Consider 'spun it down over a few minutes' so the safe-stop claim holds."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/SD/sim_SD_v4.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

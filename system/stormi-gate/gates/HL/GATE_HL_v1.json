@@ -1,0 +1,46 @@
+{
+ "id": "HL",
+ "version": 1,
+ "at": "2026-12-09T05:07:28.104153+00:00",
+ "title": "My Head Light Shows How Many People Like Me. Mine Says 0",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.01,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.05,
+  "hook": 1.22,
+  "retention": 1.59,
+  "engagement": 0.6,
+  "topic": 1.05,
+  "craft": 1.5
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01"
+ ],
+ "weakest": [
+  "packaging",
+  "engagement"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "G01 FAIL (DRAFT): title names nothing UK viewers already know; 'Head Light' is invented. Anchor it to a known thing while keeping the 0 stake, e.g. 'Everyone's Followers Show Above Their Head. Mine Says 0' or test a 'Roblox' framing only if legally clear (it is not a real Roblox game).",
+  "Hook: first line is 14 words of world-building before the conflict. Open on the sting in under 2 s: 'My head light says 0. Zara's says 1,012.' with both bulbs on screen, then the rule.",
+  "Thumbnail does not exist yet (auto thumb check fails). Make it: 0 vs 1,012 bulbs, 'MINE SAYS 0', must read at 160 px.",
+  "0:06-0:20 montage needs a sharper laugh/sting every ~5-7 s for the Shorts teen audience (bigger bulb fail, joke silence, dog walks away); cut the abstract line 'When people are scared, nobody follows anybody' or show it visually.",
+  "Make Benny's danger visible and urgent (river, cold, crying) and add a beat of risk for the narrator so the payoff is earned; consider a loop ending that rejoins the opening '0' shot for rewatch.",
+  "G04/G05/G06 marked met only because this is the script gate: re-verify denoised clone VO (PESQ ~3+), any seated shots (lunch) on rig_v5, and listen score 9+ at the final gate.",
+  "Channel fit: a kids' Roblox-style fable on an explainer channel will confuse returning subs; expect a low baseline and judge it as a Shorts-only format test."
+ ],
+ "evidence_file": "sim_HL_v1.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

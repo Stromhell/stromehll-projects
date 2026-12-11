@@ -1,0 +1,173 @@
+{
+ "id": "HB",
+ "version": 3,
+ "format": "long",
+ "title": "200 Years of Royal Inbreeding Cost Spain Gibraltar",
+ "thumb": null,
+ "script": "/mnt/project-files/2d-history/habsburg-gibraltar/01 Script/HB_vo_v2.txt",
+ "duration_s": 480.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 50,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": false,
+   "error": "no thumb"
+  },
+  "script": {
+   "vo_words": 941,
+   "first_sentence_words": 9,
+   "first_sentence": "This is the King of Spain in sixteen ninety-nine.",
+   "questions": 3,
+   "wpm": 118.0,
+   "ok": false
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "How King Charles II's Health Problems Plunged Europe Into War",
+    "channel": "Weird History",
+    "views": 872000,
+    "note": "~872K per aggregator snapshot; not confirmed on YouTube"
+   },
+   {
+    "title": "The Habsburg Jaw / Most Inbred King in History (Charles II of Spain) - typical big-channel version",
+    "channel": "Biographics / similar",
+    "views": 1000000,
+    "note": "UNCONFIRMED estimate; search returned no verified count"
+   },
+   {
+    "title": "The Royal Family That Inbred Itself to Extinction",
+    "channel": "history explainer channel (e.g. Oversimplified-style)",
+    "views": 500000,
+    "note": "UNCONFIRMED estimate"
+   }
+  ],
+  "our_rank": 3
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.25,
+   "finish": 0.12,
+   "like": 0.03,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:40",
+   "why": "Inbreeding shock hooks, but no thumbnail and no money/drama stake; leaves when gallery history (Rudolf, 1273) starts"
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.08,
+   "hold30": 0.8,
+   "half": 0.55,
+   "finish": 0.38,
+   "like": 0.07,
+   "comment": 0.03,
+   "share": 0.02,
+   "leaves_at": "4:10",
+   "why": "Gibraltar twist is a fact they may not know; but the inbreeding story is heavily covered and Acts 1-2 are familiar"
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.03,
+   "hold30": 0.45,
+   "half": 0.15,
+   "finish": 0.06,
+   "like": 0.02,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:30",
+   "why": "Exorcism line lands, then 1273 Germany and Latin mottos lose them; Gibraltar means nothing to them"
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.06,
+   "hold30": 0.75,
+   "half": 0.5,
+   "finish": 0.35,
+   "like": 0.04,
+   "comment": 0.08,
+   "share": 0.01,
+   "leaves_at": "5:30",
+   "why": "Causal claim 'inbreeding cost Gibraltar' is a stretch (succession war had many causes); likely to comment that"
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.2,
+   "finish": 0.1,
+   "like": 0.02,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "1:00",
+   "why": "No money trail or numbers beyond coefficients; not their lane"
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.1,
+   "hold30": 0.75,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "3:30",
+   "why": "Fresh angle vs recent creator videos, but whole-dynasty history matches channel's flop pattern (Rome 5 views)"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 2,
+  "open_loops": 3,
+  "max_visual_gap_s": 20,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Evergreen topic: Weird History Charles II video ~872K (snapshot, unconfirmed); many competitor uploads = saturated. No current UK news hook beyond ongoing Gibraltar talks. Channel history videos (Rome 5, Edison/Tesla 2) flopped.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": false,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Make the thumbnail now; packaging currently ranks last vs established competitors",
+  "Name the person in the title: e.g. 'The Most Inbred King in History Cost Spain Gibraltar' (person + stake, fixes G08 era framing)",
+  "Cut/compress Act 1 (Rudolf 1273, Latin motto) - the first slow stretch where casual and teen viewers leave at 0:30-1:00",
+  "Soften or evidence the causal claim (succession war had many causes) to pre-empt skeptic pushback; label contested",
+  "Bring the Gibraltar/today stake back mid-video (Act 3-4) as an open loop, not only at start and end"
+ ],
+ "lessons_notes": {
+  "G08": "200-year dynasty overview is a whole-era story; framed by Charles II but title sells the era, not one named event/person",
+  "G04-G06": "render-stage craft checks, set true at script stage",
+  "G01": "Gibraltar + 200 years is concrete, but no person UK viewers know is named in the title"
+ }
+}

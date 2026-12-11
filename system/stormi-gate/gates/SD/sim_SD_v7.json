@@ -1,0 +1,176 @@
+{
+ "id": "SD",
+ "version": 7,
+ "format": "short",
+ "title": "I Beat Usain Bolt. Then My Speed Dial Hit 343 m/s",
+ "thumb": "/tmp/sd/thumb/speed-dial_thumb_v5.jpg",
+ "script": "/tmp/sd/script.txt",
+ "duration_s": 73.8,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 49,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 76.2,
+   "colour_spread": 78.0,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 206,
+   "first_sentence_words": 7,
+   "first_sentence": "Every window on my street just exploded.",
+   "questions": 1,
+   "wpm": 167.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 7,
+  "listen_no_high": false,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "reel v6 (polish). 1 fps watch clean. Listen on mix_v18: flash 7.2 / 7.5 (one HIGH: Mia line calm), lite 10 (not counted). -14.0 LUFS, peak -2.6 dBFS."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What it looks like to travel around the Earth at the speed of light (simulation)",
+    "channel": "Airplane Mode",
+    "views": 25000000
+   },
+   {
+    "title": "Usain Bolt vs Cheetah vs Average Person - 100m race 3D simulation",
+    "channel": "Reigarw Comparisons",
+    "views": 16000000
+   },
+   {
+    "title": "What Mach 10 looks like (simulation)",
+    "channel": "Airplane Mode",
+    "views": 1700000
+   }
+  ],
+  "our_rank": 4,
+  "note": "Competitors reused from v3 research (10 Dec; view counts secondhand from press coverage, US-only search, no true UK feed). Final thumb v5 is a real step up from the mock: big readable '343 m/s FASTER THAN SOUND', Bolt 12.4 tag, Mia on his back, belt dial instead of chest. Still rank 4: faces are worried-surprised, not extreme; the shock cone is a faint white smear on the left and flying glass is tiny; '343 m/s' is the smallest number on the shelf next to 'speed of light' and 'Mach 10' (= 3,430 m/s). Blocky style reads Roblox/kids, which helps teens and costs adults."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.5,
+   "half": 0.42,
+   "finish": 0.3,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:26",
+   "why": "Window-shatter cold open and 'That boom was me' stop the swipe; 0:05-0:11 is 7 s of belt-dial set-up (close-ups counting 0.0-1.3) which is the first slow bit; Bolt race at 0:13 pulls him back, then the 0:26-0:32 shock-wave shot (he is a tiny figure at the left edge, mostly empty road + rings) loses him. No money or drama."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.52,
+   "finish": 0.42,
+   "like": 0.07,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "1:05",
+   "why": "Every number labelled on screen (12.4, 29, 343, 605, 11,200, 1,140 G, 9 G) and the 'real life: you'd burn up' label respects him; hypersonic heating and 1,140 G vs 9 G are the new facts. Kids'-toy look caps the click; leaves at the static question card."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.09,
+   "hold30": 0.68,
+   "half": 0.58,
+   "finish": 0.45,
+   "like": 0.08,
+   "comment": 0.05,
+   "share": 0.03,
+   "leaves_at": "0:52",
+   "why": "Best fit: shatter, Bolt race, cheetah, rings, Concorde overhead, red-hot jacket, Mia's scream every 3-8 s to 0:48. Then 9 s of the same g-meter shot (0:52-0:60), a 4 s spin-down and 9 s of question card + end card with no shock; Mia's 'scream' sounds calm, which kills the climax. Swipes before the question."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.55,
+   "half": 0.5,
+   "finish": 0.45,
+   "like": 0.03,
+   "comment": 0.07,
+   "share": 0.0,
+   "leaves_at": "1:02",
+   "why": "Numbers check (Bolt peak 12.4 Berlin 2009, Concorde ~605, 11,190/9.81 = 1,141 G, ~127 s at 9 G) and the burn-up label pre-empts the main correction. Will still comment: 'escape velocity' at ground level through air is meaningless, 13 vs 12.4 is a peak not a race win, and the '2 minutes' spin-down is shown in 4 s (9,582 -> 0 between 0:61 and 0:64)."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.02,
+   "hold30": 0.3,
+   "half": 0.2,
+   "finish": 0.12,
+   "like": 0.01,
+   "comment": 0.0,
+   "share": 0.0,
+   "leaves_at": "0:08",
+   "why": "No money, company, person-vs-person stake or winner; blocky kid + belt dial reads as children's content by 0:08. Concorde (0:33) is the only adult hook and comes too late."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.04,
+   "hold30": 0.45,
+   "half": 0.35,
+   "finish": 0.25,
+   "like": 0.04,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "0:10",
+   "why": "Same template as the twins Short (kid + little sister + a number device worn on the body), and the next day's Short is a shrink remote again; moving the dial to the belt does not hide it. On Stromhell the existing subs came for Hinglish GTA clips, and the end card sends them to 'the full video on our channel Stormi Explain Everything', which is a different channel with no full version of this story."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 4,
+  "max_visual_gap_s": 9,
+  "payoff_at_end": true,
+  "note": "Loops: how was the boom me (0:02), where does the climbing stop (0:07), Mia's 11,200 warning (0:44), how to stop without being crushed (0:51); plus closing question. New visual or label every 1-4 s from 0:00 to 0:51 except the 0:26-0:32 shock-wave shot (7 s, one camera, figure tiny) and the 0:05-0:11 belt set-up. Longest gap: 0:52-0:60 same Mia/g-meter framing for 9 s (only the top label changes; Kai's glowing jacket reads as a flat peach blob, meter is small). Payoff is real (1,140 G vs 9 G, slow spin-down to 0.0) but soft, and the last 9 s (0:65-0:73) are a static question card then the fixed end card. The cold-open windows exploding is never shown again in the 343 section."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Speed what-if sims are evergreen and huge (Airplane Mode speed-of-light ~25M, Mach 10 ~1.7M, Mach 50 ~2M; Reigarw Bolt vs cheetah ~16M; RED SIDE Mach 100 press-covered Aug 2025), but these are press-reported totals, not last-30-day counts; Google Trends UK not checked; no news hook. Saturated, teen-skewed, off the channel's proven UK adult creator-drama/money audience. Stromhell's own subscriber base is Hinglish GTA6 clip viewers (India prime time), so seeding to UK adults is weak.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": false,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "AUDIO (blocks the gate, G06): regenerate Mia's line 'Eleven thousand two hundred!' with real panic/strain (shouted take, pitch-up after, add wind), retake 'Fighter pilots black out at nine' (heard as 'Pider pilots'), fix the abrupt music chop at 1:10-1:14 with a fade or a final boom/button. Re-run qa_listen on gemini-3.8-flash until no HIGH and 9+; do not count the flash-lite 10/10.",
+  "G04 check: verify the ungated VO stem has no hiss in pauses (PESQ ~3+); if the agate in mix_script_v8.py is what hides hiss, re-voice the noisy lines from the denoised reference instead of gating.",
+  "Ending: cut the static 'STOP AT 343? OR GO FOR 11,200?' card (0:65-0:70) to ~3 s and give it motion (dial flicking 343 <-> 11,200, Mia pointing at camera), so the last 9 s before/with the fixed end card are not dead air for teens.",
+  "0:52-0:60: break the 9 s single shot: make the g-meter big and slam it to 1,140 then red-flash, cut to Mia's hand on the dial, and fix Kai's glowing jacket reading as a flat peach blob.",
+  "0:26-0:32 shock-wave shot: push in on Kai and show the rings blowing out a shop window (pays off the cold open) or cut it to ~4 s.",
+  "0:05-0:11: compress the belt-dial set-up to ~4 s (one close-up with numbers ticking fast) - it is the first swipe point after the cold open.",
+  "Spin-down: show a '2:00' timer counting down beside the 9,582 -> 0.0 dial so the skeptic sees the two minutes, not 4 s.",
+  "Thumbnail: push the faces to extreme (eyes huge, mouth wide, hair/cheeks blown back), make the shock cone and flying glass clearly visible; test a bigger escalation number (e.g. '11,200 m/s = LEAVE EARTH') against '343 m/s' since competitors sell Mach 10 / light speed.",
+  "End card is fixed branding, so mitigate the cross-channel mismatch elsewhere: put the @handle link to Stormi Explain Everything in the description and pinned comment, and set the Short's Related video to a Stormi long video.",
+  "Launch kit v3: header still says 'Launch kit v1', and the booking line says both 'Booked on Stromhell 13 Dec 14:30 UTC' and 'Not booked: waiting for Pushpam's OK' - fix before sharing.",
+  "Next Stromhell stories: drop the 'kid + little sister + device that sets a number' template (twins, speed dial, cat shrink remote) to avoid the repeat penalty with returning viewers."
+ ],
+ "lessons_note": "G01 met (Usain Bolt + 343 m/s). G02 met on data (no evidence the last 2 Shorts were under median) but the sister+body-dial template repeats the twins Short. G03/G08/G09/G11 n/a to a Short -> met. G04 met on the mix script's word ('denoised clone'), but mix_script_v8.py runs an agate noise gate on the VO before mixing, which is a later noise fix in spirit; maker should confirm PESQ/no-hiss on the ungated stem. G05 met: no seated character in the film (Mia rides piggyback). G06 NOT MET: /tmp/sd/sound/listen_v18_1 and _2 (gemini-3.8-flash, mix_v18 = the mix this render uses) score 7.2 and 7.5 with a HIGH (Mia's 'scream' delivered calm/cheerful); the 10/10 in listen_v18_3 is flash-lite with no findings and not credible. G07 met (real labelled speeds, G-force maths). G10 met (one first-person protagonist, Kai)."
+}

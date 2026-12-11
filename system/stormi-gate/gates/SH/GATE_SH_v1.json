@@ -1,0 +1,47 @@
+{
+ "id": "SH",
+ "version": 1,
+ "at": "2026-12-11T15:44:11.061324+00:00",
+ "title": "I Shrank Smaller Than an Ant. It Kept Clicking",
+ "youtube_id": null,
+ "score": 0.0,
+ "raw_score": 7.68,
+ "pass_mark": "> 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.8,
+  "hook": 1.61,
+  "retention": 1.91,
+  "engagement": 1.0,
+  "topic": 0.94,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: G01, note"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "LOSE",
+ "fixes_needed": [
+  "Title fails G01 (no number): use 'I Shrank to 1.7 mm, Smaller Than an Ant. It Kept Clicking' so title, thumb '1.7 mm' and the water-drop scene match.",
+  "Fix factual error: 'One more click and you're smaller than a virus' is wrong (1.7 um is ~10x a flu virus). Use 'Three more clicks and you're smaller than a virus!' (17 nm).",
+  "Fix count error: he went down 5 clicks (17 cm, 1.7 cm, 1.7 mm, 170 um, 17 um), so 'Six clicks back up' -> 'Five clicks back up'.",
+  "Fix '170 micrometres. Thinner than a hair' -> 'About as tall as a hair is thick' (hair is ~20-180 um wide).",
+  "End question must match the fix: 'Would you stop at ant size, or click three more times to meet a virus?'",
+  "Stronger payoff: give the rescue a visual beat (Mia's pin + size counter racing back up, cat/mite now tiny) instead of one spoken line.",
+  "Break the template: 3rd gadget-number-climbs-then-Mia Short in a row; vary the device or drop the sister rescue so returning viewers don't see a repeat.",
+  "Make the thumbnail before render: tiny blocky boy, giant glossy drop, huge '1.7 mm', red arrow; add a giant ant leg or dust mite edge for scale vs Vsauce3."
+ ],
+ "evidence_file": "/mnt/attach/project-files/system/stormi-gate/gates/SH/sim_SH_v1.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}
