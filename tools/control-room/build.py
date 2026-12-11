@@ -21,6 +21,7 @@ KEYS = {  # channel letter -> env file holding ZERNIO_API_KEY
     "D": PF + "/dumdown/.secrets/zernio.env",
     "A": PF + "/secrets/stormi-knows-anime-zernio.env",
 }
+ACCT_CH = {"6b00ba1efb1d2b8e73f2318a": "B"}  # Stromhell (@bhothard3brothers) daily blocky-3D Shorts, booked with the anime key
 PLAT = {"youtube": "YT", "instagram": "IG", "tiktok": "TT", "facebook": "FB"}
 now = datetime.now(timezone.utc)
 NOW16 = now.strftime("%Y-%m-%dT%H:%M")
@@ -70,7 +71,10 @@ def rows_for(ch, posts):
             plat = PLAT.get(pl.get("platform", "youtube"), (pl.get("platform") or "YT").upper())
             pst = pl.get("status") or st
             live = "live" if pst in ("published",) or st == "published" else "booked"
-            rows.append([when, ch, "long", title, plat, live])
+            a = pl.get("accountId"); aid = a.get("_id") if isinstance(a, dict) else a
+            rch = ACCT_CH.get(aid, ch)
+            kind = "short" if (rch == "B" or "#short" in (title or "").lower()) else "long"
+            rows.append([when, rch, kind, title, plat, live])
     return rows
 
 
@@ -96,13 +100,13 @@ if not old_cal or not old_dash:
     sys.exit("missing STATE/cal2.json or dash.json: pull board docs with ArtifactData first")
 
 sources = json.loads(json.dumps(old_cal.get("sources", {})))
-rows = [r for r in old_cal["posts"] if r[1] not in KEYS]  # S and C kept from last board copy
+rows = [r for r in old_cal["posts"] if r[1] not in KEYS and r[1] != "B"]  # S and C kept from last board copy
 for ch, path in KEYS.items():
     try:
         rows += rows_for(ch, zernio_posts(key(path)))
         sources[ch] = {"at": STAMP, "live": True}
     except Exception as e:  # keep last known rows for that channel
-        rows += [r for r in old_cal["posts"] if r[1] == ch]
+        rows += [r for r in old_cal["posts"] if r[1] == ch or (ch == "A" and r[1] == "B")]
         sources.setdefault(ch, {})["live"] = False
         print(f"warn {ch} pull failed: {type(e).__name__}", file=sys.stderr)
 # booked Stormi/Clips rows whose time has passed count as live
@@ -183,4 +187,4 @@ for name, new, old in (("dash", dash, old_dash), ("cal2", cal, old_cal)):
     json.dump(new, open(os.path.join(OUT, name + ".json"), "w"), ensure_ascii=False)
     res.append(("same " if strip_volatile(new) == strip_volatile(old) else "CHANGED ") + name)
 print(" | ".join(res))
-print(f"rows {len(uniq)} " + " ".join(f"{c}:{sum(1 for r in uniq if r[1]==c)}" for c in "SFDAC"))
+print(f"rows {len(uniq)} " + " ".join(f"{c}:{sum(1 for r in uniq if r[1]==c)}" for c in "SFDABC"))

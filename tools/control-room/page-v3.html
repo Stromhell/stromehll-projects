@@ -1,0 +1,441 @@
+<title>Production Control Room</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* v3 (11 Dec 2026): calm studio dashboard. Now board first, then channels, queue, calendar, rules. */
+:root{
+  --bg:#f4f5f7; --panel:#ffffff; --sunk:#f7f8fa; --ink:#111418; --mute:#626b76; --line:#e3e6ea; --shadow:0 1px 2px rgba(16,20,24,.04),0 4px 16px rgba(16,20,24,.05);
+  --accent:#4f46e5; --accent-soft:#eceafd;
+  --s:#d4610f; --s-soft:#fdeee3; --f:#0b8a5f; --f-soft:#e0f4ec; --d:#6d48e6; --d-soft:#eee8fe; --a:#cf2a75; --a-soft:#fce7f0; --b:#b8860b; --b-soft:#fbf1d9; --c2:#0f839e; --c2-soft:#dff3f8; --x:#475467; --x-soft:#eef0f3;
+  --ok:#12804d; --warn:#b26b00; --bad:#c42f2f; --info:#2563eb;
+  --display:"Space Grotesk","Segoe UI",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --r:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c0f13; --panel:#151a20; --sunk:#11151a; --ink:#e8ecf0; --mute:#97a1ac; --line:#252c34; --shadow:0 1px 2px rgba(0,0,0,.3);
+  --accent:#8b85ff; --accent-soft:#23214a;
+  --s:#f39a5a; --s-soft:#3a2416; --f:#3ccf98; --f-soft:#12302a; --d:#a68cff; --d-soft:#261e44; --a:#ff73b0; --a-soft:#3d1a2c; --b:#e6b84a; --b-soft:#352a10; --c2:#4cc7e2; --c2-soft:#103038; --x:#a3adba; --x-soft:#1e242b;
+  --ok:#3fcf8a; --warn:#e9a53a; --bad:#ff7a7a; --info:#6aa5ff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c0f13; --panel:#151a20; --sunk:#11151a; --ink:#e8ecf0; --mute:#97a1ac; --line:#252c34; --shadow:0 1px 2px rgba(0,0,0,.3);
+  --accent:#8b85ff; --accent-soft:#23214a;
+  --s:#f39a5a; --s-soft:#3a2416; --f:#3ccf98; --f-soft:#12302a; --d:#a68cff; --d-soft:#261e44; --a:#ff73b0; --a-soft:#3d1a2c; --b:#e6b84a; --b-soft:#352a10; --c2:#4cc7e2; --c2-soft:#103038; --x:#a3adba; --x-soft:#1e242b;
+  --ok:#3fcf8a; --warn:#e9a53a; --bad:#ff7a7a; --info:#6aa5ff; color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:14.5px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+[data-c="S"]{--c:var(--s);--cs:var(--s-soft)} [data-c="F"]{--c:var(--f);--cs:var(--f-soft)} [data-c="D"]{--c:var(--d);--cs:var(--d-soft)} [data-c="A"]{--c:var(--a);--cs:var(--a-soft)} [data-c="B"]{--c:var(--b);--cs:var(--b-soft)} [data-c="C"]{--c:var(--c2);--cs:var(--c2-soft)} [data-c="X"]{--c:var(--x);--cs:var(--x-soft)}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(28px,4.6vw,42px);font-weight:700;line-height:1.05}
+h2{font-size:20px;font-weight:600}
+h3{font-size:15px;font-weight:600}
+a{color:var(--accent)}
+.lbl{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--mute)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;min-width:0}
+.sec{display:grid;gap:14px}
+.sechead{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between}
+.sechead p{margin:0;color:var(--mute);font-size:13px;max-width:70ch}
+/* header */
+.top{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-content:space-between}
+.top .sub{margin:10px 0 0;color:var(--mute);font-size:14px;max-width:60ch}
+.brand{display:inline-flex;align-items:center;gap:8px;margin-bottom:10px}
+.brand i{width:10px;height:10px;border-radius:3px;background:var(--accent)}
+.clockbox{display:grid;gap:8px;justify-items:end}
+.clocks{display:flex;gap:6px}
+.clocks div{display:grid;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;min-width:84px}
+.clocks b{font:500 20px var(--mono);font-variant-numeric:tabular-nums}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--mute)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 20%,transparent)}
+.live.stale i{background:var(--warn);box-shadow:0 0 0 3px color-mix(in srgb,var(--warn) 20%,transparent)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stat{display:grid;gap:4px;padding:16px 18px}
+.stat b{font:600 30px/1.1 var(--display);font-variant-numeric:tabular-nums}
+.stat small{color:var(--mute);font-size:12.5px;overflow-wrap:anywhere;line-height:1.4}
+.stat.alert b{color:var(--bad)}
+/* now board */
+[hidden]{display:none!important}
+.needs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--warn) 9%,var(--panel));border:1px solid color-mix(in srgb,var(--warn) 30%,var(--line))}
+.needs .lbl{color:var(--warn)}
+.needs span.t{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}
+.needs span.t small{color:var(--mute);margin-left:6px;font-size:11.5px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.lane{display:grid;gap:10px;align-content:start;min-width:0}
+.lane>header{display:flex;align-items:center;gap:8px;padding:0 2px}
+.lane>header i{width:8px;height:8px;border-radius:50%;background:var(--k)}
+.lane>header h3{flex:1;font-size:14px}
+.lane>header .cnt{font:600 12px var(--mono);color:var(--mute)}
+.lane[data-k="make"]{--k:var(--warn)} .lane[data-k="wait"]{--k:var(--bad)} .lane[data-k="next"]{--k:var(--info)}
+.lane[data-k="make"]>header i{animation:blink 1.4s ease-in-out infinite}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:6px;box-shadow:var(--shadow);min-width:0}
+.item .row{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.item b{font:600 14.5px/1.3 var(--display);overflow-wrap:anywhere}
+.item small{color:var(--mute);font-size:12.5px;line-height:1.45;overflow-wrap:anywhere}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:var(--cs);color:var(--c);white-space:nowrap}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
+.st{font:500 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.empty{display:grid;place-items:center;gap:4px;text-align:center;font-size:12.5px;color:var(--mute);padding:18px 10px;border:1px dashed var(--line);border-radius:12px}
+.empty b{font:600 13px var(--display);color:var(--ink)}
+@keyframes blink{50%{opacity:.25}}
+/* channels */
+.chans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.chan{display:grid;gap:14px;align-content:start;position:relative;overflow:hidden}
+.chan::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.chan .hd{display:grid;gap:6px;justify-items:start}
+.chan .about{margin:0;font-size:13px;color:var(--mute)}
+.chan .status{margin:0;font-size:13.5px;padding:10px 12px;border-radius:10px;background:var(--sunk);border:1px solid var(--line)}
+.chan .todo{font-size:12.5px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--warn) 9%,var(--panel));border:1px solid color-mix(in srgb,var(--warn) 30%,var(--line))}
+.kv{display:grid;grid-template-columns:84px minmax(0,1fr);gap:6px 12px;margin:0;font-size:13px}
+.kv dt{font:500 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.kv dd small{display:block;color:var(--mute);font-size:12px}
+/* pipeline */
+.wdbar{display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;align-items:center}
+.wdbar>span{padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--sunk);color:var(--mute)}
+.wdbar .ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 35%,var(--line));background:color-mix(in srgb,var(--ok) 9%,var(--panel));font-weight:600}
+.wdbar .bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 35%,var(--line));background:color-mix(in srgb,var(--bad) 9%,var(--panel));font-weight:600}
+.pipe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:14px;align-items:start}
+.col{background:var(--sunk);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:10px;align-content:start;min-width:0}
+.col>header{display:flex;align-items:center;gap:8px}
+.col>header i{width:8px;height:8px;border-radius:50%;background:var(--k)}
+.col>header h3{flex:1;font-size:14px}
+.col>header .cnt{font:600 12px var(--mono);color:var(--mute)}
+.col[data-k="make"]{--k:var(--warn)} .col[data-k="ok"]{--k:var(--bad)} .col[data-k="queue"]{--k:var(--info)}
+.qlist{list-style:none;margin:0;padding:0;display:grid;gap:6px;counter-reset:q}
+.qlist li{counter-increment:q;display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+.qlist li::before{content:counter(q);font:600 11.5px var(--mono);color:var(--mute);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--sunk);border:1px solid var(--line)}
+.qlist .t{display:grid;min-width:0}
+.qlist .t b{font-weight:600;font-size:13.5px;overflow-wrap:anywhere}
+.qlist .t small{color:var(--mute);font-size:11.5px;overflow-wrap:anywhere}
+.fb{font:600 10.5px var(--mono);color:var(--bad);text-transform:uppercase;letter-spacing:.05em}
+.ch{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--c)}
+.lines{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.line{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:4px;font-size:12.5px;background:var(--sunk);min-width:0}
+.line b{font-size:13.5px}
+.line small{color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:6px;font:500 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.pill.making{color:var(--warn)} .pill.making::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;animation:blink 1.4s ease-in-out infinite}
+.pill.live{color:var(--ok)} .pill.booked{color:var(--info)} .pill.queued,.pill.stopped,.pill.idle{color:var(--mute)} .pill.failed,.pill.missing{color:var(--bad)}
+/* calendar */
+.calctl{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--sunk);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+.seg button,.nav button{font:500 12.5px var(--body);padding:5px 11px;border:0;border-radius:7px;background:transparent;color:var(--mute);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
+.nav{display:inline-flex;gap:6px;align-items:center}
+.nav button{border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.nav .mo{font:600 17px var(--display);min-width:150px;text-align:center}
+button:focus-visible,.day:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+.gridwrap{overflow-x:auto}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;min-width:660px}
+.dow{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding:0 4px}
+.day{min-height:100px;border:1px solid var(--line);border-radius:10px;padding:6px 7px;display:flex;flex-direction:column;gap:3px;background:var(--panel);cursor:pointer;text-align:left;font:inherit;color:inherit;min-width:0}
+.day.out{visibility:hidden}
+.day.past{opacity:.5}
+.day.today{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.day.sel{outline:2px solid var(--ink);outline-offset:-2px}
+.day .dn{font:500 12px var(--mono);color:var(--mute)}
+.lv{font-size:11.5px;font-weight:600;line-height:1.25;padding:2px 6px;border-radius:5px;background:var(--cs);color:var(--c);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sh{margin-top:auto;display:flex;gap:4px;flex-wrap:wrap}
+.sh span{font:500 10.5px var(--mono);padding:0 5px;border-radius:4px;border:1px solid var(--line);color:var(--mute)}
+.det{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:6px}
+.det ul{list-style:none;margin:0;padding:0;display:grid}
+.det li{display:grid;grid-template-columns:62px 88px minmax(0,1fr) auto;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;align-items:baseline}
+.det li:first-child{border-top:0}
+.det .tm{font:500 12.5px var(--mono);font-variant-numeric:tabular-nums}
+.det .k{font:500 10.5px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.det .pl{font:500 11px var(--mono);color:var(--mute)}
+.det li.long .ti{font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:8px;border-top:1px solid var(--line);vertical-align:baseline}
+th{border-top:0;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+td.tm{font:500 12.5px var(--mono);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto}
+.flags{margin:0;padding-left:18px;font-size:13px;display:grid;gap:3px}
+.flags li::marker{color:var(--bad)}
+/* rules */
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:500 13px var(--body);padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--mute);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.rules{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rules li{font-size:13.5px;display:grid;gap:3px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--sunk)}
+.rules li b{font-weight:600}
+.rules li span{color:var(--mute);font-size:13px}
+.new{font:600 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:1px}
+/* log + extras */
+.split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px;align-items:start}
+.log{list-style:none;margin:0;padding:0;display:grid}
+.log li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:13.5px}
+.log li:first-child{border-top:0}
+.log .when{font:500 12px var(--mono);color:var(--mute)}
+.log b{font-weight:600}
+details.more{border-top:1px solid var(--line);padding-top:12px}
+details.more:first-of-type{border-top:0;padding-top:0}
+details.more summary{cursor:pointer;font:600 15px var(--display);list-style-position:outside}
+details.more ul.bl{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+details.more ul.bl li{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;background:var(--sunk)}
+details.more ul.bl li small{display:block;color:var(--mute);font-size:12px}
+.clstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.clstats>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--sunk);display:grid;gap:2px;min-width:0}
+.clstats b{font:600 20px var(--display)}
+.clstats small{color:var(--mute);font-size:12px}
+.foot{font-size:12px;color:var(--mute)}
+.loading{color:var(--mute);font-size:13.5px}
+@media (max-width:1000px){.chans{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.board .lane[data-k="next"]{grid-column:1/-1}.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.pipe .col[data-k="queue"]{grid-column:1/-1}.lines{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}}
+@media (max-width:680px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.chans,.board,.pipe,.lines,.rules{grid-template-columns:1fr}.board .lane[data-k="next"],.pipe .col[data-k="queue"]{grid-column:auto}.clockbox{justify-items:start}.det li{grid-template-columns:56px minmax(0,1fr)}.det .pl,.det .ti{grid-column:2}.log li{grid-template-columns:1fr;gap:0}.kv{grid-template-columns:1fr;gap:0}.kv dd{margin-bottom:8px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){.pill.making::before,.lane[data-k="make"]>header i{animation:none}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="brand"><i></i><span class="lbl">Stromhell studio · 6 channels + freelance</span></div>
+      <h1>Production Control Room</h1>
+      <p class="sub">What is being made right now, what is waiting on you, and what goes live next across every channel.</p>
+    </div>
+    <div class="clockbox">
+      <div class="clocks"><div><span class="lbl">IST</span><b id="cIst">–</b></div><div><span class="lbl">UTC</span><b id="cUtc">–</b></div></div>
+      <span class="live" id="fresh"><i></i><span>Loading live data…</span></span>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="At a glance">
+    <div class="card stat"><span class="lbl">In production</span><b id="sProd">–</b><small id="sProdD">&nbsp;</small></div>
+    <div class="card stat" id="sNeedBox"><span class="lbl">Waiting on you</span><b id="sNeed">–</b><small id="sNeedD">&nbsp;</small></div>
+    <div class="card stat"><span class="lbl">Next long video</span><b id="sNext">–</b><small id="sNextD">&nbsp;</small></div>
+    <div class="card stat"><span class="lbl">Posts, next 7 days</span><b id="s7">–</b><small id="s7D">&nbsp;</small></div>
+  </section>
+
+  <section class="sec" aria-label="Right now">
+    <div class="sechead"><h2>Right now</h2><p>Work in progress across the studio. Claude makes the calls and reports the results.</p></div>
+    <div class="needs" id="needs" hidden><span class="lbl">Threads waiting on you</span><span id="needList" style="display:contents"></span></div>
+    <div class="board" id="board"><div class="loading">Loading…</div></div>
+  </section>
+
+  <section class="sec" aria-label="Channels">
+    <div class="sechead"><h2>Channels</h2><p>Status, what goes live next and the posting rhythm for each channel.</p></div>
+    <div class="chans" id="chans"><div class="card loading">Loading channels…</div></div>
+  </section>
+
+  <section class="card sec" aria-label="Production queue">
+    <div class="sechead"><h2>DumDown + Finance queue</h2><p>One video in production across both channels. Feedback jumps to the top. Booked videos are in the calendar.</p></div>
+    <div class="wdbar" id="wd"></div>
+    <div class="pipe" id="pipe"></div>
+    <div class="sechead" style="margin-top:6px"><h3>Stormi lines</h3></div>
+    <div class="lines" id="lines"></div>
+  </section>
+
+  <section class="card sec" aria-label="Release calendar">
+    <div class="sechead"><h2>Release calendar</h2><p id="calSrc"></p></div>
+    <div class="calctl">
+      <div class="nav"><button type="button" id="prev" aria-label="Previous month">‹</button><span class="mo" id="mo"></span><button type="button" id="next" aria-label="Next month">›</button><button type="button" id="today">Today</button></div>
+      <div class="seg" role="group" aria-label="Channel" id="fCh"><button type="button" data-v="all">All</button><button type="button" data-v="S">Stormi</button><button type="button" data-v="F">Finance</button><button type="button" data-v="D">DumDown</button><button type="button" data-v="A">Anime</button><button type="button" data-v="B">Stromhell</button><button type="button" data-v="C">Clips</button></div>
+      <div class="seg" role="group" aria-label="Type" id="fK"><button type="button" data-v="all">Long + Shorts</button><button type="button" data-v="long">Long only</button></div>
+      <div class="seg" role="group" aria-label="Time zone" id="fTz"><button type="button" data-v="ist">IST</button><button type="button" data-v="utc">UTC</button></div>
+    </div>
+    <div class="legend"><span data-c="S"><i></i>Stormi</span><span data-c="F"><i></i>Finance</span><span data-c="D"><i></i>DumDown</span><span data-c="A"><i></i>Anime</span><span data-c="B"><i></i>Stromhell Shorts</span><span data-c="C"><i></i>Clips</span><span><span class="num">YT 3 · IG 4</span>&nbsp;= Shorts that day</span></div>
+    <div class="gridwrap"><div class="grid" id="grid"></div></div>
+    <div class="det" id="det"></div>
+  </section>
+
+  <section class="card sec" aria-label="Upcoming long videos">
+    <div class="sechead"><h2>Next long videos</h2><p>Every channel, in the order they go live.</p></div>
+    <div class="tbl"><table id="longs"></table></div>
+    <div id="flagBox" hidden><h3 style="margin-bottom:6px">Things to look at</h3><ul class="flags" id="flags"></ul></div>
+  </section>
+
+  <section class="card sec" aria-label="Rules">
+    <div class="sechead"><h2>Standing rules</h2><p>Marked new: added in the last few days.</p></div>
+    <div class="tabs" role="tablist" id="rtabs"></div>
+    <ul class="rules" id="rules"></ul>
+  </section>
+
+  <div class="split">
+    <section class="card sec" aria-label="Activity">
+      <div class="sechead"><h2>Activity log</h2><p>Newest first.</p></div>
+      <ol class="log" id="log"><li class="loading">Loading…</li></ol>
+    </section>
+    <section class="card sec" aria-label="More">
+      <details class="more" id="clipsSec"><summary>Clips channel (stopped)</summary><p class="muted" style="font-size:13px;margin:8px 0 0" id="clSum"></p><div class="clstats" id="clStats"></div></details>
+      <details class="more"><summary>Parked ideas and older drafts (<span id="blN">0</span>)</summary>
+        <p class="muted" style="font-size:13px;margin:8px 0 0">Kept from earlier plans. Nothing here was deleted.</p><ul class="bl" id="blList"></ul></details>
+    </section>
+  </div>
+
+  <p class="foot" id="foot">The page reads live from its database and refreshes every hour from Zernio and the video threads.</p>
+</div>
+
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CH={S:"Stormi",F:"Finance",D:"DumDown",A:"Anime",B:"Stromhell",C:"Clips",X:"Studio"};
+let DASH=null, CAL=null, LOG=null, EXT=[];
+let st={ch:"all",k:"all",tz:"ist",y:0,m:0,sel:null,rt:0};
+try{const s=JSON.parse(localStorage.getItem("cr3")||"{}");Object.assign(st,{ch:s.ch||"all",k:s.k||"all",tz:s.tz||"ist"});}catch(e){}
+const save=()=>{try{localStorage.setItem("cr3",JSON.stringify({ch:st.ch,k:st.k,tz:st.tz}))}catch(e){}};
+const now=new Date(); st.y=now.getUTCFullYear(); st.m=now.getUTCMonth();
+
+const toDate=t=>new Date(String(t).slice(0,16)+":00Z");
+const shift=d=>st.tz==="ist"?new Date(d.getTime()+330*60000):d;
+const dkey=d=>shift(d).toISOString().slice(0,10);
+const hm=d=>shift(d).toISOString().slice(11,16);
+const fmtDay=d=>shift(d).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
+const fmtAny=t=>{if(t==null)return"";const d=typeof t==="number"?new Date(t>1e12?t:t*1000):new Date(/Z$|[+-]\d\d:?\d\d$/.test(t)?t:t+"Z");if(isNaN(d))return String(t);const x=new Date(d.getTime()+330*60000);return x.toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"})+", "+x.toISOString().slice(11,16)+" IST"};
+const ago=t=>{const d=new Date(/Z$/.test(t)?t:t+"Z");const m=Math.round((Date.now()-d)/60000);if(isNaN(m))return"";if(m<60)return m+" min ago";if(m<48*60)return Math.round(m/60)+" h ago";return Math.round(m/1440)+" days ago"};
+function tick(){const d=new Date();$("cUtc").textContent=d.toISOString().slice(11,16);$("cIst").textContent=new Date(d.getTime()+330*60000).toISOString().slice(11,16)}
+tick(); setInterval(tick,15000);
+
+const posts=()=>{const m=new Map();(CAL&&CAL.posts||[]).forEach(r=>{const k=r[0]+"|"+r[2]+"|"+r[3],o=m.get(k);if(o&&r[3]){if(!o.chs.includes(r[1]))o.chs.push(r[1]);r[4].split("+").forEach(x=>{if(!o.plat.split("+").includes(x))o.plat+="+"+x})}else m.set(r[3]?k:k+m.size,{t:r[0],d:toDate(r[0]),ch:r[1],chs:[r[1]],kind:r[2],title:r[3],plat:r[4],st:r[5]})});return [...m.values()]};
+const chb=p=>p.chs.map(c=>`<span class="ch" data-c="${c}">${CH[c]}</span>`).join(" ");
+const longs=()=>posts().filter(p=>p.kind==="long");
+const chip=c=>`<span class="chip" data-c="${c}">${CH[c]||c}</span>`;
+
+function renderTop(){
+  if(!DASH)return;
+  const pipe=DASH.pipeline||[], nw=DASH.now||[];
+  const making=pipe.filter(v=>v.state==="making").map(v=>CH[v.ch]+": "+v.name).concat(nw.filter(x=>x.state==="making").map(x=>x.area+": "+x.title));
+  $("sProd").textContent=making.length;
+  $("sProdD").textContent=making.length?making.join(" · "):"Nothing being made right now";
+  const needs=DASH.needs||[];
+  $("sNeed").textContent=needs.length; $("sNeedBox").classList.toggle("alert",needs.length>0);
+  $("sNeedD").textContent=needs.length?needs.map(n=>n.title).join(" · "):"Nothing needs you";
+  $("needs").hidden=!needs.length;
+  $("needList").innerHTML=needs.map(n=>`<span class="t">${esc(n.title)}${n.since?`<small>${esc(ago(n.since))}</small>`:""}</span>`).join("");
+  const item=x=>`<div class="item"><div class="row">${chip(x.ch)}<span class="st">${esc(x.area)}</span></div><b>${esc(x.title)}</b>${x.note?`<small>${esc(x.note)}</small>`:""}</div>`;
+  const pitem=v=>({ch:v.ch,area:CH[v.ch]+" queue",title:v.name,note:v.note});
+  const mk=nw.filter(x=>x.state==="making").concat(pipe.filter(v=>v.state==="making").map(pitem));
+  const wt=nw.filter(x=>x.state==="waiting").concat(pipe.filter(v=>v.state==="waiting_approval").map(pitem));
+  const nx=nw.filter(x=>x.state==="booked"||x.state==="queued"||x.state==="done");
+  const lane=(k,h,it,eT,eD)=>`<div class="lane" data-k="${k}"><header><i></i><h3>${h}</h3><span class="cnt">${it.length}</span></header>${it.length?it.map(item).join(""):`<div class="empty"><b>${eT}</b>${eD}</div>`}</div>`;
+  $("board").innerHTML=lane("make","In production",mk,"Nothing in production","The next video starts soon.")+lane("wait","Waiting on a review",wt,"All clear","Nothing waiting.")+lane("next","Booked, queued or delivered",nx,"Nothing new","");
+}
+function renderStats(){
+  if(!CAL)return;
+  const L=longs().filter(p=>p.d>Date.now()).sort((a,b)=>a.d-b.d), n=L[0];
+  if(n){const h=Math.round((n.d-Date.now())/3600000);$("sNext").textContent=h<48?("in "+h+" h"):fmtDay(n.d);$("sNextD").textContent=CH[n.ch]+": "+n.title}
+  else{$("sNext").textContent="None";$("sNextD").textContent="Nothing booked"}
+  const P7=posts().filter(p=>p.d>Date.now()&&p.d-Date.now()<7*864e5);
+  $("s7").textContent=P7.length;
+  $("s7D").textContent=P7.filter(p=>p.kind==="long").length+" long, "+P7.filter(p=>p.kind!=="long").length+" Shorts and reels";
+  const s=CAL.sources||{};
+  $("calSrc").textContent="From Zernio: Finance, DumDown, Anime and Stromhell checked "+(s.F&&s.F.at?ago(s.F.at):"–")+"; Stormi checked "+(s.S&&s.S.at?ago(s.S.at):"–")+".";
+  $("fresh").classList.toggle("stale",Object.values(s).some(x=>!x.live));
+}
+function renderChannels(){
+  if(!DASH)return;
+  const L=CAL?longs():[], P=CAL?posts():[], nowT=Date.now(), nf=(DASH.watchdog||{}).nextFree||{};
+  $("chans").innerHTML=(DASH.channels||[]).map(c=>{
+    const mine=(c.id==="B"?P:L).filter(p=>p.chs.includes(c.id));
+    const nextL=mine.filter(p=>p.d>nowT).sort((a,b)=>a.d-b.d);
+    const lastL=mine.filter(p=>p.d<=nowT).sort((a,b)=>b.d-a.d)[0];
+    const upcoming=nextL.slice(0,3).map(p=>`${esc(p.title)}<small>${esc(fmtDay(p.d))}, ${hm(p.d)} ${st.tz.toUpperCase()}</small>`).join("")||`<span class="muted">Nothing booked</span>`;
+    const shorts=P.filter(p=>p.chs.includes(c.id)&&p.kind!=="long"&&p.d>nowT).length;
+    return `<article class="card chan" data-c="${c.id}">
+      <div class="hd">${chip(c.id)}<h2>${esc(c.name)}</h2><p class="about">${esc(c.about)}</p></div>
+      ${c.status?`<p class="status">${esc(c.status)}</p>`:""}
+      ${c.todo?`<div class="todo"><b>For you:</b> ${esc(c.todo)}</div>`:""}
+      <dl class="kv">
+        <dt>Next up</dt><dd>${upcoming}</dd>
+        ${lastL?`<dt>Last live</dt><dd>${esc(lastL.title)}<small>${esc(fmtDay(lastL.d))}</small></dd>`:""}
+        ${(c.id==="F"||c.id==="D")&&nf[c.id]?`<dt>Next slot</dt><dd>${esc(fmtAny(nf[c.id]))}</dd>`:""}
+        ${shorts&&c.id!=="B"?`<dt>Shorts</dt><dd>${shorts} booked ahead</dd>`:""}
+        <dt>Rhythm</dt><dd><small style="margin:0">${esc(c.cadence)}</small></dd>
+        <dt>Voice</dt><dd><small style="margin:0">${esc(c.voice)}</small></dd>
+      </dl></article>`;}).join("");
+}
+function renderPipe(){
+  if(!DASH)return;
+  const v=DASH.pipeline||[], wd=DASH.watchdog||{};
+  const card=x=>`<div class="item" data-c="${x.ch}"><div class="row">${chip(x.ch)}${x.feedback?'<span class="fb">Feedback first</span>':""}</div><b>${esc(x.name)}</b>${x.note?`<small>${esc(x.note)}</small>`:""}</div>`;
+  const mk=v.filter(x=>x.state==="making"), ok=v.filter(x=>x.state==="waiting_approval"||x.state==="approved"), q=v.filter(x=>x.state==="queued");
+  const col=(k,h,it,body,eT,eD)=>`<div class="col" data-k="${k}"><header><i></i><h3>${h}</h3><span class="cnt">${it.length}</span></header>${it.length?body:`<div class="empty"><b>${eT}</b>${eD}</div>`}</div>`;
+  $("pipe").innerHTML=col("make","Making",mk,mk.map(card).join(""),"Nothing in production","")+
+    col("ok","Needs your OK",ok,ok.map(card).join(""),"All clear","Nothing is waiting for you.")+
+    col("queue","Queue",q,`<ol class="qlist">${q.map(x=>`<li><span class="t"><b>${esc(x.name)}</b>${x.note&&!/^queued by/i.test(x.note)?`<small>${esc(x.note)}</small>`:""}</span><span class="ch" data-c="${x.ch}">${CH[x.ch]}${x.feedback?' <span class="fb">feedback</span>':""}</span></li>`).join("")}</ol>`,"Queue is empty","New topics start in a video thread.");
+  const vio=wd.violations||[];
+  $("wd").innerHTML=`<span class="${vio.length?"bad":"ok"}">${vio.length?vio.length+" rule problem"+(vio.length>1?"s":""):"Watchdog: all rules followed"}</span>${vio.map(x=>`<span>${esc(typeof x==="string"?x:JSON.stringify(x))}</span>`).join("")}`;
+  $("lines").innerHTML=(DASH.stormiLines||[]).map(l=>`<div class="line"><div style="display:flex;justify-content:space-between;gap:6px;align-items:center"><b>${esc(l.line)}</b><span class="pill ${l.state==="working"?"making":l.state}">${l.state==="working"?"Active":l.state==="idle"?"Free":"Stopped"}</span></div>${l.video?`<span>${esc(l.video)}</span>`:""}<small>${esc(l.note||"")}</small></div>`).join("");
+}
+function renderClips(){
+  const C=DASH&&DASH.clips, ch=DASH&&(DASH.channels||[]).find(c=>c.id==="C");
+  $("clSum").textContent=ch?ch.status:"";
+  if(!C){$("clStats").innerHTML="";return}
+  const T=C.totals||{YT:{},IG:{}};
+  $("clStats").innerHTML=`<div><span class="lbl">Clips made</span><b>${T.made||0} / ${T.target||0}</b></div><div><span class="lbl">YouTube</span><b>${(T.YT.live||0)+(T.YT.booked||0)}</b><small>${T.YT.live||0} live · ${T.YT.booked||0} booked</small></div>`;
+}
+function renderCal(){
+  const all=posts().filter(p=>(st.ch==="all"||p.chs.includes(st.ch))&&(st.k==="all"||p.kind==="long"));
+  const by={}; all.forEach(p=>{(by[dkey(p.d)]=by[dkey(p.d)]||[]).push(p)});
+  const first=new Date(Date.UTC(st.y,st.m,1)), days=new Date(Date.UTC(st.y,st.m+1,0)).getUTCDate();
+  $("mo").textContent=first.toLocaleDateString("en-GB",{month:"long",year:"numeric",timeZone:"UTC"});
+  const lead=(first.getUTCDay()+6)%7, todayK=dkey(new Date());
+  let h=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d=>`<div class="dow">${d}</div>`).join("");
+  for(let i=0;i<lead;i++)h+=`<div class="day out" aria-hidden="true"></div>`;
+  for(let d=1;d<=days;d++){
+    const k=`${st.y}-${String(st.m+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`, it=by[k]||[];
+    const L=it.filter(p=>p.kind==="long"), S=it.filter(p=>p.kind!=="long"&&p.kind!=="igpart");
+    const yt=S.filter(p=>/YT/.test(p.plat)).length, ig=S.filter(p=>/IG/.test(p.plat)).length;
+    h+=`<button type="button" class="day${k<todayK?" past":""}${k===todayK?" today":""}${st.sel===k?" sel":""}" data-k="${k}" aria-label="${k}: ${L.length} long, ${S.length} shorts"><span class="dn">${d}</span>${L.map(p=>`<span class="lv" data-c="${p.ch}" title="${esc(p.chs.map(c=>CH[c]).join(" + ")+": "+p.title)}">${esc(p.title)}</span>`).join("")}${S.length?`<span class="sh">${yt?`<span>YT ${yt}</span>`:""}${ig?`<span>IG ${ig}</span>`:""}</span>`:""}</button>`;
+  }
+  $("grid").innerHTML=h;
+  $("grid").querySelectorAll(".day[data-k]").forEach(b=>b.onclick=()=>{st.sel=b.dataset.k;renderCal()});
+  const sk=st.sel&&st.sel.slice(0,7)===`${st.y}-${String(st.m+1).padStart(2,"0")}`?st.sel:null;
+  if(!sk){$("det").innerHTML=`<span class="muted" style="font-size:13px">Pick a day to see every post booked on it.</span>`;return}
+  const it=(by[sk]||[]).sort((a,b)=>a.d-b.d);
+  const KN={long:"Long",short:"Short",fact:"Fact",igpart:"IG part"};
+  $("det").innerHTML=`<h3>${esc(fmtDay(toDate(sk+"T12:00")))}<span class="muted" style="font-weight:400;font-size:13px"> · ${it.length} post${it.length===1?"":"s"} (${st.tz.toUpperCase()})</span></h3>`+(it.length?`<ul>${it.map(p=>`<li class="${p.kind}"><span class="tm">${hm(p.d)}</span><span>${chb(p)}<br><span class="k">${KN[p.kind]||p.kind}</span></span><span class="ti">${esc(p.title||"(no title on Zernio)")}</span><span class="pl">${esc(p.plat)}</span></li>`).join("")}</ul>`:`<span class="muted">Nothing booked.</span>`);
+}
+function renderLongs(){
+  if(!CAL)return;
+  const L=longs().filter(p=>p.d>Date.now()-864e5).sort((a,b)=>a.d-b.d).slice(0,16);
+  $("longs").innerHTML=`<thead><tr><th>When (${st.tz.toUpperCase()})</th><th>Channel</th><th>Title</th></tr></thead><tbody>${L.map(p=>`<tr><td class="tm">${esc(fmtDay(p.d))}, ${hm(p.d)}</td><td>${chb(p)}</td><td>${esc(p.title)}${p.d<Date.now()?' <span class="pill live">Live</span>':""}</td></tr>`).join("")}</tbody>`;
+  const fl=[];
+  ["F","D"].forEach(c=>{const a=longs().filter(p=>p.chs.includes(c)).sort((x,y)=>x.d-y.d);for(let i=1;i<a.length;i++){const g=(a[i].d-a[i-1].d)/36e5;if(g<48&&a[i].d>Date.now())fl.push(`${CH[c]}: "${a[i-1].title}" and "${a[i].title}" are only ${Math.round(g)} h apart (rule is 48 h).`)}});
+  $("flagBox").hidden=!fl.length; $("flags").innerHTML=fl.map(x=>`<li>${esc(x)}</li>`).join("");
+}
+function renderRules(){
+  if(!DASH)return;
+  const G=DASH.rules||[]; if(st.rt>=G.length)st.rt=0;
+  $("rtabs").innerHTML=G.map((g,i)=>`<button type="button" role="tab" aria-selected="${i===st.rt}" data-i="${i}">${esc(g.group)}${g.items.some(r=>r.new)?' <span class="new">New</span>':""}</button>`).join("");
+  $("rtabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{st.rt=+b.dataset.i;renderRules()});
+  const g=G[st.rt]; $("rules").innerHTML=g?g.items.map(r=>`<li><b>${esc(r.t)}${r.new?'<span class="new">New</span>':""}</b><span>${esc(r.d)}</span></li>`).join(""):"";
+}
+function renderLog(){
+  const l=((LOG&&LOG.state&&LOG.state.log)||(LOG&&LOG.log)||[]).slice(0,12);
+  $("log").innerHTML=l.length?l.map(x=>`<li><span class="when">${esc(fmtAny(x.at))}</span><span>${x.video&&x.video!=="all"?`<b>${esc(x.video)}</b> · `:""}${esc(x.text)}</span></li>`).join(""):`<li class="muted">No activity yet.</li>`;
+}
+function renderBacklog(){
+  const b=EXT.filter(x=>x.status!=="working"&&x.status!=="waiting"&&!/next|setup|line/i.test(x.id));
+  $("blN").textContent=b.length;
+  $("blList").innerHTML=b.map(x=>`<li><b>${esc(x.title||x.id)}</b><small>${esc(x.format||"")} · ${esc(x.status||"")}</small></li>`).join("");
+}
+function all(){renderTop();renderStats();renderChannels();renderPipe();renderClips();renderCal();renderLongs();renderRules();renderLog();renderBacklog();
+  if(DASH)$("foot").textContent="Board data from "+fmtAny(DASH.asOf)+". Refreshed every hour from Zernio, the STATUS files and the video threads.";
+  if(DASH&&CAL)$("fresh").querySelector("span").textContent="Updated "+ago(DASH.asOf);}
+
+function seg(id,keyName){$(id).querySelectorAll("button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.v===st[keyName]));b.onclick=()=>{st[keyName]=b.dataset.v;save();seg(id,keyName);all()}})}
+seg("fCh","ch");seg("fK","k");seg("fTz","tz");
+$("prev").onclick=()=>{st.m--;if(st.m<0){st.m=11;st.y--}renderCal()};
+$("next").onclick=()=>{st.m++;if(st.m>11){st.m=0;st.y++}renderCal()};
+$("today").onclick=()=>{const d=new Date();st.y=d.getUTCFullYear();st.m=d.getUTCMonth();st.sel=dkey(d);renderCal()};
+all();
+
+const fail=setTimeout(()=>{if(!DASH){$("fresh").classList.add("stale");$("fresh").querySelector("span").textContent="Live data did not load. Open the page signed in to claude.ai.";$("chans").innerHTML='<div class="card loading">The board data could not be loaded in this view.</div>'}},10000);
+(async()=>{
+  const db=window.claude&&window.claude.use?await window.claude.use("db"):null;
+  if(!db){clearTimeout(fail);$("fresh").classList.add("stale");$("fresh").querySelector("span").textContent="Sign in to claude.ai to see live data.";$("chans").innerHTML='<div class="card loading">Sign in to claude.ai to load the board.</div>';return}
+  const on=(path,fn)=>db.doc(path).onSnapshot(s=>{if(s.exists){fn(s.data());all()}},e=>{});
+  on("board/dash",d=>{DASH=d;clearTimeout(fail)});
+  on("board/cal2",d=>{CAL=d});
+  on("board/current",d=>{LOG=d});
+  db.collection("external").onSnapshot(q=>{EXT=q.docs.map(d=>Object.assign({id:d.id},d.data()));renderBacklog()},e=>{});
+})();
+})();
+</script>

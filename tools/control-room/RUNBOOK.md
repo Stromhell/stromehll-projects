@@ -1,4 +1,4 @@
-# Control Room hourly refresh: runbook (v3, 7 Dec 2026)
+# Control Room hourly refresh: runbook (v4, 11 Dec 2026)
 
 Board: https://claude.ai/artifact/EbHs3wuQ4PB1FS5Y1BvvxN (collection `board`).
 Code: repo branch `claude/project-thread-zvchox`, folder `tools/control-room/`.
@@ -29,3 +29,11 @@ Stormi (S) and Clips (C) rows are kept from the board copy (Stormi has no REST k
 Zernio MCP `posts_list_posts` `{status:"scheduled",limit:1,fields:"_id"}` -> pagination.total;
 compare with count of S rows in `$ST/cal2.json` with status booked and time > now.
 If they differ, tell the calendar thread; do not guess rows.
+
+## Notes (11 Dec 2026, page v3)
+- Page source: `page-v3.html` here (publish only when Pushpam asks for UI changes).
+- Channel B = Stromhell daily blocky-3D Shorts: Zernio account 6b00ba1efb1d2b8e73f2318a on the anime key; build.py maps it to B and marks
+  titles containing "#short" as kind short. dash.now (Right now board), channels, stormiLines and rules are carried over from `$ST/dash.json`;
+  change them with a small script like `dash_update_2026-12-11.py` (back up dash.json first).
+- Stormi rows only change when someone fixes them: on 11 Dec, long dates from 10 Dec on were shifted +96 h (Gaza 10 Dec and Ethan Klein 12 Dec added),
+  checked against Zernio up to 20 Dec. If Stormi longs move again, fix the S long rows in `$ST/cal2.json` the same way.
