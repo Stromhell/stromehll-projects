@@ -1,0 +1,36 @@
+{
+  "id": "OPT1202_ES_v11d",
+  "scored": "2026-12-11",
+  "rubric": "QUALITY-GATE-v5 (+ owner bar: gate >= 85 AND panel >= 7.0)",
+  "gate_total": 65,
+  "gate_breakdown": {
+    "fact_check": {"score": 11, "max": 15, "reason": "Theories are labelled and the canon claims I could check from the pages hold up (Garling ex-God Knights/Elder, Harald puppet, Lili letter), but one caption merges two speakers into one misquote ('¡Ahí viene, guerreros!' while the page reads 'AHÍ VIENEN LOS GUERREROS' + a separate 'jefe de esos demonios'), the description says the 6 predictions run 'de la menos a la más probable' while the VO calls #3 'casi segura' and #1 'la más arriesgada', and the Brook 60+ years maths is presented as near-proof."},
+    "trend_timing": {"score": 10, "max": 15, "reason": "One Piece is top demand, but this posts about 5-6 days after 1201 when competitors' 1201 videos are already out (>48 h late caps it at 11) and 9 days before 1202. Break-week theory content is a valid but weaker slot."},
+    "hook": {"score": 12, "max": 15, "reason": "Shock line in the first second ('Imu no vino por los niños... vino por Luffy'), Imu's face at 0:00, and the six-prediction open loop set by about 0:20 all work. It loses points because 'Shuri. Qué lástima' is read flat (listen MEDIUM) and the opening impact cut has a qa_auto FAIL at 0:03.5."},
+    "retention": {"score": 8, "max": 15, "reason": "Shots change about every 3.3 s and the 6-to-1 countdown keeps loops open. Against that: -2 for the AI voice (HIGH, 2.5/10 naturalness); the same page is held for 12-24 s at several points (the Brook page about 0:50-1:15, 'Yo era parte de la familia real' x3, the Lili/Garling pages x2); listen flags formulaic 2 s pauses and pasted-in SFX; and at 7:47 the video is under the 10-20 min chapter format."},
+    "packaging": {"score": 12, "max": 15, "reason": "Title is 81 characters in the correct 'SERIE NNNN | HOOK' format. Thumbnail has 2 faces and 1 short line that is legible at 160 px. Description, chapters, tags and pinned vote are complete. Points off because the title says 'SHURI es la trampa' while the payoff makes her the victim/pawn, and the description's probability-order claim is false."},
+    "technical": {"score": 5, "max": 15, "reason": "qa_auto shows FAIL (cut leak 0:03.5), and it was run on v11c, not the final v11d, so the final file has no clean visual QA. Listen gives 5.0/10 overall with 8 MEDIUMs left (loud SFX at 0:59/3:00/4:11/7:01, masking at 5:28, music hard-cut at 7:44, Soul King pronunciation, flat key lines). Some English is left un-lettered ('I THINK...', 'WHAT IS IT, YLVA?', 'WHAT?!', 'CAPTAINS!!', 'SUN GOD?', 'To be continued!'). Off-series anime GIF insets (Frieren-looking girl over a 'MANGA · CAP. 1199' tag, red-eyed anime face) undermine the 'real panel' proof. Loudness -15.0 LUFS / -1.2 dBTP is within spec, and the logo and clean end screen are present."},
+    "value_vs_competitors": {"score": 7, "max": 10, "reason": "Brings real differentiators: the Lili 'soldados' -> Shuri link, the Brook-age question, the Shuri/Luffy 'body control' parallel, re-lettered Spanish pages with chapter tags, and numbered predictions with a vote. Against RayXaX/DonTmaui's human 10-20 min deep-dives, the TTS delivery and 7:47 runtime make it feel thinner."}
+  },
+  "hard_fail_check": {
+    "qa_auto_fail": "FAIL 'cut leak' at 0:03.5 is unresolved and was measured on v11c, not v11d. If it is not the style-inherent letterbox/paper-bg leak, this is a hard fail (score 0). It must be re-run on v11d and eyeballed.",
+    "listen": "AUDIO TOKENS 11678 verified; only HIGH = channel-wide AI voice (scored -2 Retention, not a block); 8 MEDIUM left (each -2 Technical per rubric, floored)."
+  },
+  "panel": [
+    {"viewer": "casual 16-yo from Shorts", "click": 6, "hold_30s": 5, "watch_to_end": 3, "comment_like": 4, "subscribe_share": 3, "avg": 4.2, "reason": "Thumbnail eyes pull the click, but the flat robot voice and dense lore (Lili, Harald, Garling) lose this viewer by about 2 min."},
+    {"viewer": "hardcore manga reader", "click": 5, "hold_30s": 5, "watch_to_end": 4, "comment_like": 6, "subscribe_share": 3, "avg": 4.6, "reason": "Enjoys the Lili/soldados and Brook-age points and wants to argue in the comments, but notices the English left on pages, the misquote, and an off-series GIF under a 'MANGA' tag."},
+    {"viewer": "theory lover", "click": 7, "hold_30s": 6, "watch_to_end": 5, "comment_like": 7, "subscribe_share": 5, "avg": 6.0, "reason": "The 'Luffy is the target' twist and 6-to-1 countdown are exactly this viewer's taste, and the SHURI/IMU vote invites a comment. The monotone climax ('Ahora es mi cuerpo') deflates the payoff."},
+    {"viewer": "RayXaX/DonTmaui regular", "click": 4, "hold_30s": 3, "watch_to_end": 2, "comment_like": 3, "subscribe_share": 2, "avg": 2.8, "reason": "Picks the human-voiced 15 min video from a known face. An unknown 7-subscriber channel with TTS reads as a bot channel within 10 s."},
+    {"viewer": "lapsed fan", "click": 5, "hold_30s": 4, "watch_to_end": 3, "comment_like": 3, "subscribe_share": 2, "avg": 3.4, "reason": "'Dónde estamos' helps, but Shuri/Gunko/Harald/Ylva/Lili with no recap of who they are, read flat, loses this viewer."}
+  ],
+  "panel_avg": 4.2,
+  "verdict": "DRAFT",
+  "top_fixes": [
+    {"fix": "Replace the TTS with a human LatAm VO, or at minimum re-generate key lines (0:10 'Shuri. Qué lástima', 'Ahora es mi cuerpo', the #1 reveal) with emotive delivery, pauses and correct 'Soul King'", "expected_gain": "Retention +3-4, Hook +1, panel +1.5-2.0"},
+    {"fix": "Fix the listen MEDIUMs: pull stingers/impacts down 3-4 dB (0:59, 3:00, 4:11, 7:01), add a sidechain duck on the music bed at 5:28-5:35, add a 1.5-2 s outro fade, and put the dry laugh/grunt SFX through reverb. Then re-run qa_listen AND qa_auto on the final v11d and fix or justify the 0:03.5 cut leak", "expected_gain": "Technical +6-8 (and removes the hard-fail risk)"},
+    {"fix": "Remove the off-series anime GIF insets (Frieren-like girl, red-eyes face) or keep them off panels tagged 'MANGA · CAP. N'. Re-letter the leftover English (I THINK, WHAT IS IT YLVA, WHAT?!, CAPTAINS, SUN GOD, To be continued). Correct the merged caption to the real lines and speakers", "expected_gain": "Fact +2, Technical +1-2, hardcore-viewer panel +1"},
+    {"fix": "Cut every same-page hold longer than about 8 s (Brook page, 'familia real' x3, Lili/Garling repeats) and add a re-hook every ~60 s. If the material supports it, extend to 10-12 min with a 20-s 'who is Shuri/Gunko' recap for lapsed and casual viewers", "expected_gain": "Retention +2-3, Value +1, panel +0.5-0.8"},
+    {"fix": "Packaging and timing: delete the false 'de la menos a la más probable' line (or reorder the predictions to match it), align the title with the payoff (e.g. '...y SHURI es la víctima' or a twist line), and if it is not posted now, re-time to the 1202 spoiler window (~Dec 17-18) when theory search peaks", "expected_gain": "Packaging +2, Fact +1, Trend +2-3, click +0.5"}
+  ],
+  "projected_after_all_fixes": {"gate_total": "84-88", "panel_avg": "6.0-7.0", "note": "Even with every fix, the 7.0 panel bar is only reachable with a human or truly emotive voice; with TTS the panel stays at or below about 5.5."}
+}
