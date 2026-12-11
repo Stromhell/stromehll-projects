@@ -1,1 +1,481 @@
-window.TIMING={"dur": 40.08, "shots": [{"i": 0, "start": 0, "end": 15.76, "vo_start": 0.6, "vo_end": 15.51, "text": "The jackpot came in fourteen ninety-six: a Habsburg prince married Joanna of Castile, daughter of the rulers who'd just united Spain and paid for Columbus. Then three heirs ahead of her died, one after another."}, {"i": 1, "start": 15.76, "end": 28.21, "vo_start": 16.06, "vo_end": 27.96, "text": "Suddenly Spain and its new empire in the Americas belonged to the Habsburgs. Joanna herself ended up locked away for forty-six years. History calls her Joanna the Mad."}, {"i": 2, "start": 28.21, "end": 40.08, "vo_start": 28.51, "vo_end": 39.53, "text": "Her son, Charles the Fifth, ruled Spain, the Netherlands and the New World. And one heiress marrying a foreign prince could walk off with any of it."}], "words": [{"w": "The", "s": 0.6, "e": 0.91}, {"w": "jackpot", "s": 0.96, "e": 1.4}, {"w": "came", "s": 1.45, "e": 1.79}, {"w": "in", "s": 1.84, "e": 2.11}, {"w": "fourteen", "s": 2.16, "e": 2.64}, {"w": "ninety-six", "s": 2.69, "e": 3.28}, {"w": "a", "s": 3.33, "e": 3.56}, {"w": "Habsburg", "s": 3.61, "e": 4.09}, {"w": "prince", "s": 4.14, "e": 4.55}, {"w": "married", "s": 4.6, "e": 5.05}, {"w": "Joanna", "s": 5.1, "e": 5.51}, {"w": "of", "s": 5.56, "e": 5.83}, {"w": "Castile", "s": 5.88, "e": 6.36}, {"w": "daughter", "s": 6.41, "e": 6.89}, {"w": "of", "s": 6.94, "e": 7.21}, {"w": "the", "s": 7.26, "e": 7.56}, {"w": "rulers", "s": 7.61, "e": 8.02}, {"w": "who'd", "s": 8.07, "e": 8.45}, {"w": "just", "s": 8.5, "e": 8.84}, {"w": "united", "s": 8.89, "e": 9.3}, {"w": "Spain", "s": 9.35, "e": 9.72}, {"w": "and", "s": 9.77, "e": 10.08}, {"w": "paid", "s": 10.13, "e": 10.47}, {"w": "for", "s": 10.52, "e": 10.82}, {"w": "Columbus.", "s": 10.87, "e": 11.39}, {"w": "Then", "s": 11.44, "e": 11.78}, {"w": "three", "s": 11.83, "e": 12.2}, {"w": "heirs", "s": 12.25, "e": 12.63}, {"w": "ahead", "s": 12.68, "e": 13.05}, {"w": "of", "s": 13.1, "e": 13.37}, {"w": "her", "s": 13.42, "e": 13.73}, {"w": "died", "s": 13.78, "e": 14.15}, {"w": "one", "s": 14.2, "e": 14.51}, {"w": "after", "s": 14.56, "e": 14.93}, {"w": "another.", "s": 14.98, "e": 15.46}, {"w": "Suddenly", "s": 16.06, "e": 16.54}, {"w": "Spain", "s": 16.59, "e": 16.97}, {"w": "and", "s": 17.02, "e": 17.32}, {"w": "its", "s": 17.37, "e": 17.68}, {"w": "new", "s": 17.73, "e": 18.03}, {"w": "empire", "s": 18.08, "e": 18.49}, {"w": "in", "s": 18.54, "e": 18.81}, {"w": "the", "s": 18.86, "e": 19.17}, {"w": "Americas", "s": 19.22, "e": 19.7}, {"w": "belonged", "s": 19.75, "e": 20.23}, {"w": "to", "s": 20.28, "e": 20.55}, {"w": "the", "s": 20.6, "e": 20.9}, {"w": "Habsburgs.", "s": 20.95, "e": 21.5}, {"w": "Joanna", "s": 21.55, "e": 21.96}, {"w": "herself", "s": 22.01, "e": 22.46}, {"w": "ended", "s": 22.51, "e": 22.88}, {"w": "up", "s": 22.93, "e": 23.2}, {"w": "locked", "s": 23.25, "e": 23.66}, {"w": "away", "s": 23.71, "e": 24.05}, {"w": "for", "s": 24.1, "e": 24.41}, {"w": "forty-six", "s": 24.46, "e": 24.97}, {"w": "years.", "s": 25.02, "e": 25.43}, {"w": "History", "s": 25.48, "e": 25.93}, {"w": "calls", "s": 25.98, "e": 26.35}, {"w": "her", "s": 26.4, "e": 26.71}, {"w": "Joanna", "s": 26.76, "e": 27.17}, {"w": "the", "s": 27.22, "e": 27.52}, {"w": "Mad.", "s": 27.57, "e": 27.91}, {"w": "Her", "s": 28.51, "e": 28.82}, {"w": "son", "s": 28.87, "e": 29.21}, {"w": "Charles", "s": 29.26, "e": 29.7}, {"w": "the", "s": 29.75, "e": 30.06}, {"w": "Fifth", "s": 30.11, "e": 30.52}, {"w": "ruled", "s": 30.57, "e": 30.94}, {"w": "Spain", "s": 30.99, "e": 31.4}, {"w": "the", "s": 31.45, "e": 31.76}, {"w": "Netherlands", "s": 31.81, "e": 32.39}, {"w": "and", "s": 32.44, "e": 32.75}, {"w": "the", "s": 32.8, "e": 33.1}, {"w": "New", "s": 33.15, "e": 33.46}, {"w": "World.", "s": 33.51, "e": 33.92}, {"w": "And", "s": 33.97, "e": 34.27}, {"w": "one", "s": 34.32, "e": 34.63}, {"w": "heiress", "s": 34.68, "e": 35.12}, {"w": "marrying", "s": 35.17, "e": 35.65}, {"w": "a", "s": 35.7, "e": 35.94}, {"w": "foreign", "s": 35.99, "e": 36.43}, {"w": "prince", "s": 36.48, "e": 36.89}, {"w": "could", "s": 36.94, "e": 37.32}, {"w": "walk", "s": 37.37, "e": 37.71}, {"w": "off", "s": 37.76, "e": 38.06}, {"w": "with", "s": 38.11, "e": 38.45}, {"w": "any", "s": 38.5, "e": 38.81}, {"w": "of", "s": 38.86, "e": 39.13}, {"w": "it.", "s": 39.18, "e": 39.48}], "estimated": true}
+window.TIMING={
+"dur": 31.778,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 12.045,
+"text": "The jackpot came in fourteen ninety-six: a Habsburg prince married Joanna of Castile, daughter of the rulers who'd just united Spain and paid for Columbus. Then three heirs ahead of her died, one after another.",
+"end": 12.32
+},
+{
+"i": 2,
+"start": 12.32,
+"vo_start": 12.595,
+"vo_end": 22.511,
+"text": "Suddenly Spain and its new empire in the Americas belonged to the Habsburgs. Joanna herself ended up locked away for forty-six years. History calls her Joanna the Mad.",
+"end": 22.786
+},
+{
+"i": 3,
+"start": 22.786,
+"vo_start": 23.061,
+"vo_end": 30.828,
+"text": "Her son, Charles the Fifth, ruled Spain, the Netherlands and the New World. And one heiress marrying a foreign prince could walk off with any of it.",
+"end": 31.778
+}
+],
+"words": [
+{
+"w": "The",
+"s": 0.6,
+"e": 0.718
+},
+{
+"w": "jackpot",
+"s": 0.6,
+"e": 1.038
+},
+{
+"w": "came",
+"s": 0.718,
+"e": 1.258
+},
+{
+"w": "in",
+"s": 1.038,
+"e": 1.458
+},
+{
+"w": "fourteen",
+"s": 1.258,
+"e": 3.258
+},
+{
+"w": "ninety-six:",
+"s": 3.178,
+"e": 3.718
+},
+{
+"w": "a",
+"s": 3.498,
+"e": 3.998
+},
+{
+"w": "Habsburg",
+"s": 3.718,
+"e": 4.338
+},
+{
+"w": "prince",
+"s": 3.998,
+"e": 4.658
+},
+{
+"w": "married",
+"s": 4.338,
+"e": 4.858
+},
+{
+"w": "Joanna",
+"s": 4.658,
+"e": 5.358
+},
+{
+"w": "of",
+"s": 4.858,
+"e": 5.358
+},
+{
+"w": "Castile,",
+"s": 4.858,
+"e": 5.758
+},
+{
+"w": "daughter",
+"s": 5.518,
+"e": 6.058
+},
+{
+"w": "of",
+"s": 5.938,
+"e": 6.238
+},
+{
+"w": "the",
+"s": 6.058,
+"e": 6.238
+},
+{
+"w": "rulers",
+"s": 6.058,
+"e": 6.718
+},
+{
+"w": "who'd",
+"s": 6.498,
+"e": 7.058
+},
+{
+"w": "just",
+"s": 6.718,
+"e": 7.058
+},
+{
+"w": "united",
+"s": 6.718,
+"e": 7.398
+},
+{
+"w": "Spain",
+"s": 7.058,
+"e": 7.738
+},
+{
+"w": "and",
+"s": 7.578,
+"e": 7.938
+},
+{
+"w": "paid",
+"s": 7.738,
+"e": 8.218
+},
+{
+"w": "for",
+"s": 7.938,
+"e": 8.218
+},
+{
+"w": "Columbus.",
+"s": 7.938,
+"e": 9.378
+},
+{
+"w": "Then",
+"s": 9.178,
+"e": 9.678
+},
+{
+"w": "three",
+"s": 9.378,
+"e": 9.938
+},
+{
+"w": "heirs",
+"s": 9.678,
+"e": 10.298
+},
+{
+"w": "ahead",
+"s": 9.938,
+"e": 10.418
+},
+{
+"w": "of",
+"s": 10.298,
+"e": 10.618
+},
+{
+"w": "her",
+"s": 10.418,
+"e": 10.838
+},
+{
+"w": "died,",
+"s": 10.618,
+"e": 11.278
+},
+{
+"w": "one",
+"s": 11.098,
+"e": 11.558
+},
+{
+"w": "after",
+"s": 11.278,
+"e": 11.818
+},
+{
+"w": "another.",
+"s": 11.558,
+"e": 11.818
+},
+{
+"w": "Suddenly",
+"s": 12.595,
+"e": 13.028
+},
+{
+"w": "Spain",
+"s": 12.595,
+"e": 13.608
+},
+{
+"w": "and",
+"s": 13.328,
+"e": 13.828
+},
+{
+"w": "its",
+"s": 13.608,
+"e": 13.948
+},
+{
+"w": "new",
+"s": 13.828,
+"e": 14.168
+},
+{
+"w": "empire",
+"s": 13.948,
+"e": 14.488
+},
+{
+"w": "in",
+"s": 14.168,
+"e": 14.728
+},
+{
+"w": "the",
+"s": 14.488,
+"e": 14.828
+},
+{
+"w": "Americas",
+"s": 14.728,
+"e": 15.208
+},
+{
+"w": "belonged",
+"s": 14.828,
+"e": 15.708
+},
+{
+"w": "to",
+"s": 15.208,
+"e": 15.708
+},
+{
+"w": "the",
+"s": 15.208,
+"e": 16.108
+},
+{
+"w": "Habsburgs.",
+"s": 15.988,
+"e": 17.148
+},
+{
+"w": "Joanna",
+"s": 16.108,
+"e": 17.828
+},
+{
+"w": "herself",
+"s": 17.708,
+"e": 18.188
+},
+{
+"w": "ended",
+"s": 17.828,
+"e": 18.528
+},
+{
+"w": "up",
+"s": 18.188,
+"e": 18.528
+},
+{
+"w": "locked",
+"s": 18.188,
+"e": 19.028
+},
+{
+"w": "away",
+"s": 18.728,
+"e": 19.028
+},
+{
+"w": "for",
+"s": 18.728,
+"e": 19.248
+},
+{
+"w": "forty-six",
+"s": 19.028,
+"e": 20.308
+},
+{
+"w": "years.",
+"s": 19.808,
+"e": 21.268
+},
+{
+"w": "History",
+"s": 21.068,
+"e": 21.528
+},
+{
+"w": "calls",
+"s": 21.268,
+"e": 21.688
+},
+{
+"w": "her",
+"s": 21.528,
+"e": 21.988
+},
+{
+"w": "Joanna",
+"s": 21.688,
+"e": 22.148
+},
+{
+"w": "the",
+"s": 21.988,
+"e": 22.328
+},
+{
+"w": "Mad.",
+"s": 22.148,
+"e": 22.328
+},
+{
+"w": "Her",
+"s": 23.061,
+"e": 23.197
+},
+{
+"w": "son,",
+"s": 23.061,
+"e": 23.837
+},
+{
+"w": "Charles",
+"s": 23.457,
+"e": 23.837
+},
+{
+"w": "the",
+"s": 23.457,
+"e": 24.677
+},
+{
+"w": "Fifth,",
+"s": 24.157,
+"e": 25.057
+},
+{
+"w": "ruled",
+"s": 24.677,
+"e": 25.417
+},
+{
+"w": "Spain,",
+"s": 25.397,
+"e": 25.717
+},
+{
+"w": "the",
+"s": 25.417,
+"e": 25.717
+},
+{
+"w": "Netherlands",
+"s": 25.417,
+"e": 26.157
+},
+{
+"w": "and",
+"s": 26.077,
+"e": 26.317
+},
+{
+"w": "the",
+"s": 26.157,
+"e": 26.617
+},
+{
+"w": "New",
+"s": 26.317,
+"e": 26.617
+},
+{
+"w": "World.",
+"s": 26.317,
+"e": 27.877
+},
+{
+"w": "And",
+"s": 27.617,
+"e": 28.217
+},
+{
+"w": "one",
+"s": 27.877,
+"e": 28.217
+},
+{
+"w": "heiress",
+"s": 27.877,
+"e": 28.557
+},
+{
+"w": "marrying",
+"s": 28.217,
+"e": 28.957
+},
+{
+"w": "a",
+"s": 28.717,
+"e": 28.957
+},
+{
+"w": "foreign",
+"s": 28.717,
+"e": 29.277
+},
+{
+"w": "prince",
+"s": 28.957,
+"e": 29.497
+},
+{
+"w": "could",
+"s": 29.277,
+"e": 29.717
+},
+{
+"w": "walk",
+"s": 29.497,
+"e": 29.897
+},
+{
+"w": "off",
+"s": 29.717,
+"e": 30.077
+},
+{
+"w": "with",
+"s": 29.897,
+"e": 30.317
+},
+{
+"w": "any",
+"s": 30.077,
+"e": 30.517
+},
+{
+"w": "of",
+"s": 30.317,
+"e": 30.677
+},
+{
+"w": "it.",
+"s": 30.517,
+"e": 30.677
+}
+]
+}
