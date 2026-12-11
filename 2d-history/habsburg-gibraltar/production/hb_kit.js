@@ -82,7 +82,7 @@
 
   // THE HABSBURG JAW: long jutting lower jaw + heavy drooping lower lip, drawn over the rig's lower face. j = strength (1 = full)
   const jaw = (c, X, Y, skin, j, open) => { const sk = skin, dy = open * 7;
-    const fxj = X + rx * (1.04 + .34 * j), byj = Y + ry * (1.1 + .42 * j) + dy;
+    const fxj = X + rx * (.88 + .16 * j), byj = Y + ry * (1.16 + .58 * j) + dy;
     // dark mouth gap when talking
     if (open > .05) { c.fillStyle = '#5a1a18'; c.beginPath(); c.ellipse(X + rx * .72, Y + ry * .55 + dy * .5, 15, 3 + dy * .6, 0, 0, 7); c.fill(); ink(c, 2); }
     const path = () => { c.beginPath(); c.moveTo(X - rx * .62, Y + ry * .42); c.bezierCurveTo(X - rx * .5, Y + ry * (1.0 + .3 * j) + dy, X + rx * .1, byj + 6, X + rx * .62, byj); c.bezierCurveTo(fxj + 4, byj - 2, fxj + 8, Y + ry * (.86 + .2 * j) + dy, fxj - 2, Y + ry * (.66 + .08 * j) + dy);
@@ -95,9 +95,9 @@
     // chin dimple crease
     c.beginPath(); c.moveTo(fxj - 26, byj - 14); c.quadraticCurveTo(fxj - 14, byj - 22, fxj - 6, byj - 16); ink(c, 2);
     // heavy drooping lower lip
-    const lx = X + rx * (.86 + .22 * j), ly = Y + ry * (.66 + .06 * j) + dy;
-    c.fillStyle = '#d0706a'; c.beginPath(); c.moveTo(lx - 22, ly - 4); c.quadraticCurveTo(lx - 4, ly - 9, lx + 15, ly - 6); c.quadraticCurveTo(lx + 22, ly + 6, lx + 6, ly + 10); c.quadraticCurveTo(lx - 14, ly + 10, lx - 22, ly - 4); c.closePath(); c.fill(); ink(c, 2.6);
-    c.fillStyle = 'rgba(255,230,220,.6)'; c.beginPath(); c.ellipse(lx + 2, ly - 1, 7, 2.4, -.1, 0, 7); c.fill();
+    const lx = X + rx * (.74 + .1 * j), ly = Y + ry * (.7 + .1 * j) + dy;
+    c.fillStyle = '#c47a70'; c.beginPath(); c.moveTo(lx - 15, ly - 3); c.quadraticCurveTo(lx - 3, ly - 6, lx + 10, ly - 4); c.quadraticCurveTo(lx + 14, ly + 4, lx + 4, ly + 7); c.quadraticCurveTo(lx - 10, ly + 7, lx - 15, ly - 3); c.closePath(); c.fill(); ink(c, 2.2);
+    c.fillStyle = 'rgba(255,230,220,.5)'; c.beginPath(); c.ellipse(lx + 1, ly - 1, 5, 1.8, -.1, 0, 7); c.fill();
     // upper mouth line (overbite gap)
     c.beginPath(); c.moveTo(X + rx * .45, Y + ry * .55 + dy * .3); c.quadraticCurveTo(X + rx * .7, Y + ry * .6 + dy * .3, lx + 10, ly - 7); ink(c, 2.6); };
 

@@ -1,6 +1,16 @@
 // HB act 0 - Cold open + title card. Plates: old_palace (x2), mansion, map_europe, title.
 for (const n of ['old_palace', 'mansion', 'map_europe', 'title']) K.load(n, PL + n + '.jpg');
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
+// paper cartouche + compass rose covering the plate's printed map label (both map plates: label at ~1880-2320 x 1010-1120)
+const cartouche = (c, lt, x = 2100, y = 1065) => { c.save(); c.translate(x, y); c.rotate(-.015); c.fillStyle = 'rgba(0,0,0,.28)'; rr(c, -262, -84, 534, 182, 14); c.fill(); c.fillStyle = '#efe0bc'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -268, -92, 536, 184, 14); c.fill(); c.stroke();
+  for (const d of [-1, 1]) { c.fillStyle = '#d8c494'; c.beginPath(); c.ellipse(d * 268, 0, 22, 96, 0, 0, 7); c.fill(); c.stroke(); }
+  c.strokeStyle = '#8a6a3a'; c.lineWidth = 2; rr(c, -232, -72, 464, 144, 8); c.stroke(); c.beginPath(); c.moveTo(-200, 0); c.lineTo(-90, 0); c.moveTo(90, 0); c.lineTo(200, 0); c.stroke();
+  for (const d of [-1, 1]) { c.beginPath(); c.arc(d * 160, 0, 16, 0, 7); c.stroke(); }
+  c.save(); c.rotate(Math.sin(lt * .6) * .06); for (let k = 0; k < 8; k++) { const L = k % 2 ? 34 : 62; c.rotate(Math.PI / 4); c.fillStyle = k % 4 === 1 ? '#c8262e' : (k % 2 ? '#8a6a3a' : '#3a2a1a'); c.beginPath(); c.moveTo(0, -L); c.lineTo(9, 0); c.lineTo(-9, 0); c.closePath(); c.fill(); c.strokeStyle = INK; c.lineWidth = 1.5; c.stroke(); } c.restore();
+  c.fillStyle = GOLD; c.beginPath(); c.arc(0, 0, 8, 0, 7); c.fill(); c.stroke(); txt(c, 'N', 0, -78, 22, '#3a2a1a', 'center', 'Anton'); c.restore(); };
+// little comic speech bubble (screen space), tail points to (tx,ty)
+const bubble = (c, s, x, y, tx, ty, a, px = 34) => { if (a <= 0) return; c.save(); c.globalAlpha = Math.min(1, a * 2); c.translate(x, y); const k = .6 + .4 * E.back(Math.min(1, a)); c.scale(k, k); c.font = `${px}px Anton`; const w = c.measureText(s).width + px * 1.1, h = px * 1.7; c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(-14, h / 2 - 4); c.lineTo((tx - x) / k, (ty - y) / k); c.lineTo(14, h / 2 - 4); c.closePath(); c.fill(); c.stroke(); rr(c, -w / 2, -h / 2, w, h, h / 2); c.fill(); c.stroke(); c.fillRect(-12, h / 2 - 8, 24, 6); txt(c, s, 0, 2, px, INK, 'center', 'Anton'); c.restore(); };
+const bOn = (lt, t0, d = 1.6) => K.seg(lt, t0, t0 + .25) * (1 - K.seg(lt, t0 + d - .25, t0 + d));
 // word anchor with a fallback estimated from the word's place in the VO text
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
 const card = (c, t, lt, o = {}) => K.card(c, t, lt, Object.assign({}, o, { px: Math.min(52, o.px ?? 42), until: o.until ?? (o.at ?? 0) + 3.6 }));
@@ -39,14 +49,14 @@ window.SHOTS = [
   // 0.1 old_palace: Charles shuffles along the wall, pushes a bowl away, two priests walk in with crucifix + candle, smoke curls
   { plate: 'old_palace', cam: { z: [1.28, 1.46], x: [1000, 1120], y: [880, 900] }, bed: [['drone', .06], ['wind_loop', .03]], light: { dir: -1, key: 'rgba(255,190,120,.12)' },
     init: S => { const tWa = at(S, 'walk'), tCh = at(S, 'chew.'), tEx = at(S, 'exorcism'), tPr = at(S, 'priests'), tBe = at(S, "bewitched."), FL = 1200, s = 1.3, TX = 1310;
-      const push = lt => ease(lt, tCh + .2, 0, 90, .5);
-      S.D.live = [(c, lt) => { tint(c, 'rgba(14,8,4,.36)'); chest(c, lt); dust(c, lt, 24, '255,230,190', 300, 1800, 200, 900); if (lt > tEx) { smoke(c, 720, 1000, lt, 7, 1.2); smoke(c, 1700, 1000, lt + 1, 7, 1.2); } }];
-      S.D.figs = [{ x: 660, y: FL, s, ...HB.CHARLES('old'), facing: 1, mood: 'worried', anim: (o, lt) => { const w = walks(o, lt, s * .6, [[660, 1170, Math.max(.2, tWa - 1.2), Math.max(2, tCh - tWa + .6)]]); o.lean = 10 + Math.sin(lt * 1.5) * 2; if (w) o.arms = () => ({ shL: 100, elL: -10, handL: 'open', shR: 20, elR: -30 }); else if (lt > tCh && lt < tCh + 1.4) { o.arms = () => ({ shR: 75, elR: -8, handR: 'open', shL: 15, elL: -30 }); o.mood = 'sad'; } else if (lt > tEx) { o.mood = 'worried'; o.arms = () => ({ shR: 40, elR: -100, shL: 40, elL: -100 }); } } },
+      const push = lt => ease(lt, tCh + .9, 0, 90, .5), RY = 990;
+      S.D.live = [(c, lt) => { tint(c, 'rgba(14,8,4,.36)'); chest(c, lt); c.save(); c.fillStyle = '#5a3a22'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, 380, RY - 9, 980, 18, 6); c.fill(); c.stroke(); for (const bx of [420, 860, 1320]) { c.fillRect(bx - 6, RY + 9, 12, 26); c.strokeRect(bx - 6, RY + 9, 12, 26); } c.restore(); dust(c, lt, 24, '255,230,190', 300, 1800, 200, 900); if (lt > tEx) { smoke(c, 720, 1000, lt, 7, 1.2); smoke(c, 1700, 1000, lt + 1, 7, 1.2); } }];
+      S.D.figs = [{ x: 660, y: FL, s, ...HB.CHARLES('old'), facing: 1, mood: 'worried', anim: (o, lt) => { const w = walks(o, lt, s * .5, [[560, 1150, .3, Math.max(2.5, tCh - .6)]]); o.lean = 10 + Math.sin(lt * 1.5) * 2; if (w) o.arms = () => ({ shL: 62, elL: -18, handL: 'open', shR: 20 + 8 * Math.sin(lt * 5), elR: -30 }); else if (lt > tCh - .3 && lt < tCh + .8) { o.lean = 22; o.mood = 'worried'; o.arms = () => ({ shR: 30, elR: -40, shL: 62, elL: -18, handL: 'open' }); } else if (lt > tCh && lt < tCh + 2.2) { o.arms = () => ({ shR: 75, elR: -8, handR: 'open', shL: 15, elL: -30 }); o.mood = 'sad'; } else if (lt > tEx) { o.mood = 'worried'; o.arms = () => ({ shR: 40, elR: -100, shL: 40, elL: -100 }); } } },
         { x: -250, y: FL + 70, s: 1.32, ...HB.PRIEST(0), facing: 1, mood: 'angry', hold: CROSS, walk: { x0: -250, x1: 760, t0: tPr - .8, dur: 2.2 }, talk: [tEx, 99], anim: (o, lt) => { if (o.pose !== 'walk') o.arms = () => ({ shR: 120 + 8 * Math.sin(lt * 4), elR: -20, shL: 20, elL: -40 }); } },
         { x: 2700, y: FL + 70, s: 1.32, ...HB.PRIEST(1), facing: -1, mood: 'worried', hold: CANDLE_H(0), walk: { x0: 2700, x1: 1640, t0: tPr - .6, dur: 2.2 }, talk: [tEx + .3, 99], anim: (o, lt) => { o.hold = CANDLE_H(lt); if (o.pose !== 'walk') o.arms = () => ({ shR: 70, elR: -60, shL: 30, elL: -50 }); } }];
       S.D.front = [(c, lt) => { table(c, TX, FL + 40, FL - 140); bowl(c, TX - 30 + push(lt), FL - 140); }];
-      S.D.over = [(c, lt) => card(c, 'EXORCISM', lt, { at: tEx, x: 960, y: 110, px: 50, rot: -2, bg: '#e2342e', color: '#fff', until: 99 }), (c, lt) => { if (lt > tBe - .2) HB.tag(c, 1460, 220, 'BEWITCHED?', K.seg(lt, tBe - .2, tBe + .2), 'dark'); }];
-      S.D.sfx = [[tWa - 1, 'footsteps', .2], [tWa + .8, 'footsteps', .18], [tWa, 'scrape', .1], [tCh + .2, 'scrape', .3], [tPr - .7, 'footsteps', .25], [tEx, 'drum', .3], [tEx + .2, 'swell', .15], [tBe, 'tension', .2]]; } },
+      S.D.over = [(c, lt) => card(c, 'EXORCISM', lt, { at: tEx, x: 960, y: 110, px: 50, rot: -2, bg: '#e2342e', color: '#fff', until: 99 }), (c, lt) => { if (lt > tBe - .2) HB.tag(c, 1460, 220, 'BEWITCHED?', K.seg(lt, tBe - .2, tBe + .2), 'dark'); }, (c, lt) => bubble(c, 'SOUP. AGAIN.', 1330, 330, 1170, 450, bOn(lt, tCh - .2, 1.5))];
+      S.D.sfx = [[tWa - 1, 'footsteps', .2], [tWa + .8, 'footsteps', .18], [tWa, 'scrape', .1], [tCh - .2, 'breath', .2], [tCh + .9, 'scrape', .3], [tPr - .7, 'footsteps', .25], [tEx, 'drum', .3], [tEx + .2, 'swell', .15], [tBe, 'tension', .2]]; } },
 
   // 0.2 mansion (dark gallery): a gold family tree draws itself; FATHER -> MOTHER'S UNCLE loop; GRANDMOTHER twice; knot round Charles
   { plate: 'mansion', cam: { z: [1.12, 1.3], x: [1200, 1330], y: [640, 620] }, bed: [['drone', .07], ['hum_loop', .03]], light: { dir: 1, key: 'rgba(255,200,120,.1)' },
@@ -58,7 +68,7 @@ window.SHOTS = [
           c.save(); c.globalAlpha = fade; arcLine(c, 720, 388, 960, 160, 1170, 388, K.seg(lt, tUn - .3, tUn + .5), true, 'UNCLE'); c.restore();
           HB.tree(c, lt, N, [{ a: 'f', b: 'c', t: tMo + .3 }, { a: 'm', b: 'c', t: tMo + .5 }], { alpha: 1 - .4 * K.seg(lt, tMa, tMa + .6) });
           HB.tree(c, lt, [{ id: 'c', x: 960, y: 650, label: 'CHARLES II', t: tFa + .2, hl: lt > tMa }], []);
-          if (lt > tGG) { arcLine(c, 300, 528, 960, -40, 1620, 528, K.seg(lt, tGG, tGG + .7), true); HB.tag(c, 960, 540, 'SAME WOMAN', K.seg(lt, tGG + .5, tGG + .8), 'red'); }
+          if (lt > tGG) { arcLine(c, 300, 592, 960, 1010, 1620, 592, K.seg(lt, tGG, tGG + .7), true); HB.tag(c, 560, 745, 'SAME WOMAN', K.seg(lt, tGG + .5, tGG + .8), 'red'); }
           knot(c, 960, 650, lt, E.io(K.seg(lt, tMa - .6, tMa + 1.2))); },
         (c, lt) => card(c, "HIS FATHER = HIS MOTHER'S UNCLE", lt, { at: tUn - .2, x: 960, y: 100, px: 44, rot: -1, bg: GOLD, until: tTw }),
         (c, lt) => card(c, 'ONE FAMILY', lt, { at: tFm - .2, x: 960, y: 100, px: 52, rot: 2, bg: '#e2342e', color: '#fff', until: 99 }),
@@ -66,16 +76,16 @@ window.SHOTS = [
       S.D.sfx = [[tIs, 'whoosh', .25], [tFa, 'pop', .2], [tMo, 'pop', .2], [tUn, 'hit', .3], [tGr, 'pop', .2], [tGG, 'pop', .2], [tGG + .3, 'riser', .15], [tTw, 'tick', .2], [tFm, 'thud', .25], [tMa, 'tension', .25], [tMa + .4, 'creak', .2]]; } },
 
   // 0.3 map_europe: Spain's empire glows gold, swords clash, camera rushes to the southern tip: Union flag plants on the Rock
-  { plate: 'map_europe', cam: { z: [1.12, 2.5], x: [1300, 560], y: [760, 1130] }, bed: [['wind_loop', .04], ['drone', .05]], light: { dir: -1, key: 'rgba(255,220,160,.1)' },
+  { plate: 'map_europe', cam: { z: [1.12, 2.4], x: [1300, 520], y: [760, 1200] }, bed: [['wind_loop', .04], ['drone', .05]], light: { dir: -1, key: 'rgba(255,220,160,.1)' },
     init: S => { const tDi = at(S, 'dies'), tCh = at(S, 'child'), tWa = at(S, 'war'), tEm = at(S, 'empire'), tBr = at(S, 'Britain'), tRo = at(S, 'rock'), tGi = at(S, 'Gibraltar.'), tWb = at(S, 'wants'), D = S.end - S.start;
       S.D.cam.ease = u => E.io(K.seg(u * D, tBr - .3, tRo + .4)) * .92 + .08 * u;
-      const IB = [[270, 960], [520, 930], [900, 950], [1000, 1010], [880, 1120], [760, 1200], [620, 1262], [420, 1262], [300, 1200], [262, 1080]];
+      const IB = [[105,100],[150,85],[250,78],[350,85],[450,90],[550,95],[620,115],[690,150],[725,205],[690,225],[660,252],[640,290],[658,315],[622,340],[600,366],[560,388],[530,410],[470,420],[400,416],[350,425],[302,436],[272,406],[232,396],[172,396],[132,382],[124,322],[130,252],[124,200],[130,150],[110,122]].map(([x, y]) => [x + 150, y + 850]);
       const blob = (pts, a) => { c0.save(); c0.beginPath(); pts.forEach(([x, y], i) => i ? c0.lineTo(x, y) : c0.moveTo(x, y)); c0.closePath(); c0.fillStyle = `rgba(242,193,74,${a})`; c0.fill(); c0.strokeStyle = `rgba(160,100,10,${a})`; c0.lineWidth = 5; c0.stroke(); c0.restore(); }; let c0;
-      S.D.live = [(c, lt) => { c0 = c; const g = .45 + .1 * Math.sin(lt * 3); blob(IB, g); for (const [x, y, r] of [[1110, 500, 70], [1160, 1150, 60], [1240, 1260, 50], [1010, 860, 40]]) { c.fillStyle = `rgba(242,193,74,${g})`; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); }
-          TW.glow(c, 640, 1080, 520, '255,200,80', .25); const cr = K.seg(lt, tDi, tDi + .5); HB.crown(c, 600, 1060, 1.1, Math.sin(lt * 6) * .12 * cr); if (lt > tCh && lt < tBr + .4) { c.save(); c.globalAlpha = K.seg(lt, tCh, tCh + .4) * (1 - K.seg(lt, tBr, tBr + .4)); HB.tag(c, 600, 1120, 'NO HEIR', 1, 'dark'); c.restore(); }
+      S.D.live = [(c, lt) => { c0 = c; cartouche(c, lt); const g = .45 + .1 * Math.sin(lt * 3); blob(IB, g); for (const [x, y, r] of [[1110, 500, 70], [1500, 1140, 50], [1600, 1250, 40], [1010, 860, 40]]) { c.fillStyle = `rgba(242,193,74,${g})`; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); }
+          TW.glow(c, 600, 1080, 480, '255,200,80', .25); const cr = K.seg(lt, tDi, tDi + .5); HB.crown(c, 600, 1060, 1.1, Math.sin(lt * 6) * .12 * cr); if (lt > tCh && lt < tBr + .4) { c.save(); c.globalAlpha = K.seg(lt, tCh, tCh + .4) * (1 - K.seg(lt, tBr, tBr + .4)); HB.tag(c, 600, 1120, 'NO HEIR', 1, 'dark'); c.restore(); }
           swords(c, 1300, 720, 1.3, E.back(K.seg(lt, tWa - .1, tWa + .3)) * (1 - K.seg(lt, tRo, tRo + .4))); if (lt > tWa) for (let k = 0; k < 5; k++) TW.glow(c, 900 + k * 220, 600 + (k % 2) * 220, 120, '255,90,40', .3 * K.seg(lt, tWa, tWa + .3) * (.6 + .4 * Math.sin(lt * 8 + k)));
-          HB.rock(c, 540, 1240, .11, { era: 1704, t: lt }); HB.flag(c, 560, 1205, .45 * E.back(K.seg(lt, tGi - .1, tGi + .3)), 'en', lt);
-          if (lt > tWb - .3) hand(c, 330 + 14 * Math.sin(lt * 9), 1170, .5, .35); }];
+          TW.glow(c, 452, 1270, 90, '255,240,200', .3 * K.seg(lt, tRo - .3, tRo + .3)); HB.rock(c, 452, 1288, .12, { era: 1704, t: lt }); HB.flag(c, 470, 1248, .45 * E.back(K.seg(lt, tGi - .1, tGi + .3)), 'en', lt);
+          if (lt > tWb - .3) hand(c, 300 + 14 * Math.sin(lt * 9), 1200, .45, .5); }];
       S.D.over = [(c, lt) => card(c, 'WAR FOR HIS EMPIRE', lt, { at: tWa, x: 960, y: 110, px: 44, rot: -2, bg: '#e2342e', color: '#fff', until: tBr }), (c, lt) => card(c, 'GIBRALTAR', lt, { at: tGi - .1, x: 960, y: 110, px: 52, rot: 2, bg: GOLD, until: 99 }),
         (c, lt) => { if (lt > tWb) HB.tag(c, 560, 300, 'SPAIN WANTS IT BACK', K.seg(lt, tWb, tWb + .3), 'paper'); }];
       S.D.sfx = [[tDi, 'creak', .2], [tCh, 'tick', .2], [tWa, 'hit', .4], [tWa + .15, 'arrow_hit', .25], [tEm, 'drum', .3], [tBr - .3, 'whoosh', .35], [tGi, 'thud', .4], [tGi + .1, 'stamp', .3], [tWb, 'pop', .2]]; } },
