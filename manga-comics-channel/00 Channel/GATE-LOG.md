@@ -31,3 +31,6 @@
 - 2026-12-11 SM Sarada Mangekyo long v8: 70/100, viral video SM_ES_v8b.mp4 (9:32), Drive 1EhMc5Eai3aDrxq7dlbjmTTsK5u5LjX_j, listen 7.3, music gap 23 dB, DRAFT (Videos/15 Boruto Sarada Mangekyo/06 Launch/GATE_SM_v1.json)
 - 2026-12-11 NST Naruto sellado TBV long v8 (gate v7: music gap 24.9 dB, 0 repeated frames, listen 8.8): 63/100, viral video 3.92 (Shorts 3.3-4.2) -> DRAFT (Videos/15 Naruto Sellado TBV/06 Launch/GATE_NST_video_v1.json)
 - 2026-12-11 GV One Piece God Valley long v9c (7:52; gate v7: music gap ~19 dB, repeats 1 per judge, listen 7.5): 63/100, viral 5.4 -> DRAFT (Videos/15 One Piece God Valley/06 Launch/GATE_GV_v2.json; Drive Renders/GV_ES_v9c.mp4 1OFQqaukVNuUh6qQ_1SGYLl4AkvhD19-J)
+- 2026-12-11 NST Naruto sellado TBV v9 rework (recap cut, fixed script clashes, art-under-caption cards, thumb v3b): 65/100, viral video 4.36 (v8 3.92), Shorts 3.8-4.3 -> DRAFT, decision card (GATE_NST_video_v2.json)
+- 2026-12-11 18:45 UTC NST v9 BOOKED AS TEST (Pushpam: all decisions ours) 16 Dec 23:00 UTC, post 6b1c447928f12dc99a1584b7 (65/100, viral 4.36); Shorts 17-19 Dec 20:10 UTC
+- 2026-12-11 GV v10 (v9c + repeated panel/white frame/logo page swapped, 0 repeats) BOOKED AS TEST 15 Dec 23:00 UTC (6b1c4c4661fb1a50a3d50f21), all decisions delegated by Pushpam 18:43 UTC
