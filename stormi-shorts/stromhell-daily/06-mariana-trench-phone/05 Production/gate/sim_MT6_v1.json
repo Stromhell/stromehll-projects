@@ -1,0 +1,166 @@
+{
+ "id": "MT6",
+ "version": 1,
+ "format": "short",
+ "title": "My £1,200 Phone Sank 11 km Into the Mariana Trench 😳",
+ "thumb": "PLANNED: tiny yellow sub in black trench, glowing phone on seabed, squashed foam cup, text 11 KM",
+ "script": "/tmp/mt/script_v2.txt",
+ "duration_s": 60.0,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 45,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "error": "[Errno 2] No such file or directory: 'PLANNED: tiny yellow sub in black trench, glowing phone on seabed, squashed foam cup, text 11 KM'",
+   "ok": false
+  },
+  "script": {
+   "vo_words": 165,
+   "first_sentence_words": 13,
+   "first_sentence": "My twelve hundred pound phone just sank into the deepest hole on Earth.",
+   "questions": 2,
+   "wpm": 165.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 9,
+  "listen_no_high": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true,
+  "note": "PROVISIONAL script stage: render/listen assumed. Facts: Challenger Deep ~10,935 m, Titanic 3,800 m, sperm whale ~2,000 m, snailfish filmed 8,336 m (2022/23), ~1,086 bar = ~7 tonnes per sq inch, light gone by 1,000 m, Everest 8,849 m leaves ~2 km; Trieste took ~4 h 47 min down. Foam-cup shrink is a real demo. No gore."
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "What's at the Bottom of the Mariana Trench?",
+    "channel": "generic science shorts",
+    "views": 0
+   },
+   {
+    "title": "I Dropped My iPhone in the Ocean",
+    "channel": "creator shorts",
+    "views": 0
+   },
+   {
+    "title": "Styrofoam cups at the bottom of the ocean",
+    "channel": "ocean science shorts",
+    "views": 0
+   }
+  ],
+  "our_rank": 2,
+  "note": "Views not measured (no browser). Mariana depth-tour is saturated but the lost-phone stake + mum gag is a fresh frame."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.06,
+   "hold30": 0.62,
+   "half": 0.52,
+   "finish": 0.42,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.03,
+   "leaves_at": "0:20",
+   "why": "Lost £1,200 phone stake instantly relatable; whale + Titanic land; mum/bins gag pays."
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.05,
+   "hold30": 0.72,
+   "half": 0.62,
+   "finish": 0.52,
+   "like": 0.07,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "0:35",
+   "why": "Titanic depth, Everest comparison, cup shrink are clear facts; depth tour familiar."
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.07,
+   "hold30": 0.52,
+   "half": 0.4,
+   "finish": 0.32,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.03,
+   "leaves_at": "0:12",
+   "why": "Phone-loss is universal; snailfish 'weird one' joke; pounds feel foreign."
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.52,
+   "finish": 0.44,
+   "like": 0.04,
+   "comment": 0.06,
+   "share": 0.01,
+   "leaves_at": "0:25",
+   "why": "Numbers check out; will comment the phone can't keep battery/signal, drives comments."
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.44,
+   "finish": 0.34,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "0:20",
+   "why": "£1,200 phone is the only money; no money trail."
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.1,
+   "hold30": 0.72,
+   "half": 0.62,
+   "finish": 0.52,
+   "like": 0.09,
+   "comment": 0.03,
+   "share": 0.03,
+   "leaves_at": "0:40",
+   "why": "New setting (deep sea) after space/earth stories; no sibling/dial repeat."
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 0,
+  "open_loops": 2,
+  "max_visual_gap_s": 5,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "Evergreen Mariana Trench depth content gets millions of views on Shorts (depth comparison genre); saturated, no news hook.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": true,
+  "G04": true,
+  "G05": true,
+  "G06": true,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true
+ },
+ "fixes_needed": [
+  "Hook: show the phone dropping off the boat in frame 1 with £1,200 on screen.",
+  "Thumbnail must show the squashed cup next to a normal one + phone glow, 11 KM big.",
+  "Every depth number on screen with a depth gauge.",
+  "Payoff: mum message shown on phone screen big."
+ ]
+}

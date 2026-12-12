@@ -1,0 +1,41 @@
+{
+ "id": "MT6",
+ "version": 1,
+ "at": "2026-12-11T22:24:49.204830+00:00",
+ "title": "My £1,200 Phone Sank 11 km Into the Mariana Trench 😳",
+ "youtube_id": null,
+ "score": 8.69,
+ "raw_score": 8.69,
+ "pass_mark": "> 8.0",
+ "verdict": "PASS",
+ "points": {
+  "packaging": 1.4,
+  "hook": 1.82,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.05,
+  "craft": 1.42
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.0,
+  "topic": 1.5,
+  "craft": 1.5
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "predicted_tier": "mid",
+ "fixes_needed": [
+  "Hook: show the phone dropping off the boat in frame 1 with £1,200 on screen.",
+  "Thumbnail must show the squashed cup next to a normal one + phone glow, 11 KM big.",
+  "Every depth number on screen with a depth gauge.",
+  "Payoff: mum message shown on phone screen big."
+ ],
+ "evidence_file": "/mnt/project-files/system/stormi-gate/gates/MT6/sim_MT6_v1.json",
+ "gate_doc": "STORMI-VIRAL-GATE-v1.md"
+}

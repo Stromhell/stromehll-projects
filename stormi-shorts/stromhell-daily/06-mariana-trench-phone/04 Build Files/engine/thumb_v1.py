@@ -1,0 +1,22 @@
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+im = Image.open('thumb/raw_v1.png').convert('RGB'); W, H = im.size
+d = ImageDraw.Draw(im); F = lambda s: ImageFont.truetype('fonts/Anton.ttf', s)
+def txt(t, y, size, fill, stroke=16, rot=0):
+    f = F(size); w = d.textlength(t, font=f)
+    while w > W - 80: size -= 6; f = F(size); w = d.textlength(t, font=f)
+    lay = Image.new('RGBA', (W, size + 80), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+    ld.text(((W - w) / 2, 20), t, font=f, fill=fill, stroke_width=stroke, stroke_fill='#111')
+    if rot: lay = lay.rotate(rot, resample=Image.BICUBIC, expand=False)
+    im.paste(lay, (0, y), lay)
+txt('11 KM DOWN', 90, 230, '#ffcf2e', 18, 3)
+txt('FOR MY £1,200 PHONE', 380, 96, '#5cff7a', 12, 3)
+gl = Image.new('RGBA', im.size, (0,0,0,0)); gd = ImageDraw.Draw(gl); gd.ellipse((40, 1380, 520, 1820), fill=(120,160,255,170)); gl = gl.filter(ImageFilter.GaussianBlur(50)); im.paste(gl, (0,0), gl)
+ph = Image.new('RGBA', (300, 540), (0,0,0,0)); pd = ImageDraw.Draw(ph); pd.rounded_rectangle((0,0,300,540), 46, fill='#111318'); pd.rounded_rectangle((16,16,284,524), 34, fill='#4a5ae0')
+pd.text((150, 150), '16:42', font=F(90), fill='white', anchor='mm'); pd.rounded_rectangle((95,260,205,310), 8, outline='white', width=6); pd.rectangle((101,266,112,304), fill='#ff3b3b')
+pd.rounded_rectangle((30,360,270,470), 18, fill='white'); pd.text((150, 395), 'Mum', font=F(44), fill='#111', anchor='mm'); pd.text((150, 445), 'bins??', font=F(40), fill='#111', anchor='mm')
+ph = ph.rotate(14, resample=Image.BICUBIC, expand=True); im.paste(ph, (110, 1290), ph)
+d = ImageDraw.Draw(im)
+st = Image.new('RGBA', (560, 190), (0, 0, 0, 0)); sd = ImageDraw.Draw(st); sd.rounded_rectangle((6, 6, 554, 184), 30, fill='#e8202a', outline='#ffffff', width=10)
+f = F(120); w = sd.textlength('1% LEFT', font=f); sd.text(((560 - w) / 2, 18), '1% LEFT', font=f, fill='#ffffff')
+st = st.rotate(-8, resample=Image.BICUBIC, expand=True); im.paste(st, (W - st.width - 30, int(H * 0.86)), st)
+im.save('thumb/mt_thumb_v1.jpg', quality=92); im.resize((360, 640)).save('/tmp/mt/thumb_small.jpg')
