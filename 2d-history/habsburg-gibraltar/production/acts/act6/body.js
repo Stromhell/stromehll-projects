@@ -1,6 +1,25 @@
 // HB act 6 - Britain's rock: Charles dies 1700 (empty bed, crown on pillow), the will to Philip, the war, Blenheim, Gibraltar 1704, Utrecht 1713, the Rock today + pull-back to the gallery. Ends with endTitle(5).
 // Plates: old_palace, map_europe, battlefield (+palace_gate), sea (x2, + mansion), mirror_hall, title.
 for (const n of ['old_palace', 'map_europe', 'battlefield', 'palace_gate', 'sea', 'mirror_hall', 'mansion', 'title']) K.load(n, PL + n + '.jpg');
+
+const ape = (c, x, y, s, lt, f = 1) => { c.save(); c.translate(x, y); c.scale(s * f, s); const bob = Math.sin(lt * 2.2) * 3; c.lineWidth = 5; c.strokeStyle = INK;
+  c.fillStyle = '#a89070'; c.beginPath(); c.ellipse(0, -70, 62, 72, 0, 0, 7); c.fill(); c.stroke();
+  c.beginPath(); c.ellipse(-40, -8, 34, 18, 0, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.ellipse(40, -8, 34, 18, 0, 0, 7); c.fill(); c.stroke();
+  c.save(); c.translate(0, -160 + bob); c.beginPath(); c.arc(0, 0, 52, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#e9b8a0'; c.beginPath(); c.ellipse(0, 8, 36, 34, 0, 0, 7); c.fill(); c.stroke();
+  c.fillStyle = '#fff'; c.beginPath(); c.arc(-14, -2, 10, 0, 7); c.arc(14, -2, 10, 0, 7); c.fill(); c.fillStyle = INK; c.beginPath(); c.arc(-12 + Math.sin(lt) * 2, -1, 5, 0, 7); c.arc(16 + Math.sin(lt) * 2, -1, 5, 0, 7); c.fill();
+  c.beginPath(); c.arc(0, 22, 9, .2, Math.PI - .2); c.stroke(); c.restore(); c.restore(); };
+const vote = (c, lt, tVo, tTw, tFf, tLe) => { const a = K.seg(lt, tVo - .3, tVo + .2) * (1 - K.seg(lt, tLe - .3, tLe)); if (a <= 0) return; c.save(); c.globalAlpha = a;
+  c.fillStyle = '#f6eedc'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, 1260, 70, 600, 300, 14); c.fill(); c.stroke(); txt(c, 'GIBRALTAR VOTES, 1967', 1560, 120, 40, INK, 'center', 'Anton');
+  const b = K.seg(lt, tTw - .1, tTw + 1.2), sp = K.seg(lt, tFf - .1, tFf + .6); c.fillStyle = '#c8262e'; c.fillRect(1290, 160, 380 * b, 70); c.fillStyle = '#c89a4a'; c.fillRect(1290, 260, Math.max(4, 380 * 44 / 12138 * sp), 70);
+  if (b > 0) { txt(c, 'BRITAIN', 1300, 205, 34, '#fff', 'left', 'Anton'); txt(c, Math.round(12138 * b).toLocaleString('en-GB'), 1840, 205, 46, INK, 'right', 'Anton'); }
+  if (sp > 0) { txt(c, 'SPAIN', 1360, 305, 34, INK, 'left', 'Anton'); txt(c, String(Math.round(44 * sp)), 1840, 305, 46, INK, 'right', 'Anton'); } c.restore(); };
+const apes = (c, lt, tLe, tAp, tCh, tCa, tJu) => { const a = K.seg(lt, tLe - .3, tLe + .3) * (1 - K.seg(lt, tJu - .4, tJu)); if (a <= 0) return; c.save(); c.globalAlpha = a;
+  c.fillStyle = 'rgba(20,14,24,.78)'; rr(c, 1180, 70, 700, 420, 18); c.fill(); txt(c, 'THE LEGEND', 1530, 120, 34, GOLD, 'center', 'Anton'); txt(c, 'WHILE THE APES STAY, THE ROCK STAYS BRITISH', 1530, 165, 26, '#fff', 'center', 'Anton');
+  const n = lt < tCh ? 1 : 1 + Math.min(4, Math.floor((lt - tCh) * 3)); for (let k = 0; k < n; k++) { const pop = E.back(K.seg(lt, k ? tCh + (k - 1) / 3 : tAp - .3, (k ? tCh + (k - 1) / 3 : tAp - .3) + .35)); ape(c, 1290 + k * 120, 475, .78 * pop, lt + k, k % 2 ? -1 : 1); }
+  if (lt > tCh - .2) { const q = K.seg(lt, tCh - .2, tCh + .2); c.globalAlpha = a * q; c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, 1260, 205, 540, 70, 35); c.fill(); c.stroke(); txt(c, 'CHURCHILL, 1944: "MORE APES!"', 1530, 243, 32, INK, 'center', 'Anton'); } c.restore(); };
+const fenceW = (c, lt, tJu, tFe) => { const a = K.seg(lt, tJu - .4, tJu); if (a <= 0) return; const up = E.io(K.seg(lt, tFe + .2, tFe + 1.6)); if (up >= 1) return; c.save(); c.globalAlpha = a * (1 - up); c.translate(0, -700 * up);
+  c.strokeStyle = '#8a8f96'; c.lineWidth = 4; for (let x = 0; x < 2560; x += 40) { c.beginPath(); c.moveTo(x, 1000); c.lineTo(x + 120, 1400); c.moveTo(x + 120, 1000); c.lineTo(x, 1400); c.stroke(); }
+  c.fillStyle = '#5a5f66'; c.strokeStyle = INK; c.lineWidth = 5; for (let x = 60; x < 2560; x += 400) { c.fillRect(x, 960, 26, 460); c.strokeRect(x, 960, 26, 460); } c.fillRect(0, 990, 2560, 14); c.restore(); };
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
 const card = (c, t, lt, o = {}) => K.card(c, t, lt, Object.assign({}, o, { px: Math.min(52, o.px ?? 42), until: o.until ?? (o.at ?? 0) + 3.6 }));
@@ -87,19 +106,20 @@ window.SHOTS = [
 
   // 6.6 the Rock today at sunset: 30,000+, IT'S OURS / NO; then pull back through a gold door into Charles's portrait gallery
   { plate: 'sea', cam: { z: [1.15, 1.3], x: [1300, 1240], y: [860, 880] }, bed: [['ocean_loop', .07], ['birds_loop', .03]], light: { dir: 1, key: 'rgba(255,170,110,.12)' },
-    init: S => { const tTh = at(S, 'Three'), tTt = at(S, 'thirty'), tRo = at(S, 'Rock'), tAr = at(S, 'argues'), tHa = at(S, 'Habsburgs'), tMa = at(S, 'marriages'), tWa = at(S, 'war'), tBr = at(S, 'Britain'), tDo = at(S, 'door');
+    init: S => { const tTh = at(S, 'Three'), tTt = at(S, 'thirty'), tRo = at(S, 'Rock'), tAr = at(S, 'argues'), tHa = at(S, 'Habsburgs'), tMa = at(S, 'marriages'), tWa = at(S, 'war'), tBr = at(S, 'Britain'), tDo = at(S, 'door'), tVo = at(S, 'voted.'), tTw = at(S, 'Twelve'), tFf = at(S, 'Forty-four'), tLe = at(S, 'Legend'), tAp = at(S, 'apes'), tCh = at(S, 'Churchill'), tCa = at(S, 'case.'), tJu = at(S, 'July'), tFe = at(S, 'fence'), tOw = at(S, 'owns'), tKe = at(S, 'keep');
       const sw = tHa - .1, mz = lt => 1.7 - .7 * E.io(K.seg(lt, sw, sw + 5));
       const doorScene = (c, x, y, w, h, lt) => { c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip(); const g = c.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, '#f2a060'); g.addColorStop(.55, '#ffd8a0'); g.addColorStop(.56, '#3a6a9a'); g.addColorStop(1, '#244a72'); c.fillStyle = g; c.fillRect(x, y, w, h); HB.rock(c, x + w / 2, y + h * .56, w / 1700, { era: 'today', flag: 1, t: lt }); c.restore(); };
       S.D.live = [(c, lt) => { const g = c.createLinearGradient(0, 0, 0, 900); g.addColorStop(0, 'rgba(255,120,60,.35)'); g.addColorStop(1, 'rgba(255,190,120,.25)'); c.fillStyle = g; c.fillRect(0, 0, 2560, 900); TW.glow(c, 2100, 820, 260, '255,200,120', .6); HB.rock(c, 1300, 900, 1, { era: 'today', flag: 1, t: lt }); }];
       S.D.front = [(c, lt) => { modernShip(c, 500, 1150, .9, lt); modernShip(c, 2150, 1230, .7, lt + 1);
-          bubble(c, "IT'S OURS", 420, 1080, lt, tAr - .3, 99, 46, 320, 1220, '#ffe6a8'); bubble(c, 'NO', 860, 380, lt, tAr + .4, 99, 50, 760, 450); }];
-      S.D.over = [(c, lt) => { const v = 30000 * E.out(K.seg(lt, tTt - .2, tTt + 1.6)); if (lt < tTt - .3) return; c.save(); c.fillStyle = 'rgba(20,14,24,.75)'; rr(c, 1260, 70, 560, 170, 16); c.fill(); c.restore(); JD.counter(c, 1540, 140, 84, v); if (v > 29990) txt(c, '+', 1730, 130, 70, GOLD, 'center', 'Anton'); txt(c, 'PEOPLE ON THE ROCK', 1540, 212, 32, GOLD, 'center', 'Anton'); },
-        (c, lt) => dateTag(c, '300 YEARS LATER', 260, 110, lt, tTh, 40),
+          bubble(c, "IT'S OURS", 420, 1080, lt, tAr - .3, 99, 46, 320, 1220, '#ffe6a8'); bubble(c, 'NO', 860, 380, lt, tAr + .4, 99, 50, 760, 450);
+          fenceW(c, lt, tJu, tFe); }];
+      S.D.over = [(c, lt) => { const v = 30000 * E.out(K.seg(lt, tTt - .2, tTt + 1.6)); if (lt < tTt - .3 || lt > tVo + .3) return; c.save(); c.globalAlpha = 1 - K.seg(lt, tVo - .2, tVo + .3); c.fillStyle = 'rgba(20,14,24,.75)'; rr(c, 1260, 70, 560, 170, 16); c.fill(); c.restore(); JD.counter(c, 1540, 140, 84, v); if (v > 29990) txt(c, '+', 1730, 130, 70, GOLD, 'center', 'Anton'); txt(c, 'PEOPLE ON THE ROCK', 1540, 212, 32, GOLD, 'center', 'Anton'); },
+        (c, lt) => dateTag(c, '300 YEARS LATER', 260, 110, lt, tTh, 40), (c, lt) => { if (lt > sw) return; vote(c, lt, tVo, tTw, tFf, tLe); }, (c, lt) => { if (lt > sw) return; apes(c, lt, tLe, tAp, tCh, tCa, tJu); }, (c, lt) => { if (lt < sw - .1) card(c, 'JULY 2026: THE BORDER FENCE COMES DOWN', lt, { at: tJu, x: 960, y: 120, px: 40, rot: -1.5, until: tHa - .2 }); },
         (c, lt) => { if (lt < sw) return; const z = mz(lt), s2 = z * 1920 / 2560, cx = 1280, cy = 770; c.save(); c.setTransform(s2, 0, 0, s2, 960 - cx * s2, 540 - cy * s2); c.drawImage(K.imgs.mansion, 0, 0, 2560, 1440);
           const op = E.io(K.seg(lt, tDo - .15, tDo + .5)); doorScene(c, 1140, 480, 280, 580, lt); c.fillStyle = '#5a3418'; c.strokeStyle = GOLD; c.lineWidth = 6; c.fillRect(1140, 480, 140 * (1 - op * .85), 580); c.fillRect(1420 - 140 * (1 - op * .85), 480, 140 * (1 - op * .85), 580); c.strokeRect(1140, 480, 280, 580); TW.glow(c, 1280, 770, 400, '255,210,140', .25 + .3 * op);
           [[270, 330, HB.PHILIP_H()], [620, 320, HB.CHARLES5()], [1940, 320, HB.PHILIP2()], [2290, 330, HB.PHILIP4()]].forEach(([x, y, L]) => HB.portrait(c, x, y, 340, 380, { look: L.look, t: lt }));
           HB.portrait(c, 1280, 255, 230, 190, { look: HB.CHARLES().look, label: 'CHARLES II', t: lt, glow: .4 }); dust(c, lt, 24, '255,230,180', 200, 2200, 100, 1000); c.restore(); c.fillStyle = `rgba(255,240,220,${.6 * (1 - K.seg(lt, sw, sw + .12))})`; c.fillRect(0, 0, 1920, 1080); },
-        (c, lt) => card(c, 'MARRIED THEIR WAY TO AN EMPIRE', lt, { at: tHa + .3, x: 960, y: 110, px: 42, rot: -2, until: tMa + 1 }), (c, lt) => card(c, 'THE DOOR TO THE MEDITERRANEAN', lt, { at: tDo, x: 960, y: 110, px: 44, rot: 2, bg: GOLD, until: 99 })];
+        (c, lt) => card(c, 'MARRIED THEIR WAY TO AN EMPIRE', lt, { at: tHa + .3, x: 960, y: 110, px: 42, rot: -2, until: tMa + 1 }), (c, lt) => card(c, 'THE DOOR TO THE MEDITERRANEAN', lt, { at: tDo, x: 960, y: 110, px: 44, rot: 2, bg: GOLD, until: tKe - .2 }), (c, lt) => card(c, 'SHOULD BRITAIN KEEP THE ROCK?\nTELL US IN THE COMMENTS', lt, { at: tKe - .2, x: 1480, y: 520, px: 44, rot: -1.5, bg: GOLD, until: 99 })];
       S.D.sfx = [[tTh, 'pop', .2], [tTt - .2, 'coins', .25], [tTt + .4, 'tick', .2], [tRo, 'pop', .2], [tAr - .3, 'pop', .3], [tAr + .4, 'pop', .3], [sw, 'whoosh', .4], [tMa, 'chime', .2], [tWa, 'drum', .25], [tBr, 'swell', .3], [tDo - .4, 'creak', .4], [tDo + .3, 'ocean_loop', .2]]; } },
 
   // 6.7 end card: clean 5 s, no VO, no subtitles, slow drift; subscribe card

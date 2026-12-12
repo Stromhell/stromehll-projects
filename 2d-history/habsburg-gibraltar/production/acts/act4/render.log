@@ -1,16 +1,19 @@
-frames 150/1669  63 ms/frame
-frames 300/1669  60 ms/frame
-frames 450/1669  55 ms/frame
-frames 600/1669  48 ms/frame
-frames 750/1669  44 ms/frame
-frames 900/1669  43 ms/frame
-frames 1050/1669  43 ms/frame
-frames 1200/1669  45 ms/frame
-frames 1350/1669  46 ms/frame
-frames 1500/1669  46 ms/frame
-frames 1650/1669  46 ms/frame
-DONE 1669 frames 55.65s
+[page] W miss sixteen
+[page] W miss sixteen
+[page] W miss sixteen
+[page] W miss sixteen
+frames 150/1595  40 ms/frame
+frames 300/1595  36 ms/frame
+frames 450/1595  32 ms/frame
+frames 600/1595  28 ms/frame
+frames 750/1595  27 ms/frame
+frames 900/1595  27 ms/frame
+frames 1050/1595  28 ms/frame
+frames 1200/1595  29 ms/frame
+frames 1350/1595  30 ms/frame
+frames 1500/1595  30 ms/frame
+DONE 1595 frames 53.15s
 /home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
   sr, x = wavfile.read(p); x = x.astype(np.float32)
-mixed habsburg-gibraltar/production/acts/act4/mix.wav 55.65s
+mixed habsburg-gibraltar/production/acts/act4/mix.wav 53.15s
 WROTE habsburg-gibraltar/production/acts/act4/act4.mp4
