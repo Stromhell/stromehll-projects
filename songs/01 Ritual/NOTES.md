@@ -33,3 +33,8 @@ Judge = qa_listen.py --kind song. g35 = gemini-3.5-flash (main), g38 = gemini-3.
 - v11 raw (Suno human take A) on gemini-3.5-flash: **7.8/10**, vocal naturalness 8.5 (best ever; before 6.8). Only HIGH: strained, slightly sharp belt ad-lib "Out of service, baby!" at 2:28-2:34; MEDIUM slurred 0:47-0:55, run loses pitch 1:23.
 - v13_belt-fix-test: rubberband -25 c + EQ + -2.5 dB on that 7 s, spliced into the original mix. Lite judge now flags that spot as phasey/distorted -> processing the vocal hurts again. Keep v11 raw.
 - Next route to 9: new Suno takes with the same human prompt plus "no belting, soft head-voice ad-libs, clear diction".
+
+## 12 Dec 2026: Suno "soft take" (v14, v15)
+- Same human prompt + "crisp clear diction, relaxed controlled delivery, no belting, soft head-voice and falsetto ad-libs, steady in-tune runs"; lyrics suno_v14 (final chorus tag soft/falsetto, no key change). Suno made 3:14 + 3:39 (+2 one-minute previews); Pushpam uploaded 3:14 (v14) and a 3:08 file (v15). Suno free downloads left: 1.
+- gemini-3.5-flash overloaded again; flash-lite repeated 7x per file swings 3.5-8. Averages: v14 6.1, v15 6.1, v11 ~5.9 (same judge) = a tie within noise. v11 keeps its 7.8 main-judge score until re-scored.
+- Flash-lite flags on soft takes: sibilance on "service", pitch on high "last time" (2:16), phasey chorus. The belt strain is gone.
