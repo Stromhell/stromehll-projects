@@ -38,3 +38,9 @@ Judge = qa_listen.py --kind song. g35 = gemini-3.5-flash (main), g38 = gemini-3.
 - Same human prompt + "crisp clear diction, relaxed controlled delivery, no belting, soft head-voice and falsetto ad-libs, steady in-tune runs"; lyrics suno_v14 (final chorus tag soft/falsetto, no key change). Suno made 3:14 + 3:39 (+2 one-minute previews); Pushpam uploaded 3:14 (v14) and a 3:08 file (v15). Suno free downloads left: 1.
 - gemini-3.5-flash overloaded again; flash-lite repeated 7x per file swings 3.5-8. Averages: v14 6.1, v15 6.1, v11 ~5.9 (same judge) = a tie within noise. v11 keeps its 7.8 main-judge score until re-scored.
 - Flash-lite flags on soft takes: sibilance on "service", pitch on high "last time" (2:16), phasey chorus. The belt strain is gone.
+
+## 12 Dec 09:30 UTC: real gemini-3.5-flash scores
+- Raw: v14 7.7, v15 7.5, v11 6.5 (v11 got 7.8 on 11 Dec: the main judge also swings about ±1).
+- v14's HIGH flags were mix-only (lead buried at 0:56 and 2:05-2:25). v14b = demucs, vocal x1.12 overall and x1.33 at 55-60 s and 124-147 s, +1.5 dB at 3 kHz on the vocal, backing -2 dB at 300 Hz and -1 dB at 124-147 s, loudnorm -14. No pitch processing. Scores 8.5 / 7.2 / 8.2 = **avg 8.0, best yet**; no HIGH flags left.
+- v14c (backing -3.5 dB at 300 Hz) scored 7.1 once: noise or slightly worse. Keep v14b.
+- Remaining MEDIUM flags: run at 0:49 snaps a bit, vocal cuts off dry at the phone sfx (1:03, 1:49), final chorus vocal not louder than verse 2.
