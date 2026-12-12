@@ -1,0 +1,13 @@
+# Gate calibration log (views vs gate score)
+| Video | Posted (UTC) | Gate /100 | Viral /10 | Views 24 h | Views 72 h | Likes | Subs delta | Note |
+|---|---|---|---|---|---|---|---|---|
+| OP 1202 theory (test) | 11 Dec 23:00 | 65 | 4.2 | 2 (13 h) | | 0 | 0 (8 subs) | posted as test; long-video reach near zero, like every long since 27 Nov (6-26 views) |
+| Naruto live-action | 13 Dec 23:00 | 85 | 8.04 | | | | | passed |
+| Imu explainer (test) | 14 Dec 23:00 | 85 | 7.44 | | | | | test |
+
+## Shorts (same metric)
+| Short | Posted | Gate | Viral | Views 11 h | Likes | Note |
+|---|---|---|---|---|---|---|
+| S37 Boruto muere | 12 Dec 01:00 | 86 | 8.4 | 1,072 | 14 | links to OP1202 long; 2 long views back = click-through ~0.2% |
+
+12 Dec read: gate score cannot separate longs yet, because longs get no impressions at all. Shorts reach ~1,000 each. The bottleneck is long-video discovery, not quality.
