@@ -1,0 +1,13 @@
+- anime-spit-take_1.mp4: https://media.tenor.com/i1eM2uaS9BoAAAAC/tea-blushing.gif (search "anime spit take")
+- anime-stage-lights_1.mp4: https://media.tenor.com/FseG7hvWnHkAAAAC/anime-stage-light-stage-light.gif (search "anime stage lights")
+- anime-movie-theater_1.mp4: https://media.tenor.com/2cSIT5JnLXYAAAAC/anime-sakamoto-days.gif (search "anime movie theater")
+- anime-fireworks_1.mp4: https://media.tenor.com/fXHESIvaXBgAAAAC/my-dress-up-darling-fireworks.gif (search "anime fireworks")
+- anime-pointing-at-screen_1.mp4: https://media.tenor.com/P7XuP_BcrMYAAAAC/mokoko-point-hololive.gif (search "anime pointing at screen")
+- anime-binoculars_1.mp4: https://media.tenor.com/913r0_QmNGoAAAAC/asteroid-in-love-ao-manaka.gif (search "anime binoculars")
+- anime-taking-notes_1.mp4: https://media.tenor.com/EL7zfInn_vsAAAAC/taking-notes-noting.gif (search "anime taking notes")
+- anime-countdown_1.mp4: https://media.tenor.com/g6kpP9KSku4AAAAC/date-al-ive-kurumi-tokisaki.gif (search "anime countdown")
+- anime-sparkling-eyes_1.mp4: https://media.tenor.com/IrKex2lXvR8AAAAC/sparkly-eyes-joy.gif (search "anime sparkling eyes")
+- anime-microphone_1.mp4: https://media.tenor.com/MnyRfLXIxREAAAAC/matama-akoya-loco-musica.gif (search "anime microphone")
+- anime-ticket_1.mp4: https://media.tenor.com/EI6V2sqBKOgAAAAC/luluka-precure.gif (search "anime ticket")
+- anime-shaking-excited_1.mp4: https://media.tenor.com/Tq_Ml7AYtaEAAAAC/head-nod-head-bang.gif (search "anime shaking excited")
+- NOTE: anime-ticket_1 has English burned-in text (FARE THEE WELL): do not use in a Spanish video.
