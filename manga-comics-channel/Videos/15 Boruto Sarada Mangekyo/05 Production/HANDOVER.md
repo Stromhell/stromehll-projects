@@ -22,3 +22,9 @@ STATUS: BOOKED AS A TEST BELOW THE GATE. Zernio post 6b1c4e42e2a13d11a897c6f2, T
 - Stamps must use real spelling (KOJI, MANGEKYO), not the TTS respellings.
 - Chatterbox: "Y Riu" -> "Yodiú" (respell Ríu); a statement line was read as a question (rephrase); "Coud" misread -> "El enemigo, Cóud,".
 - qa_auto "cut leak" FAILs on static page backgrounds are style-inherent.
+
+## v10 (13 Dec 2026, anime clips rule)
+- SM_ES_v10.mp4 = v9 + 3 official anime clips via anime_clips_v2.py (0.4 s crossfades): Boruto PV (Kawaki arc) 15.6-17.8 @0:07 Team 7; Storm Connections trailer 37.0-39.4 @3:17 Sasuke/Susanoo; Boruto PV 45.0-49.4 @8:26 Rasengan fight. Audio stream identical to v9 (md5), so listen result holds.
+- Zernio post 6b1c4e42e2a13d11a897c6f2 media swapped to v10 (still 17 Dec 23:00 UTC, thumb v4): 06 Launch/zernio_swap_SM_v10.json. New tool Tools/zernio_swap_video.py.
+- Drive upload FAILED (GDRIVE refresh token expired); file kept at the Zernio media URL + /tmp. Upload to Drive Renders once the token is renewed.
+- Sources found on archive.org: nuevo-trailer-de-boruto-kawaki-vs-boruto-official-pv (480p), youtube-8nleAz4z160 (Storm Connections, cuts every ~0.5 s: only short montages usable). No official Sarada Mangekyo/Ohirume footage exists (TBV not animated).
