@@ -37,3 +37,6 @@ If they differ, tell the calendar thread; do not guess rows.
   change them with a small script like `dash_update_2026-12-11.py` (back up dash.json first).
 - Stormi rows only change when someone fixes them: on 11 Dec, long dates from 10 Dec on were shifted +96 h (Gaza 10 Dec and Ethan Klein 12 Dec added),
   checked against Zernio up to 20 Dec. If Stormi longs move again, fix the S long rows in `$ST/cal2.json` the same way.
+- 13 Dec: cheap way to catch Stormi reschedules in the daily check: Zernio posts_list_posts with status scheduled, sort_by scheduled-asc,
+  fields title,scheduledFor and updated_since = last check time. Only changed posts come back. Match S long rows by title prefix,
+  but watch for duplicate titles of older live posts (Secret Service has a 23 Nov live row): change only the future booked one.
