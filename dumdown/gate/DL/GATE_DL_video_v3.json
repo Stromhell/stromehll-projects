@@ -1,0 +1,41 @@
+{
+ "id": "DL",
+ "stage": "video",
+ "version": 3,
+ "at": "2026-12-14T01:07:43.621700+00:00",
+ "title": "Avengers Doomsday Leaks: Doom Has 4 Avengers?! (Funny Breakdown)",
+ "score": 8.55,
+ "raw_score": 8.55,
+ "pass_mark": ">= 8.0",
+ "verdict": "PASS",
+ "points": {
+  "packaging": 1.3,
+  "hook": 1.89,
+  "retention": 1.7,
+  "engagement": 1.5,
+  "topic": 1.16,
+  "craft": 1.0
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.5,
+  "topic": 1.5,
+  "craft": 1.0
+ },
+ "hard_fails": [],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "fixes_needed": [
+  "Cut blank yellow transition frames (~2:18, ~4:30, ~6:06) or put a character/stamp on them",
+  "Move first gag (Spoiler Alarm) into first 12 s; Doom-solo talking stretch 0:12-0:24 drags",
+  "Make act title cards readable (THE SONG THAT SNITCHED ~3:36 is tiny grey text)",
+  "Tease scorecard early ('stay for real-or-rumor at the end') and trim Act 4 plot check",
+  "End frame 7:12 is empty green background: put end-screen with characters"
+ ],
+ "evidence_file": "/mnt/project-files/dumdown/gate/DL/sim_DL_video_v3.json",
+ "tool": "dumdown_gate_v1.py"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "DL",
+ "stage": "video",
+ "version": 1,
+ "at": "2026-12-13T22:55:50.040553+00:00",
+ "title": "Avengers Doomsday Leaks: Doom Has 4 Avengers?! (Funny Breakdown)",
+ "score": 0.0,
+ "raw_score": 7.18,
+ "pass_mark": ">= 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.2,
+  "hook": 1.76,
+  "retention": 1.56,
+  "engagement": 1.5,
+  "topic": 1.16,
+  "craft": 0.0
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.5,
+  "topic": 1.5,
+  "craft": 1.0
+ },
+ "hard_fails": [
+  "hard check qa_lean_clean not true",
+  "hard check feedback_lessons_checked not true",
+  "hard check editorial_ok not true",
+  "hard check end_screen_clean_5s not true",
+  "hard check loudness_ok not true",
+  "lessons not met/unchecked: H18"
+ ],
+ "weakest": [
+  "craft",
+  "packaging"
+ ],
+ "fixes_needed": [
+  "0:03-0:25 and 0:50-1:05: replace static Bucket-standing frames with the scripted action (rip box, figures tumble, LEAKED stamp slam, throne lights) - cut every 3-4 s",
+  "Show leak evidence as cartoon recreations with LEAK/RUMOR stamps on every claim (Act 1-3), not just label cards",
+  "Act 1 under-throne beat and Act 2 witch suspects: add on-screen 1-2-3 suspect counter so teens track the parody names",
+  "Vary backgrounds: green Doom hall and Dum/Down living room repeat from Doom vs Strange; add at least 2 new sets",
+  "Trim to ~6:00 (cut gag 7 or 10 and repeated scorecard lines) for casual viewers"
+ ],
+ "evidence_file": "sim_DL_video_v1.json",
+ "tool": "dumdown_gate_v1.py"
+}

@@ -1,0 +1,160 @@
+{
+ "id": "DL",
+ "stage": "script",
+ "version": 3,
+ "title": "Avengers Doomsday Leaks: Doom Has 4 Avengers?! (Funny Breakdown)",
+ "thumb": null,
+ "script": "/mnt/project-files/dumdown/scripts/doomsday-leaks/01-script/doomsday-leaks-script-v4.md",
+ "video": null,
+ "duration_s": 400.0,
+ "auto": {
+  "title": {
+   "chars": 64,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": true,
+   "note": "concept only at script stage"
+  },
+  "script": {
+   "vo_words": 1493,
+   "first_sentence_words": 11,
+   "first_sentence": "Narrator = DumDown narrator voice (Kokoro am_fenrir, as Doom vs Strange).",
+   "questions": 25,
+   "wpm": 224.0,
+   "ok": false
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "Avengers Doomsday LEAKS: Hot Toys Reveal 4 Secret Avengers (est.)",
+    "channel": "New Rockstars",
+    "views": 450000
+   },
+   {
+    "title": "Avengers Doomsday Soundtrack Leak Confirms Tobey? (est.)",
+    "channel": "ScreenCrush",
+    "views": 300000
+   },
+   {
+    "title": "Avengers Doomsday Spoilers Explained Before Release (est.)",
+    "channel": "Comicstorian",
+    "views": 200000
+   }
+  ],
+  "our_rank": 3,
+  "note": "Search did not surface exact Dec 2026 competitor videos; titles/views are estimates from typical channel performance on leak news weeks."
+ },
+ "personas": [
+  {
+   "name": "US Marvel kid 9-12",
+   "click": 0.06,
+   "hold30": 0.72,
+   "half": 0.48,
+   "finish": 0.32,
+   "like": 0.07,
+   "comment": 0.03,
+   "share": 0.02,
+   "leaves_at": "2:40",
+   "why": "Toy hook + gags land; Act 3 song/Doc Ock and Act 4 multiverse logic get talky at 224 wpm"
+  },
+  {
+   "name": "US/UK teen 13-16",
+   "click": 0.05,
+   "hold30": 0.62,
+   "half": 0.4,
+   "finish": 0.25,
+   "like": 0.05,
+   "comment": 0.04,
+   "share": 0.02,
+   "leaves_at": "1:00",
+   "why": "Leaks arrive fast, but they already saw them on bigger channels; parody names slow recognition"
+  },
+  {
+   "name": "UK family co-viewer 35-50",
+   "click": 0.03,
+   "hold30": 0.7,
+   "half": 0.5,
+   "finish": 0.35,
+   "like": 0.06,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "3:30",
+   "why": "Clean and clearly labelled; narration pace too fast to follow comfortably"
+  },
+  {
+   "name": "Hardcore MCU theory fan 18-30",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.3,
+   "finish": 0.15,
+   "like": 0.04,
+   "comment": 0.08,
+   "share": 0.01,
+   "leaves_at": "0:50",
+   "why": "Nothing new vs Reddit; 'Marvel doesn't reuse music by accident' and 'Real' on Old Cap invite arguing"
+  },
+  {
+   "name": "Casual movie-goer 18-35",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.38,
+   "finish": 0.22,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "1:30",
+   "why": "Wants a 'what to know' list; scorecard is the payoff but sits at the end"
+  },
+  {
+   "name": "Returning DumDown subscriber",
+   "click": 0.12,
+   "hold30": 0.8,
+   "half": 0.62,
+   "finish": 0.45,
+   "like": 0.12,
+   "comment": 0.05,
+   "share": 0.02,
+   "leaves_at": "4:30",
+   "why": "Likes the Bucket; repeat end-card and couch gag format feel familiar"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 1,
+  "open_loops": 3,
+  "max_visual_gap_s": 22,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 8,
+  "evidence": "Release 18 Dec 2026; leak coverage (trailer, soundtrack, Hot Toys) heavy on ComicBookMovie/ComicBook.com; DumDown's No.1 video is the Doomsday trailer breakdown. Crowded field from big MCU channels.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "H13": true,
+  "H18": true,
+  "H19": true,
+  "FAM": true,
+  "LEAK": true,
+  "TITLE": true
+ },
+ "fixes_needed": [
+  "Cut VO from 1493 to ~1150 words (target 170-180 wpm at 6:40); 224 wpm is too fast for 8-12s and fails the auto check",
+  "Move the REAL vs RUMOR scorecard teaser into the cold open (promise a verdict per leak) and drop 1-2 recap lines in Act 4",
+  "Soften 'Marvel does not put old Spider-Man music in by accident' to opinion ('I think...') and say 'shown in trailer' not just 'Real' for Old Cap",
+  "Add one visual beat in the Act 3 song explanation (~22s gap) e.g. a waveform with Doc Ock arms",
+  "Put the narration's real first line first in the file so the auto check reads the hook, not the voice note",
+  "Thumbnail: name the twist one-word ('TRAITORS?') - '4 AVENGERS?' competes with bigger channels' toy-leak thumbs"
+ ]
+}

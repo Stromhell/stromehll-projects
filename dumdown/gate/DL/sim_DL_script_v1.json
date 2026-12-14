@@ -1,0 +1,162 @@
+{
+ "id": "DL",
+ "stage": "script",
+ "version": 1,
+ "title": "Avengers: Doomsday Leaks: Doom Already Has 4 Avengers (Spoilers!)",
+ "thumb": null,
+ "script": "/mnt/project-files/dumdown/scripts/doomsday-leaks/01-script/doomsday-leaks-script-v2.md",
+ "video": null,
+ "duration_s": 520.0,
+ "auto": {
+  "title": {
+   "chars": 65,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "ok": true,
+   "note": "concept only at script stage"
+  },
+  "script": {
+   "vo_words": 1369,
+   "first_sentence_words": 11,
+   "first_sentence": "Narrator = DumDown narrator voice (Kokoro am_fenrir, as Doom vs Strange).",
+   "questions": 20,
+   "wpm": 158.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "Avengers Doomsday LEAKS Explained (est., exact video not found)",
+    "channel": "New Rockstars",
+    "views": 400000
+   },
+   {
+    "title": "Avengers Doomsday Toy Leak Breakdown (est.)",
+    "channel": "ScreenCrush",
+    "views": 250000
+   },
+   {
+    "title": "Doomsday Soundtrack Leak / Spider-Man Return (est.)",
+    "channel": "Comicstorian",
+    "views": 150000
+   }
+  ],
+  "our_rank": 4,
+  "note": "WebSearch found articles (ComicBookMovie, Slashfilm) not YouTube views; competitor views are estimates"
+ },
+ "personas": [
+  {
+   "name": "US Marvel kid 9-12",
+   "click": 0.05,
+   "hold30": 0.7,
+   "half": 0.45,
+   "finish": 0.3,
+   "like": 0.06,
+   "comment": 0.02,
+   "share": 0.01,
+   "leaves_at": "3:40",
+   "why": "Toy hook + gags land; Act 2 witch theory and Act 4 multiverse plot get talky"
+  },
+  {
+   "name": "US/UK teen 13-16",
+   "click": 0.04,
+   "hold30": 0.55,
+   "half": 0.3,
+   "finish": 0.18,
+   "like": 0.04,
+   "comment": 0.03,
+   "share": 0.01,
+   "leaves_at": "1:30",
+   "why": "Gets leaks fast but cartoon/parody names feel kiddie vs New Rockstars"
+  },
+  {
+   "name": "UK family co-viewer 35-50",
+   "click": 0.03,
+   "hold30": 0.75,
+   "half": 0.5,
+   "finish": 0.35,
+   "like": 0.05,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "4:30",
+   "why": "Clean, clear, gentle gags; 'creepiest' masked witches is mild"
+  },
+  {
+   "name": "Hardcore MCU theory fan 18-30",
+   "click": 0.02,
+   "hold30": 0.4,
+   "half": 0.2,
+   "finish": 0.1,
+   "like": 0.02,
+   "comment": 0.06,
+   "share": 0,
+   "leaves_at": "1:00",
+   "why": "Nothing new beyond Reddit; 'The Bucket' names annoy; good labelling"
+  },
+  {
+   "name": "Casual movie-goer 18-35",
+   "click": 0.03,
+   "hold30": 0.5,
+   "half": 0.3,
+   "finish": 0.18,
+   "like": 0.03,
+   "comment": 0.01,
+   "share": 0.01,
+   "leaves_at": "2:00",
+   "why": "Wants a quick need-to-know; 8.7 min is long, kid tone"
+  },
+  {
+   "name": "Returning DumDown subscriber",
+   "click": 0.08,
+   "hold30": 0.8,
+   "half": 0.6,
+   "finish": 0.42,
+   "like": 0.12,
+   "comment": 0.05,
+   "share": 0.02,
+   "leaves_at": "5:30",
+   "why": "Likes the Bucket; rimshot/stamp sfx repeat; Act 4 retreads trailer video"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 3,
+  "open_loops": 3,
+  "max_visual_gap_s": 55,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 8,
+  "evidence": "Release 18 Dec 2026, fresh toy/soundtrack leaks covered by ComicBookMovie, Slashfilm, ComicBook.com; big channels already saturating",
+  "same_angle_last2_under_median": true
+ },
+ "lessons": {
+  "H13": true,
+  "H18": false,
+  "H19": false,
+  "FAM": true,
+  "LEAK": true,
+  "TITLE": true
+ },
+ "fixes_needed": [
+  "H19: gags avg ~47s apart (11 in 520s); add 6-8 micro-gags so none >30s, esp. Act 2 suspect #3, Act 3 Doc Ock explanation, Act 4 'Stretchy Dad comes looking' and robot Buckets (stage a millions-of-Buckets conga gag)",
+  "H18: write character action for every narration beat (e.g. Bucket unboxing the 4 figures, Wizard sprinting through crashing universes, Old Cap dancing as cracks spread) - narration blocks now read as stills",
+  "Cut Act 4 by ~40s; it retreads the trailer video; trim to 3 lines + gag",
+  "Cold open line 'The Bucket already has four Avengers' -> 'The leaks say the Bucket already has four Avengers' to match title/LEAK labelling; add on-screen LEAK/RUMOUR stamp per claim",
+  "Title: 'Avengers Doomsday Leaks: Doom Has 4 Avengers Already?! (Funny Breakdown)' - drop double colon, add DumDown 'funny' differentiator; kids search Doom, keep real name in title",
+  "Thumbnail: 'HE HAS 4' -> 'LEAKED: 4 AVENGERS?' plus LEAK stamp; make faces of the 4 boxed figures readable at mobile size",
+  "Swap 'creepiest theory' wording to 'spookiest' for 8-year-olds; vary rimshot/stamp sfx (used 6x)",
+  "Shorten to ~6:30 to lift finish for teens/casuals"
+ ]
+}
