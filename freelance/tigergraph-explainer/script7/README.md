@@ -59,3 +59,7 @@ Pushpam: "do as no. of slides as of v4". Same clean v6 frames (network-only back
 
 ## v8 (11 Dec 2026): top text lower and aligned (CURRENT)
 Pushpam: "put the text on the top little down and well aligned". `build/frames_v8.py`: every top headline sits at y 112 (was 60 to 90), size 72, centred ones on x 960 and left ones on x 110; chapter 3 kicker and headline moved down together. 20 frames: `frames_v8/`, `scenes_v8.json`, `client-deck/s7_client_format_v8.*`, `frames_png_v8/` + zip, `page_v8.py` -> `site_v8/`. Scores: 20 of 20 pass.
+
+
+## v9 (14 Dec 2026): client note on frame 17 (CURRENT)
+Client note (feedback/client_note_2026-12-14_frame17.jpeg): frame 17, remove "For example," before Jaguar Land Rover. Voiceover text only: `build/scenes_v9.json`; frames are the v8 frames. `client-deck/s7_client_format_v9.*`, `frames_png_v9/` + `s7_frames_v9_png.zip` (same images as v8), `page_v9.py` -> `site_v9/`.
