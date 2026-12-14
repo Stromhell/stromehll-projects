@@ -18,3 +18,6 @@ Shorts: make_short_nla_v8.py shorts_spec_nla_v9.json NLA_Sx OUT -> CTA_WAV=cta_t
 - The container is reclaimed between turns: long CPU jobs (Animagine ~3.5 min/img alone, render ~10 min) must run inside a turn, not as background jobs left after the turn ends.
 - Flash-lite listen swings 2-8.5 on the same voice; music_gap from stems + RMS checks are the real evidence.
 - Scheduled tasks still active: trig_013VwotgFThqiwpgZZ16YdhP (13 Dec 20:30 UTC, confirms the v7 file is in place, else drafts) and trig_01F56K8GHdLP6YE5b67xbkNY (14 Dec 00:15 UTC, relinks Shorts to the live long).
+
+## Live (14 Dec 00:15 UTC)
+- Long published 13 Dec 23:00 UTC: https://www.youtube.com/watch?v=3CSsmi1toI0. The 3 Shorts now link to it in the description and first comment (06 Launch/zernio_NLA_shorts_relink_v1.json).
