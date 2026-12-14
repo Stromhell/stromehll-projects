@@ -1,12 +1,17 @@
 {
  "channel": "dumdown",
  "video": "doomsday-leaks (trending Marvel spoiler video)",
- "state": "making",
+ "state": "booked",
  "thread": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8QfWigmPv4YCUyTmNDra7bn",
  "feedback": false,
  "queue_pos": null,
- "booked_for": null,
- "zernio_post": null,
- "updated": "2026-12-13T22:05Z",
- "note": "research + script; gate 8/10 script and video; Pushpam pre-approved booking on pass"
+ "booked_for": "2026-12-17T21:00:00Z",
+ "zernio_post": "6b1f417730ae5e249845bf30",
+ "updated": "2026-12-14T01:30Z",
+ "note": "research + script; gate 8/10 script and video; Pushpam pre-approved booking on pass",
+ "gate": {
+  "script": "8.68 PASS (v3)",
+  "video": "8.55 PASS (v3)"
+ },
+ "upload_file": "DumDown_DoomsdayLeaks_FULL_v3.mp4 md5 d34db90247f7ad5197a0abd6562f6918 (468,656,374 bytes)"
 }

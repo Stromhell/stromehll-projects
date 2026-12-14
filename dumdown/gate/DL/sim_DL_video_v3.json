@@ -1,0 +1,160 @@
+{
+ "id": "DL",
+ "stage": "video",
+ "version": 3,
+ "title": "Avengers Doomsday Leaks: Doom Has 4 Avengers?! (Funny Breakdown)",
+ "thumb": "/mnt/project-files/dumdown/scripts/doomsday-leaks/06-launch/thumb_A_4avengers_v1.jpg",
+ "script": "/mnt/project-files/dumdown/scripts/doomsday-leaks/01-script/doomsday-leaks-script-v5-production.md",
+ "video": "/tmp/dl/full/DumDown_DoomsdayLeaks_FULL_v3.mp4",
+ "duration_s": 432.0,
+ "auto": {
+  "title": {
+   "chars": 64,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 46.7,
+   "colour_spread": 53.0,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 1500,
+   "first_sentence_words": 11,
+   "first_sentence": "Narrator = DumDown narrator voice (Kokoro am_fenrir, as Doom vs Strange).",
+   "questions": 25,
+   "wpm": 208.0,
+   "ok": false
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "Avengers Doomsday Hot Toys Leak Reveals Doom's Secret Team",
+    "channel": "Comicstorian (est)",
+    "views": 180000
+   },
+   {
+    "title": "Avengers: Doomsday Soundtrack LEAKED - Doc Ock Theme Explained",
+    "channel": "New Rockstars (est)",
+    "views": 250000
+   },
+   {
+    "title": "Every Avengers Doomsday Leak Before Release (Doombots, Toys, Trailer)",
+    "channel": "ScreenCrush (est)",
+    "views": 300000
+   }
+  ],
+  "our_rank": 3
+ },
+ "personas": [
+  {
+   "name": "US Marvel kid 9-12",
+   "click": 0.07,
+   "hold30": 0.72,
+   "half": 0.5,
+   "finish": 0.33,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.02,
+   "leaves_at": "3:20",
+   "why": "Toy-box hook + bright gags work; Act 2 witch-suspect logic gets talky and nicknames confuse"
+  },
+  {
+   "name": "US/UK teen 13-16",
+   "click": 0.05,
+   "hold30": 0.6,
+   "half": 0.38,
+   "finish": 0.22,
+   "like": 0.04,
+   "comment": 0.03,
+   "share": 0.02,
+   "leaves_at": "0:24",
+   "why": "Fast leaks wanted; cold open is Doom-solo for ~24 s before first gag; cartoon nicknames feel kiddy"
+  },
+  {
+   "name": "UK family co-viewer 35-50",
+   "click": 0.04,
+   "hold30": 0.75,
+   "half": 0.55,
+   "finish": 0.4,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "4:30",
+   "why": "Clean, funny, clearly labelled; leaves when plot check stacks Old Cap/Stretchy Dad"
+  },
+  {
+   "name": "Hardcore MCU theory fan 18-30",
+   "click": 0.03,
+   "hold30": 0.45,
+   "half": 0.25,
+   "finish": 0.12,
+   "like": 0.03,
+   "comment": 0.06,
+   "share": 0.01,
+   "leaves_at": "1:10",
+   "why": "Nothing new vs Reddit; real/rumor scorecard is good but nicknames hide names; may comment to argue"
+  },
+  {
+   "name": "Casual movie-goer 18-35",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.4,
+   "finish": 0.25,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.02,
+   "leaves_at": "2:30",
+   "why": "Gets the 'need to know' in scorecard but it sits at 5:30; too long before payoff"
+  },
+  {
+   "name": "Returning DumDown subscriber",
+   "click": 0.1,
+   "hold30": 0.8,
+   "half": 0.6,
+   "finish": 0.45,
+   "like": 0.08,
+   "comment": 0.05,
+   "share": 0.02,
+   "leaves_at": "5:00",
+   "why": "Familiar cast, new toy-box set; repeated brick-wall plate and Doom throne angle"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 1,
+  "open_loops": 3,
+  "max_visual_gap_s": 12,
+  "payoff_at_end": true
+ },
+ "topic": {
+  "demand_0_10": 7,
+  "evidence": "Release 18 Dec; Hot Toys/LEGO/footage leaks widely covered (ComicBookMovie); DumDown's No.1 is the Doomsday trailer breakdown. Crowded with big theory channels.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "H13": true,
+  "H18": true,
+  "H19": true,
+  "FAM": true,
+  "LEAK": true,
+  "TITLE": true
+ },
+ "fixes_needed": [
+  "Cut blank yellow transition frames (~2:18, ~4:30, ~6:06) or put a character/stamp on them",
+  "Move first gag (Spoiler Alarm) into first 12 s; Doom-solo talking stretch 0:12-0:24 drags",
+  "Make act title cards readable (THE SONG THAT SNITCHED ~3:36 is tiny grey text)",
+  "Tease scorecard early ('stay for real-or-rumor at the end') and trim Act 4 plot check",
+  "End frame 7:12 is empty green background: put end-screen with characters"
+ ],
+ "maker_notes": "v3 = v2 panel answers (same cut, same audio) + act 1/5 throne-room brightness fix (luma 27->42 at 1:46). qa_lean on v2: 7 FAILs all known false positives (5 cut-leak = gag wipes / same-set angle cuts, 2 shimmer = painted-plate moire under camera push), dark-scene WARN fixed in v3; VO check: every 'missing' line is a stage note/header, no voiced line missing; lessons L01-L08 eyeballed on shot sheets; end screen 7 s clean; -14.6 LUFS; decode clean, 24 fps CFR. Editorial: every leak labelled real/rumor, family friendly, parody names only."
+}

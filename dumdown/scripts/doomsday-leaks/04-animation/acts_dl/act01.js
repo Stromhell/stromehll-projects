@@ -1,7 +1,7 @@
 // ACT 1 THE TOY BOX + GAG 2 MARVEL HQ PHONE + GAG 3 UNDER THE THRONE
 const M = 'hala_throne', TS = 'candyshop', OF = 'dvs_retro_office', P2 = GP('GAG 2'), G2 = i => GS('GAG 2', i), P3 = GP('GAG 3'), D3 = () => DUR(P3), G3 = i => GS('GAG 3', i);
 const BOX = (x, label, col, extra = {}) => [Object.assign({ k: 'toyBox', x, y: 1330, s: .62, label, col }, extra), Object.assign({ k: 'toyBox', x, y: 1330, s: .62, label, col, front: 1, layer: 'front' }, extra)];
-const GRN = ['#2a0a0a', .08, 'multiply'];
+const GRN = ['#6a4a40', .3, 'screen'];
 window.ACT = { timing: window.TIMING, shots: [
  { p: 0, plate: TS, title: ['PART 1', 'THE TOY BOX'], cam: { frame: 'full', on: 0, push: [1, 1.05] }, chars: [{ c: 'doom', x: [700, 1150], y: 1320, s: 1.3, view: 'threequarter', dir: 1, expr: 'smug', anim: 'walk', lin: 1 }],
    props: [...BOX(1600, 'THE BUCKET', '#1e4a2e'), ...BOX(1950, 'DOOMBOT', '#3a424c')], cards: [{ c: 'doom', name: 'THE BUCKET', sub: 'DOOM PARODY · COLLECTS HEROES', w: 'toy', dur: 3 }] },

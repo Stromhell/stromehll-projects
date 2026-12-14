@@ -1,0 +1,1 @@
+Full upload file DumDown_DoomsdayLeaks_FULL_v3.mp4 (468 MB, md5 d34db90247f7ad5197a0abd6562f6918) is too big for git: kept on Zernio media (URL in 06-launch/zernio_booked.json) and goes to Drive AI/DumDown/doomsday-leaks/04-renders once the Drive token is renewed. This folder has a 720p preview copy (30 MB).

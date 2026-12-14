@@ -1,5 +1,5 @@
 // ACT 5 REAL OR FAKE + GAG 14 REAL-ISH + GAG 15 OUTRO
-const SB = 'studio', M = 'hala_throne', LV = 'apt_warm', TQ = 'times_sq', GRN = ['#2a0a0a', .08, 'multiply'];
+const SB = 'studio', M = 'hala_throne', LV = 'apt_warm', TQ = 'times_sq', GRN = ['#6a4a40', .3, 'screen'];
 const P14 = GP('GAG 14'), G14 = i => GS('GAG 14', i), P15 = GP('GAG 15'), D15 = () => DUR(P15), G15 = i => GS('GAG 15', i);
 window.ACT = { timing: window.TIMING, shots: [
  { p: 0, plate: SB, title: ['PART 5', 'REAL OR RUMOR'], cam: { z: [1.05, 1.12], x: 1200, y: 780 }, chars: [{ c: 'dum', x: 700, y: 1320, s: 1.3, view: 'threequarter', dir: 1, expr: 'deadpan', acts: [{ a: 'pointHold', w: 'scorecard' }] }],

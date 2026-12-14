@@ -4,7 +4,7 @@
 # Audio is cut at the same frame boundaries (2000 samples per frame at 48 kHz), joined as PCM, then two-pass loudnorm -14.
 import json, subprocess, sys, os, wave
 SCR = os.environ.get('SCR', '/tmp/dl')
-OUT = os.environ.get('OUT', f'{SCR}/full/DumDown_DoomsdayLeaks_FULL_v2.mp4'); os.makedirs(f'{SCR}/full', exist_ok=True)
+OUT = os.environ.get('OUT', f'{SCR}/full/DumDown_DoomsdayLeaks_FULL_v3.mp4'); os.makedirs(f'{SCR}/full', exist_ok=True)
 def dur(f): return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
 segs = []
 for n in range(6):
