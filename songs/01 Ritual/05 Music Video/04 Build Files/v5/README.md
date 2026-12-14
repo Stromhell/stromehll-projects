@@ -1,0 +1,6 @@
+# Ritual music video v5 (14-15 Dec 2026)
+Pushpam: "you're repeating the same type of transition again and again... new transitions... make everything look different and hyper realistic, not cartoonish, use real images if you can without spending anything".
+- Real footage: Mixkit free licence clips (no attribution needed; music video use OK, no standalone resale). scrape.py lists clips per category; picked.json + build_bg5.py P list = which clip, grade and blur per scene. Clips are NOT in the repo (download again from the URLs).
+- 27 scenes -> 26 different transitions (ffmpeg xfade: fadewhite, zoomin, smoothleft, circleopen, hlwind, slideup, pixelize, radial, smoothright, dissolve, vertopen, hblur, diagtr, distance, fadeblack, horzclose, circlecrop, smoothup, coverleft, rectcrop, vuwind, revealdown, diagbl, fadegrays, hrslice, fade), warm light-leak flashes on 4 of them (blend in RGB, not YUV: YUV screen-blend turns magenta).
+- Lyrics: index_v5.html renders text only on a transparent page (render_a.js -> colour mp4 + alpha-matte mp4, 60 fps), each layer gets a CSS move matching the footage transition (layerState/trApply).
+- comp5.sh: background + alphamerged lyrics + vignette + film grain + -14 LUFS audio.
