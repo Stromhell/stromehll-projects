@@ -107,16 +107,21 @@ def perf(d):
             rs.sort(key=lambda r: -r["vpd"])
             rep += [f"## {ch} {kind}s: {len(rs)} judged, median {statistics.median(r['views'] for r in rs):.0f} views ({med}/day)",
                     "| tier | views | v/day | gate /10 | title |", "|---|---|---|---|---|"]
+            for r in rs:  # pair EVERY judged gated video, not only the rows shown (was top-6/bottom-4 only = winners bias)
+                gs = G.get(r["yt"]) or G.get(r["title"].lower())
+                if gs and gs[0] is not None: pairs.append((gs[0], r["vpd"] / med, ch, r["title"]))
             for r in rs[:6] + (rs[-4:] if len(rs) > 10 else []):
                 tier = "WIN" if r["vpd"] >= 1.5 * med else "LOSE" if r["vpd"] <= 0.5 * med else "mid"
                 gs = G.get(r["yt"]) or G.get(r["title"].lower())
-                if gs and gs[0] is not None: pairs.append((gs[0], r["vpd"] / med, ch, r["title"]))
                 rep.append(f"| {tier} | {r['views']} | {r['vpd']} | {gs[0] if gs else '-'} | {r['title'][:70]} |")
             d["perf"].setdefault(ch, {})[kind] = {"at": stamp, "judged": len(rs), "median_vpd": med,
                                                    "top": [r["title"] for r in rs[:3]], "bottom": [r["title"] for r in rs[-3:]]}
             rep.append("")
     rep += ["## Gate score vs real views (all channels)"]
-    if len(pairs) >= 5:
+    spread = (max(p[0] for p in pairs) - min(p[0] for p in pairs)) if pairs else 0
+    if len(pairs) >= 5 and spread < 0.5:
+        rep.append(f"{len(pairs)} gated videos, but gate scores span only {spread:.1f} points: no correlation possible. Gate needs a wider score range (log scores of drafts/mid posts too) before it can be checked.")
+    elif len(pairs) >= 5:
         xs = sorted(range(len(pairs)), key=lambda i: pairs[i][0]); ys = sorted(range(len(pairs)), key=lambda i: pairs[i][1])
         rx = {i: r for r, i in enumerate(xs)}; ry = {i: r for r, i in enumerate(ys)}; n = len(pairs)
         rho = 1 - 6 * sum((rx[i] - ry[i]) ** 2 for i in range(n)) / (n * (n * n - 1))
