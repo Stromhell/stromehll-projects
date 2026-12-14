@@ -4,3 +4,4 @@
 - 2026-12-08 18:12 UTC | /mnt/project-files/system/stormi-gate/STORMI-VIRAL-GATE-v1.md | first version | gate > 8/10, persona sim, perf loop, evolve | why: Pushpam 8 Dec 17:59 UTC
 - 2026-12-10 09:24 UTC | /mnt/attach/project-files/system/stormi-gate/STORMI-VIRAL-GATE-v3.md | new version STORMI-VIRAL-GATE-v3.md | Gate v2: folds G07-G11 (10 Dec perf pull) into title check, topic scoring and Topic area | why: evolve.py status: 5 new lessons since v1
 - 2026-12-10 09:26 UTC | STORMI-VIRAL-GATE-v3.md | note | version number v2 skipped (evolve.py save bumps from the name given); v3 directly follows v1, v1 kept | why: naming slip in the 10 Dec perf run
+- 2026-12-14 09:25 UTC | /mnt/attach/project-files/system/stormi-gate/STORMI-VIRAL-GATE-v4.md | new version STORMI-VIRAL-GATE-v4.md | Gate v4: folds G12-G15 (13 Dec diagnosis + 14 Dec perf pull) into topic scoring, feed test, title check | why: evolve.py status: 4 new lessons since v3

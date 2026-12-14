@@ -88,6 +88,38 @@
    "rule": "Creator-drama is not dead: the collapse series sits at or above median (Jack Doherty 8.4/day, KSI 3.1/day, Linus 1.3/day vs median 1.7). Keep G02's cap on 3 in a row, but do not mark the angle as a loser; philosophy/self-help (Osho) is the weaker bet (1 sample).",
    "evidence": "10 Dec pull: Jack Doherty 82/10 d WIN, KSI 18/6 d WIN (young), Linus 10/8 d mid; Osho on the Ego 6/21 d LOSE. Corrects the 8 Dec read behind G02",
    "added": "2026-12-10 09:24 UTC"
+  },
+  {
+   "id": "G12",
+   "source": "performance",
+   "area": "topic",
+   "rule": "Pick long topics from the Shorts' winning topic families; off-topic longs get no YouTube test impressions on a Shorts-heavy channel",
+   "evidence": "Gaza 4 views/3d, Habsburg 4/23h, cable 0/7d vs Shorts ~200 each (13 Dec)",
+   "added": "2026-12-13 15:21 UTC"
+  },
+  {
+   "id": "G13",
+   "source": "performance",
+   "area": "topic",
+   "rule": "A famous named rivalry that big channels have already covered many times (Tesla vs Edison) flops even with named people and a fight; a named person is not enough, the angle needs a fact or event most viewers have not seen yet. In the sim, the feed test must compare against existing big-channel videos on the same topic.",
+   "evidence": "Why Thomas Edison Tried to Destroy Nikola Tesla 2 views/17 d (its Tesla vs Edison Short 15 views) vs median 1.1/day; n=1",
+   "added": "2026-12-14 09:24 UTC"
+  },
+  {
+   "id": "G14",
+   "source": "performance",
+   "area": "packaging",
+   "rule": "Surprising-link pop-culture titles ('How X became Y', a joke turning into a franchise) pull comments well above the channel rate; use them for pop-culture topics and ask a question the viewer wants to answer in the comments.",
+   "evidence": "How a Twilight Punchline Became James Bond 33 views/20 d (1.7/day, WIN) with 4 comments = 12% vs ~1% typical; n=1",
+   "added": "2026-12-14 09:24 UTC"
+  },
+  {
+   "id": "G15",
+   "source": "performance",
+   "area": "topic",
+   "rule": "A follow-up to a winning long must keep the winner's named star as the subject in title and thumbnail; a side character's story about the star does not inherit the win.",
+   "evidence": "Logan Paul Lost $100M 59.5/day vs follow-up The Hidden Cost of Standing Next to Logan Paul 0.7/day at 6 d; Nvidia gamble 0.3/day vs Jensen Huang China secret 7.2/day (person+secret framing won); small samples",
+   "added": "2026-12-14 09:24 UTC"
   }
  ]
 }
