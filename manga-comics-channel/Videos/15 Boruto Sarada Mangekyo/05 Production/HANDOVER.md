@@ -28,3 +28,4 @@ STATUS: BOOKED AS A TEST BELOW THE GATE. Zernio post 6b1c4e42e2a13d11a897c6f2, T
 - Zernio post 6b1c4e42e2a13d11a897c6f2 media swapped to v10 (still 17 Dec 23:00 UTC, thumb v4): 06 Launch/zernio_swap_SM_v10.json. New tool Tools/zernio_swap_video.py.
 - Drive upload FAILED (GDRIVE refresh token expired); file kept at the Zernio media URL + /tmp. Upload to Drive Renders once the token is renewed.
 - Sources found on archive.org: nuevo-trailer-de-boruto-kawaki-vs-boruto-official-pv (480p), youtube-8nleAz4z160 (Storm Connections, cuts every ~0.5 s: only short montages usable). No official Sarada Mangekyo/Ohirume footage exists (TBV not animated).
+- 14 Dec 19:56 UTC: token renewed, SM_ES_v10.mp4 uploaded to Drive Renders (id 1Ngt0ZrP_1wpLHDidXJMsciGbpaa5K3aU).
