@@ -1,0 +1,46 @@
+{
+ "id": "DL",
+ "stage": "script",
+ "version": 1,
+ "at": "2026-12-13T22:05:38.571613+00:00",
+ "title": "Avengers: Doomsday Leaks: Doom Already Has 4 Avengers (Spoilers!)",
+ "score": 0.0,
+ "raw_score": 7.69,
+ "pass_mark": ">= 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 0.92,
+  "hook": 1.81,
+  "retention": 1.56,
+  "engagement": 1.5,
+  "topic": 0.9,
+  "craft": 1.0
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.5,
+  "topic": 1.5,
+  "craft": 1.0
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: H18, H19"
+ ],
+ "weakest": [
+  "packaging",
+  "topic"
+ ],
+ "fixes_needed": [
+  "H19: gags avg ~47s apart (11 in 520s); add 6-8 micro-gags so none >30s, esp. Act 2 suspect #3, Act 3 Doc Ock explanation, Act 4 'Stretchy Dad comes looking' and robot Buckets (stage a millions-of-Buckets conga gag)",
+  "H18: write character action for every narration beat (e.g. Bucket unboxing the 4 figures, Wizard sprinting through crashing universes, Old Cap dancing as cracks spread) - narration blocks now read as stills",
+  "Cut Act 4 by ~40s; it retreads the trailer video; trim to 3 lines + gag",
+  "Cold open line 'The Bucket already has four Avengers' -> 'The leaks say the Bucket already has four Avengers' to match title/LEAK labelling; add on-screen LEAK/RUMOUR stamp per claim",
+  "Title: 'Avengers Doomsday Leaks: Doom Has 4 Avengers Already?! (Funny Breakdown)' - drop double colon, add DumDown 'funny' differentiator; kids search Doom, keep real name in title",
+  "Thumbnail: 'HE HAS 4' -> 'LEAKED: 4 AVENGERS?' plus LEAK stamp; make faces of the 4 boxed figures readable at mobile size",
+  "Swap 'creepiest theory' wording to 'spookiest' for 8-year-olds; vary rimshot/stamp sfx (used 6x)",
+  "Shorten to ~6:30 to lift finish for teens/casuals"
+ ],
+ "evidence_file": "sim_DL_script_v1.json",
+ "tool": "dumdown_gate_v1.py"
+}

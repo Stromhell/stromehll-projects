@@ -1,0 +1,46 @@
+{
+ "id": "DL",
+ "stage": "script",
+ "version": 2,
+ "at": "2026-12-13T22:07:17.504897+00:00",
+ "title": "Avengers Doomsday Leaks: Doom Has 4 Avengers Already?! (Funny Breakdown)",
+ "score": 0.0,
+ "raw_score": 8.51,
+ "pass_mark": ">= 8.0",
+ "verdict": "DRAFT",
+ "points": {
+  "packaging": 1.15,
+  "hook": 1.88,
+  "retention": 1.7,
+  "engagement": 1.5,
+  "topic": 1.28,
+  "craft": 1.0
+ },
+ "weights": {
+  "packaging": 2.0,
+  "hook": 2.0,
+  "retention": 2.0,
+  "engagement": 1.5,
+  "topic": 1.5,
+  "craft": 1.0
+ },
+ "hard_fails": [
+  "lessons not met/unchecked: TITLE"
+ ],
+ "weakest": [
+  "packaging",
+  "retention"
+ ],
+ "fixes_needed": [
+  "Title is 72 chars (over 70) and 'Already?!' is clunky: e.g. 'Avengers Doomsday Leaks: Doom Has 4 Avengers?! (Funny Breakdown)' (64).",
+  "Spoken word '4 Avengers already' overclaims: say 'the leaks hint' consistently; Act 1 'standing next to' toy = not proof, add LEAK stamp line there.",
+  "Cut/simplify Act 4 (incursions, Old Cap, Reed) to ~30 s; it is the kid drop-off and the one >20 s talky stretch (Old Cap setup to gag 11, robot desc).",
+  "201 wpm is too fast for 8-12: trim ~150 words to hit 450 s at ~180 wpm.",
+  "Add one fresh angle for hardcore/teen viewers (e.g. why Big Green in a witch lineup matters) early, before 0:45.",
+  "Add a 'mild spoilers, no plot ending' line at 0:10 for casual/family viewers.",
+  "Avoid repeating trailer-video gags/plates; new Bucket visual for returning subs.",
+  "Fix header: auto check read the narrator note as first sentence; move production notes out of the VO file."
+ ],
+ "evidence_file": "/mnt/project-files/dumdown/gate/DL/sim_DL_script_v2.json",
+ "tool": "dumdown_gate_v1.py"
+}
