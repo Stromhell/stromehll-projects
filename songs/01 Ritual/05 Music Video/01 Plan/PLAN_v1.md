@@ -1,0 +1,5 @@
+# Out of Service (Ritual) - lyric music video v1 (13 Dec 2026)
+Audio: 03 Renders/ritual_ai-vocal_v14b_vocal-lift-mix.mp3 (3:14). Reference: Pinterest pin 959829739354890984 (lyric edit: tilted lyric-app screen with karaoke highlight, serif word stacks, moon + yellow serif text, motion-blur rows). Original art and UI, no copied characters or branding.
+Engine: 04 Build Files/index.html (DOM/canvas, render(t)), render.js (Playwright, CDP JPEG -> ffmpeg x264 30 fps). Word times: faster-whisper small.en, snapped per line (lines.py).
+Looks by section: intro/outro night street (car outside her house, rain, dawn tint at "Sunday"); verses = 3D lyric-app cards, karaoke white fill; pre-chorus = serif word stack over door with light under it; chorus = yellow serif drum + moon / lime motion-blur rows; "out of service" = glitch no-signal screen, "call failed"; verse 2 opener = chat UI, contact typed "Don't", "you up?" Not Delivered; bridge = 3, 2, 1 numerals, 12:05 clock, slide-to-power-off CRT; end title card, clean last 4 s.
+Outputs 16:9 1920x1080 and 9:16 1080x1920. Shorts (10) only after Pushpam approves the video.
