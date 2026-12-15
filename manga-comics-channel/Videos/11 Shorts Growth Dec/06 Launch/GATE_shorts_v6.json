@@ -1,0 +1,79 @@
+{
+ "gate": "QUALITY-GATE-v8",
+ "scored": "2026-12-15T15:30Z",
+ "version": "S42-S44 subscribe-ask Shorts (plan v8): Imu long segments + the long's own 'Suscríbete para no perdértelo' line (0.3 s xfade + whoosh), make_short_v8, fix_endaudio_v12 (exact CARD_AT); whisper start/end checked; listen: AI voice HIGH = -2 (Pushpam 8 Dec), other HIGHs fixed (clipped last word, clipped first word)",
+ "scores": {
+  "S42": {
+   "fact": 14,
+   "trend": 13,
+   "hook": 14,
+   "retention": 12,
+   "packaging": 13,
+   "technical": 12,
+   "value": 7,
+   "viral": {
+    "hook": 8.6,
+    "retention": 7.6,
+    "click_through": 8.4,
+    "engagement": 8.0,
+    "share": 7.8,
+    "weighted": 8.13
+   },
+   "id": "S42",
+   "title": "Imu convirtió a DORRY y BROGY en DEMONIOS 😈 One Piece Elbaph #shorts",
+   "youtube_id": null,
+   "zernio_post_id": "6b215410ab7750ef65689f12",
+   "total": 85,
+   "result": "POST 2026-12-17T15:00 UTC",
+   "decision": "POST 2026-12-17T15:00"
+  },
+  "S43": {
+   "fact": 14,
+   "trend": 13,
+   "hook": 13,
+   "retention": 13,
+   "packaging": 13,
+   "technical": 12,
+   "value": 7,
+   "viral": {
+    "hook": 8.4,
+    "retention": 7.8,
+    "click_through": 8.4,
+    "engagement": 8.4,
+    "share": 7.8,
+    "weighted": 8.19
+   },
+   "id": "S43",
+   "title": "Loki encaró a IMU... y su respuesta da MIEDO 😨 One Piece #shorts",
+   "youtube_id": null,
+   "zernio_post_id": "6b21541499c481d36b2cb3ea",
+   "total": 85,
+   "result": "POST 2026-12-18T15:00 UTC",
+   "decision": "POST 2026-12-18T15:00"
+  },
+  "S44": {
+   "fact": 14,
+   "trend": 14,
+   "hook": 14,
+   "retention": 12,
+   "packaging": 13,
+   "technical": 12,
+   "value": 7,
+   "viral": {
+    "hook": 8.6,
+    "retention": 7.8,
+    "click_through": 8.4,
+    "engagement": 8.2,
+    "share": 8.0,
+    "weighted": 8.23
+   },
+   "id": "S44",
+   "title": "Por PRIMERA vez IMU viene EN PERSONA 😱 One Piece 1201 #shorts",
+   "youtube_id": null,
+   "zernio_post_id": "6b21540bab7750ef65689efa",
+   "total": 86,
+   "result": "POST 2026-12-16T15:00 UTC",
+   "decision": "POST 2026-12-16T15:00"
+  }
+ }
+}
