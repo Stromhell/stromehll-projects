@@ -1,0 +1,78 @@
+{
+ "post": {
+  "_id": "6b21ad2474b7ea666c05f0ff",
+  "userId": "6b00ba00f0e8042b55f15b31",
+  "workspaceId": "6b00ba00f0e8042b55f15b33",
+  "title": "",
+  "content": "🎬 Video completo de los SPOILERS de One Piece 1202 en el canal: https://www.youtube.com/@StormiKnowsAnime\nSegún los spoilers del 1202, Saturno le dio una medicina a Shuri que la dejó en coma. Así nació Gunko. Son spoilers de texto, todavía no oficiales; el capítulo sale el 20 de diciembre.\nSuscríbete: aquí los spoilers llegan primero.\n#OnePiece #OnePiece1202 #shorts\nOne Piece © Eiichiro Oda / Shueisha. Música: Kevin MacLeod (incompetech.com), CC BY 4.0.",
+  "mediaItems": [
+   {
+    "_id": "6b21ad2574b7ea666c05f10b",
+    "url": "https://media.zernio.com/media/1797369121249_e9f44af78a7cd897_SKA_SP1202C_v12.mp4",
+    "type": "video",
+    "thumbnail": "https://media.zernio.com/media/1797369122943_8f8767d03c573942_SKA_SP1202C_cover_v8.jpg"
+   }
+  ],
+  "scheduledFor": "2026-12-18T01:00:00.000Z",
+  "timezone": "UTC",
+  "status": "scheduled",
+  "tags": [
+   "one piece 1202",
+   "one piece spoilers",
+   "one piece 1202 spoilers",
+   "shuri",
+   "gunko",
+   "brook",
+   "imu",
+   "one piece shorts",
+   "anime en español",
+   "stormi knows anime"
+  ],
+  "hashtags": [],
+  "mentions": [],
+  "visibility": "public",
+  "crosspostingEnabled": true,
+  "metadata": {
+   "usageCounted": true
+  },
+  "recycling": {
+   "enabled": false,
+   "gapFreq": "month",
+   "recycleCount": 0,
+   "contentVariations": [],
+   "contentVariationIndex": 0
+  },
+  "createdAt": "2026-12-15T21:12:05.602Z",
+  "updatedAt": "2026-12-15T21:12:05.605Z",
+  "platforms": [
+   {
+    "_id": "6b21ad2574b7ea666c05f109",
+    "platform": "youtube",
+    "accountId": {
+     "_id": "6b00ba86a42f4cf9f57677a1",
+     "platform": "youtube",
+     "username": "stormiknowsanime",
+     "displayName": "Stormi Knows Anime",
+     "profilePicture": "https://yt3.ggpht.com/4kyAJamFAdkP-LVGVBJlZHCysPnEyDIJAs_O7mQq_gbj5pYkIJbsBJEfUkj2CvoLeBeywa9n=s88-c-k-c0x00ffffff-no-rj",
+     "isActive": true,
+     "profileId": "6b00ba00f0e8042b55f15b35"
+    },
+    "profileId": "6b00ba00f0e8042b55f15b35",
+    "customMedia": [],
+    "scheduledFor": "2026-12-18T01:00:00.000Z",
+    "platformSpecificData": {
+     "title": "Saturno dejó a SHURI en COMA... y así nació GUNKO 😨 One Piece 1202 SPOILERS #shorts",
+     "categoryId": "1",
+     "visibility": "public",
+     "madeForKids": false,
+     "firstComment": "🎬 Todos los spoilers del 1202 en el video completo del canal. ¿Brook le gana a Imu? 👇",
+     "containsSyntheticMedia": false
+    },
+    "status": "pending",
+    "publishAttempts": 0,
+    "contentHash": "2bc6973b807f60d8f33437c394bc46cf"
+   }
+  ]
+ },
+ "message": "Post scheduled successfully"
+}

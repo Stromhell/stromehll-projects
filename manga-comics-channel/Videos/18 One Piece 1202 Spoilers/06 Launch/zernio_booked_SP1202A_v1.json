@@ -1,0 +1,78 @@
+{
+ "post": {
+  "_id": "6b21ad1add2d0a9fe8e6f5af",
+  "userId": "6b00ba00f0e8042b55f15b31",
+  "workspaceId": "6b00ba00f0e8042b55f15b33",
+  "title": "",
+  "content": "🎬 Video completo de los SPOILERS de One Piece 1202 en el canal: https://www.youtube.com/@StormiKnowsAnime\nSegún los spoilers del 1202, Imu usó el Domi Reversi y obligó a Shuri a pelear contra su propio padre. Son spoilers de texto, todavía no oficiales; el capítulo sale el 20 de diciembre.\nSuscríbete: aquí los spoilers llegan primero.\n#OnePiece #OnePiece1202 #shorts\nOne Piece © Eiichiro Oda / Shueisha. Música: Kevin MacLeod (incompetech.com), CC BY 4.0.",
+  "mediaItems": [
+   {
+    "_id": "6b21ad1cdd2d0a9fe8e6f5c0",
+    "url": "https://media.zernio.com/media/1797369111559_4e056ec2ac6c12fc_SKA_SP1202A_v12.mp4",
+    "type": "video",
+    "thumbnail": "https://media.zernio.com/media/1797369113423_25424103b592a52a_SKA_SP1202A_cover_v8.jpg"
+   }
+  ],
+  "scheduledFor": "2026-12-16T01:00:00.000Z",
+  "timezone": "UTC",
+  "status": "scheduled",
+  "tags": [
+   "one piece 1202",
+   "one piece spoilers",
+   "one piece 1202 spoilers",
+   "shuri",
+   "gunko",
+   "brook",
+   "imu",
+   "one piece shorts",
+   "anime en español",
+   "stormi knows anime"
+  ],
+  "hashtags": [],
+  "mentions": [],
+  "visibility": "public",
+  "crosspostingEnabled": true,
+  "metadata": {
+   "usageCounted": true
+  },
+  "recycling": {
+   "enabled": false,
+   "gapFreq": "month",
+   "recycleCount": 0,
+   "contentVariations": [],
+   "contentVariationIndex": 0
+  },
+  "createdAt": "2026-12-15T21:11:56.012Z",
+  "updatedAt": "2026-12-15T21:11:56.030Z",
+  "platforms": [
+   {
+    "_id": "6b21ad1bdd2d0a9fe8e6f5bc",
+    "platform": "youtube",
+    "accountId": {
+     "_id": "6b00ba86a42f4cf9f57677a1",
+     "platform": "youtube",
+     "username": "stormiknowsanime",
+     "displayName": "Stormi Knows Anime",
+     "profilePicture": "https://yt3.ggpht.com/4kyAJamFAdkP-LVGVBJlZHCysPnEyDIJAs_O7mQq_gbj5pYkIJbsBJEfUkj2CvoLeBeywa9n=s88-c-k-c0x00ffffff-no-rj",
+     "isActive": true,
+     "profileId": "6b00ba00f0e8042b55f15b35"
+    },
+    "profileId": "6b00ba00f0e8042b55f15b35",
+    "customMedia": [],
+    "scheduledFor": "2026-12-16T01:00:00.000Z",
+    "platformSpecificData": {
+     "title": "Imu obligó a SHURI a MATAR a su PADRE 😱 One Piece 1202 SPOILERS #shorts",
+     "categoryId": "1",
+     "visibility": "public",
+     "madeForKids": false,
+     "firstComment": "🎬 Todos los spoilers del 1202 en el video completo del canal. ¿Brook le gana a Imu? 👇",
+     "containsSyntheticMedia": false
+    },
+    "status": "pending",
+    "publishAttempts": 0,
+    "contentHash": "4ebd8650d4915cc0633840cde88eb33d"
+   }
+  ]
+ },
+ "message": "Post scheduled successfully"
+}
