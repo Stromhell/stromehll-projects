@@ -1,0 +1,11 @@
+{"stage": "script", "id": "OP1202S", "title": "ONE PIECE 1202 SPOILERS | ¡SHURI MATÓ A SU PADRE y BROOK la salva de IMU!", "youtube_id": null, "zernio_post_id": null, "scored": "2026-12-15 18:50 UTC", "script_version": "script_op1202s_es_v1.txt",
+ "gate100": {"fact": 14, "trend": 15, "hook": 14, "retention": 13, "packaging": 13, "technical": "n/a at script stage (assumed 12)", "value": 8, "total": 89,
+  "notes": "Fact 14: every 1202 claim matches 2+ independent text-spoiler sources (El Comercio 15 Dec 09:32, Anime Explained 15 Dec, Otakukart, Fandomwire); every claim said as 'según los spoilers'; recap claims checked on real 1201 pages; -1 because sources differ on small spellings (Reuven/Leuven, record song) so the record is not named and the sword is called 'Espada del Odio, Estigma' as both say. Trend 15: spoilers dropped today, video same day, 1202 + Brook vs Imu is the topic of the week (Jump break, chapter 20 Dec). Hook 14: shock line 1st second (Imu sword + Brook saves), Shuri killed her father by 0:15, open loop (pact weakness) paid off in Análisis. Retention 13 incl. -2 synthetic narrator: open loops every ~60 s (comment ask, record moment, pact, Brook), no stretch > 20 s without a new reveal. Value 8: own analysis (Imu sells the cure, shared-life weakness theory labelled)."},
+ "viral": {"script": 7.7, "panel": [
+  {"viewer": "casual 16yo from Shorts", "score": 7.6, "why": "'Brook saves Shuri from Imu' + 'killed her father' is instant; some names (Mars, Saturn) need the one-line context given"},
+  {"viewer": "hardcore manga reader", "score": 7.8, "why": "complete beat-by-beat spoiler with sources hedged; wants the raw-scan detail we won't show"},
+  {"viewer": "theory lover", "score": 8.0, "why": "shared-lifespan weakness + Imu sells the cure are good takes"},
+  {"viewer": "RayXaX/DonTmaui viewer", "score": 7.4, "why": "same spoilers everywhere today; ours is faster and shorter"},
+  {"viewer": "lapsed fan", "score": 7.6, "why": "Brook moment is emotional; recap keeps it followable"}],
+  "fixes": ["thumbnail must show Brook + Shuri faces with 1 short line", "keep video under 8 min"]},
+ "result": "PASS script (>=85, viral >=7.0 long bar)"}

@@ -1,0 +1,16 @@
+{"stage": "video", "id": "OP1202S", "title": "ONE PIECE 1202 SPOILERS | ¡SHURI MATÓ A SU PADRE y BROOK la salva de IMU!", "youtube_id": null, "zernio_post_id": null,
+ "scored": "2026-12-15 21:10 UTC", "gate": "QUALITY-GATE-v8", "file": "OP1202S_ES_v3.mp4 (6:17, Drive Stormi Knows Anime/18 One Piece 1202 Spoilers/Renders)", "script": "script_op1202s_es_v2.txt",
+ "gate100": {"fact": 14, "trend": 15, "hook": 14, "retention": 12, "packaging": 14, "technical": 13, "value": 8, "total": 90,
+  "notes": "Fact 14: all 1202 events match 2+ text-spoiler sources and are said as 'según los spoilers'; no leaked raws (own art + 1125/1150/1168/1181/1200/1201 pages). Trend 15: spoilers out today, video same day. Hook 14: Imu sword + Brook save in 1st sentence, father killing by 0:15, open loop paid at 4:47. Retention 12: -2 synthetic voice, 113 shots (median 3.3 s), 2 official anime clips; 6:17 is short for the 10-20 min chapter band (spoiler format). Packaging 14: 74-char title, thumb readable at 160 px, desc + chapters + tags + pinned question. Technical 13: qa_auto only style-inherent cut-leak flags; the 2 'edge exposed' at 4:22/4:25 are the page's own black panel (1125 p13), checked on stills; -14.9 LUFS, TP -2.2 dBTP, decode clean; listen 8.4 with only the channel-wide AI-voice MEDIUM."},
+ "listen": {"tool": "qa_listen.py gemini-3.5-flash", "audio_tokens": 9431, "score": 8.4, "high": [], "medium": ["synthetic/AI voice (channel-wide, -2 Retention)"], "low": ["One Piece / Marcus Mars / Mary Geoise TTS stress", "glitch SFX 5:20 slightly abrasive"],
+  "v2_fixes": "v2 listen HIGH 'explosion SFX clipping at 3:26' fixed in v3 (all SFX -7 dB, new limiter chain); v2 'voice ends 5:44, 33 s empty' was false: whisper shows narration to 6:11."},
+ "music_gap_db": 27.0, "music_gap_note": "bed during speech measured 30.5 dB under voice at volume 0.22; v3 uses 0.32 = ~27 dB", "repeat_frames": 0,
+ "anime_clips": ["Elbaph Arc official trailer 8.45-9.4 @0:52.4 (giants)", "One Piece Episode 1000 official teaser 11.0-12.2 @4:48.6 (Brook slash)"],
+ "viral": {"script": 7.7, "video": 7.6, "panel": [
+  {"viewer": "casual 16yo from Shorts", "score": 7.5, "why": "Brook vs Imu thumb clicks; static B&W stretches mid-video"},
+  {"viewer": "hardcore manga reader", "score": 7.7, "why": "full beat-by-beat spoiler, fast"},
+  {"viewer": "theory lover", "score": 7.9, "why": "shared-life weakness + 'Imu sells the cure' take"},
+  {"viewer": "RayXaX/DonTmaui viewer", "score": 7.3, "why": "same spoilers elsewhere today, ours is shorter, AI voice"},
+  {"viewer": "lapsed fan", "score": 7.6, "why": "Brook moment lands; art helps"}],
+  "fixes": ["more anime clips once official Brook footage is sourced", "human-sounding voice is the remaining lever"]},
+ "total": 90, "result": "POST"}
