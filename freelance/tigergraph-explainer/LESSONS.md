@@ -119,3 +119,5 @@ and Pushpam's notes in the Script 5 thread.
 11. Client content review of Script 3 v4 (10 Dec 2026): (a) when a later scene recalls an earlier diagram, show it with the same labels and key facts, not an abstract dot version; (b) a result ("Rollback approved") appears only after the action that causes it; (c) check every edge label for domain meaning with the script, and keep labels identical in every diagram of the same graph; (d) anything a card cites (a policy id) must be visible in the diagram and highlighted when cited.
 
 12. Labels never sit on a line (Pushpam, v5 review 12 Dec 2026): "12 premium accounts" overlapped the orange edge running into its dot. Put a node label on the side no edge comes from (below or beside the dot), and check every label against every edge on the stills.
+
+13. Kokoro says "A M" as "uh em" (phoneme ɐ ˈɛm) (Pushpam, 15 Dec 2026). Check every abbreviation in the phonemes before voicing (`k.tokenizer.phonemize(text, "en-us")`). For AM/PM write "A.M." or feed phonemes with ˈeɪ ˈɛm. To fix one word without moving the picture, re-voice the line and nudge Kokoro speed so the clip keeps its old length.
