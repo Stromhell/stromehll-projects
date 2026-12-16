@@ -1,0 +1,51 @@
+[
+ {
+  "id": 1,
+  "segs": [
+   {
+    "act": 2,
+    "t0": 0.45,
+    "t1": 33.2,
+    "wi": 0,
+    "wj": 111
+   }
+  ],
+  "hook": "Jake's lights never went off. Not once.",
+  "kicker": "LIGHTS ON. ALWAYS."
+ },
+ {
+  "id": 2,
+  "segs": [
+   {
+    "act": 4,
+    "t0": 1.92,
+    "t1": 23.12,
+    "wi": 6,
+    "wj": 60
+   }
+  ],
+  "hook": "People spent 23 years inside MrBeast's challenges.",
+  "kicker": "8,450 DAYS INSIDE"
+ },
+ {
+  "id": 3,
+  "segs": [
+   {
+    "act": 3,
+    "t0": 10.64,
+    "t1": 22.77,
+    "wi": 31,
+    "wj": 59
+   },
+   {
+    "act": 3,
+    "t0": 33.48,
+    "t1": 43.22,
+    "wi": 83,
+    "wj": 112
+   }
+  ],
+  "hook": "Beast Games players say it went wrong fast.",
+  "kicker": "IT WENT WRONG FAST?"
+ }
+]
