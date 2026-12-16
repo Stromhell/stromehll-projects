@@ -1,0 +1,11 @@
+{"stage": "script", "id": "BO40S", "title": "BORUTO 40 SPOILERS | ¡BORUTO PIERDE UN BRAZO por HIMAWARI y aparece NARUTO!", "youtube_id": null, "zernio_post_id": null, "scored": "2026-12-16 12:55 UTC", "script_version": "script_bo40s_es_v1.txt",
+ "gate100": {"fact": 14, "trend": 11, "hook": 14, "retention": 13, "packaging": 13, "technical": "n/a at script stage (assumed 12)", "value": 9, "total": 86,
+  "notes": "Fact 14: every claim about the page matches the official sneak peek image (naruto-official.com 14 Dec) and Game Rant / Anime Explained; ch39 lines checked on the real pages (p4-7 dinner, p11 teleport near Himawari, p12 two futures, p41 Code claw); ch10 p16-21 Kurama in Himawari; ch38 Naruto sealed. -1: Kawaki-vest symbol is a fan reading (said as 'varios fans notaron'). Trend 11: capped, we post ~81 h after the peek (rule caps late >48 h), but interest rises to the 20 Dec release and the 2nd peek ~18 Dec. Hook 14: arm loss + Naruto in 1st line, 'nunca pasó así' twist by 0:10, open loop (Himawari vs Kawaki) paid in Mi teoría. Retention 13 incl. -2 synthetic narrator: sections ~40-60 s each with a comment ask mid-video. Value 9: Spanish re-lettered pages (no English balloons), Himawari-choice theory tying ch39 dinner + ch10 Kurama, which competitor peek videos skip."},
+ "viral": {"script": 7.4, "panel": [
+  {"viewer": "casual 16yo from Shorts", "score": 7.5, "why": "Boruto losing an arm for Himawari + Naruto back is instant; Omnipotence needs the one-line explainer given"},
+  {"viewer": "hardcore manga reader", "score": 7.2, "why": "knows the peek already; the ch39 dinner + 'decídelo ahora' tie-in is the new part"},
+  {"viewer": "theory lover", "score": 7.9, "why": "Himawari-choice + Kurama/Naruto link is a debatable take"},
+  {"viewer": "RayXaX/DonTmaui viewer", "score": 7.0, "why": "they covered the peek 14-15 Dec; ours is later but deeper"},
+  {"viewer": "lapsed fan", "score": 7.4, "why": "recap of the Delta scene keeps it followable"}],
+  "fixes": ["thumbnail: Boruto broken arm + Himawari eyes, one short line", "keep video ~5-6 min, visual change every 3-5 s"]},
+ "result": "PASS script (>=85, viral >=7.0 long bar)"}

@@ -1,0 +1,40 @@
+{
+ "id": "BO40S",
+ "gate": "QUALITY-GATE-v8",
+ "date": "2026-12-16",
+ "file": "BO40S_ES_v5.mp4",
+ "length": "4:43",
+ "title": "BORUTO 40 SPOILERS | ¡BORUTO PIERDE UN BRAZO por HIMAWARI y aparece NARUTO!",
+ "scores": {
+  "fact": 14,
+  "trend_timing": 11,
+  "hook": 13,
+  "retention": 12,
+  "packaging": 13,
+  "technical": 13,
+  "value": 9
+ },
+ "total": 85,
+ "viral": 7.1,
+ "script_gate": {
+  "total": 86,
+  "viral": 7.4
+ },
+ "listen": {
+  "overall": 7.7,
+  "naturalness": 6.0,
+  "clarity": 9.0,
+  "mix": 8.5,
+  "high_items": 0,
+  "notes": "clipped word at 2:30 fixed (new take L22); first-frame flag fixed with 0.25 s fade-in; end fade verified -85 dB"
+ },
+ "music_gap_db": 22.6,
+ "loudness_lufs": -15.0,
+ "peak_dbfs": -2.0,
+ "repeat_frames": 0,
+ "anime_clips": 3,
+ "notes": "AI voice = -2 retention (channel rule). Trend capped: posts ~81 h after the official peek. Manga-page 'cut leak/static bg' qa_auto fails are style-inherent.",
+ "decision": "POST (>=85 and viral >=7)",
+ "youtube_id": null,
+ "zernio_post_id": null
+}

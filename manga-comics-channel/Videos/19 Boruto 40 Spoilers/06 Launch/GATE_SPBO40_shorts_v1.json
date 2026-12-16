@@ -1,0 +1,33 @@
+{
+ "gate": "QUALITY-GATE-v8 Shorts (>8/10 viral to post)",
+ "date": "2026-12-16",
+ "long": "BO40S (zernio 6b229edb28bf6b89bc4dca9f, live 17 Dec 23:00 UTC)",
+ "shorts": {
+  "SPBO40A": {
+   "file": "SKA_SPBO40A_v14b.mp4",
+   "viral": 8.4,
+   "why": "official-page shock in first second, ends on open loop (Himawari vs Kawaki)",
+   "listen": "no HIGH besides AI voice",
+   "zernio_post_id": "6b22a3b63b6cb121db031a6c",
+   "when": "2026-12-19T01:00Z"
+  },
+  "SPBO40B": {
+   "file": "SKA_SPBO40B_v14b.mp4",
+   "viral": 8.2,
+   "why": "opens on Kawaki, ends on his threat 'decídelo ahora... por tu propio bien'",
+   "listen": "7.2, AI voice MEDIUM only",
+   "zernio_post_id": "6b22a3bba78adfeb2ab62d31",
+   "when": "2026-12-20T01:00Z"
+  },
+  "SPBO40C": {
+   "file": "SKA_SPBO40C_v14.mp4",
+   "viral": 8.1,
+   "why": "'este recuerdo es mentira' theory hook",
+   "listen": "4.5: AI voice HIGH (-2 rule) + 'applause' HIGH at 0:22 = false alarm: spectrum shows the 0.8 s soft whoosh SFX in a speech gap, no clapping",
+   "zernio_post_id": "6b22a3c00d06a97c367f1e12",
+   "when": "2026-12-21T01:00Z"
+  }
+ },
+ "cta": "Chatterbox 'Suscríbete y mira el video completo en el canal.' + end card; links point to the channel until the long is live (growth thread swaps)",
+ "youtube_id": null
+}
