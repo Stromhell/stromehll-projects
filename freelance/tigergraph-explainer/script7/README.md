@@ -63,3 +63,9 @@ Pushpam: "put the text on the top little down and well aligned". `build/frames_v
 
 ## v9 (14 Dec 2026): client note on frame 17 (CURRENT)
 Client note (feedback/client_note_2026-12-14_frame17.jpeg): frame 17, remove "For example," before Jaguar Land Rover. Voiceover text only: `build/scenes_v9.json`; frames are the v8 frames. `client-deck/s7_client_format_v9.*`, `frames_png_v9/` + `s7_frames_v9_png.zip` (same images as v8), `page_v9.py` -> `site_v9/`.
+
+## v10 (16 Dec 2026, CURRENT): client changes round 2
+Client notes: feedback/client_notes_2026-12-16_round2.md. Frame 5 hop chain = START + 15 hops (16 nodes, 15 links), hops 2/5/10/15 lit and numbered. Frames 9-10: vector search finds Similar case C-2291, graph traversal Shared device D-41 -> Acct 1042, 2210, 3175; same labelled graph in 3D in frame 10. Frame 13: Alert A-1187 -> Customer 48213 -> Transfer $9,800 -> Device D-77 -> Holder 50977 -> Watchlist match (all with source, date, rule v3.2). Frame 16: no PROOF stamp; decks swept away, three customer cards rise into frame 17.
+- Build: `cd storyboard/build && python3 frames_v10.py frames_v10 && node shoot_v1.js frames_v10 --layers && node boxes_v1.js frames_v10 && python3 attn_sim_v1.py frames_v10 && python3 page_v10.py`
+- Text: scenes_v10.json. Deck: client-deck/s7_client_format_v10.pptx/.pdf, Slides 1ehG_ddNQJ1XYixjcD0KKdkdnG-KMU97PAeC7kBH3DXs. PNGs: frames_png_v10 + s7_frames_v10_png.zip. AE layers: Drive s7_layers_v10.zip.
+- Attention sim: 20/20 pass, lowest 8.55 (f09), mean 8.99.
