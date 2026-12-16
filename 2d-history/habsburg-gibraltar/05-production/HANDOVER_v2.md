@@ -1,0 +1,8 @@
+# HANDOVER v2: Habsburgs / Gibraltar (HB), Stormi Explain Everything, 2D
+
+STATUS (12 Dec 2026 ~08:10 UTC): rework done on Pushpam's "rework on it then" (06:10 UTC). Gate v8 (GATE_HB_v7.json) raw 8.19 (was 7.45) but verdict still DRAFT: the only hard fail left is the listen check (needs 9 with no HIGH). Listen on full v5: flash-lite 4, 8, 8; gemini-3.5-flash 6.4 (voice naturalness 5.5, "synthetic overtones"). Same ceiling as Ethan Klein: Chatterbox clone narration caps the listen score; the mix is not the cause.
+Zernio DRAFT 6b1c814bc17d0a503d448038 now holds full v5 + title + description v2 + tags (status draft, not scheduled). Thumbnail to set on scheduling: 07 Launch/HB_Thumbnail_v1d.jpg ("200 YEARS OF COUSINS = GIBRALTAR"). Target slot: Tue 2 Feb 2027 16:00 UTC.
+What changed in v5: script v6 (01 Script/HB_vo_v6.txt): stats middle trimmed; new ending: 1967 vote 12,138 to 44, Churchill's 1944 apes directive, UK-EU treaty and border fence down July 2026, closing comment question. Full v5 6:03 (-14.4 LUFS, -2.1 dBTP), Drive 04 Renders id 1N8KQqcUKfe_uX7Dj9mU8E9NB7Upjgewi. Dry VO squim PESQ 3.36.
+Unlock path: human-delivered narration (Pushpam records the 35 lines in HB_vo_v6.txt), converted to the clone with ChatterboxVC to the denoised ref, then same timing pipeline (hb_build.sh, hb_full_mix_v3.py).
+Panel's remaining ideas (not done): shorten 0:43-2:00 backstory to ~30 s, money figures on screen (silver fleets, Gibraltar's value). Known small item: music mid-range lift around 4:48 flagged once.
+Build: repo branch claude/project-thread-jib4x2, 2d-history/habsburg-gibraltar (hb_voice_v2.py LF=lines_v6_parts.txt, vo-35 = parts 36-40 joined with 0.35 s gaps; launch/mk_thumb_v4.js variant d).

@@ -1,0 +1,161 @@
+{
+ "dur": 29.358,
+ "cues": [
+  {
+   "t": 0.3,
+   "name": "footsteps",
+   "gain": 0.2
+  },
+  {
+   "t": 5,
+   "name": "footsteps",
+   "gain": 0.2
+  },
+  {
+   "t": 10,
+   "name": "footsteps",
+   "gain": 0.2
+  },
+  {
+   "t": 2.652,
+   "name": "chime",
+   "gain": 0.15
+  },
+  {
+   "t": 6.292,
+   "name": "swell",
+   "gain": 0.15
+  },
+  {
+   "t": 6.592,
+   "name": "chime",
+   "gain": 0.2
+  },
+  {
+   "t": 8.352,
+   "name": "coins",
+   "gain": 0.3
+  },
+  {
+   "t": 10.172,
+   "name": "ocean_loop",
+   "gain": 0.2
+  },
+  {
+   "t": 11.212,
+   "name": "coins_cascade",
+   "gain": 0.25
+  },
+  {
+   "t": 12.712,
+   "name": "tension",
+   "gain": 0.15
+  },
+  {
+   "t": 16.372,
+   "name": "paper",
+   "gain": 0.35
+  },
+  {
+   "t": 17.348,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 17.348,
+   "name": "paper",
+   "gain": 0.35
+  },
+  {
+   "t": 17.523,
+   "name": "swell",
+   "gain": 0.12
+  },
+  {
+   "t": 21.003,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 21.963,
+   "name": "tick",
+   "gain": 0.2
+  },
+  {
+   "t": 24.163,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 25.183,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 25.863,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 26.663,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 24.263,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 25.283,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 25.963,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 26.763,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 27.063,
+   "name": "whoosh",
+   "gain": 0.2
+  },
+  {
+   "t": 27.803,
+   "name": "stamp",
+   "gain": 0.35
+  }
+ ],
+ "beds": [
+  {
+   "start": 0,
+   "end": 18.048000000000002,
+   "name": "hum_loop",
+   "gain": 0.04
+  },
+  {
+   "start": 0,
+   "end": 18.048000000000002,
+   "name": "footsteps",
+   "gain": 0.03
+  },
+  {
+   "start": 17.248,
+   "end": 30.158,
+   "name": "wind_loop",
+   "gain": 0.03
+  },
+  {
+   "start": 17.248,
+   "end": 30.158,
+   "name": "hum_loop",
+   "gain": 0.03
+  }
+ ]
+}

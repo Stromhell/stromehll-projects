@@ -1,0 +1,15 @@
+frames 150/1519  99 ms/frame
+frames 300/1519  102 ms/frame
+frames 450/1519  118 ms/frame
+frames 600/1519  127 ms/frame
+frames 750/1519  130 ms/frame
+frames 900/1519  132 ms/frame
+frames 1050/1519  134 ms/frame
+frames 1200/1519  131 ms/frame
+frames 1350/1519  129 ms/frame
+frames 1500/1519  125 ms/frame
+DONE 1519 frames 50.63s
+/root/repo/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed logan-janko/production/acts/act4/mix.wav 50.63s
+WROTE logan-janko/production/acts/act4/act4.mp4

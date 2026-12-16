@@ -1,0 +1,15 @@
+{
+ "video": "/home/user/stromehll-projects/2d-history/ksi-sidemen/production/acts/act1/act1.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "100% of shots are longer than 8 s (median 68.7 s)"
+  }
+ ],
+ "still_share": 0.005,
+ "shots": 1,
+ "median_shot_s": 68.67
+}

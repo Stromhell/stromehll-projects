@@ -1,0 +1,10 @@
+frames 150/881  116 ms/frame
+frames 300/881  114 ms/frame
+frames 450/881  114 ms/frame
+frames 600/881  104 ms/frame
+frames 750/881  92 ms/frame
+DONE 881 frames 29.36s
+/home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed habsburg-gibraltar/production/acts/act1/mix.wav 29.36s
+WROTE habsburg-gibraltar/production/acts/act1/act1.mp4
