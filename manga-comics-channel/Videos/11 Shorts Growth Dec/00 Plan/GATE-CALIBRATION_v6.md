@@ -1,0 +1,25 @@
+# Gate calibration log (views vs gate score)
+| Video | Posted (UTC) | Gate /100 | Viral /10 | Views 24 h | Views 72 h | Likes | Subs delta | Note |
+|---|---|---|---|---|---|---|---|---|
+| OP 1202 theory (test) | 11 Dec 23:00 | 65 | 4.2 | 2 (13 h); 32 (37 h) | 64 (61 h) | 0 | +1 (9 subs on 13 Dec) | posted as test; long-video reach near zero, like every long since 27 Nov (6-26 views) |
+| Naruto live-action | 13 Dec 23:00 | 87 | 8.04 | 1 (13 h); 3 (37 h) | 4 (61 h) | | | passed |
+| Imu explainer (test) | 14 Dec 23:00 | 86 | 7.5 | 0 (13 h); 0 (37 h) | | | | test |
+| OP 1202 SPOILERS | 15 Dec 23:00 | 90 | 7.6 | 20 (13 h) | | 0 | | best first day of any long: spoiler topic |
+
+## Shorts (same metric)
+| Short | Posted | Gate | Viral | Views 11 h | Likes | Note |
+|---|---|---|---|---|---|---|
+| S37 Boruto muere | 12 Dec 01:00 | 86 | 8.4 | 1,072 (1,193 at 35 h) | 14 | links to OP1202 long; 2 long views back = click-through ~0.2% |
+| S34 Muzan explota | 12 Dec 15:00 | 86 | 8.4 | 355 (21 h) | 2 | |
+| S33 Daki y Gyutaro | 13 Dec 01:00 | 85 | 8.2 | 577 (11 h); 608 (35 h) | 2 | |
+| S35 Shinobu | 14 Dec 01:00 | 85 | 8.3 | 776 (11 h) | 6 | |
+
+12 Dec read: gate score cannot separate longs yet, because longs get no impressions at all. Shorts reach ~1,000 each. The bottleneck is long-video discovery, not quality.
+
+13 Dec: OP1202 long climbed 2 -> 32 views (best long since 25 Nov); Demon Slayer Shorts (S33/S34) below the Boruto/One Piece Shorts, matching the focus rule.
+
+14 Dec: Naruto live-action (gate 87, viral 8.04, our best-scored long) has 1 view at 13 h, same as the 65/4.2 test at 13 h. Gate score does not predict first-day long views yet; first-day reach is ~0 for every long. Keep the bar; the work is discovery (Short bridge, search titles).
+
+15 Dec: the Naruto live-action Short (S, 14 Dec 20:10) got 362 views but sent ~2 views to its long. Imu long 0 views at 13 h. Shorts -> long bridge is not working on its own; weekly check (14:13 UTC) decides the next lever.
+
+16 Dec: 3 longs with 72 h data (OP1202 theory 64, NLA 4, Imu ~0). Only the spoiler long gets first-day views. Gate weights unchanged: score cannot separate when reach is ~0; TREND/spoiler timing is the only factor that moved views. Proposal adopted: spoiler topics jump the queue (already rule).
