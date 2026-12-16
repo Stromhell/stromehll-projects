@@ -1,0 +1,321 @@
+{
+ "dur": 37.708,
+ "cues": [
+  {
+   "t": 0.05,
+   "name": "hum_loop",
+   "gain": 0.1
+  },
+  {
+   "t": 0.903,
+   "name": "pop",
+   "gain": 0.138
+  },
+  {
+   "t": 1.303,
+   "name": "pop",
+   "gain": 0.083
+  },
+  {
+   "t": 1.823,
+   "name": "stamp",
+   "gain": 0.138
+  },
+  {
+   "t": 3.423,
+   "name": "tick",
+   "gain": 0.3
+  },
+  {
+   "t": 3.523,
+   "name": "hum_loop",
+   "gain": 0.1
+  },
+  {
+   "t": 4.343,
+   "name": "breath",
+   "gain": 0.25
+  },
+  {
+   "t": 5.063,
+   "name": "camera_shutter",
+   "gain": 0.193
+  },
+  {
+   "t": 5.443,
+   "name": "camera_shutter",
+   "gain": 0.165
+  },
+  {
+   "t": 6.477,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 7.309,
+   "name": "coins",
+   "gain": 0.3
+  },
+  {
+   "t": 7.409,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 9.209,
+   "name": "whoosh",
+   "gain": 0.45
+  },
+  {
+   "t": 11.589,
+   "name": "pop",
+   "gain": 0.066
+  },
+  {
+   "t": 11.149,
+   "name": "pop",
+   "gain": 0.066
+  },
+  {
+   "t": 11.369,
+   "name": "pop",
+   "gain": 0.066
+  },
+  {
+   "t": 11.809,
+   "name": "pop",
+   "gain": 0.066
+  },
+  {
+   "t": 12.689,
+   "name": "pop",
+   "gain": 0.055
+  },
+  {
+   "t": 12.249,
+   "name": "pop",
+   "gain": 0.055
+  },
+  {
+   "t": 12.029,
+   "name": "pop",
+   "gain": 0.055
+  },
+  {
+   "t": 12.469,
+   "name": "pop",
+   "gain": 0.055
+  },
+  {
+   "t": 12.909,
+   "name": "pop",
+   "gain": 0.055
+  },
+  {
+   "t": 13.129,
+   "name": "pop",
+   "gain": 0.055
+  },
+  {
+   "t": 11.729,
+   "name": "pop",
+   "gain": 0.138
+  },
+  {
+   "t": 12.829,
+   "name": "whoosh_soft",
+   "gain": 0.3
+  },
+  {
+   "t": 14.609,
+   "name": "riser",
+   "gain": 0.3
+  },
+  {
+   "t": 15.359,
+   "name": "tick",
+   "gain": 0.18
+  },
+  {
+   "t": 16.059,
+   "name": "tick",
+   "gain": 0.18
+  },
+  {
+   "t": 16.759,
+   "name": "tick",
+   "gain": 0.18
+  },
+  {
+   "t": 17.459,
+   "name": "tick",
+   "gain": 0.18
+  },
+  {
+   "t": 17.909,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 20.369,
+   "name": "stamp",
+   "gain": 0.275
+  },
+  {
+   "t": 20.399,
+   "name": "thud",
+   "gain": 0.193
+  },
+  {
+   "t": 21.954,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 22.129,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 23.566,
+   "name": "footsteps",
+   "gain": 0.3
+  },
+  {
+   "t": 24.406,
+   "name": "creak",
+   "gain": 0.3
+  },
+  {
+   "t": 25.726,
+   "name": "stamp",
+   "gain": 0.22
+  },
+  {
+   "t": 26.586,
+   "name": "footsteps",
+   "gain": 0.25
+  },
+  {
+   "t": 26.786,
+   "name": "heartbeat",
+   "gain": 0.3
+  },
+  {
+   "t": 29.606,
+   "name": "riser",
+   "gain": 0.25
+  },
+  {
+   "t": 30.006,
+   "name": "pop",
+   "gain": 0.138
+  },
+  {
+   "t": 27.886,
+   "name": "whoosh",
+   "gain": 0.45
+  },
+  {
+   "t": 28.186,
+   "name": "crowd_cheer",
+   "gain": 0.3
+  },
+  {
+   "t": 33.006,
+   "name": "pop",
+   "gain": 0.138
+  },
+  {
+   "t": 33.306,
+   "name": "pop",
+   "gain": 0.11
+  },
+  {
+   "t": 33.606,
+   "name": "stamp",
+   "gain": 0.165
+  },
+  {
+   "t": 33.606,
+   "name": "chime",
+   "gain": 0.25
+  },
+  {
+   "t": 34.743,
+   "name": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 34.693,
+   "name": "paper",
+   "gain": 0.35
+  },
+  {
+   "t": 34.873,
+   "name": "thud",
+   "gain": 0.165
+  },
+  {
+   "t": 35.053,
+   "name": "thud",
+   "gain": 0.165
+  },
+  {
+   "t": 34.918,
+   "name": "hit",
+   "gain": 0.248
+  },
+  {
+   "t": 34.938,
+   "name": "drum",
+   "gain": 0.3
+  },
+  {
+   "t": 35.356,
+   "name": "stamp",
+   "gain": 0.275
+  },
+  {
+   "t": 36.096,
+   "name": "swell",
+   "gain": 0.3
+  },
+  {
+   "t": 0.02,
+   "name": "hit",
+   "gain": 0.45
+  },
+  {
+   "t": 0.0,
+   "name": "riser",
+   "gain": 0.22
+  }
+ ],
+ "beds": [
+  {
+   "start": 0,
+   "end": 7.177,
+   "name": "night_loop",
+   "gain": 0.03
+  },
+  {
+   "start": 6.377,
+   "end": 22.654,
+   "name": "crowd_loop",
+   "gain": 0.03
+  },
+  {
+   "start": 21.854,
+   "end": 35.443,
+   "name": "crowd_loop",
+   "gain": 0.05
+  },
+  {
+   "start": 34.643,
+   "end": 38.507999999999996,
+   "name": "wind_loop",
+   "gain": 0.06
+  }
+ ]
+}

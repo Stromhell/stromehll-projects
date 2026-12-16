@@ -1,0 +1,14 @@
+frames 150/1426  31 ms/frame
+frames 300/1426  31 ms/frame
+frames 450/1426  66 ms/frame
+frames 600/1426  85 ms/frame
+frames 750/1426  76 ms/frame
+frames 900/1426  71 ms/frame
+frames 1050/1426  65 ms/frame
+frames 1200/1426  61 ms/frame
+frames 1350/1426  58 ms/frame
+DONE 1426 frames 47.53s
+/home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed mrbeast-files/production/acts/act5/mix.wav 47.53s
+WROTE mrbeast-files/production/acts/act5/act5.mp4

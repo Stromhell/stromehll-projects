@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><title>MB act N</title>
+<style>@font-face{font-family:Anton;src:url(../../../../shared/fonts/Anton.ttf)}@font-face{font-family:Oswald;src:url(../../../../shared/fonts/Oswald.ttf)}@font-face{font-family:Caveat;src:url(../../../../shared/fonts/Caveat.ttf)}@font-face{font-family:SourceSerif;src:url(../../../../shared/fonts/SourceSerif4.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../../../shared/rig_v5.js"></script><script src="../../../../shared/rig_leo.js"></script><script>window.RIGSTYLE = "gumball";</script><script src="../../../../shared/kit.js"></script><script src="../../../../shared/anim.js"></script>
+<script src="../../../../whatnot/production/tw_kit.js"></script><script src="../../../../whatnot/production/xu_kit.js"></script><script src="../../../../whatnot/production/jh_kit.js"></script><script src="../../../../whatnot/production/pr_kit.js"></script><script src="../../../../whatnot/production/wn_kit.js"></script>
+<script src="../../../../jack-doherty/production/jd_kit.js"></script><script src="../../../../linus-tech-tips/production/lt_kit.js"></script><script src="../../../../ksi-sidemen/production/ks_kit.js"></script><script src="../../../../logan-janko/production/lj_kit.js"></script><script src="../../../../ethan-klein/production/ek_kit.js"></script><script src="../../mb_kit.js"></script>
+<script src="timing.js"></script>
+<script>
+const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // EK: short dissolves (long ones double-expose characters)
+const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
+const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
+const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
+const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.shots.length - 1]; T.shots.push({ i: T.shots.length, start: last.end, end: last.end + secs, vo_start: last.end, vo_end: last.end, text: '' }); T.dur = last.end + secs; };
+// MB kit test page: every cast member in a row, every prop. Not part of the video.
+for (const n of ['stadium', 'sec_room']) K.load(n, PL + n + '.jpg');
+const seg = K.seg;
+const CAST = [['JIMMY', MB.JIMMY()], ['JIMMY young', MB.JIMMY('young')], ['JAKE', MB.JAKE()], ['JOSH', MB.JOSH()], ['CONTESTANT 0', MB.CONTESTANT(0)], ['CONTESTANT 1', MB.CONTESTANT(1)],
+  ['CONTESTANT 2', MB.CONTESTANT(2)], ['CONTESTANT 3', MB.CONTESTANT(3)], ['PRISONER', MB.PRISONER()], ['OFFICER', MB.OFFICER()], ['INVESTIGATOR', MB.INVESTIGATOR()], ['STAFF 0', MB.STAFF(0)],
+  ['STAFF 1', MB.STAFF(1)], ['STUNTMAN', MB.STUNTMAN()], ['MEDIC', MB.MEDIC()]];
+window.SHOTS = [
+  // 0 cast line-up on the pitch
+  { plate: 'stadium', cam: { z: [1.0, 1.14], x: [1280, 1340], y: [760, 800] }, bed: [['crowd_loop', .05]], light: {},
+    init: S => { const FL = 1290, x0 = 220, dx = (2340 - 220) / (CAST.length - 1);
+      S.D.figs = CAST.map(([n, lk], i) => ({ x: x0 + i * dx, y: FL, s: .82, ...lk, pose: i % 3 === 1 ? 'wave' : 'stand', mood: i % 2 ? 'happy' : 'neutral', facing: i < 7 ? 1 : -1, seed: 7 + i }));
+      S.D.front = [(c, lt) => CAST.forEach(([n], i) => { const x = x0 + i * dx; c.font = '26px Oswald'; const w = c.measureText(n).width + 20; c.fillStyle = 'rgba(0,0,0,.7)'; TW.rr(c, x - w / 2, FL + 18, w, 34, 8); c.fill(); TW.txt(c, n, x, FL + 36, 26, '#fff', 'center', 'Oswald'); })];
+      S.D.over = [(c, lt) => MB.counter(c, lt, 8450 * seg(lt, 0, 1.6), { sub: 'PEOPLE INSIDE TODAY: 4.7', spin: 1 - seg(lt, 0, 1.6) })]; } },
+  // 1 the room: glass room, panels, bed + Jake sitting, tripod cam, cash, door with tag, Jimmy
+  { plate: 'sec_room', cam: { z: [1.0, 1.14], x: [1280, 1320], y: [760, 780] }, bed: [['hum_loop', .08]], light: {},
+    init: S => { const RX = 1280, RY = 1330, RW = 1800, RH = 980, BED = 760, FL = 1300;
+      S.D.figs = [{ x: BED + 40, y: FL, s: 1.2, ...MB.JAKE(), pose: 'sit', mood: 'worried' }, { x: 1720, y: FL, s: 1.15, ...MB.JIMMY(), pose: 'stand', facing: -1, mood: 'happy' }];
+      S.D.live = [(c, lt) => { c.fillStyle = 'rgba(6,8,18,.55)'; c.fillRect(0, 0, 2560, 1440);
+        MB.glassRoom(c, RX, RY, RW, RH, { t: lt, flicker: .6 });
+        MB.door(c, 2020, RY - Math.min(RW, RH) * .14 * .5, 1.15, { open: seg(lt, .6, 1.6), tag: '$500,000', t: lt });
+        MB.bed(c, BED, FL, 1.2); MB.cash(c, 1180, FL + 10, 1.3, 2 + lt * 8); MB.tripodCam(c, 1430, FL + 10, 1.15, lt, -1); }];
+      S.D.front = [(c, lt) => MB.glassFront(c, RX, RY, RW, RH, { t: lt })];
+      S.D.over = [(c, lt) => MB.counter(c, lt, 8450, { sub: 'PEOPLE INSIDE TODAY: 4.7', alpha: .9 }), (c, lt) => EK.claim(c, 300, 120, 1, "JAKE'S ACCOUNT", seg(lt, .2, .6))]; } },
+  // 2 props: flames + stuntman + medic, cash blowing, tiles, globe, play button, bars, card, date tag
+  { plate: 'stadium', cam: { z: [1.0, 1.14], x: [1280, 1220], y: [760, 800] }, bed: [['crowd_loop', .05]], light: {},
+    init: S => { const FL = 1290;
+      S.D.figs = [{ x: 520, y: FL, s: 1.05, ...MB.STUNTMAN(), pose: 'stand', facing: 1 }, { x: 300, y: FL, s: 1.0, ...MB.MEDIC(), pose: 'stand', facing: 1 }, { x: 2200, y: FL, s: 1.05, ...MB.PRISONER(), pose: 'wave', facing: -1 }];
+      S.D.live = [(c, lt) => { c.fillStyle = 'rgba(6,8,18,.5)'; c.fillRect(0, 0, 2560, 1440); MB.flames(c, 1220, FL, 900, lt); MB.cash(c, 1900, FL, 1.6, 14); }];
+      S.D.front = [(c, lt) => MB.cashBlow(c, 1900, FL - 140, 1.6, seg(lt, .2, 2.3))];
+      S.D.over = [(c, lt) => MB.tiles(c, 50, 170, 540, 300, 105, lt * 50, 54, { t: lt }), (c, lt) => MB.globe(c, 1660, 360, 120, lt), (c, lt) => MB.playBtn(c, 1240, 330, 90, lt),
+        (c, lt) => MB.bars(c, 1240, 640, .55, [{ label: '2022-25', value: 4.7, max: 12, t: .2, col: '#f2c14a', suf: ' / DAY' }, { label: '2026', value: 11.6, max: 12, t: .4, col: '#ff6a5a', suf: ' / DAY' }], lt),
+        (c, lt) => MB.card(c, 860, 110, 520, 'LEAVE = LOSE', seg(lt, .1, .5), { sub: 'press it and you are broke' }), (c, lt) => MB.dateTag(c, 330, 540, '16 DEC 2026', seg(lt, .3, .7)),
+        (c, lt) => MB.counter(c, lt, 8450, { sub: 'TODAY: 11.6', spin: .7 })]; } },
+  // 3 close-ups: bibs, tattoos, hood, hi-vis, door open
+  { plate: 'stadium', cam: { z: [2.3, 2.45], x: [1180, 1240], y: [1060, 1070] }, bed: [['crowd_loop', .05]], light: {},
+    init: S => { const FL = 1290, L5 = [MB.CONTESTANT(4), MB.CONTESTANT(5), MB.PRISONER(), MB.STUNTMAN(), MB.MEDIC(), MB.OFFICER()];
+      S.D.figs = L5.map((lk, i) => ({ x: 830 + i * 120, y: FL, s: .8, ...lk, pose: i === 2 ? 'wave' : 'stand', facing: 1, seed: 30 + i }));
+      S.D.live = [(c, lt) => MB.door(c, 1600, FL, .8, { open: .85, tag: 'EVERYTHING', t: lt })]; } },
+];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
+const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
+A.build(); K.boot();
+</script></body></html>

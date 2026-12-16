@@ -1,0 +1,7 @@
+render fail 1
+  File "/home/user/stromehll-projects/2d-history/shared/mix.py", line 5, in <module>
+    from scipy.io import wavfile
+ModuleNotFoundError: No module named 'scipy'
+cp: cannot stat 'mrbeast-files/production/acts/act1/act1.mp4': No such file or directory
+cues_v3 act 1 83
+BUILD_DONE

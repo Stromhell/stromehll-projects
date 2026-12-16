@@ -1,0 +1,174 @@
+{
+ "id": "MB",
+ "version": 9,
+ "format": "long",
+ "title": "MrBeast's Contestants Spent 23 Years in His Rooms. Would You Stay?",
+ "thumb": "/home/user/stromehll-projects/2d-history/mrbeast-files/launch/MB_Thumbnail_v2.jpg",
+ "script": "/home/user/stromehll-projects/2d-history/mrbeast-files/01 Script/MB_vo_only_v7.txt",
+ "duration_s": 283,
+ "youtube_id": null,
+ "auto": {
+  "title": {
+   "chars": 66,
+   "has_number": true,
+   "named_subject": true,
+   "seo_explained": false,
+   "ok": true
+  },
+  "thumb": {
+   "contrast_rms_160px": 72.3,
+   "colour_spread": 74.2,
+   "ok": true
+  },
+  "script": {
+   "vo_words": 794,
+   "first_sentence_words": 9,
+   "first_sentence": "The lights in Jake Weddle's room never went off.",
+   "questions": 5,
+   "wpm": 168.0,
+   "ok": true
+  }
+ },
+ "hard_checks": {
+  "qa_lean_clean": true,
+  "listen_score": 6.5,
+  "listen_no_high": false,
+  "feedback_lessons_checked": true,
+  "editorial_ok": true,
+  "end_screen_clean_5s": true,
+  "loudness_ok": true
+ },
+ "feed_test": {
+  "competitors": [
+   {
+    "title": "MrBeast confinement/Beast Games lawsuit coverage (e.g. 'The Dark Side of Beast Games') [estimate, live search not run]",
+    "channel": "Mega-commentary channel (e.g. Moon/penguinz0 tier)",
+    "views": 2000000
+   },
+   {
+    "title": "'I Was In MrBeast's Room for X Days' contestant story [estimate]",
+    "channel": "Mid creator-drama channel",
+    "views": 500000
+   },
+   {
+    "title": "MLYP original person-days count video [estimate]",
+    "channel": "MLYP",
+    "views": 150000
+   }
+  ],
+  "our_rank": 3,
+  "note": "Live YouTube UK search not performed by this panel; competitor rows are estimates of the visible field and must be verified."
+ },
+ "personas": [
+  {
+   "name": "UK casual 18-34",
+   "click": 0.05,
+   "hold30": 0.55,
+   "half": 0.3,
+   "finish": 0.18,
+   "like": 0.04,
+   "comment": 0.02,
+   "share": 0.005,
+   "leaves_at": "0:40",
+   "why": "Strong cold open but leaves when history recap (2017 count) starts"
+  },
+  {
+   "name": "UK history/explainer fan 25-45",
+   "click": 0.02,
+   "hold30": 0.6,
+   "half": 0.4,
+   "finish": 0.3,
+   "like": 0.05,
+   "comment": 0.02,
+   "share": 0.005,
+   "leaves_at": "2:13",
+   "why": "Not their genre; clear story but creator-drama"
+  },
+  {
+   "name": "US teen 14-19",
+   "click": 0.06,
+   "hold30": 0.45,
+   "half": 0.2,
+   "finish": 0.1,
+   "like": 0.05,
+   "comment": 0.04,
+   "share": 0.01,
+   "leaves_at": "0:37",
+   "why": "Knows MrBeast, but title card + recap at 0:37 is slow, no laugh"
+  },
+  {
+   "name": "UK skeptic commenter 30-55",
+   "click": 0.03,
+   "hold30": 0.65,
+   "half": 0.5,
+   "finish": 0.4,
+   "like": 0.05,
+   "comment": 0.08,
+   "share": 0.005,
+   "leaves_at": "3:20",
+   "why": "Likes 'he says'/both-sides labelling; claims mostly single-source"
+  },
+  {
+   "name": "Business/tech follower 20-40",
+   "click": 0.04,
+   "hold30": 0.6,
+   "half": 0.45,
+   "finish": 0.35,
+   "like": 0.06,
+   "comment": 0.03,
+   "share": 0.01,
+   "leaves_at": "3:40",
+   "why": "$417/hour maths and 4.7->11.6/day pay off; little money-trail on Beast's side"
+  },
+  {
+   "name": "Returning Stormi subscriber",
+   "click": 0.08,
+   "hold30": 0.7,
+   "half": 0.55,
+   "finish": 0.45,
+   "like": 0.08,
+   "comment": 0.04,
+   "share": 0.01,
+   "leaves_at": "4:16",
+   "why": "Same 'X files' creator angle as recent videos; visuals consistent"
+  }
+ ],
+ "structure": {
+  "dead_stretches_over_20s": 1,
+  "open_loops": 3,
+  "max_visual_gap_s": 6,
+  "payoff_at_end": true,
+  "notes": "Blank/near-empty frames at 3:07.5 and 3:55.5; counter glitches (0 at 3:07, 7,774 at 4:13, 8,453 at 4:04). Loops: did Jake reach day 30, Beast Games lawsuit, 2026 rate. Recap 0:40-1:22 is the slowest stretch."
+ },
+ "topic": {
+  "demand_0_10": 6,
+  "evidence": "MrBeast is the most-searched creator; Beast Games World Champions launch this week and MLYP's count are fresh news. Not verified with Trends in this run.",
+  "same_angle_last2_under_median": false
+ },
+ "lessons": {
+  "G01": true,
+  "G02": true,
+  "G03": false,
+  "G04": true,
+  "G05": true,
+  "G06": false,
+  "G07": true,
+  "G08": true,
+  "G09": true,
+  "G10": true,
+  "G11": true,
+  "G12": true,
+  "G13": true,
+  "G14": true,
+  "G15": true
+ },
+ "fixes_needed": [
+  "Fill blank frames at 3:07.5 and 3:55.5 with the counter/graph content",
+  "Fix counter overlay glitches (0, 7,774, 8,453-8,457 drift)",
+  "Cut or speed the 2017-2025 recap (0:40-1:22); go to Jake sooner",
+  "Extend to 6+ min by deepening Jake's room and Beast Games evidence, or accept G03 miss",
+  "Run listen check, voice QA and seat check so G04-G06 can be proven",
+  "Verify competitors with a real YouTube UK search and Shorts-family fit (G12)"
+ ],
+ "lessons_notes": "G03 false: 4:43 is under the 6-10 min band. G04/G06 not verifiable from shot sheets (no audio evidence). G05 false: seated figures at 1:01-1:13 and 2:46 look hovering/unclear; not proven. G12 unverified: no evidence MrBeast is a winning Shorts family. G07/G15 n/a (long, not a follow-up) marked met. G10 met: Jake named in sentence 1. | Thread: G04 VO is Chatterbox prompted with voice_vc/pushpam_ref_denoised.wav; G05 seated shots checked on all act sheets; G12 creator-drama family (Logan Paul/Prime winner); G06 listen 6.5 (mix 8, sound design 8, voice naturalness 4 = clone cap H51); blank shot openings at 3:07/3:55 fixed in full v5."
+}

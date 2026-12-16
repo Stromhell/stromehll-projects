@@ -1,0 +1,9 @@
+/home/user/stromehll-projects/2d-history/mrbeast-files/production/full_mix_mb.py:15: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = w.read(p); x = x.astype(np.float32)
+/home/user/stromehll-projects/2d-history/mrbeast-files/production/full_mix_mb.py:15: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = w.read(p); x = x.astype(np.float32)
+/home/user/stromehll-projects/2d-history/mrbeast-files/production/full_mix_mb.py:15: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = w.read(p); x = x.astype(np.float32)
+/home/user/stromehll-projects/2d-history/mrbeast-files/production/full_mix_mb.py:15: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = w.read(p); x = x.astype(np.float32)
+WROTE /home/user/stromehll-projects/2d-history/mrbeast-files/production/full/mrbeast-files_full_v1.mp4 283.0 s
