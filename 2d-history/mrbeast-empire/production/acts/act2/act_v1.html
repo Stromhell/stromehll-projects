@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset="utf-8"><title>BE act 2 - The huge nuke</title>
+<style>@font-face{font-family:Anton;src:url(../../../../shared/fonts/Anton.ttf)}@font-face{font-family:Oswald;src:url(../../../../shared/fonts/Oswald.ttf)}@font-face{font-family:Caveat;src:url(../../../../shared/fonts/Caveat.ttf)}@font-face{font-family:SourceSerif;src:url(../../../../shared/fonts/SourceSerif4.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../../../shared/rig_v5.js"></script><script src="../../../../shared/rig_leo.js"></script><script>window.RIGSTYLE = "gumball";</script><script src="../../../../shared/kit.js"></script><script src="../../../../shared/anim.js"></script>
+<script src="../../../../whatnot/production/tw_kit.js"></script><script src="../../../../whatnot/production/xu_kit.js"></script><script src="../../../../whatnot/production/jh_kit.js"></script><script src="../../../../whatnot/production/pr_kit.js"></script><script src="../../../../whatnot/production/wn_kit.js"></script>
+<script src="../../../../jack-doherty/production/jd_kit.js"></script><script src="../../../../linus-tech-tips/production/lt_kit.js"></script><script src="../../../../ksi-sidemen/production/ks_kit.js"></script><script src="../../../../logan-janko/production/lj_kit.js"></script><script src="../../../../gulf-monarchies/production/gm_kit.js"></script><script src="../../../../ethan-klein/production/ek_kit.js"></script><script src="../../be_kit.js"></script>
+<script src="timing.js"></script>
+<script>
+const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // EK: short dissolves (long ones double-expose characters)
+const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
+const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
+const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
+const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.shots.length - 1]; T.shots.push({ i: T.shots.length, start: last.end, end: last.end + secs, vo_start: last.end, vo_end: last.end, text: '' }); T.dur = last.end + secs; };
+// BE act 2 - The huge nuke: a fan opens a raw box ('BRO THIS IS RAW', stars 5 -> 1); the raw chicken photo goes viral (2021) and in court Jimmy
+// calls it 'a huge nuke'; his lawsuit: more than half the locations under 2 stars (HIS CLAIM); fans blame him, not the kitchen.
+// Plates: living_room, chart -> courtroom, us_map -> press_room.
+for (const n of ['living_room', 'chart', 'courtroom', 'us_map', 'press_room']) K.load(n, PL + n + '.jpg');
+const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
+// word anchor with a fallback estimated from the word's place in the VO text
+const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
+const ease = (lt, t0, a, b, d = .8) => a + (b - a) * E.io(K.seg(lt, t0, t0 + d));
+const card = (c, t, lt, o = {}) => K.card(c, t, lt, Object.assign({}, o, { px: Math.min(52, o.px ?? 42), until: o.until ?? (o.at ?? 0) + 3.6 }));
+const dateTag = (c, s, x, y, lt, t0, px = 40, until = 99) => { const a = E.back(K.seg(lt, t0, t0 + .35)) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.rotate(-.03); c.font = `${px}px Anton`; const w = c.measureText(s).width + 36; c.fillStyle = '#f4ead2'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -w / 2, -px * .75, w, px * 1.5, 6); c.fill(); c.stroke(); txt(c, s, 0, 0, px, '#8a2a1a', 'center', 'Anton'); c.restore(); };
+const dust = (c, lt, n, col, x0, w, y0, h) => { for (let k = 0; k < n; k++) { const x = x0 + (k * 263 + lt * 14 * (1 + k % 3)) % w, y = y0 + (k * 151 + Math.sin(lt * .7 + k) * 40 + 4000) % h; c.fillStyle = `rgba(${col},${.12 + .1 * Math.sin(lt * 2 + k)})`; c.fillRect(x, y, 5, 5); } };
+const tag = (c, x, y, text, lt, t0, col = 'amber', s = 1.35, until = 99) => { const a = TW.pop(lt, t0) * (1 - K.seg(lt, until - .3, until)); if (a > 0) BE.tag(c, x, y, s * a, text, col); };
+// multi-angle camera inside one shot: segs [[t0, z0, z1, x0, x1, y0, y1], ...] (t0 = seconds from the shot start); shake(lt) -> px
+const MC = (S, segs, shake) => { const dur = S.end - S.start; let cur = segs[0], sh = 0;
+  const cam = { ease: u => { const lt = u * dur; let k = 0; while (k + 1 < segs.length && lt >= segs[k + 1][0]) k++; cur = segs[k]; sh = shake ? shake(lt) : 0; const t1 = k + 1 < segs.length ? segs[k + 1][0] : dur; return E.sine(K.clamp((lt - cur[0]) / Math.max(.05, t1 - cur[0]))); } };
+  Object.defineProperty(cam, 'z', { get: () => [cur[1], cur[2]], enumerable: true });
+  Object.defineProperty(cam, 'x', { get: () => [cur[3] + sh, cur[4] + sh], enumerable: true });
+  Object.defineProperty(cam, 'y', { get: () => [cur[5] + sh * .6, cur[6] + sh * .6], enumerable: true });
+  return cam; };
+const shakeAt = (ts, d = .4, amp = 14) => lt => { let v = 0; for (const t of ts) if (lt > t && lt < t + d) v += amp * (1 - (lt - t) / d) * Math.sin(lt * 90); return v; };
+// world -> screen with the shot camera
+const W2S = (S, u, x, y) => { const m = K.camAt(S.D.cam, u); return [x * m.sc + m.tx, y * m.sc + m.ty]; };
+// a rig figure drawn inside a layer only between t0 and t1 (lets one shot hold several beats/places)
+const FIG = (f, t0 = -99, t1 = 999) => (c, lt, u, S) => { if (lt < t0 || lt >= t1) return; A.figure(c, f, lt, u, S); };
+// walk legs for anim: legs [[t0, dur, x0, x1], ...]; between legs the figure stands at the last x
+const legs = (o, lt, L, s, idle = 'stand') => { let x = L[0][2]; for (const [t0, d, x0, x1, pose] of L) { if (lt < t0) break; const w = R.walkX(lt, x0, x1, t0, d, s); x = w.x; if (lt <= t0 + d) { o.pose = pose || 'walk'; o.t = w.phase; o.walkPhase = w.phase; o.facing = x1 >= x0 ? 1 : -1; o.x = x; return true; } } o.x = x; return false; };
+// speech bubble with a free tail to the mouth (screen space)
+const bubble = (c, s, x, y, lt, t0, until = 99, px = 40, tx = null, ty = null) => { const a = E.back(K.seg(lt, t0, t0 + .3)) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.font = `${px}px Anton`; const lines = s.split('\n'), w = Math.max(...lines.map(l => c.measureText(l).width)) + 56, h = lines.length * px * 1.2 + 32;
+  c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -w / 2, -h / 2, w, h, 26); c.fill(); c.stroke(); if (tx != null) { c.beginPath(); c.moveTo(-20, h / 2 - 3); c.lineTo((tx - x) / a, (ty - y) / a); c.lineTo(20, h / 2 - 3); c.fill(); c.stroke(); c.fillRect(-18, h / 2 - 9, 36, 9); }
+  lines.forEach((l, i) => txt(c, l, 0, -h / 2 + 16 + px * .6 + i * px * 1.2, px, INK, 'center', 'Anton')); c.restore(); };
+const vig = (c, a = .28) => { const g = c.createRadialGradient(960, 540, 300, 960, 540, 1150); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${a})`); c.fillStyle = g; c.fillRect(0, 0, 1920, 1080); };
+const tint = (c, col, a) => { if (a <= 0) return; c.save(); c.fillStyle = `rgba(${col},${a})`; c.fillRect(-2000, -2000, 7000, 6000); c.restore(); };
+const flash = (c, lt, t0, d = .35, col = '255,255,255', a0 = .7) => { const k = K.seg(lt, t0, t0 + d); if (lt < t0 || k >= 1) return; c.fillStyle = `rgba(${col},${a0 * (1 - k)})`; c.fillRect(0, 0, 1920, 1080); };
+const PHONE = (col = '#9ad8ff', rec = false) => ({ near: (cc, lt) => { cc.save(); cc.fillStyle = '#1a1a22'; cc.strokeStyle = INK; cc.lineWidth = 3; rr(cc, -15, -34, 30, 56, 6); cc.fill(); cc.stroke(); cc.fillStyle = col; cc.fillRect(-11, -29, 22, 42); if (rec) { cc.fillStyle = '#ff3030'; cc.beginPath(); cc.arc(6, -23, 3.5, 0, 7); cc.fill(); } cc.restore(); } });
+const sparks = (c, x, y, lt, t0, n = 10, col = '255,240,200', r = 120) => { const k = K.seg(lt, t0, t0 + .45); if (lt < t0 || k >= 1) return; c.save(); c.strokeStyle = `rgba(${col},${1 - k})`; c.lineWidth = 5; for (let i = 0; i < n; i++) { const a = i / n * 6.283 + .3; c.beginPath(); c.moveTo(x + Math.cos(a) * r * k * .5, y + Math.sin(a) * r * k * .5); c.lineTo(x + Math.cos(a) * r * (.3 + k), y + Math.sin(a) * r * (.3 + k)); c.stroke(); } c.restore(); };
+const BADGE = (o = {}) => (c, lt) => BE.badge(c, lt, Object.assign({ mode: 'gavel' }, o));
+const hsh = k => { const v = Math.sin(k * 127.1 + 311.7) * 43758.5453; return v - Math.floor(v); };
+const LAND = [[420, 1750, 440, 880, 6], [1750, 1950, 440, 800, 1], [750, 1250, 880, 990, 1], [1785, 1830, 930, 1070, .2]];
+const PINS = (() => { const P = [], tot = LAND.reduce((s, b) => s + b[4], 0); for (let k = 0; k < 72; k++) { let r = hsh(k) * tot, b = LAND[0]; for (const L of LAND) { if (r < L[4]) { b = L; break; } r -= L[4]; } P.push([b[0] + hsh(k + 99) * (b[1] - b[0]), b[2] + hsh(k + 199) * (b[3] - b[2]), k % 3]); } return P; })();
+const JX = 1560, JY = 1290, JS = 1.3;
+const chickenSandwich = (c, x, y, s) => { c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = INK; c.lineWidth = 4; c.fillStyle = '#d99a4a'; rr(c, -110, 20, 220, 36, 14); c.fill(); c.stroke(); c.fillStyle = '#f2a0a8'; c.beginPath(); c.moveTo(-122, 22); c.quadraticCurveTo(-60, -6, 0, 6); c.quadraticCurveTo(70, -8, 126, 20); c.quadraticCurveTo(80, 40, 0, 32); c.quadraticCurveTo(-80, 42, -122, 22); c.fill(); c.stroke();
+  c.fillStyle = '#ffd0d4'; for (let k = 0; k < 5; k++) { c.beginPath(); c.ellipse(-80 + k * 40, 16, 10, 4, 0, 0, 7); c.fill(); } c.fillStyle = '#6ac04a'; c.beginPath(); for (let k = 0; k < 8; k++) c.arc(-100 + k * 28, 0, 16, Math.PI, 0); c.fill(); c.stroke(); c.fillStyle = '#e0a452'; c.beginPath(); c.moveTo(-110, -4); c.quadraticCurveTo(0, -110, 110, -4); c.closePath(); c.fill(); c.stroke(); c.restore(); };
+const miniPhone = (c, x, y, s, a) => { if (a <= 0) return; c.save(); c.translate(x, y); c.scale(s * a, s * a); c.fillStyle = '#1a1a22'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, -20, -34, 40, 68, 7); c.fill(); c.stroke(); c.fillStyle = '#f2a0a8'; c.fillRect(-15, -27, 30, 48); c.fillStyle = '#d99a4a'; c.fillRect(-15, -6, 30, 8); c.restore(); };
+const arrowIcon = (c, x, y, s, a, rot) => { if (a <= 0) return; c.save(); c.translate(x, y); c.rotate(rot); c.scale(s * a, s * a); c.fillStyle = '#3aa0ff'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(-20, 12); c.quadraticCurveTo(-16, -10, 6, -10); c.lineTo(6, -22); c.lineTo(26, -2); c.lineTo(6, 18); c.lineTo(6, 6); c.quadraticCurveTo(-8, 4, -20, 12); c.fill(); c.stroke(); c.restore(); };
+
+window.SHOTS = [
+  // 2.0 living room: a fan opens a box: raw patty; RAW PATTIES / SOGGY BUNS / COLD FRIES; he films it: 'BRO THIS IS RAW'; stars 5 -> 1
+  { plate: 'living_room', bed: [['night_loop', .04], ['hum_loop', .04]], light: { dir: -1, key: 'rgba(160,190,255,.14)' },
+    init: S => { const tOp = at(S, 'opening'), tRaw = at(S, 'Raw'), tSo = at(S, 'Soggy'), tCo = at(S, 'Cold'), tOne = at(S, 'One'), tFi = at(S, 'films'), tBro = at(S, 'bro'), tIs = at(S, 'is') + .3, FL = 1330, FS = 1.6, SEAT = FL - 47.6 * FS * .92, BXX = 1700, TT = 1262;
+      S.D.cam = MC(S, [[0, 1.35, 1.5, 1500, 1600, 880, 905], [tOne - .2, 2.0, 2.2, 1720, 1660, 1080, 1060]], shakeAt([tIs], .3, 6));
+      const fan = { x: BXX, y: FL, s: FS, ...BE.FAN(2), pose: 'sit', facing: 1, mood: 'happy', talk: [tBro - .1, tIs + .4], anim: (o, lt) => { o.lean = 3 + Math.sin(lt * 1.3) * 2; if (lt > tOp - .4 && lt < tOne) { o.lean = 10; o.arms = () => ({ shR: 80, elR: -10, handR: 'open', shL: 30, elL: -40 }); }
+          if (lt > tRaw) o.mood = 'shocked'; if (lt > tSo) o.mood = 'worried'; if (lt > tOne - .2) { o.hold = PHONE('#f2a0a8', true); o.lean = 6; o.arms = () => ({ shR: 85, elR: -55, shL: 30, elL: -40 }); o.mood = lt > tBro - .1 ? 'shocked' : 'worried'; } } };
+      S.D.live = [(c, lt) => { tint(c, '10,14,40', .22); const tv = .25 + .12 * Math.sin(lt * 13) * Math.sin(lt * 3.1); c.fillStyle = `rgba(140,190,255,${tv})`; c.fillRect(952, 652, 392, 292); TW.glow(c, 1148, 798, 420, '140,190,255', tv * .6); TW.glow(c, 2210, 420, 220, '230,230,255', .2); dust(c, lt, 22, '220,230,255', 700, 1700, 300, 900);
+          // sofa (behind the fan)
+          c.save(); c.fillStyle = '#3e6a5a'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, BXX - 310, SEAT - 250, 620, 250, 30); c.fill(); c.stroke(); c.fillStyle = '#4a7c6a'; rr(c, BXX - 280, SEAT - 6, 560, FL - SEAT - 4, 14); c.fill(); c.stroke(); rr(c, BXX - 360, SEAT - 110, 90, FL - SEAT + 100, 24); c.fill(); c.stroke(); rr(c, BXX + 270, SEAT - 110, 90, FL - SEAT + 100, 24); c.fill(); c.stroke(); c.restore(); },
+        FIG(fan),
+        (c, lt) => { // coffee table in front, the box on it
+          c.save(); c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(BXX, FL + 70, 300, 22, 0, 0, 7); c.fill(); c.fillStyle = '#6a4a30'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, BXX - 280, TT, 560, 26, 6); c.fill(); c.stroke(); c.fillStyle = '#4e3420'; c.fillRect(BXX - 260, TT + 26, 24, FL + 70 - TT - 26); c.strokeRect(BXX - 260, TT + 26, 24, FL + 70 - TT - 26); c.fillRect(BXX + 236, TT + 26, 24, FL + 70 - TT - 26); c.strokeRect(BXX + 236, TT + 26, 24, FL + 70 - TT - 26); c.restore();
+          BE.burgerBox(c, BXX + 235, TT, 1.7, E.out(K.seg(lt, tOp - .2, tOp + .5)), 1);
+          // fries
+          c.save(); c.translate(BXX - 215, TT); c.fillStyle = '#d8302a'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.moveTo(-34, 0); c.lineTo(-40, -70); c.lineTo(40, -70); c.lineTo(34, 0); c.closePath(); c.fill(); c.stroke(); const droop = K.seg(lt, tCo - .2, tCo + .4); c.fillStyle = '#e8c870'; for (let k = 0; k < 6; k++) { c.save(); c.translate(-30 + k * 12, -66); c.rotate((k - 2.5) * .1 + (k % 2 ? 1 : -1) * droop * .6); c.fillRect(-4, -50 + droop * 18, 8, 50 - droop * 10); c.strokeRect(-4, -50 + droop * 18, 8, 50 - droop * 10); c.restore(); } c.restore();
+          if (lt > tCo) for (let k = 0; k < 3; k++) { const p = (lt * .6 + k * .33) % 1; c.strokeStyle = `rgba(150,200,255,${.6 * (1 - p)})`; c.lineWidth = 3; c.beginPath(); c.moveTo(BXX - 235 + k * 20, TT - 140 - p * 60); c.lineTo(BXX - 225 + k * 20, TT - 160 - p * 60); c.stroke(); } }];
+      const vf = (c, lt) => { const a = E.out(K.seg(lt, tFi - .2, tFi + .2)); if (a <= 0) return; c.save(); c.globalAlpha = a; c.strokeStyle = '#fff'; c.lineWidth = 8; const m = 60; [[m, m, 1, 1], [1920 - m, m, -1, 1], [m, 880 - m + 30, 1, -1], [1920 - m, 880 - m + 30, -1, -1]].forEach(([x, y, dx, dy]) => { c.beginPath(); c.moveTo(x, y + 70 * dy); c.lineTo(x, y); c.lineTo(x + 70 * dx, y); c.stroke(); });
+        if (Math.sin(lt * 6) > -.3) { c.fillStyle = '#ff3030'; c.beginPath(); c.arc(140, 140, 16, 0, 7); c.fill(); } txt(c, 'REC', 210, 142, 40, '#fff', 'center', 'Anton'); const sec = Math.max(0, Math.floor(lt - tFi)); txt(c, `00:0${Math.min(9, sec)}`, 340, 142, 36, '#fff', 'center', 'Oswald'); c.restore(); };
+      S.D.over = [vf, (c, lt) => BADGE({ alpha: lt > tFi ? 0 : 1 })(c, lt),
+        ...[['RAW PATTIES', tRaw, 120, -2], ['SOGGY BUNS', tSo, 210, 2], ['COLD FRIES', tCo, 300, -1]].map(([s, t0, y, r]) => (c, lt) => card(c, s, lt, { at: t0, x: 360, y, px: 44, rot: r, bg: s === 'RAW PATTIES' ? '#f2a0a8' : GOLD, until: tFi })),
+        (c, lt) => { const u = lt / (S.end - S.start), [mx, my] = W2S(S, u, BXX + 40, 1062); bubble(c, 'BRO THIS\nIS RAW', 1380, 300, lt, tBro - .1, 99, 52, mx, my); },
+        (c, lt) => { const a = TW.pop(lt, tBro); if (a <= 0) return; c.save(); c.translate(1560, 470); c.scale(a, a); c.fillStyle = 'rgba(16,14,24,.8)'; rr(c, -175, -42, 350, 84, 40); c.fill(); BE.stars(c, 0, 0, 1.15, 5 - 4 * E.io(K.seg(lt, tIs - .3, tIs + .4)), GOLD); c.restore(); },
+        (c, lt) => { if (lt > tIs) JD.stamp(c, 560, 620, 1.1, 'RAW', K.seg(lt, tIs, tIs + .3)); }, vig];
+      S.D.sfx = [[tOp - .2, 'creak', .3], [tOp + .2, 'pop', .2], [tRaw, 'paper', .3], [tRaw + .05, 'hit', .2], [tSo, 'paper', .3], [tCo, 'paper', .3], [tOne - .2, 'whoosh_soft', .3], [tFi, 'camera_shutter', .35], [tFi + .1, 'tick', .2], [tBro, 'pop', .25], [tIs - .2, 'whoosh', .2], [tIs, 'stamp', .45], [tIs + .05, 'thud', .3]]; } },
+
+  // 2.1 the raw chicken photo (2021) on a phone; shares multiply into a mushroom cloud of phones; courtroom: 'A HUGE NUKE' (IN COURT)
+  { draw: (c, lt, u, S) => K.plate(c, lt < S.D.tCut ? 'chart' : 'courtroom', S.D.cam, u), bed: [['hum_loop', .05], ['tension', .03]], light: { dir: 1, key: 'rgba(170,200,255,.16)' },
+    init: S => { const tTw = at(S, 'twenty-one'), tPh = at(S, 'photo'), tCh = at(S, 'chicken'), tVi = at(S, 'viral.'), tCt = at(S, 'court'), tJi = at(S, 'Jimmy'), tHu = at(S, 'huge'), tNu = at(S, 'nuke'), tBr = at(S, 'brand.'), tCut = S.D.tCut = tCt - .45, tV0 = Math.min(tVi - .3, tCh + .6);
+      S.D.cam = MC(S, [[0, 1.0, 1.15, 1250, 1320, 720, 700], [tCut, 2.3, 2.45, 1560, 1500, 1010, 1000]], shakeAt([tNu], .5, 16));
+      S.D.live = [(c, lt) => { if (lt < tCut) { dust(c, lt, 30, '160,200,255', 200, 2200, 200, 1000); return; } tint(c, '10,20,50', .18); TW.glow(c, 1300, 700, 700, '170,200,255', .12); dust(c, lt, 24, '200,220,255', 900, 1300, 500, 800); }];
+      S.D.figs = [];
+      const jim = { x: JX, y: JY, s: JS, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'worried', talk: [tJi, tBr + .3], anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 2; if (lt > tHu - .2) { o.arms = () => ({ shL: -40, elL: -100, handL: 'open', shR: 50, elR: -100, handR: 'open' }); o.mood = 'shocked'; } if (lt > tBr) o.mood = 'sad'; } };
+      S.D.front = [FIG(jim, tCut), (c, lt) => { if (lt >= tCut) BE.witnessBox(c, JX, JY, JS); }];
+      const cap = []; for (let k = 0; k < 22; k++) { const a = k / 22 * 6.283; cap.push([960 + Math.cos(a) * (300 + (k % 3) * 60), 250 + Math.sin(a) * (110 + (k % 2) * 30), .25 + k * .045]); } for (let k = 0; k < 6; k++) cap.push([960 + (k % 2 ? 50 : -50), 540 - k * 45, .02 + k * .04]);
+      S.D.over = [(c, lt) => { if (lt >= tCut) return; c.fillStyle = 'rgba(5,8,20,.45)'; c.fillRect(0, 0, 1920, 1080);
+          const sh = E.io(K.seg(lt, tV0 - .3, tV0 + .2)), px = 960, py = 470 + 250 * sh, ps = 1 - .55 * sh, a = E.back(K.seg(lt, .05, .5)); c.save(); c.translate(px, py); c.scale(ps * a, ps * a); c.rotate(-.03 + .01 * Math.sin(lt));
+          c.fillStyle = '#16161c'; c.strokeStyle = INK; c.lineWidth = 8; rr(c, -200, -330, 400, 660, 44); c.fill(); c.stroke(); c.fillStyle = '#f4f4f0'; rr(c, -180, -300, 360, 600, 26); c.fill(); c.fillStyle = '#3a3a48'; c.fillRect(-180, -300, 360, 70); txt(c, 'PHOTO', -110, -265, 34, '#fff', 'center', 'Anton');
+          c.fillStyle = '#d8d0c4'; c.fillRect(-160, -210, 320, 300); chickenSandwich(c, 0, -40, 1.15 * E.back(K.seg(lt, tPh - .2, tPh + .3))); if (lt > tCh) { c.strokeStyle = '#e2342e'; c.lineWidth = 7; c.beginPath(); c.ellipse(0, -30, 150, 60, 0, 0, 7 * K.seg(lt, tCh, tCh + .5)); c.stroke(); txt(c, 'RAW?!', 0, 150, 70, '#e2342e', 'center', 'Anton'); } c.restore();
+          if (lt > tV0) cap.forEach(([x, y, d], k) => { const t0 = tV0 + d, ap = E.back(K.seg(lt, t0, t0 + .3)); (k % 3 ? miniPhone : arrowIcon)(c, x + Math.sin(lt * 3 + k) * 4, y, k % 3 ? 1.3 : 1.4, ap, k * .4); }); },
+        (c, lt) => dateTag(c, '2021', 230, 100, lt, tTw, 50, tCut), (c, lt) => card(c, 'WENT VIRAL', lt, { at: tVi, x: 1520, y: 560, px: 50, rot: -3, bg: '#e2342e', color: '#fff', until: tCut }),
+        BADGE(), (c, lt) => EK.quote(c, 560, 300, 640, 'A HUGE NUKE FOR THE BRAND', K.seg(lt, tJi, tJi + .5), { who: 'JIMMY, IN COURT' }), (c, lt) => tag(c, 400, 450, 'IN COURT', lt, tJi + .3),
+        (c, lt) => { if (lt < tNu - .05) return; const k = K.seg(lt, tNu - .05, tNu + .9); c.save(); c.globalCompositeOperation = 'screen'; const g = c.createRadialGradient(960, 540, 0, 960, 540, 1200 * E.out(k)); g.addColorStop(0, `rgba(255,220,140,${.8 * (1 - k)})`); g.addColorStop(.5, `rgba(255,90,40,${.5 * (1 - k)})`); g.addColorStop(1, 'rgba(255,60,20,0)'); c.fillStyle = g; c.fillRect(0, 0, 1920, 1080); c.restore(); }, vig];
+      S.D.sfx = [[.05, 'whoosh', .3], [tTw, 'pop', .2], [tPh, 'camera_shutter', .3], [tCh, 'tick', .2], [tV0 - .3, 'riser', .25], ...cap.filter((p, k) => k % 4 === 0).map(p => [tV0 + p[2], 'pop', .2]), [tCut, 'whoosh', .35], [tNu, 'drum', .5], [tNu + .02, 'hit', .5], [tNu + .05, 'thud', .45], [tNu + .3, 'paper', .25]]; } },
+
+  // 2.2 map: more than half the pins flip red with 1-star icons (HIS CLAIM); then fans point at a poster of Jimmy, not at the random kitchen
+  { draw: (c, lt, u, S) => K.plate(c, lt < S.D.tCut ? 'us_map' : 'press_room', S.D.cam, u), bed: [['office_loop', .03], ['crowd_loop', .04]], light: { dir: -1, key: 'rgba(255,220,180,.16)' },
+    init: S => { const tLa = at(S, 'lawsuit'), tHa = at(S, 'half'), tUn = at(S, 'under'), tSt = at(S, 'stars'), tAnd = at(S, 'And'), tRa = at(S, 'random'), tKi = at(S, 'kitchen.'), tTh = at(S, 'They'), tBl = at(S, 'blamed'), tHim = at(S, 'him.'), tCut = S.D.tCut = tAnd - .15, FL = 1250, FS = 1.25;
+      S.D.cam = MC(S, [[0, 1.38, 1.56, 1150, 1250, 700, 690], [tCut, 1.35, 1.5, 1250, 1330, 880, 905]], shakeAt([tBl], .3, 6));
+      const flipT = k => tHa - .2 + hsh(k + 3) * .9, bad = k => k % 5 < 3 || k % 7 === 0;
+      S.D.live = [(c, lt) => { if (lt >= tCut) return; tint(c, '60,0,0', .14 * K.seg(lt, tHa - .2, tHa + .8)); TW.glow(c, 400, 250, 800, '255,220,150', .15);
+          PINS.forEach(([x, y], k) => { const f = bad(k) ? K.seg(lt, flipT(k), flipT(k) + .35) : 0, sx = Math.abs(Math.cos(f * Math.PI)) || .05; c.save(); c.translate(x, y); c.scale(sx, 1); BE.mapPin(c, 0, 0, 1.05, 1, f < .5 ? '#3a7ad0' : '#d8302a'); c.restore();
+            if (f >= 1) { c.save(); c.fillStyle = '#1d1712'; rr(c, x + 14, y - 46, 46, 26, 8); c.fill(); txt(c, '1★', x + 37, y - 33, 20, GOLD, 'center', 'Anton'); c.restore(); } }); dust(c, lt, 20, '255,230,200', 300, 2000, 300, 900); }];
+      const fans = [760, 960, 1160, 1360].map((x, i) => ({ x, y: FL, s: FS, ...BE.FAN(i + (i > 1 ? 1 : 0)), pose: 'stand', facing: i === 0 ? -1 : 1, mood: 'neutral', phase: i * .6, anim: (o, lt) => { o.lean = Math.sin(lt * 1.3 + i) * 2;
+          if (lt > tRa - .2 && lt < tTh - .1) { o.facing = -1; if (i === 0) { o.pose = 'shrug'; } o.mood = 'neutral'; } if (lt > tTh - .1) { o.facing = 1; o.mood = 'angry'; } if (lt > tBl - .15) o.pose = 'point'; } }));
+      S.D.front = [(c, lt) => { if (lt < tCut) return; tint(c, '40,20,10', .08); TW.glow(c, 1300, 240, 500, '255,230,170', .2); TW.glow(c, 1900, 800, 420, '255,210,140', .15 + .05 * Math.sin(lt * 2));
+          // random kitchen hatch (grey, plain)
+          c.save(); c.fillStyle = '#5a5e66'; c.strokeStyle = INK; c.lineWidth = 6; c.fillRect(380, 560, 300, 260); c.strokeRect(380, 560, 300, 260); c.fillStyle = '#2a2c30'; c.fillRect(410, 640, 240, 150); c.fillStyle = '#c8ccd4'; rr(c, 400, 575, 260, 52, 6); c.fill(); c.stroke(); txt(c, 'KITCHEN', 530, 602, 38, '#4a4e56', 'center', 'Anton'); c.fillStyle = 'rgba(240,240,255,.15)'; c.fillRect(410, 640, 240, 150); c.restore();
+          // easel + poster of Jimmy
+          c.save(); c.strokeStyle = '#5a3a22'; c.lineWidth = 14; c.beginPath(); c.moveTo(1800, FL); c.lineTo(1880, 640); c.moveTo(2000, FL); c.lineTo(1920, 640); c.moveTo(1900, FL - 10); c.lineTo(1900, 700); c.stroke(); c.restore();
+          c.save(); c.fillStyle = '#c8262e'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, 1700, 640, 400, 500, 10); c.fill(); c.stroke(); c.beginPath(); c.rect(1716, 720, 368, 404); c.clip(); const g = c.createLinearGradient(0, 720, 0, 1124); g.addColorStop(0, '#4a9aff'); g.addColorStop(1, '#2a5ab0'); c.fillStyle = g; c.fillRect(1716, 720, 368, 404);
+          A.figure(c, { x: 1900, y: 1290, s: 1.7, ...BE.JIMMY(), pose: 'stand', facing: -1, mood: 'happy', shadowAlpha: 0 }, lt, 0, S); c.restore(); txt(c, 'BEAST', 1900, 683, 64, '#fff', 'center', 'Anton');
+          const hl = K.seg(lt, tBl, tBl + .4); if (hl > 0) { c.save(); c.strokeStyle = `rgba(255,230,120,${.9 * hl})`; c.lineWidth = 10; c.strokeRect(1690, 630, 420, 520); c.restore(); TW.glow(c, 1900, 890, 400, '255,220,120', .3 * hl); } },
+        ...fans.map(f => FIG(f, tCut)), (c, lt) => { if (lt >= tCut) dust(c, lt, 24, '255,230,190', 300, 2000, 300, 900); }];
+      S.D.over = [BADGE(), (c, lt) => tag(c, 400, 230, 'HIS CLAIM', lt, tLa, 'amber', 1.5, tCut), (c, lt) => card(c, 'HALF UNDER 2 STARS', lt, { at: tHa, x: 1150, y: 110, px: 52, rot: -2, bg: '#e2342e', color: '#fff', until: tCut }),
+        (c, lt) => { const a = TW.pop(lt, tUn - .2) * (1 - K.seg(lt, tCut - .3, tCut)); if (a <= 0) return; c.save(); c.translate(400, 340); c.scale(a, a); c.fillStyle = 'rgba(16,14,24,.82)'; rr(c, -175, -42, 350, 84, 40); c.fill(); BE.stars(c, 0, 0, 1.15, 5 - 3.1 * E.io(K.seg(lt, tUn, tSt + .4)), GOLD); c.restore(); },
+        (c, lt) => { if (lt < tCut) return; const [x, y] = W2S(S, lt / (S.end - S.start), 530, 540); tag(c, x, y, 'SOME RANDOM KITCHEN?', lt, tRa, 'grey', 1.35, tTh + .2); },
+        (c, lt) => card(c, 'THEY BLAMED HIM', lt, { at: tBl, x: 640, y: 110, px: 54, rot: -2, bg: GOLD, until: 99 }), vig];
+      S.D.sfx = [[tLa, 'paper', .3], [tLa + .1, 'pop', .2], ...[0, .3, .6, .9].map(d => [tHa - .2 + d, 'pop', .2]), [tHa, 'hit', .25], [tUn, 'tick', .2], [tSt, 'thud', .25], [tCut, 'whoosh', .35], [tRa, 'pop', .2], [tTh - .1, 'whoosh_soft', .25], [tBl, 'crowd_cheer', .15], [tBl + .02, 'hit', .3], [tHim, 'drum', .35]]; } },
+];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
+const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
+A.build(); K.boot();
+</script></body></html>

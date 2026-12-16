@@ -1,10 +1,10 @@
-frames 150/827  49 ms/frame
-frames 300/827  52 ms/frame
-frames 450/827  46 ms/frame
-frames 600/827  45 ms/frame
-frames 750/827  47 ms/frame
+frames 150/827  46 ms/frame
+frames 300/827  49 ms/frame
+frames 450/827  44 ms/frame
+frames 600/827  50 ms/frame
+frames 750/827  53 ms/frame
 DONE 827 frames 27.58s
-Traceback (most recent call last):
-  File "/home/user/repo/2d-history/shared/mix.py", line 5, in <module>
-    from scipy.io import wavfile
-ModuleNotFoundError: No module named 'scipy'
+/home/user/repo/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed mrbeast-empire/production/acts/act2/mix.wav 27.58s
+WROTE mrbeast-empire/production/acts/act2/act2.mp4

@@ -232,7 +232,7 @@
     c.restore(); };
 
   // ---------------------------------------------------------------- courtroom
-  BE.witnessBox = (c, x, y, s = 1) => { const W = 300, H = 112; c.save(); c.translate(x, y); c.scale(s, s);
+  BE.witnessBox = (c, x, y, s = 1) => { const W = 300, H = 112; c.save(); shadow(c, x, y, 190 * s, .4); c.translate(x, y); c.scale(s, s);
     const wood = '#7a4a26';
     // mic on a gooseneck, behind the rail
     c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(W * .3, -H - 4); c.quadraticCurveTo(W * .3, -H - 50, W * .18, -H - 62); c.stroke(); c.strokeStyle = '#3a3a40'; c.lineWidth = 2.5; c.stroke();
@@ -360,4 +360,102 @@
       if (ca != null && lt >= ca && lt < ca + .45) { const f = 1 - K.seg(lt, ca, ca + .45); glow(c, -6, -16, 150, '255,255,240', .9 * f);
         c.strokeStyle = `rgba(255,250,220,${f})`; c.lineWidth = 4; for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4 + .3; c.beginPath(); c.moveTo(Math.cos(a) * 90, -16 + Math.sin(a) * 70); c.lineTo(Math.cos(a) * (110 + 30 * (1 - f)), -16 + Math.sin(a) * (86 + 24 * (1 - f))); c.stroke(); } } }
     c.restore(); };
+  // ---------------------------------------------------------------- COURTROOM FURNITURE (for plate courtroom_v2: clean room, floor line y 900)
+  // All bottom-centre on the floor y, s = the figure scale used nearby. Contact shadow included. Use with plate 'courtroom2'.
+  //   BE.judgeBench(c, x, y, s, o)  raised bench + dais, ~800x250 at s 1 (top at y - 250*s). o.items false = bare top; o.lamp, o.papers (default on), o.plate text ('JUDGE')
+  //   BE.judgeChair(c, x, y, s)     tall leather chair back, drawn BEHIND the judge figure (x = judge x, y = bench y): S.D.live
+  //   BE.lawTable(c, x, y, s, o)    counsel table ~420 wide, top at y - 120*s, solid front panel; o.w width, o.label nameplate, o.items list of
+  //                                 'papers' | 'files' | 'jug' | 'mic' | 'laptop' | 'glass' (default papers, files, jug, mic)
+  //   BE.courtChair(c, x, y, s, f)  leather chair, seat top at y - 47.6*s (a 'sit' rig figure at x, y, s sits on it); f = the sitter's facing
+  //   BE.clerkDesk(c, x, y, s, lt)  clerk / stenographer desk ~300 wide, top at y - 112*s: monitor (flicker), steno machine, papers, mug
+  //   BE.easel(c, x, y, s, w, h, fn) evidence easel, board w x h (default 300x220) with its bottom edge at y - 150*s; fn(c, w, h) draws the board
+  //                                 content in board-local coords (0,0 = board top-left). Returns the board's top-left [x, y]
+  //   BE.jug(c, x, y, s) / BE.glass(c, x, y, s) / BE.deskMic(c, x, y, s, f)  table-top props, bottom-centre on the table top
+  const WD = '#7a4a26', WDL = '#9a6236', WDD = '#5a341a';
+  BE.jug = (c, x, y, s = 1) => { c.save(); c.translate(x, y); c.scale(s, s); c.beginPath(); c.moveTo(-14, 0); c.lineTo(-17, -34); c.quadraticCurveTo(-16, -44, -8, -46); c.lineTo(10, -46); c.lineTo(14, -40); c.lineTo(17, -34); c.lineTo(14, 0); c.closePath();
+    c.fillStyle = 'rgba(200,230,245,.75)'; c.fill(); ink(c, 2.2); c.fillStyle = 'rgba(120,180,220,.55)'; c.fillRect(-15, -24, 29, 22); c.fillStyle = 'rgba(255,255,255,.7)'; c.fillRect(-11, -40, 3, 30);
+    c.beginPath(); c.moveTo(15, -36); c.quadraticCurveTo(28, -30, 15, -12); c.strokeStyle = INK; c.lineWidth = 2.2; c.stroke(); c.restore(); };
+  BE.glass = (c, x, y, s = 1) => { c.save(); c.translate(x, y); c.scale(s, s); c.beginPath(); c.moveTo(-8, 0); c.lineTo(-10, -24); c.lineTo(10, -24); c.lineTo(8, 0); c.closePath(); c.fillStyle = 'rgba(210,235,250,.7)'; c.fill(); ink(c, 2); c.fillStyle = 'rgba(120,180,220,.5)'; c.fillRect(-8, -13, 16, 12); c.restore(); };
+  BE.deskMic = (c, x, y, s = 1, f = 1) => { c.save(); c.translate(x, y); c.scale(s * f, s); rr(c, -14, -6, 28, 6, 3); c.fillStyle = '#2a2a30'; c.fill(); ink(c, 2); c.beginPath(); c.moveTo(0, -6); c.quadraticCurveTo(0, -40, -22, -50); c.strokeStyle = INK; c.lineWidth = 4; c.stroke(); c.strokeStyle = '#4a4a52'; c.lineWidth = 2; c.stroke();
+    rr(c, -34, -58, 16, 14, 6); c.fillStyle = '#26262c'; c.fill(); ink(c, 2); c.fillStyle = '#ff4030'; c.beginPath(); c.arc(8, -3, 2, 0, 7); c.fill(); c.restore(); };
+  const papers = (c, x, y, n = 4, seed = 1) => { for (let k = 0; k < n; k++) { c.save(); c.translate(x + (hash(seed + k) - .5) * 10, y - k * 3); c.rotate((hash(seed * 3 + k) - .5) * .12); c.fillStyle = k % 3 === 2 ? '#f2ecd8' : '#fbf8ee'; c.fillRect(-34, -4, 68, 5); c.strokeStyle = INK; c.lineWidth = 1.6; c.strokeRect(-34, -4, 68, 5); c.restore(); } };
+  const files = (c, x, y, n = 3) => { const cols = ['#d8b66a', '#c8735a', '#6a8ac0', '#8ab06a']; for (let k = 0; k < n; k++) { c.save(); c.translate(x + (k % 2 ? 4 : -3), y - k * 9); rr(c, -44, -9, 88, 9, 2); c.fillStyle = cols[k % 4]; c.fill(); ink(c, 2); c.fillStyle = '#fbf8ee'; c.fillRect(-40, -7, 80, 2); c.restore(); } };
+  const laptop = (c, x, y) => { c.save(); c.translate(x, y); c.beginPath(); c.moveTo(-34, 0); c.lineTo(34, 0); c.lineTo(28, -6); c.lineTo(-28, -6); c.closePath(); c.fillStyle = '#9aa0aa'; c.fill(); ink(c, 2); c.beginPath(); c.moveTo(-28, -6); c.lineTo(-22, -46); c.lineTo(26, -46); c.lineTo(28, -6); c.closePath(); c.fillStyle = '#3a3e48'; c.fill(); ink(c, 2); c.fillStyle = '#bcd8f0'; c.fillRect(-19, -42, 40, 30); c.restore(); };
+  const plaque = (c, text, x, y, px = 15) => { c.font = `${px}px Anton`; const w = c.measureText(text).width + 18; c.beginPath(); c.moveTo(x - w / 2, y); c.lineTo(x + w / 2, y); c.lineTo(x + w / 2 - 4, y - px - 8); c.lineTo(x - w / 2 + 4, y - px - 8); c.closePath(); c.fillStyle = '#2a1a10'; c.fill(); ink(c, 2); txt(c, text, x, y - px / 2 - 4, px, GOLD); };
+  const panelFront = (c, x0, y0, w, h, n, wood) => { for (let k = 0; k < n; k++) { const pw = (w - 16 * (n + 1)) / n, px = x0 + 16 + k * (pw + 16); rr(c, px, y0 + 14, pw, h - 28, 4); c.fillStyle = sh(wood, -.1); c.fill(); c.strokeStyle = sh(wood, -.42); c.lineWidth = 2.2; c.stroke();
+    c.strokeStyle = 'rgba(255,225,180,.22)'; c.lineWidth = 2; c.beginPath(); c.moveTo(px + 3, y0 + h - 17); c.lineTo(px + 3, y0 + 17); c.lineTo(px + pw - 3, y0 + 17); c.stroke(); } };
+  BE.judgeChair = (c, x, y, s = 1) => { c.save(); c.translate(x, y); c.scale(s, s); rr(c, -76, -480, 152, 300, [60, 60, 10, 10]); c.fillStyle = lin(c, -76, 0, 76, 0, ['#4a1416', '#7a2428', '#4a1416']); c.fill(); ink(c, 3);
+    c.fillStyle = 'rgba(30,8,8,.45)'; for (let i = 0; i < 3; i++) for (let j = 0; j < 4; j++) { c.beginPath(); c.arc(-40 + i * 40, -430 + j * 50, 4, 0, 7); c.fill(); } c.restore(); };
+  BE.judgeBench = (c, x, y, s = 1, o = {}) => { const W = 800, H = 250; c.save(); shadow(c, x, y, (W / 2 + 60) * s, .4); c.translate(x, y); c.scale(s, s);
+    // dais step
+    rr(c, -W / 2 - 40, -28, W + 80, 28, 4); c.fillStyle = lin(c, 0, -28, 0, 0, [sh(WD, .1), WDD]); c.fill(); ink(c, 3); c.fillStyle = 'rgba(255,230,190,.25)'; c.fillRect(-W / 2 - 36, -26, W + 72, 3);
+    // body
+    rr(c, -W / 2, -H + 10, W, H - 38, 4); c.fillStyle = lin(c, 0, -H, 0, -28, [sh(WDL, .05), WD, sh(WD, -.2)]); c.fill(); ink(c, 3.4); panelFront(c, -W / 2, -H + 22, W, H - 54, 4, WD);
+    // seal medallion
+    c.save(); c.translate(0, -H / 2 - 4); c.fillStyle = lin(c, -38, -38, 38, 38, ['#f6d27a', '#a8781e']); c.beginPath(); c.arc(0, 0, 38, 0, 7); c.fill(); ink(c, 2.6); c.fillStyle = '#20345e'; c.beginPath(); c.arc(0, 0, 28, 0, 7); c.fill(); c.strokeStyle = GOLD; c.lineWidth = 3; c.beginPath(); c.moveTo(0, -16); c.lineTo(0, 14); c.moveTo(-16, -8); c.lineTo(16, -8); c.moveTo(-9, 16); c.lineTo(9, 16); c.stroke(); for (const d of [-1, 1]) { c.beginPath(); c.arc(d * 14, 2, 6, 0, Math.PI); c.stroke(); } c.restore();
+    // top + lip
+    rr(c, -W / 2 - 18, -H - 6, W + 36, 24, 5); c.fillStyle = lin(c, 0, -H - 6, 0, -H + 18, [sh(WDL, .3), sh(WD, .05)]); c.fill(); ink(c, 3); c.fillStyle = 'rgba(255,240,210,.35)'; c.fillRect(-W / 2 - 12, -H - 3, W + 24, 3);
+    if (o.items !== false) { if (o.papers !== false) { papers(c, -W * .32, -H - 6, 5, 3); files(c, -W * .2, -H - 6, 2); }
+      if (o.lamp !== false) { c.save(); c.translate(W * .34, -H - 6); rr(c, -16, -6, 32, 6, 2); c.fillStyle = GOLD_D; c.fill(); ink(c, 2); c.fillStyle = GOLD; c.fillRect(-3, -40, 6, 34); c.beginPath(); c.moveTo(-34, -40); c.lineTo(34, -40); c.lineTo(24, -60); c.lineTo(-24, -60); c.closePath(); c.fillStyle = '#2a7a4a'; c.fill(); ink(c, 2.2); c.restore(); glow(c, W * .34, -H - 30, 90, '255,230,160', .35); }
+      BE.deskMic(c, -W * .06, -H - 6, 1, 1); BE.glass(c, W * .2, -H - 6, 1); }
+    plaque(c, o.plate || 'JUDGE', 0, -H + 46, 16);
+    c.restore(); };
+  BE.courtChair = (c, x, y, s = 1, f = 1) => { c.save(); c.translate(x, y); c.scale(s * f, s); const sy = -47.6; c.fillStyle = 'rgba(30,18,8,.25)'; c.beginPath(); c.ellipse(0, 0, 70, 10, 0, 0, 7); c.fill();
+    c.fillStyle = '#2a2a30'; c.fillRect(-5, sy + 14, 10, -sy - 20); c.strokeStyle = INK; c.lineWidth = 2; c.strokeRect(-5, sy + 14, 10, -sy - 20); c.beginPath(); c.moveTo(-48, -2); c.lineTo(0, -10); c.lineTo(48, -2); c.lineWidth = 6; c.strokeStyle = '#2a2a30'; c.stroke(); for (const d of [-48, 48]) { c.fillStyle = '#111'; c.beginPath(); c.arc(d, -2, 5, 0, 7); c.fill(); }
+    rr(c, -62, -190 + sy + 30, 34, 186, 14); c.fillStyle = lin(c, -62, 0, -28, 0, ['#3a1e14', '#5e3022']); c.fill(); ink(c, 2.6);
+    rr(c, -58, sy - 4, 116, 20, 8); c.fillStyle = '#5e3022'; c.fill(); ink(c, 2.6); c.restore(); };
+  BE.lawTable = (c, x, y, s = 1, o = {}) => { const W = o.w || 420, H = 120; c.save(); shadow(c, x, y, (W / 2 + 50) * s, .38); c.translate(x, y); c.scale(s, s);
+    for (const lx of [-W / 2 + 8, W / 2 - 22]) { rr(c, lx, -H + 6, 14, H - 6, 3); c.fillStyle = sh(WD, -.3); c.fill(); ink(c, 2.4); }
+    rr(c, -W / 2 + 10, -H + 8, W - 20, H - 26, 3); c.fillStyle = lin(c, 0, -H, 0, -16, [WD, sh(WD, -.18)]); c.fill(); ink(c, 2.6); panelFront(c, -W / 2 + 10, -H + 8, W - 20, H - 26, 2, WD);
+    rr(c, -W / 2 - 8, -H - 8, W + 16, 18, 4); c.fillStyle = lin(c, 0, -H - 8, 0, -H + 10, [sh(WDL, .28), sh(WD, .05)]); c.fill(); ink(c, 3); c.fillStyle = 'rgba(255,240,210,.3)'; c.fillRect(-W / 2 - 4, -H - 5, W + 8, 3);
+    const T = -H - 8, it = o.items || ['papers', 'files', 'jug', 'mic']; const slot = { papers: -.3, files: -.12, laptop: -.05, mic: .08, jug: .26, glass: .38 };
+    for (const k of it) { const ix = (o.at && o.at[k] != null ? o.at[k] : slot[k]) * W;
+      if (k === 'papers') papers(c, ix, T, 4, 5); else if (k === 'files') files(c, ix, T, 3); else if (k === 'laptop') laptop(c, ix, T); else if (k === 'mic') BE.deskMic(c, ix, T, 1, o.micF || 1); else if (k === 'jug') { BE.jug(c, ix, T, 1); BE.glass(c, ix + 34, T, 1); } else if (k === 'glass') BE.glass(c, ix, T, 1); }
+    if (o.label) plaque(c, o.label, 0, -H + 36, 15);
+    c.restore(); };
+  BE.clerkDesk = (c, x, y, s = 1, lt = 0) => { const W = 300, H = 112; c.save(); shadow(c, x, y, (W / 2 + 40) * s, .36); c.translate(x, y); c.scale(s, s);
+    // monitor (behind the top)
+    c.fillStyle = '#2a2a30'; c.fillRect(46, -H - 30, 10, 26); rr(c, 6, -H - 92, 92, 64, 6); c.fillStyle = '#22242c'; c.fill(); ink(c, 2.4); c.fillStyle = `rgb(${190 + 20 * Math.sin(lt * 7)},${215 + 10 * Math.sin(lt * 5)},240)`; c.fillRect(13, -H - 85, 78, 50);
+    c.fillStyle = 'rgba(40,60,90,.5)'; for (let k = 0; k < 5; k++) c.fillRect(19, -H - 79 + k * 9, 40 + ((k * 23 + Math.floor(lt * 3) * 7) % 26), 3);
+    rr(c, -W / 2, -H + 6, W, H - 6, 3); c.fillStyle = lin(c, 0, -H, 0, 0, [WD, sh(WD, -.22)]); c.fill(); ink(c, 2.8); panelFront(c, -W / 2, -H + 6, W, H - 6, 2, WD);
+    rr(c, -W / 2 - 8, -H - 6, W + 16, 16, 4); c.fillStyle = lin(c, 0, -H - 6, 0, -H + 10, [sh(WDL, .28), sh(WD, .05)]); c.fill(); ink(c, 2.8);
+    // steno machine + papers + mug
+    c.save(); c.translate(-60, -H - 6); c.fillStyle = '#3a3e48'; rr(c, -30, -16, 60, 16, 4); c.fill(); ink(c, 2); c.fillStyle = '#d8dce4'; for (let k = 0; k < 6; k++) c.fillRect(-24 + k * 8.5, -13, 6, 5); c.fillStyle = '#fbf8ee'; c.fillRect(-12, -30, 24, 14); c.strokeStyle = INK; c.lineWidth = 1.5; c.strokeRect(-12, -30, 24, 14); c.restore();
+    papers(c, -118, -H - 6, 3, 9); c.save(); c.translate(-6, -H - 6); rr(c, -9, -20, 18, 20, 3); c.fillStyle = '#e8e2d4'; c.fill(); ink(c, 2); c.beginPath(); c.arc(11, -11, 5, -1.4, 1.4); c.stroke(); c.restore();
+    plaque(c, 'CLERK', 0, -H + 40, 14); c.restore(); };
+  BE.easel = (c, x, y, s = 1, w = 300, h = 220, fn) => { c.save(); shadow(c, x, y, (w / 2 + 20) * s, .3); c.translate(x, y); c.scale(s, s); const by = -150;
+    c.strokeStyle = INK; c.lineWidth = 3; c.fillStyle = WDL; for (const [a, b] of [[-w * .32, -w * .22], [w * .32, w * .22]]) { c.beginPath(); c.moveTo(a - 7, 0); c.lineTo(b - 5, by - h - 20); c.lineTo(b + 5, by - h - 20); c.lineTo(a + 7, 0); c.closePath(); c.fill(); c.stroke(); }
+    c.beginPath(); c.moveTo(-5, -10); c.lineTo(-3, by - h - 34); c.lineTo(3, by - h - 34); c.lineTo(5, -10); c.closePath(); c.fillStyle = sh(WDL, -.25); c.fill(); c.stroke();
+    rr(c, -w / 2 - 14, by - 4, w + 28, 14, 3); c.fillStyle = WD; c.fill(); c.stroke();
+    rr(c, -w / 2, by - h, w, h, 6); c.fillStyle = '#fbf8ee'; c.fill(); ink(c, 3.4); c.save(); c.translate(-w / 2, by - h); if (fn) fn(c, w, h); c.restore(); c.restore(); return [x - w / 2 * s, y + (by - h) * s]; };
+
+  // BE.courtSet(c, lt, u, S, o): the back-of-room furniture for plate courtroom2, drawn in ONE S.D.live layer (world space), back to front:
+  //   judge chair -> judge (seated rig, optional) -> judge bench -> clerk desk (+ seated clerk) -> counsel tables (chairs, seated people, table).
+  //   o.bench {x, y, s, judge: false | true | {mood, facing, talk, anim}} (default x 1280, y 960, s .85, judge true)  |  o.bench false = no bench
+  //   o.clerk {x, y, s, person} (default none)    o.tables [{x, y, s, w, label, items, at, chairs: [dx..], seat: [{dx, who: BE.X(), facing, mood, anim}]}]
+  //   Figures in S.D.figs are drawn after this layer, so they stand in front of it.
+  BE.courtSet = (c, lt, u, S, o = {}) => { const A = G.ANIM; const fig = (key, f) => (o['_' + key] = o['_' + key] || f);
+    const b = o.bench === false ? null : Object.assign({ x: 1280, y: 960, s: .85, judge: true }, o.bench || {});
+    if (b) { const top = b.y - 250 * b.s; BE.judgeChair(c, b.x + 10 * b.s, b.y - 30 * b.s, b.s);
+      if (b.judge) { const j = typeof b.judge === 'object' ? b.judge : {}; const f = fig('judge', Object.assign({ x: b.x - 20 * b.s, y: top + 92 * b.s, s: b.s, ...BE.JUDGE(), pose: 'sit', facing: 1, mood: 'neutral', talk: [99, 99], anim: (q, t) => { q.lean = 3 + Math.sin(t * .9) * 1.5; } }, j)); c.save(); A.figure(c, f, lt, u, S); c.restore(); }
+      BE.judgeBench(c, b.x, b.y, b.s, b); }
+    if (o.clerk) { const k = Object.assign({ x: 760, y: 1000, s: .85, person: true }, o.clerk); if (k.person) { BE.courtChair(c, k.x - 70 * k.s, k.y - 20 * k.s, k.s, 1); const f = fig('clerk', { x: k.x - 70 * k.s, y: k.y - 20 * k.s, s: k.s, ...BE.LAWYER(3), pose: 'sit', facing: 1, mood: 'neutral', talk: [99, 99], anim: (q, t) => { q.lean = 8 + Math.sin(t * 6) * 1; q.arms = () => ({ shR: 40, elR: -70 + 8 * Math.sin(t * 14), shL: 30, elL: -70 + 8 * Math.sin(t * 13 + 1) }); } }); c.save(); A.figure(c, f, lt, u, S); c.restore(); }
+      BE.clerkDesk(c, k.x, k.y, k.s, lt); }
+    (o.tables || []).forEach((t, i) => { const s = t.s || 1; for (const dx of t.chairs || []) BE.courtChair(c, t.x + dx * s, t.y - 26 * s, s, dx < 0 ? 1 : -1);
+      (t.seat || []).forEach((p, k) => { BE.courtChair(c, t.x + p.dx * s, t.y - 26 * s, s, p.facing ?? 1); const f = fig('t' + i + '_' + k, Object.assign({ x: t.x + p.dx * s, y: t.y - 26 * s, s, ...(p.who || BE.LAWYER(k + i)), pose: 'sit', facing: 1, mood: 'neutral', talk: [99, 99], anim: (q, tt) => { q.lean = 6 + Math.sin(tt * 1.1 + k) * 2; } }, p)); c.save(); A.figure(c, f, lt, u, S); c.restore(); });
+      BE.lawTable(c, t.x, t.y, s, t); });
+    };
+
+  // ---------------------------------------------------------------- SUBTITLES + POST for THIS video (reviewer: lighter subtitle box, weaker vignette)
+  // Overrides shared/kit.js K.drawSubs / K.post for BE only (other videos keep the shared look). Box alpha .22 + dark text stroke; vignette .18.
+  (() => { const W = 1920, H = 1080, FPS = K.FPS || 30;
+    K.drawSubs = (c, t, sc) => { const pos = sc && K.SUBPOS[sc.id]; if (pos === 'off') return; const sub = K.subs.find(s => t >= s.s && t < s.e); if (!sub) return;
+      c.save(); K.screen(c); c.font = K.font(50, 'Oswald'); c.textBaseline = 'middle'; const txt2 = sub.words.map(w => w.w).join(' '), y = pos === 'top' ? 120 : H - 90, w = c.measureText(txt2).width;
+      c.fillStyle = 'rgba(20,14,10,.22)'; c.beginPath(); c.roundRect(W / 2 - w / 2 - 24, y - 36, w + 48, 72, 14); c.fill();
+      let x = W / 2 - w / 2; c.textAlign = 'left'; c.lineJoin = 'round'; c.lineWidth = 7; c.strokeStyle = 'rgba(16,10,6,.85)';
+      for (const wd of sub.words) { const ww = c.measureText(wd.w + ' ').width; c.strokeText(wd.w, x, y + 2); c.fillStyle = t >= wd.s ? '#fffaf0' : 'rgba(255,250,240,.72)'; c.fillText(wd.w, x, y + 2); x += ww; } c.restore(); };
+    const grains = []; for (let g = 0; g < 6; g++) { const gc = document.createElement('canvas'); gc.width = 480; gc.height = 270; const gx = gc.getContext('2d'), id = gx.createImageData(480, 270); for (let i = 0; i < id.data.length; i += 4) { const v = Math.random() * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 34; } gx.putImageData(id, 0, 0); grains.push(gc); }
+    K.post = (c, t) => { K.screen(c); c.save(); c.globalCompositeOperation = 'overlay'; c.globalAlpha = .5; c.imageSmoothingEnabled = true; c.drawImage(grains[Math.floor(t * FPS) % grains.length], 0, 0, W, H); c.restore();
+      const v = c.createRadialGradient(W / 2, H / 2, H * .6, W / 2, H / 2, H * 1.15); v.addColorStop(0, 'rgba(20,12,6,0)'); v.addColorStop(1, 'rgba(20,12,6,.18)'); c.fillStyle = v; c.fillRect(0, 0, W, H); }; })();
+
 })(window);

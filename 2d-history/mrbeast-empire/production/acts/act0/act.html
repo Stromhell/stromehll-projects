@@ -15,6 +15,9 @@ const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.sho
 // BE act 0 - Cold open: under oath + the clothes hanger (flashback), 4 hours in the witness box / raw burger / their experts $270M+ = his bill?, the kind man + what if he loses, TITLE.
 // Plates: courtroom (x2 framings, 3 beats in shot 1), studio, title.
 for (const n of ['courtroom', 'studio', 'title']) K.load(n, PL + n + '.jpg');
+K.load('courtroom2', PL + 'courtroom_v2.jpg'); // v4: clean courtroom plate (no baked-in furniture); the furniture is BE.courtSet
+// the courtroom set for act 0 (and the same room in act 2): bench + judge back centre, clerk front-left of it, counsel table mid-left
+const SET0 = () => ({ bench: { x: 1280, y: 960, s: .85 }, clerk: { x: 760, y: 1000, s: .85 }, tables: [{ x: 470, y: 1110, s: 1, label: 'COUNSEL', chairs: [110], seat: [{ dx: -110, who: BE.LAWYER(2), facing: 1 }] }] });
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 // word anchor with a fallback estimated from the word's place in the VO text
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
@@ -69,11 +72,11 @@ const receipt = (S, tIf, tBi) => (c, lt) => { const a = E.out(K.seg(lt, tIf, tIf
 
 window.SHOTS = [
   // 0.0 courtroom: Jimmy under oath in the witness box (oath hand); flashback inset: he bangs a clothes hanger on a meeting table
-  { plate: 'courtroom', bed: [['crowd_loop', .03], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,225,180,.16)' },
+  { plate: 'courtroom2', bed: [['crowd_loop', .03], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,225,180,.16)' },
     init: S => { const tUn = at(S, 'Under'), tOa = at(S, 'oath'), tAd = at(S, 'admitted'), tBu = at(S, 'business'), tAn = at(S, 'angry'), tBa = at(S, 'banged'), tHa = at(S, 'hanger'), tTa = at(S, 'table.'), tB = tBu - .5, hits = [tHa, tTa];
       S.D.cam = MC(S, [[0, 1.35, 1.5, 1180, 1270, 960, 985], [tB, 1.75, 1.9, 1500, 1545, 1000, 1010]], shakeAt([tHa], .35, 8));
       const hit = lt => Math.max(0, ...hits.map(h => 1 - Math.abs(lt - h) / .22));
-      S.D.live = [(c, lt) => { tint(c, '30,18,8', .04); TW.glow(c, 1280, 300, 700, '255,220,160', .14 + .03 * Math.sin(lt * 1.3)); dust(c, lt, 28, '255,230,190', 500, 1700, 250, 900); }];
+      const set = SET0(); S.D.live = [(c, lt, u) => BE.courtSet(c, lt, u, S, set), (c, lt) => { tint(c, '30,18,8', .04); TW.glow(c, 1280, 300, 700, '255,220,160', .14 + .03 * Math.sin(lt * 1.3)); dust(c, lt, 28, '255,230,190', 500, 1700, 250, 900); }];
       S.D.figs = [{ x: JX, y: JY, s: JS, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'neutral', talk: [tAd - .2, tAd + .9], anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 1.5; if (lt > tOa - .25 && lt < tAd + .2) o.arms = () => ({ shR: 150, elR: -12, handR: 'open', shL: 20, elL: -50 }); if (lt > tAd) o.mood = 'sad'; if (lt > tB) o.mood = 'worried'; } },
         { x: 620, y: 1330, s: 1.3, ...BE.LAWYER(0), pose: 'stand', facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * .9) * 1.5; if (lt > tAd - .2) { o.pose = 'point'; o.mood = 'smug'; } } }];
       S.D.front = [(c, lt) => { BE.witnessBox(c, JX, JY, JS); }];
@@ -99,11 +102,11 @@ window.SHOTS = [
         ...hits.flatMap(h => [[h, 'hit', .55], [h + .02, 'thud', .4], [h + .08, 'paper', .3]]), [tHa + .5, 'paper', .25]]; } },
 
   // 0.1 courtroom: clock spins 4 HOURS (small 2 DEC 2026 tag); a giant raw burger plops on the evidence table; the lawyer slams a folder; THEIR EXPERTS: $270M+; push in on Jimmy: HIS BILL? receipt
-  { plate: 'courtroom', bed: [['crowd_loop', .04], ['hum_loop', .05], ['tension', .02]], light: { dir: 1, key: 'rgba(255,235,200,.16)' },
+  { plate: 'courtroom2', bed: [['crowd_loop', .04], ['hum_loop', .05], ['tension', .02]], light: { dir: 1, key: 'rgba(255,235,200,.16)' },
     init: S => { const tWi = at(S, 'witness'), tFo = at(S, 'four'), tHo = at(S, 'hours'), tSu = at(S, 'subject'), tRa = at(S, 'Burgers'), tBu = at(S, 'raw.'), tAn = at(S, 'other', -.25), tEx = at(S, 'experts'), tTw = at(S, 'two'), tDo = at(S, 'dollars.'), tIf = at(S, 'If'), tLs = at(S, 'loses'), tBi = at(S, 'bill.'), EVX = 1120, EVY = 1340, EVS = 1.4, TOP = EVY - 150 * EVS;
       S.D.cam = MC(S, [[0, 1.3, 1.45, 1250, 1320, 870, 900], [tSu - .3, 1.95, 2.12, 1160, 1220, 1040, 1060], [tAn - .2, 1.45, 1.6, 1100, 1180, 880, 900], [tIf - .15, 1.85, 2.0, 1830, 1790, 1000, 1010]], shakeAt([tBu, tEx, tBi], .35, 10));
       const spin = lt => -1.1 + 4 * 6.283 * E.io(K.seg(lt, tFo - .1, tHo + .9));
-      S.D.live = [(c, lt) => { tint(c, '20,14,30', .1); TW.glow(c, 880, 560, 150, '255,230,170', .25 + .05 * Math.sin(lt * 4)); clock(c, 880, 560, 56, spin(lt)); dust(c, lt, 30, '255,230,190', 400, 1800, 250, 900); BE.evidence(c, EVX, EVY, EVS); }];
+      const set = SET0(); S.D.live = [(c, lt, u) => BE.courtSet(c, lt, u, S, set), (c, lt) => { tint(c, '20,14,30', .06); TW.glow(c, 880, 560, 150, '255,230,170', .25 + .05 * Math.sin(lt * 4)); clock(c, 880, 560, 56, spin(lt)); dust(c, lt, 30, '255,230,190', 400, 1800, 250, 900); BE.evidence(c, EVX, EVY, EVS); }];
       const burgerY = lt => { const k = K.seg(lt, tRa - .25, tBu); return TOP - 700 * (1 - E.inn(k)); };
       S.D.figs = [{ x: JX, y: JY, s: JS, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.1) * 1.5; if (lt > tBu) o.mood = 'worried'; if (lt > tTw) { o.mood = 'shocked'; } if (lt > tLs) { o.mood = 'worried'; o.lean = 5; } } },
         { x: 650, y: 1330, s: 1.3, ...BE.LAWYER(1), pose: 'stand', facing: 1, mood: 'neutral', hold: null, anim: (o, lt) => { legs(o, lt, [[.3, 2.2, 620, 850], [3.6, 2.2, 850, 640], [tAn - .5, 1.1, 640, 850]], 1.3); if (lt > 3.6 + 2.2 && lt < tAn - .5) o.facing = 1;
@@ -115,8 +118,8 @@ window.SHOTS = [
       S.D.over = [BADGE({ alpha: 1 }), (c, lt) => dateTag(c, '2 DEC 2026 · NEW YORK', 420, 70, lt, tWi, 28, tSu - .2),
         (c, lt) => { if (lt > tSu - .3) return; const [x, y] = W2S(S, lt / (S.end - S.start), 880, 560); tag(c, x + 210, y, '4+ HOURS', lt, tHo, 'red', 1.6); },
         (c, lt) => card(c, 'THE SUBJECT: RAW BURGERS', lt, { at: tRa, x: 640, y: 110, px: 44, rot: -2, bg: GOLD, until: tAn - .2 }),
-        (c, lt) => { const a = TW.pop(lt, tTw - .4); if (a <= 0 || lt > tIf - .15) return; const v = 270e6 * E.out(K.seg(lt, tTw - .1, tDo + .2)); c.save(); c.translate(1100, 165); c.scale(a, a); c.fillStyle = 'rgba(16,14,24,.82)'; rr(c, -400, -82, 800, 164, 20); c.fill(); c.strokeStyle = GOLD; c.lineWidth = 4; c.stroke(); JD.counter(c, -20, 0, 104, v, '$'); c.font = '104px Anton'; const tw = c.measureText(JD.fmt(v, '$')).width; if (lt > tDo + .2) txt(c, '+', -20 + tw / 2 + 34, -6, 100, GOLD, 'center', 'Anton'); c.restore(); },
-        (c, lt) => tag(c, 1100, 290, 'THEIR EXPERTS: $270M+', lt, tTw, 'blue', 1.45, tIf - .15), receipt(S, tIf, tBi), (c, lt) => card(c, 'HIS BILL?', lt, { at: tBi - .25, x: 1360, y: 150, px: 52, rot: 3, bg: '#e2342e', color: '#fff', until: 99 }), vig];
+        (c, lt) => { const a = TW.pop(lt, tTw - .4); if (a <= 0 || lt > tIf - .15) return; const v = 270e6 * E.out(K.seg(lt, tTw - .1, tDo + .2)); c.save(); c.translate(600, 165); c.scale(a, a); c.fillStyle = 'rgba(16,14,24,.82)'; rr(c, -400, -82, 800, 164, 20); c.fill(); c.strokeStyle = GOLD; c.lineWidth = 4; c.stroke(); JD.counter(c, -20, 0, 104, v, '$'); c.font = '104px Anton'; const tw = c.measureText(JD.fmt(v, '$')).width; if (lt > tDo + .2) txt(c, '+', -20 + tw / 2 + 34, -6, 100, GOLD, 'center', 'Anton'); c.restore(); },
+        (c, lt) => tag(c, 600, 290, 'THEIR EXPERTS: $270M+', lt, tTw, 'blue', 1.45, tIf - .15), receipt(S, tIf, tBi), (c, lt) => card(c, 'HIS BILL?', lt, { at: tBi - .25, x: 1360, y: 150, px: 52, rot: 3, bg: '#e2342e', color: '#fff', until: 99 }), vig];
       S.D.sfx = [[tFo, 'tick', .3], [tFo + .3, 'tick', .3], [tFo + .6, 'tick', .3], [tHo, 'chime', .25], [tHo + .2, 'pop', .2], [tSu - .3, 'whoosh', .3], [tRa - .25, 'whoosh_soft', .3], [tBu, 'thud', .55], [tBu + .03, 'hit', .3], [tRa, 'pop', .2],
         [tAn - .5, 'footsteps', .3], [tEx, 'thud', .6], [tEx + .02, 'paper', .4], [tTw - .3, 'riser', .25], [tDo, 'coins', .35], [tDo + .2, 'stamp', .35], [tWi, 'pop', .15], [tIf - .15, 'whoosh', .3], [tIf + .1, 'paper', .35], [tLs, 'tension', .25], [tBi - .25, 'stamp', .45], [tBi, 'thud', .35]]; } },
 

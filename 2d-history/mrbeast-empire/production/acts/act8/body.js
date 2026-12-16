@@ -3,6 +3,7 @@
 // fair play (Feastables, biggest channel) + the crack; who should win? Then endTitle(5) clean end card. All badges gavel mode.
 // Plates: courtroom (x2: bench / dark stage floor), studio (x2), skyline (sunset), title (end card).
 for (const n of ['skyline', 'courtroom', 'studio', 'title']) K.load(n, PL + n + '.jpg');
+K.load('courtroom2', PL + 'courtroom_v2.jpg'); // v3: clean courtroom plate; furniture = BE.judgeBench / lawTable / clerkDesk / courtSet
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 // word anchor with a fallback estimated from the word's place in the VO text
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
@@ -39,19 +40,20 @@ const scales = (c, x, y, s, tilt) => { c.save(); c.translate(x, y); c.scale(s, s
 
 window.SHOTS = [
   // 8.1 courtroom: the judge (small, side-on) at the bench; JAN 2026 'SETTLE IT' crossed out; laundry basket; scales: raw burger vs play-button; VERDICT: PENDING; the app still sells the burger
-  { plate: 'courtroom', cam: { z: [1.3, 1.45], x: [1280, 1240], y: [760, 740] }, bed: [['hum_loop', .07], ['crowd_loop', .02]], light: { dir: -1, key: 'rgba(255,220,180,.15)' },
+  { plate: 'courtroom2', cam: { z: [1.3, 1.45], x: [1280, 1240], y: [760, 740] }, bed: [['hum_loop', .07], ['crowd_loop', .02]], light: { dir: -1, key: 'rgba(255,220,180,.15)' },
     init: S => { const tSo = at(S, 'So'), tCo = at(S, 'courtroom.'), tJa = at(S, 'January'), tUr = at(S, 'urged'), tSet = at(S, 'settle'), tDi = at(S, 'dirty'), tDn = at(S, "didn't."), tTh = at(S, "There's"), tJu = at(S, 'jury'), tAl = at(S, 'alone'), tBr = at(S, 'broke'), tRa = at(S, 'raw'), tHu = at(S, 'hurt'), tEa = at(S, 'Earth.'), tAn = at(S, 'yes', -.35), tOr = at(S, 'order'), tTo = at(S, 'today.'), SY = 760, s = 1.1;
       S.D.cam = cuts(S, [[0, { z: [1.3, 1.45], x: [1280, 1220], y: [760, 740] }], [tTh - .1, { z: [1.9, 2.05], x: [1400, 1450], y: [600, 590] }], [tAn - .1, { z: [1.4, 1.55], x: [1500, 1440], y: [740, 720] }]]);
       const gv = lt => { const h = [tUr, tDn, tEa].map(t => Math.max(0, 1 - Math.abs(lt - t) / .25)); return Math.max(...h); };
       S.D.figs = [{ x: 1280, y: SY, s, ...BE.JUDGE(), pose: 'sit', facing: -1, mood: 'neutral', talk: [tUr, tDi + .6], anim: (o, lt) => { o.lean = 4 + Math.sin(lt * 1.1) * 2; o.arms = () => ({ shR: 60 + 50 * gv(lt), elR: -60 - 40 * gv(lt), handR: 'fist', shL: 20, elL: -60 }); if (lt > tDn - .2) o.mood = 'angry'; if (lt > tTh) o.mood = 'neutral'; } }];
-      S.D.live = [(c, lt) => { tint(c, 'rgba(20,12,6,.12)'); TW.glow(c, 1280, 300, 500, '255,230,180', .12 + .03 * Math.sin(lt)); dust(c, lt, 26, '255,230,190', 300, 2000, 200, 800);
+      const set = { bench: false, clerk: { x: 1980, y: 1000, s: .85 }, tables: [{ x: 700, y: 960, s: .9, label: 'DEFENCE', items: ['mic', 'jug'], at: { mic: -.4, jug: .3 }, chairs: [-130, 130] }] };
+      S.D.live = [(c, lt, u) => { BE.judgeChair(c, 1290, 905 - 33, 1.1); BE.courtSet(c, lt, u, S, set); }, (c, lt) => { tint(c, 'rgba(20,12,6,.06)'); TW.glow(c, 1280, 300, 500, '255,230,180', .12 + .03 * Math.sin(lt)); dust(c, lt, 26, '255,230,190', 300, 2000, 200, 800);
           // dirty laundry basket on the defence table
           const lu = E.back(K.seg(lt, tDi - .3, tDi + .1)); if (lu > 0) { c.save(); c.translate(700, 842); c.scale(lu, lu); c.fillStyle = '#c8b080'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(-90, -110); c.lineTo(90, -110); c.lineTo(70, 0); c.lineTo(-70, 0); c.closePath(); c.fill(); c.stroke(); for (const [x, col] of [[-50, '#6a8ad0'], [0, '#d86a6a'], [44, '#8ac06a']]) { c.fillStyle = col; c.beginPath(); c.ellipse(x, -112, 40, 22, x * .01, 0, 7); c.fill(); c.stroke(); }
             c.strokeStyle = 'rgba(120,160,60,.8)'; c.lineWidth = 4; for (let k = 0; k < 3; k++) { c.beginPath(); for (let i = 0; i < 12; i++) { const yy = -140 - i * 10, xx = -40 + k * 40 + Math.sin(lt * 4 + i * .7 + k) * 10; i ? c.lineTo(xx, yy) : c.moveTo(xx, yy); } c.stroke(); } c.restore(); } }];
-      S.D.front = [(c, lt) => { c.save(); c.fillStyle = '#5a3a22'; c.strokeStyle = INK; c.lineWidth = 6; c.fillRect(840, 642, 880, 260); c.strokeRect(840, 642, 880, 260); c.fillStyle = '#6a4a2a'; for (let k = 0; k < 4; k++) { c.fillRect(870 + k * 215, 680, 180, 190); c.strokeRect(870 + k * 215, 680, 180, 190); } c.fillStyle = '#7a5230'; c.fillRect(820, 622, 920, 24); c.strokeRect(820, 622, 920, 24); c.restore();
+      S.D.front = [(c, lt) => { BE.judgeBench(c, 1280, 905, 1.1, { items: false });
           // gavel on its block
           c.save(); c.fillStyle = '#3a2210'; c.fillRect(1070, 610, 70, 12); c.translate(1100, 600); c.rotate(-.3 - .6 * gv(lt)); c.fillStyle = '#7a4a22'; c.strokeStyle = INK; c.lineWidth = 3; c.fillRect(-4, -4, 70, 8); c.strokeRect(-4, -4, 70, 8); rr(c, 60, -18, 22, 36, 4); c.fill(); c.stroke(); c.restore();
-          if (lt > tTh - .3) { const tl = Math.sin(lt * 2.2) * .12 + .22 * K.seg(lt, tHu - .3, tHu + .6) * Math.cos(lt * 1.3); const P = scales(c, 1560, 622, .95, tl); BE.burger(c, P[0][0], P[0][1] - 4, 1.8, 1); playBtn(c, P[1][0], P[1][1] - 34, 1.2); } }];
+          if (lt > tTh - .3) { const tl = Math.sin(lt * 2.2) * .12 + .22 * K.seg(lt, tHu - .3, tHu + .6) * Math.cos(lt * 1.3); const P = scales(c, 1660, 624, .95, tl); BE.burger(c, P[0][0], P[0][1] - 4, 1.8, 1); playBtn(c, P[1][0], P[1][1] - 34, 1.2); } }];
       S.D.over = [(c, lt) => BE.badge(c, lt, { mode: 'gavel' }), (c, lt) => { if (lt < tTh - .1) dateTag(c, 'JAN 2026', 230, 120, lt, tJa, 44); },
         (c, lt) => { if (lt > tTh - .1) return; card(c, "JUDGE: 'SETTLE IT'", lt, { at: tSet - .2, x: 560, y: 260, px: 44, rot: -3, bg: '#fff', until: 99 }); const u = K.seg(lt, tDn - .1, tDn + .25); if (u > 0) { c.save(); c.strokeStyle = '#d8262e'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(380, 230); c.lineTo(380 + 360 * u, 230 + 60 * u); c.stroke(); c.restore(); } card(c, 'THEY DIDN\'T.', lt, { at: tDn, x: 560, y: 370, px: 44, rot: 2, bg: '#e2342e', color: '#fff', until: 99 }); },
         (c, lt) => { if (lt > tTh - .1 && lt < tAn - .1) { card(c, 'NO JURY: SHE ALONE DECIDES', lt, { at: tJu - .2, x: 480, y: 130, px: 38, rot: -2, bg: GOLD, until: 99 }); card(c, 'WHO BROKE THE DEAL?', lt, { at: tBr - .2, x: 480, y: 240, px: 36, rot: 2, bg: '#fff', until: 99 }); if (lt > tEa - .4) LJ.stamp(c, 1000, 800, .9, 'VERDICT: PENDING', '#c8262e', K.seg(lt, tEa - .4, tEa)); } },
@@ -62,7 +64,7 @@ window.SHOTS = [
 
   // 8.2 courtroom floor, dark stage light (blue spot on Jimmy, red spot on Earl): WHAT'S AT STAKE? split panels IF JIMMY WINS / IF THE COMPANY WINS ($270M+ THEIR EXPERTS),
   // big scales between them tip each way; OUR READ: a clothes hanger drops on the company's pan; 'I'M NOT AWARE OF ANY' quote card + a paper slip lands too; both walk in, scales level: OUR READ: SETTLEMENT?
-  { plate: 'courtroom', bed: [['hum_loop', .06], ['tension', .03]], light: { dir: 1, key: 'rgba(200,210,255,.12)' },
+  { plate: 'courtroom2', bed: [['hum_loop', .06], ['tension', .03]], light: { dir: 1, key: 'rgba(200,210,255,.12)' },
     init: S => { const tSt = at(S, 'stake'), tIf = at(S, 'If'), tJw = at(S, 'Jimmy'), tDe = at(S, 'deal'), tFa = at(S, 'face'), tBa = at(S, 'bags'), tRo = at(S, 'royalties'), tIc = at(S, 'If the', -.05), tCo = at(S, 'company'), tEx = at(S, "experts'"), tTw = at(S, 'two'), tDo = at(S, 'dollars'),
         tOu = at(S, 'Our'), tHa = at(S, 'hanger'), tHu = at(S, 'hurts'), tBu = at(S, 'But'), tWo = at(S, 'words'), tAw = at(S, 'aware'), tDa = at(S, 'damages'), tLi = at(S, 'likeliest'), tJa = at(S, 'January'), tSe = at(S, 'settlement'), tMu = at(S, 'much'), tXp = at(S, 'expensive'),
         FL = 1335, s = 1.15, JX = 560, EX = 2000, SX = 1280, SS = 1.6, PANEL = tOu - .15;
@@ -83,7 +85,8 @@ window.SHOTS = [
             if (lt >= tIc && lt < tOu) { o.pose = lt < tDo + .6 ? 'present' : 'stand'; o.mood = 'smug'; }
             if (lt >= tOu && lt < tLi) o.mood = 'smug';
             if (lt >= tLi + 1.7) { o.mood = 'neutral'; o.pose = lt > tSe - .2 ? 'shrug' : 'stand'; } } }];
-      S.D.live = [(c, lt) => { tint(c, 'rgba(6,6,22,.5)'); for (const [x, col, on] of [[JX, '90,150,255', 1], [EX, '255,90,90', 1]]) { c.save(); c.globalCompositeOperation = 'lighter'; c.fillStyle = `rgba(${col},${.09 + .02 * Math.sin(lt * 2 + x)})`; c.beginPath(); c.moveTo(x - 50, 200); c.lineTo(x + 50, 200); c.lineTo(x + 240, FL + 20); c.lineTo(x - 240, FL + 20); c.closePath(); c.fill(); c.restore(); TW.glow(c, x, FL - 10, 260, col, .3); }
+      const set = { bench: { x: 1280, y: 960, s: .85, judge: false }, tables: [{ x: 420, y: 1090, s: 1, label: 'COUNSEL', chairs: [-110, 110] }, { x: 2140, y: 1090, s: 1, label: 'COUNSEL', chairs: [-110, 110] }] };
+      S.D.live = [(c, lt, u) => BE.courtSet(c, lt, u, S, set), (c, lt) => { tint(c, 'rgba(6,6,22,.42)'); for (const [x, col, on] of [[JX, '90,150,255', 1], [EX, '255,90,90', 1]]) { c.save(); c.globalCompositeOperation = 'lighter'; c.fillStyle = `rgba(${col},${.09 + .02 * Math.sin(lt * 2 + x)})`; c.beginPath(); c.moveTo(x - 50, 200); c.lineTo(x + 50, 200); c.lineTo(x + 240, FL + 20); c.lineTo(x - 240, FL + 20); c.closePath(); c.fill(); c.restore(); TW.glow(c, x, FL - 10, 260, col, .3); }
           TW.glow(c, SX, FL - 300, 420, '255,220,150', .14 + .04 * Math.sin(lt * 1.5) + .2 * K.seg(lt, tSe - .3, tSe + .5)); dust(c, lt, 26, '220,220,255', 300, 1960, 300, 900); }];
       // scales + pan contents (left: raw burger = his case; right: money bag = theirs; then the hanger and his words land on the company's side)
       const moneyBag = (c, x, y, sc) => { c.save(); c.translate(x, y); c.scale(sc, sc); c.fillStyle = '#c8b07a'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(-34, 0); c.quadraticCurveTo(-46, -50, -14, -66); c.lineTo(14, -66); c.quadraticCurveTo(46, -50, 34, 0); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#8a6a3a'; c.fillRect(-16, -74, 32, 10); txt(c, '$', 0, -30, 40, '#2a5a2a', 'center', 'Anton'); c.restore(); };

@@ -2,6 +2,7 @@
 // calls it 'a huge nuke'; his lawsuit: more than half the locations under 2 stars (HIS CLAIM); fans blame him, not the kitchen.
 // Plates: living_room, chart -> courtroom, us_map -> press_room.
 for (const n of ['living_room', 'chart', 'courtroom', 'us_map', 'press_room']) K.load(n, PL + n + '.jpg');
+K.load('courtroom2', PL + 'courtroom_v2.jpg'); // v2: clean courtroom plate; furniture drawn with BE.courtSet (same layout as act 0)
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 // word anchor with a fallback estimated from the word's place in the VO text
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
@@ -70,10 +71,11 @@ window.SHOTS = [
       S.D.sfx = [[tOp - .2, 'creak', .3], [tOp + .2, 'pop', .2], [tRaw, 'paper', .3], [tRaw + .05, 'hit', .2], [tSo, 'paper', .3], [tCo, 'paper', .3], [tOne - .2, 'whoosh_soft', .3], [tFi, 'camera_shutter', .35], [tFi + .1, 'tick', .2], [tBro, 'pop', .25], [tIs - .2, 'whoosh', .2], [tIs, 'stamp', .45], [tIs + .05, 'thud', .3]]; } },
 
   // 2.1 the raw chicken photo (2021) on a phone; shares multiply into a mushroom cloud of phones; courtroom: 'A HUGE NUKE' (IN COURT)
-  { draw: (c, lt, u, S) => K.plate(c, lt < S.D.tCut ? 'chart' : 'courtroom', S.D.cam, u), bed: [['hum_loop', .05], ['tension', .03]], light: { dir: 1, key: 'rgba(170,200,255,.16)' },
+  { draw: (c, lt, u, S) => K.plate(c, lt < S.D.tCut ? 'chart' : 'courtroom2', S.D.cam, u), bed: [['hum_loop', .05], ['tension', .03]], light: { dir: 1, key: 'rgba(170,200,255,.16)' },
     init: S => { const tTw = at(S, 'twenty-one'), tPh = at(S, 'photo'), tCh = at(S, 'chicken'), tVi = at(S, 'viral.'), tCt = at(S, 'court'), tJi = at(S, 'Jimmy'), tHu = at(S, 'huge'), tNu = at(S, 'nuke'), tBr = at(S, 'brand.'), tCut = S.D.tCut = tCt - .45, tV0 = Math.min(tVi - .3, tCh + .6);
       S.D.cam = MC(S, [[0, 1.0, 1.15, 1250, 1320, 720, 700], [tCut, 2.3, 2.45, 1560, 1500, 1010, 1000]], shakeAt([tNu], .5, 16));
-      S.D.live = [(c, lt) => { if (lt < tCut) { dust(c, lt, 30, '160,200,255', 200, 2200, 200, 1000); return; } tint(c, '10,20,50', .18); TW.glow(c, 1300, 700, 700, '170,200,255', .12); dust(c, lt, 24, '200,220,255', 900, 1300, 500, 800); }];
+      const set = { bench: { x: 1280, y: 960, s: .85 }, clerk: { x: 760, y: 1000, s: .85 } };
+      S.D.live = [(c, lt, u) => { if (lt >= tCut) BE.courtSet(c, lt, u, S, set); }, (c, lt) => { if (lt < tCut) { dust(c, lt, 30, '160,200,255', 200, 2200, 200, 1000); return; } tint(c, '10,20,50', .1); TW.glow(c, 1300, 700, 700, '170,200,255', .12); dust(c, lt, 24, '200,220,255', 900, 1300, 500, 800); }];
       S.D.figs = [];
       const jim = { x: JX, y: JY, s: JS, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'worried', talk: [tJi, tBr + .3], anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 2; if (lt > tHu - .2) { o.arms = () => ({ shL: -40, elL: -100, handL: 'open', shR: 50, elR: -100, handR: 'open' }); o.mood = 'shocked'; } if (lt > tBr) o.mood = 'sad'; } };
       S.D.front = [FIG(jim, tCut), (c, lt) => { if (lt >= tCut) BE.witnessBox(c, JX, JY, JS); }];

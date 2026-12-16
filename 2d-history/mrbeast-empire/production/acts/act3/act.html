@@ -16,6 +16,8 @@ const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.sho
 // the countersuit ($100M -> $270M+), appeals court throws out 3 claims (May 2025), the x10 argument + "I'm not aware of any".
 // Plates: creator_room, boardroom (+ courtroom cut-in), law_office, courtroom x3 (different areas / zoom / light).
 for (const n of ['creator_room', 'boardroom', 'law_office', 'courtroom']) K.load(n, PL + n + '.jpg');
+K.load('courtroom2', PL + 'courtroom_v2.jpg'); // v2: clean courtroom plate; the furniture is BE.courtSet (bench + judge back centre, counsel table left)
+const SET3 = (o = {}) => Object.assign({ bench: { x: 1280, y: 960, s: .85 }, tables: [{ x: 400, y: 1100, s: 1, label: 'COUNSEL', chairs: [110], seat: [{ dx: -110, who: BE.LAWYER(3), facing: 1 }] }] }, o);
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
 const ease = (lt, t0, a, b, d = .8) => a + (b - a) * E.io(K.seg(lt, t0, t0 + d));
@@ -77,7 +79,7 @@ window.SHOTS = [
       beats(S, [[0, { z: [1.55, 1.7], x: [1300, 1380], y: [960, 970] }], [tCl - .3, { z: [1.8, 1.95], x: [1300, 1360], y: [960, 970] }], [tCt - .05, { z: [1.7, 1.86], x: [1330, 1400], y: [990, 1000] }]]);
       const bump = lt => Math.max(0, Math.exp(-(lt - bang) * 7) * Math.sin(Math.max(0, lt - bang) * 30)) * (lt > bang ? 1 : 0);
       S.D.live = [(c, lt) => { TW.glow(c, 620, 340, 160, '255,250,220', .25); dust(c, lt, 18, '200,210,255', 500, 1600, 300, 700); if (lt < tCt) officeChair(c, 1760, FL - 50 - 47.6 * s, FL, -1); },
-        swapPlate('courtroom', tCt), (c, lt) => { if (lt >= tCt) { TW.glow(c, 1450, 880, 500, '255,220,170', .18); dust(c, lt, 20, '255,230,200', 900, 1200, 500, 600); } }];
+        swapPlate('courtroom2', tCt), (() => { const set = SET3({ clerk: { x: 760, y: 1000, s: .85 } }); return (c, lt, u) => { if (lt >= tCt) BE.courtSet(c, lt, u, S, set); }; })(), (c, lt) => { if (lt >= tCt) { TW.glow(c, 1450, 880, 500, '255,220,170', .18); dust(c, lt, 20, '255,230,200', 900, 1200, 500, 600); } }];
       let showH = false;
       S.D.figs = [{ x: 900, y: FL, s, ...BE.JIMMY(), pose: 'stand', facing: 1, mood: 'angry', anim: (o, lt) => { hideOut(o, lt, 0, tCt); showH = lt > tCl - .7; o.lean = Math.sin(lt * 1.5) * 2;
           if (lt > tCl - .6 && lt < bang) o.arms = () => ({ shR: 150, elR: -30, shL: 10, elL: -20 }); else if (lt >= bang) { o.arms = () => ({ shR: 55, elR: -15, shL: 10, elL: -20 }); o.lean = 8; } },
@@ -116,12 +118,12 @@ window.SHOTS = [
 
   // 3.03 courtroom (wide): their lawyer slams a thick folder stack; the burger pie (Jimmy's slice grabs bigger, snaps back);
   // the burger goes in the bin; countersuit counter $100M (THEIR CLAIM) -> $270M+ (THEIR EXPERTS' ESTIMATE)
-  { plate: 'courtroom', cam: { z: [1.3, 1.44], x: [1250, 1330], y: [950, 960] }, bed: [['crowd_loop', .04], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(200,220,255,.14)' },
+  { plate: 'courtroom2', cam: { z: [1.3, 1.44], x: [1250, 1330], y: [950, 960] }, bed: [['crowd_loop', .04], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(200,220,255,.14)' },
     init: S => { const tHi = at(S, 'hit'), tSt = at(S, 'story'), tBi = at(S, 'bigger'), tDi = at(S, "didn't"), tTr = at(S, 'trashed'), tFo = at(S, 'force'), tCo = at(S, 'countersuit'), tHu = at(S, 'hundred'), tTri = at(S, 'trial'), tSe = at(S, 'seventy'), FL = 1330;
       beats(S, [[0, { z: [1.3, 1.45], x: [1180, 1260], y: [950, 960] }], [tSt - .1, { z: [1.7, 1.86], x: [1760, 1820], y: [980, 970] }], [tCo - .1, { z: [1.42, 1.58], x: [880, 960], y: [950, 960] }]]);
       const ang = lt => (60 + 80 * E.out(K.seg(lt, tBi - .1, tBi + .5)) - 80 * E.back(K.seg(lt, tDi, tDi + .4))) * Math.PI / 180;
-      const fall = lt => K.seg(lt, tTr, tTr + .6);
-      S.D.live = [(c, lt) => { TW.glow(c, 1280, 380, 500, '255,240,210', .12); dust(c, lt, 24, '230,220,200', 300, 2000, 300, 800); BE.evidence(c, 1050, FL, 1.2);
+      const fall = lt => K.seg(lt, tTr, tTr + .6), set = SET3();
+      S.D.live = [(c, lt, u) => BE.courtSet(c, lt, u, S, set), (c, lt) => { TW.glow(c, 1280, 380, 500, '255,240,210', .12); dust(c, lt, 24, '230,220,200', 300, 2000, 300, 800); BE.evidence(c, 1050, FL, 1.2);
           // easel board with the burger pie
           c.save(); c.strokeStyle = INK; c.lineWidth = 6; c.fillStyle = '#5a3a24'; c.fillRect(1410, 1060, 18, FL - 1060); c.strokeRect(1410, 1060, 18, FL - 1060); c.fillRect(1672, 1060, 18, FL - 1060); c.strokeRect(1672, 1060, 18, FL - 1060);
           c.fillStyle = '#fbf8ee'; rr(c, 1370, 780, 360, 300, 10); c.fill(); c.stroke(); txt(c, 'THE SPLIT', 1550, 812, 28, INK, 'center', 'Anton'); burgerPie(c, 1550, 945, 105, ang(lt), K.seg(lt, tBi - .1, tBi + .3) * (1 - K.seg(lt, tDi, tDi + .3)), lt);
@@ -131,21 +133,21 @@ window.SHOTS = [
           if (lt > tTr - .3) { const u = fall(lt), x = 1650 + 265 * u, y = 1060 - 160 * Math.sin(u * Math.PI) + (FL - 170 - 1060) * u * u; if (u < 1) BE.burger(c, x, y, 1.8, 1); }
           if (lt > tFo - .2) { const a = TW.pop(lt, tFo - .2); c.save(); c.translate(1915, 760); c.scale(a * .8, a * .8); c.fillStyle = '#2a9a4a'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -90, -36, 180, 72, 10); c.fill(); c.stroke(); txt(c, 'EXIT ➜', 0, 3, 40, '#fff', 'center', 'Anton'); c.restore(); } }];
       S.D.figs = [{ x: 780, y: FL, s: 1.3, ...BE.LAWYER(0), pose: 'stand', facing: 1, mood: 'angry', walk: { x0: 300, x1: 780, t0: 0, dur: 1.2 }, talk: [99, 99], anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; if (lt > tHi - .3 && lt < tHi + .5) o.arms = () => ({ shR: 80, elR: -20, shL: 75, elL: -25 }); if (lt > tCo) { o.pose = 'point'; o.mood = 'smug'; } } },
-        { x: 2150, y: 1290, s: 1.2, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'worried', talk: [99, 99], anim: (o, lt) => { o.lean = 3 + Math.sin(lt * 1.2) * 2; if (lt > tBi && lt < tDi) o.mood = 'smug'; if (lt > tTr) o.mood = 'angry'; } }];
-      S.D.front = [(c, lt) => { PR.folders(c, 1050, FL - 150 * 1.2, 2.2, 9, tHi, lt); BE.witnessBox(c, 2150, 1290, 1.2); }];
+        { x: 2250, y: 1290, s: 1.2, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'worried', talk: [99, 99], anim: (o, lt) => { o.lean = 3 + Math.sin(lt * 1.2) * 2; if (lt > tBi && lt < tDi) o.mood = 'smug'; if (lt > tTr) o.mood = 'angry'; } }];
+      S.D.front = [(c, lt) => { PR.folders(c, 1050, FL - 150 * 1.2, 2.2, 9, tHi, lt); BE.witnessBox(c, 2250, 1290, 1.2); }];
       S.D.over = [badge(), (c, lt) => tagAt(c, 420, 150, 'THEIR CLAIM', lt, tHi + .2, 'amber', tSt), (c, lt) => card(c, 'THEY HIT BACK', lt, { at: tHi - .2, x: 460, y: 240, px: 48, rot: -2, bg: '#e2342e', color: '#fff', until: tSt }),
         (c, lt) => tagAt(c, 420, 150, 'THEIR STORY', lt, tSt, 'amber', tCo), (c, lt) => card(c, 'A BIGGER SLICE?', lt, { at: tBi - .1, x: 420, y: 250, px: 44, rot: 2, bg: GOLD, until: tTr }), (c, lt) => card(c, 'TRASHED THE FOOD TO GET OUT', lt, { at: tTr, x: 520, y: 250, px: 38, rot: -2, bg: GOLD, until: tCo }),
-        (c, lt) => { if (lt < tCo - .1) return; const a = E.out(K.seg(lt, tCo - .1, tCo + .3)); c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(10,8,6,.72)'; rr(c, 560, 90, 800, 150, 20); c.fill(); c.strokeStyle = '#f2c14a'; c.lineWidth = 4; c.stroke();
-          const v = 1e8 * E.out(K.seg(lt, tHu - .2, tHu + 1)) + 1.7e8 * E.io(K.seg(lt, tSe - .4, tSe + .8)); JD.counter(c, 960, 165, 96, Math.round(v / 1e6) * 1e6, '$'); if (lt > tSe + .8) txt(c, '+', 1330, 160, 80, '#f2c14a', 'center', 'Anton'); c.restore(); },
-        (c, lt) => tagAt(c, 960, 285, 'THEIR CLAIM', lt, tHu, 'amber', tTri), (c, lt) => tagAt(c, 960, 285, "THEIR EXPERTS' ESTIMATE", lt, tTri + .2, 'blue')];
+        (c, lt) => { if (lt < tCo - .1) return; const a = E.out(K.seg(lt, tCo - .1, tCo + .3)); c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(10,8,6,.72)'; rr(c, 360, 90, 800, 150, 20); c.fill(); c.strokeStyle = '#f2c14a'; c.lineWidth = 4; c.stroke();
+          const v = 1e8 * E.out(K.seg(lt, tHu - .2, tHu + 1)) + 1.7e8 * E.io(K.seg(lt, tSe - .4, tSe + .8)); JD.counter(c, 760, 165, 96, Math.round(v / 1e6) * 1e6, '$'); if (lt > tSe + .8) txt(c, '+', 1130, 160, 80, '#f2c14a', 'center', 'Anton'); c.restore(); },
+        (c, lt) => tagAt(c, 760, 285, 'THEIR CLAIM', lt, tHu, 'amber', tTri), (c, lt) => tagAt(c, 760, 285, "THEIR EXPERTS' ESTIMATE", lt, tTri + .2, 'blue')];
       S.D.sfx = [[.1, 'footsteps', .3], [tHi, 'thud', .45], [tHi + .2, 'paper', .3], [tSt - .1, 'whoosh', .25], [tBi, 'pop', .3], [tDi, 'hit', .3], [tTr, 'whoosh_soft', .25], [tTr + .6, 'thud', .35], [tFo, 'pop', .25], [tCo - .1, 'whoosh', .3], [tHu, 'coins', .3], [tHu + .2, 'tick', .2], [tSe - .3, 'riser', .2], [tSe + .3, 'coins_cascade', .3], [tSe + .8, 'stamp', .3]]; } },
 
   // 3.04 courtroom (left, warm): six claim folders; appeals stamps DISMISSED on three; the other three hop on to the witness box
-  { plate: 'courtroom', cam: { z: [1.5, 1.64], x: [820, 900], y: [1000, 990] }, bed: [['hum_loop', .06], ['tension', .03]], light: { dir: 1, key: 'rgba(255,210,150,.18)' },
+  { plate: 'courtroom2', cam: { z: [1.5, 1.64], x: [820, 900], y: [1000, 990] }, bed: [['hum_loop', .06], ['tension', .03]], light: { dir: 1, key: 'rgba(255,210,150,.18)' },
     init: S => { const tMa = at(S, 'May'), tAp = at(S, 'appeals'), tTh = at(S, 'three'), tBu = at(S, 'But'), tMai = at(S, 'main'), tWi = at(S, 'witness'), FL = 1330, ST = [tTh, tTh + .4, tTh + .8];
       beats(S, [[0, { z: [1.5, 1.66], x: [820, 900], y: [1090, 1080] }], [tBu - .1, { z: [1.4, 1.56], x: [1250, 1500], y: [980, 990] }]]);
-      const X0 = [420, 580, 740, 900, 1060, 1220];
-      S.D.live = [(c, lt) => { TW.glow(c, 900, 500, 700, '255,200,140', .16 + .03 * Math.sin(lt * 1.5)); dust(c, lt, 26, '255,220,180', 200, 2000, 300, 800); }];
+      const X0 = [420, 580, 740, 900, 1060, 1220], set = SET3({ clerk: { x: 760, y: 1000, s: .85 } });
+      S.D.live = [(c, lt, u) => BE.courtSet(c, lt, u, S, set), (c, lt) => { TW.glow(c, 900, 500, 700, '255,200,140', .16 + .03 * Math.sin(lt * 1.5)); dust(c, lt, 26, '255,220,180', 200, 2000, 300, 800); }];
       S.D.figs = [{ x: 1900, y: 1290, s: 1.25, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'neutral', talk: [99, 99], anim: (o, lt) => { o.lean = 3 + Math.sin(lt * 1.2) * 2; if (lt > tTh) o.mood = 'happy'; if (lt > tMai) o.mood = 'worried'; } }];
       S.D.front = [(c, lt) => { X0.forEach((x0, i) => { if (i < 3) { const st = ST[i], g = K.seg(lt, st + .3, st + 1); c.save(); c.translate(x0, FL); c.rotate(-g * .25 * (i % 2 ? -1 : 1)); c.globalAlpha = 1 - .5 * g; folder(c, 0, 0, 1.15, 'CLAIM', g > 0); c.restore();
             if (lt > st - .05) LJ.stamp(c, x0, FL - 80, .5, 'OUT', '#d8302a', K.clamp((lt - st) / .3)); }
@@ -156,11 +158,11 @@ window.SHOTS = [
       S.D.sfx = [[tMa, 'pop', .2], [tAp + .2, 'hit', .4], ...ST.map(t => [t + .05, 'stamp', .45]), [tBu, 'whoosh_soft', .2], [tBu + .2, 'footsteps', .3], [tMai, 'drum', .25], [tWi, 'thud', .25]]; } },
 
   // 3.05 courtroom (right, cool): play-button trophy grows x10; the lawyer points: where's the damage?; Jimmy: 'I'm not aware of any'
-  { plate: 'courtroom', cam: { z: [1.45, 1.6], x: [1150, 1230], y: [960, 970] }, bed: [['crowd_loop', .03], ['hum_loop', .06]], light: { dir: -1, key: 'rgba(180,210,255,.16)' },
+  { plate: 'courtroom2', cam: { z: [1.45, 1.6], x: [1150, 1230], y: [960, 970] }, bed: [['crowd_loop', .03], ['hum_loop', .06]], light: { dir: -1, key: 'rgba(180,210,255,.16)' },
     init: S => { const tSh = at(S, 'sharpest'), tGr = at(S, 'grew'), tTe = at(S, 'ten'), tWh = at(S, "where's"), tAs = at(S, 'Asked'), tDe = at(S, 'deals'), tNo = at(S, 'not'), FL = 1330;
       beats(S, [[0, { z: [1.45, 1.6], x: [1150, 1230], y: [960, 970] }], [tWh - .1, { z: [1.7, 1.86], x: [900, 980], y: [930, 940] }], [tAs - .1, { z: [1.75, 1.92], x: [1320, 1390], y: [1000, 1010] }]]);
-      const gro = lt => 1 + 3 * E.back(K.seg(lt, tTe - .1, tTe + .7));
-      S.D.live = [(c, lt) => { TW.glow(c, 1300, 700, 700, '170,200,255', .14 + .03 * Math.sin(lt * 2)); dust(c, lt, 24, '210,225,255', 300, 2000, 300, 800); BE.evidence(c, 1150, FL, 1.2);
+      const gro = lt => 1 + 3 * E.back(K.seg(lt, tTe - .1, tTe + .7)), set = SET3({ bench: { x: 1280, y: 960, s: .85, judge: false } }); // judge's chair empty here: the cards sit where her face would be
+      S.D.live = [(c, lt, u) => BE.courtSet(c, lt, u, S, set), (c, lt) => { TW.glow(c, 1300, 700, 700, '170,200,255', .14 + .03 * Math.sin(lt * 2)); dust(c, lt, 24, '210,225,255', 300, 2000, 300, 800); BE.evidence(c, 1150, FL, 1.2);
           const g = gro(lt); TW.glow(c, 1150, FL - 180 - 60 * g, 120 * g, '255,255,255', .18 * (g - 1) / 3); ytPlaque(c, 1150, FL - 180, .6 * g); }];
       S.D.figs = [{ x: 780, y: FL, s: 1.3, ...BE.LAWYER(0), pose: 'stand', facing: 1, mood: 'smug', talk: [99, 99], anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; if (lt > tSh && lt < tWh) o.pose = 'present'; if (lt >= tWh && lt < tAs) { o.pose = 'shrug'; } if (lt >= tAs) { o.pose = 'point'; o.mood = 'neutral'; } } },
         { x: 1750, y: 1290, s: 1.25, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'neutral', talk: [99, 99], anim: (o, lt) => { o.lean = 3 + Math.sin(lt * 1.2) * 2; if (lt > tDe) o.mood = 'worried'; if (lt > tNo) o.mood = 'neutral'; } }];
