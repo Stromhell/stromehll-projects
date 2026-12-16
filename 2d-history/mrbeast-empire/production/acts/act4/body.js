@@ -1,7 +1,7 @@
 // BE act 4 - Why his name matters: media business lost ~$80M in 2024 (Bloomberg report), Feastables ~$250M sales + profit,
-// the videos are the advert, the real product is his name; the corner badge flips from the gavel to the BEAST box, CRACK 1/4.
-// Plates: newsroom, factory, studio.
-for (const n of ['newsroom', 'factory', 'studio']) K.load(n, PL + n + '.jpg');
+// the videos are the advert, the real product is his name. The corner badge stays in gavel mode (v5 cut: no 4.02 crack shot).
+// Plates: newsroom, factory.
+for (const n of ['newsroom', 'factory']) K.load(n, PL + n + '.jpg');
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
 const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
 const ease = (lt, t0, a, b, d = .8) => a + (b - a) * E.io(K.seg(lt, t0, t0 + d));
@@ -65,15 +65,4 @@ window.SHOTS = [
         (c, lt) => card(c, 'THE VIDEOS = THE ADVERT', lt, { at: tVi, x: 1240, y: 220, px: 44, rot: 2, bg: GOLD, until: tRe - .1 }),
         (c, lt) => card(c, 'THE PRODUCT IS HIS NAME', lt, { at: tNa - .1, x: 560, y: 200, px: 48, rot: -2, bg: '#e2342e', color: '#fff', until: 99 })];
       S.D.sfx = [[tCh, 'hum_loop', .1], [tFe, 'whoosh', .3], [tTw, 'riser', .2], [tSa, 'coins_cascade', .35], [tPr, 'chime', .3], [tVi - .1, 'whoosh', .25], [tVi + .2, 'pop', .25], [tRe - .1, 'whoosh_soft', .25], [stampT, 'stamp', .5], [stampT + .1, 'swell', .2]]; } },
-
-  // 4.02 studio: a burger box with the BEAST type opens on a raw burger; the badge grows big, flips from the gavel to the box: CRACK 1/4
-  { plate: 'studio', cam: { z: [1.45, 1.6], x: [1000, 1080], y: [930, 940] }, bed: [['hum_loop', .06], ['tension', .04]], light: { dir: 1, key: 'rgba(255,190,160,.18)' },
-    init: S => { const tBu = at(S, 'burgers'), tOn = at(S, 'only'), tBo = at(S, 'box'), tNa = at(S, 'name'), tWr = at(S, 'wrong.'), tLe = at(S, "Let's"), tCo = at(S, 'count'), tCr = at(S, 'cracks.'), FL = 1330, DT = 928;
-      S.D.live = [(c, lt) => { TW.glow(c, 1100, 500, 700, '255,170,120', .14 + .03 * Math.sin(lt * 2)); dust(c, lt, 22, '255,220,200', 300, 1800, 300, 700); TW.glow(c, 1080, 820, 120, '120,200,255', .2 + .1 * Math.sin(lt * 8)); }];
-      S.D.figs = [{ x: 640, y: FL, s: 1.3, ...BE.JIMMY(), pose: 'stand', facing: 1, mood: 'neutral', talk: [99, 99], anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; if (lt > tBo - .2) { o.pose = 'point'; o.mood = 'worried'; } if (lt > tWr) { o.pose = 'shrug'; o.mood = 'sad'; } } }];
-      S.D.front = [(c, lt) => { BE.burgerBox(c, 1250, DT, 2.6, E.out(K.seg(lt, tBo - .2, tBo + .5)), K.seg(lt, tBo + .2, tNa + .6)); BE.burger(c, 1000, DT, 1.8, 0);
-          if (lt > tWr - .1) { const k = E.back(K.seg(lt, tWr - .1, tWr + .2)); c.save(); c.translate(1250, DT - 80); c.scale(k, k); c.strokeStyle = '#d8302a'; c.lineWidth = 16; c.beginPath(); c.moveTo(-90, -70); c.lineTo(90, 70); c.moveTo(90, -70); c.lineTo(-90, 70); c.stroke(); c.restore(); } }];
-      S.D.over = [(c, lt) => card(c, 'NOT THE ONLY TIME', lt, { at: tOn - .1, x: 560, y: 200, px: 46, rot: -2, bg: GOLD, until: tLe - .2 }), (c, lt) => card(c, 'SOMETHING WENT WRONG', lt, { at: tWr - .1, x: 1180, y: 330, px: 40, rot: 2, bg: '#e2342e', color: '#fff', until: tLe - .2 }),
-        (c, lt) => BE.badge(c, lt, { flipAt: tCo, cracks: 1, crackAt: tCr, dotted: true, big: E.io(K.seg(lt, tLe - .6, tLe + .1)) })];
-      S.D.sfx = [[tBu, 'pop', .2], [tBo - .2, 'creak', .3], [tBo + .3, 'pop', .2], [tWr - .1, 'hit', .35], [tLe - .5, 'whoosh', .3], [tCo, 'paper', .35], [tCr, 'stamp', .55], [tCr + .05, 'thud', .3]]; } },
 ];

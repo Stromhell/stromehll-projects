@@ -4,7 +4,7 @@
 import os, re, sys, json, shutil
 P = os.path.dirname(os.path.abspath(__file__)); V = P + '/voice'; os.makedirs(V + '/lines', exist_ok=True); os.makedirs(V + '/old', exist_ok=True)
 LINES = [l.strip() for l in open(V + '/' + os.environ.get('LF', 'lines_v4.txt')) if l.strip()]
-SAY = [(r'\bMrBeast\b', 'Mister Beast'), (r'\bPansino\b', 'Pan-see-no'), (r'\bFeastables\b', 'Feast-ables'), (r'\bRiyadh\b', 'Ree-yad'), (r'\bCoffeezilla\b', 'Coffee-zilla'), (r'\bKSI\b', 'K. S. I.')]
+SAY = [(r'\bMrBeast\b', 'Mister Beast'), (r'\bPansino\b', 'Pan-see-no'), (r'\bRiyadh\b', 'Ree-yad'), (r'\bCoffeezilla\b', 'Coffee-zilla'), (r'\bKSI\b', 'K. S. I.')]
 
 def say(t):
     for a, b in SAY: t = re.sub(a, b, t)

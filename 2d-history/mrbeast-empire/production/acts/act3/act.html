@@ -143,7 +143,7 @@ window.SHOTS = [
   // 3.04 courtroom (left, warm): six claim folders; appeals stamps DISMISSED on three; the other three hop on to the witness box
   { plate: 'courtroom', cam: { z: [1.5, 1.64], x: [820, 900], y: [1000, 990] }, bed: [['hum_loop', .06], ['tension', .03]], light: { dir: 1, key: 'rgba(255,210,150,.18)' },
     init: S => { const tMa = at(S, 'May'), tAp = at(S, 'appeals'), tTh = at(S, 'three'), tBu = at(S, 'But'), tMai = at(S, 'main'), tWi = at(S, 'witness'), FL = 1330, ST = [tTh, tTh + .4, tTh + .8];
-      beats(S, [[0, { z: [1.5, 1.66], x: [820, 900], y: [1000, 990] }], [tBu - .1, { z: [1.4, 1.56], x: [1250, 1500], y: [980, 990] }]]);
+      beats(S, [[0, { z: [1.5, 1.66], x: [820, 900], y: [1090, 1080] }], [tBu - .1, { z: [1.4, 1.56], x: [1250, 1500], y: [980, 990] }]]);
       const X0 = [420, 580, 740, 900, 1060, 1220];
       S.D.live = [(c, lt) => { TW.glow(c, 900, 500, 700, '255,200,140', .16 + .03 * Math.sin(lt * 1.5)); dust(c, lt, 26, '255,220,180', 200, 2000, 300, 800); }];
       S.D.figs = [{ x: 1900, y: 1290, s: 1.25, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'neutral', talk: [99, 99], anim: (o, lt) => { o.lean = 3 + Math.sin(lt * 1.2) * 2; if (lt > tTh) o.mood = 'happy'; if (lt > tMai) o.mood = 'worried'; } }];

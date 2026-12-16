@@ -1,1 +1,308 @@
-window.TIMING={"dur": 35.44, "shots": [{"i": 0, "start": 0, "end": 13.38, "vo_start": 0.6, "vo_end": 13.13, "text": "So why fight this hard over burgers? Follow the money. According to investor documents reported by Bloomberg, his media business lost about eighty million dollars in twenty twenty-four."}, {"i": 1, "start": 13.38, "end": 25.98, "vo_start": 13.68, "vo_end": 25.73, "text": "His chocolate, Feastables, did about two hundred and fifty million dollars in sales, and made a real profit. The videos are the advert. The real product is his name."}, {"i": 2, "start": 25.98, "end": 35.44, "vo_start": 26.28, "vo_end": 34.89, "text": "And the burgers weren't the only time something inside a box with his name went wrong. Let's count the other cracks."}], "words": [{"w": "So", "s": 0.6, "e": 0.87}, {"w": "why", "s": 0.92, "e": 1.23}, {"w": "fight", "s": 1.27, "e": 1.65}, {"w": "this", "s": 1.7, "e": 2.04}, {"w": "hard", "s": 2.09, "e": 2.43}, {"w": "over", "s": 2.48, "e": 2.82}, {"w": "burgers", "s": 2.87, "e": 3.35}, {"w": "Follow", "s": 3.4, "e": 3.81}, {"w": "the", "s": 3.86, "e": 4.17}, {"w": "money.", "s": 4.22, "e": 4.63}, {"w": "According", "s": 4.68, "e": 5.19}, {"w": "to", "s": 5.24, "e": 5.51}, {"w": "investor", "s": 5.56, "e": 6.04}, {"w": "documents", "s": 6.09, "e": 6.61}, {"w": "reported", "s": 6.66, "e": 7.14}, {"w": "by", "s": 7.19, "e": 7.46}, {"w": "Bloomberg", "s": 7.51, "e": 8.06}, {"w": "his", "s": 8.11, "e": 8.41}, {"w": "media", "s": 8.46, "e": 8.84}, {"w": "business", "s": 8.89, "e": 9.37}, {"w": "lost", "s": 9.42, "e": 9.76}, {"w": "about", "s": 9.81, "e": 10.18}, {"w": "eighty", "s": 10.23, "e": 10.64}, {"w": "million", "s": 10.69, "e": 11.14}, {"w": "dollars", "s": 11.19, "e": 11.63}, {"w": "in", "s": 11.68, "e": 11.95}, {"w": "twenty", "s": 12.0, "e": 12.41}, {"w": "twenty-four.", "s": 12.46, "e": 13.08}, {"w": "His", "s": 13.68, "e": 13.99}, {"w": "chocolate", "s": 14.04, "e": 14.59}, {"w": "Feastables", "s": 14.64, "e": 15.22}, {"w": "did", "s": 15.27, "e": 15.58}, {"w": "about", "s": 15.63, "e": 16.0}, {"w": "two", "s": 16.05, "e": 16.36}, {"w": "hundred", "s": 16.41, "e": 16.85}, {"w": "and", "s": 16.9, "e": 17.21}, {"w": "fifty", "s": 17.26, "e": 17.63}, {"w": "million", "s": 17.68, "e": 18.13}, {"w": "dollars", "s": 18.18, "e": 18.62}, {"w": "in", "s": 18.67, "e": 18.94}, {"w": "sales", "s": 18.99, "e": 19.4}, {"w": "and", "s": 19.45, "e": 19.76}, {"w": "made", "s": 19.81, "e": 20.15}, {"w": "a", "s": 20.2, "e": 20.43}, {"w": "real", "s": 20.48, "e": 20.82}, {"w": "profit.", "s": 20.87, "e": 21.32}, {"w": "The", "s": 21.37, "e": 21.67}, {"w": "videos", "s": 21.72, "e": 22.13}, {"w": "are", "s": 22.18, "e": 22.49}, {"w": "the", "s": 22.54, "e": 22.84}, {"w": "advert.", "s": 22.89, "e": 23.34}, {"w": "The", "s": 23.39, "e": 23.69}, {"w": "real", "s": 23.74, "e": 24.08}, {"w": "product", "s": 24.13, "e": 24.58}, {"w": "is", "s": 24.63, "e": 24.9}, {"w": "his", "s": 24.95, "e": 25.25}, {"w": "name.", "s": 25.3, "e": 25.68}, {"w": "And", "s": 26.28, "e": 26.58}, {"w": "the", "s": 26.63, "e": 26.94}, {"w": "burgers", "s": 26.99, "e": 27.43}, {"w": "weren't", "s": 27.48, "e": 27.93}, {"w": "the", "s": 27.98, "e": 28.28}, {"w": "only", "s": 28.33, "e": 28.67}, {"w": "time", "s": 28.72, "e": 29.06}, {"w": "something", "s": 29.11, "e": 29.63}, {"w": "inside", "s": 29.68, "e": 30.09}, {"w": "a", "s": 30.14, "e": 30.37}, {"w": "box", "s": 30.42, "e": 30.73}, {"w": "with", "s": 30.78, "e": 31.12}, {"w": "his", "s": 31.17, "e": 31.47}, {"w": "name", "s": 31.52, "e": 31.86}, {"w": "went", "s": 31.91, "e": 32.25}, {"w": "wrong.", "s": 32.3, "e": 32.71}, {"w": "Let's", "s": 32.76, "e": 33.14}, {"w": "count", "s": 33.19, "e": 33.56}, {"w": "the", "s": 33.61, "e": 33.92}, {"w": "other", "s": 33.97, "e": 34.34}, {"w": "cracks.", "s": 34.39, "e": 34.84}], "estimated": true}
+window.TIMING={
+"dur": 20.829,
+"shots": [
+{
+"i": 1,
+"start": 0.0,
+"vo_start": 0.6,
+"vo_end": 10.58,
+"text": "So why fight this hard over burgers? Follow the money. According to investor documents reported by Bloomberg, his media business lost about eighty million dollars in twenty twenty-four.",
+"end": 10.855
+},
+{
+"i": 2,
+"start": 10.855,
+"vo_start": 11.13,
+"vo_end": 19.879,
+"text": "His chocolate, Feastables, did about two hundred and fifty million dollars in sales, and made a real profit. The videos are the advert. The real product is his name.",
+"end": 20.829
+}
+],
+"words": [
+{
+"w": "So",
+"s": 0.6,
+"e": 0.722
+},
+{
+"w": "why",
+"s": 0.6,
+"e": 0.982
+},
+{
+"w": "fight",
+"s": 0.722,
+"e": 1.222
+},
+{
+"w": "this",
+"s": 0.982,
+"e": 1.402
+},
+{
+"w": "hard",
+"s": 1.222,
+"e": 1.642
+},
+{
+"w": "over",
+"s": 1.402,
+"e": 1.862
+},
+{
+"w": "burgers?",
+"s": 1.642,
+"e": 2.142
+},
+{
+"w": "Follow",
+"s": 1.862,
+"e": 3.262
+},
+{
+"w": "the",
+"s": 3.182,
+"e": 3.262
+},
+{
+"w": "money.",
+"s": 3.182,
+"e": 3.442
+},
+{
+"w": "According",
+"s": 3.262,
+"e": 4.642
+},
+{
+"w": "to",
+"s": 4.602,
+"e": 4.652
+},
+{
+"w": "investor",
+"s": 4.602,
+"e": 4.862
+},
+{
+"w": "documents",
+"s": 4.642,
+"e": 5.202
+},
+{
+"w": "reported",
+"s": 4.862,
+"e": 5.662
+},
+{
+"w": "by",
+"s": 5.202,
+"e": 5.662
+},
+{
+"w": "Bloomberg,",
+"s": 5.202,
+"e": 6.022
+},
+{
+"w": "his",
+"s": 5.662,
+"e": 6.302
+},
+{
+"w": "media",
+"s": 6.022,
+"e": 6.642
+},
+{
+"w": "business",
+"s": 6.302,
+"e": 7.262
+},
+{
+"w": "lost",
+"s": 7.162,
+"e": 7.582
+},
+{
+"w": "about",
+"s": 7.262,
+"e": 7.882
+},
+{
+"w": "eighty",
+"s": 7.582,
+"e": 7.882
+},
+{
+"w": "million",
+"s": 7.582,
+"e": 8.482
+},
+{
+"w": "dollars",
+"s": 8.162,
+"e": 8.882
+},
+{
+"w": "in",
+"s": 8.482,
+"e": 8.882
+},
+{
+"w": "twenty",
+"s": 8.482,
+"e": 9.102
+},
+{
+"w": "twenty-four.",
+"s": 8.882,
+"e": 10.282
+},
+{
+"w": "His",
+"s": 11.13,
+"e": 11.272
+},
+{
+"w": "chocolate,",
+"s": 11.13,
+"e": 11.612
+},
+{
+"w": "Feastables,",
+"s": 11.272,
+"e": 12.232
+},
+{
+"w": "did",
+"s": 11.752,
+"e": 12.772
+},
+{
+"w": "about",
+"s": 12.652,
+"e": 12.972
+},
+{
+"w": "two",
+"s": 12.772,
+"e": 12.972
+},
+{
+"w": "hundred",
+"s": 12.772,
+"e": 13.872
+},
+{
+"w": "and",
+"s": 13.572,
+"e": 13.872
+},
+{
+"w": "fifty",
+"s": 13.572,
+"e": 14.092
+},
+{
+"w": "million",
+"s": 13.872,
+"e": 14.332
+},
+{
+"w": "dollars",
+"s": 14.092,
+"e": 14.912
+},
+{
+"w": "in",
+"s": 14.532,
+"e": 14.912
+},
+{
+"w": "sales,",
+"s": 14.532,
+"e": 15.312
+},
+{
+"w": "and",
+"s": 15.132,
+"e": 15.472
+},
+{
+"w": "made",
+"s": 15.312,
+"e": 15.812
+},
+{
+"w": "a",
+"s": 15.472,
+"e": 15.812
+},
+{
+"w": "real",
+"s": 15.472,
+"e": 15.812
+},
+{
+"w": "profit.",
+"s": 15.472,
+"e": 16.952
+},
+{
+"w": "The",
+"s": 16.652,
+"e": 16.952
+},
+{
+"w": "videos",
+"s": 16.652,
+"e": 17.292
+},
+{
+"w": "are",
+"s": 17.192,
+"e": 17.592
+},
+{
+"w": "the",
+"s": 17.292,
+"e": 17.592
+},
+{
+"w": "advert.",
+"s": 17.292,
+"e": 18.552
+},
+{
+"w": "The",
+"s": 18.332,
+"e": 18.712
+},
+{
+"w": "real",
+"s": 18.552,
+"e": 18.992
+},
+{
+"w": "product",
+"s": 18.712,
+"e": 19.292
+},
+{
+"w": "is",
+"s": 18.992,
+"e": 19.472
+},
+{
+"w": "his",
+"s": 19.292,
+"e": 19.692
+},
+{
+"w": "name.",
+"s": 19.472,
+"e": 19.692
+}
+]
+}

@@ -1,4 +1,4 @@
-// BE act 0 - Cold open: under oath + the clothes hanger (flashback), 2 Dec 2026 / 4 hours / raw burger / $270M+, the kind man + one crack, TITLE.
+// BE act 0 - Cold open: under oath + the clothes hanger (flashback), 4 hours in the witness box / raw burger / their experts $270M+ = his bill?, the kind man + what if he loses, TITLE.
 // Plates: courtroom (x2 framings, 3 beats in shot 1), studio, title.
 for (const n of ['courtroom', 'studio', 'title']) K.load(n, PL + n + '.jpg');
 const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
@@ -44,6 +44,15 @@ const tv = (c, x, y, w, h, lt, flipT, front, back) => { const k = flipT == null 
   c.fillStyle = `rgba(255,255,255,${.04 + .03 * Math.sin(lt * 17)})`; for (let yy = -h / 2; yy < h / 2; yy += 7) c.fillRect(-w / 2, yy, w, 2); c.restore(); TW.glow(c, x + w / 2, y + h / 2, w * .75, '140,180,255', .14 + .04 * Math.sin(lt * 8)); };
 const idle = (c, w, h) => { txt(c, 'BEAST', 0, 0, 110, 'rgba(255,255,255,.85)', 'center', 'Anton'); };
 
+// HIS BILL? receipt slip that unrolls beside Jimmy (screen space, right of his face); needs tIf/tLs/tBi from shot 0.1
+const receipt = (S, tIf, tBi) => (c, lt) => { const a = E.out(K.seg(lt, tIf, tIf + .45)); if (a <= 0) return; const X = 1330, Y = 300, Wd = 420, Hf = 470, Hh = Hf * a; c.save(); c.translate(X, Y); c.rotate(.035);
+  c.fillStyle = 'rgba(0,0,0,.35)'; c.fillRect(10, 12, Wd, Hh); c.fillStyle = '#fbf8ee'; c.strokeStyle = INK; c.lineWidth = 4; c.beginPath(); c.moveTo(0, 0); c.lineTo(Wd, 0); c.lineTo(Wd, Hh); for (let k = 0; k <= 14; k++) c.lineTo(Wd - k * Wd / 14, Hh + (k % 2 ? 12 : 0)); c.closePath(); c.fill(); c.stroke();
+  c.save(); c.beginPath(); c.rect(0, 0, Wd, Hh); c.clip(); txt(c, 'THE BILL?', Wd / 2, 50, 46, INK, 'center', 'Anton'); c.fillStyle = INK; for (let k = 0; k < 18; k++) c.fillRect(24 + k * 21, 88, 12, 3);
+  [['RAW BURGERS', '???'], ['BROKEN DEAL', '???'], ['LEGAL FEES', '???']].forEach(([l, r], i) => { txt(c, l, 30, 130 + i * 46, 28, '#555', 'left', 'Oswald'); txt(c, r, Wd - 30, 130 + i * 46, 28, '#555', 'right', 'Oswald'); });
+  c.fillStyle = INK; c.fillRect(24, 266, Wd - 48, 4); txt(c, 'TOTAL', 30, 312, 34, INK, 'left', 'Anton');
+  const v = 270e6 * E.out(K.seg(lt, tIf + .3, tBi)); c.font = '58px Anton'; JD.counter(c, Wd / 2 - 12, 380, 58, v, '$'); if (lt > tBi) txt(c, '+', Wd / 2 - 12 + c.measureText(JD.fmt(v, '$')).width / 2 + 24, 376, 52, '#c8262e', 'center', 'Anton');
+  txt(c, "(THEIR EXPERTS' CLAIM)", Wd / 2, 440, 24, '#8a2a1a', 'center', 'Oswald'); c.restore(); c.restore(); };
+
 window.SHOTS = [
   // 0.0 courtroom: Jimmy under oath in the witness box (oath hand); flashback inset: he bangs a clothes hanger on a meeting table
   { plate: 'courtroom', bed: [['crowd_loop', .03], ['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,225,180,.16)' },
@@ -75,31 +84,31 @@ window.SHOTS = [
       S.D.sfx = [[tUn, 'tension', .2], [tOa, 'pop', .25], [tAd, 'paper', .3], [tAd + .3, 'pop', .2], [tB, 'whoosh', .35], [tB + .1, 'camera_shutter', .3], [tAn, 'breath', .25], [tBa - .3, 'whoosh_soft', .3],
         ...hits.flatMap(h => [[h, 'hit', .55], [h + .02, 'thud', .4], [h + .08, 'paper', .3]]), [tHa + .5, 'paper', .25]]; } },
 
-  // 0.1 courtroom: clock spins 4 HOURS (2 DEC 2026); a giant raw burger plops on the evidence table; the lawyer slams a folder; $270,000,000+
+  // 0.1 courtroom: clock spins 4 HOURS (small 2 DEC 2026 tag); a giant raw burger plops on the evidence table; the lawyer slams a folder; THEIR EXPERTS: $270M+; push in on Jimmy: HIS BILL? receipt
   { plate: 'courtroom', bed: [['crowd_loop', .04], ['hum_loop', .05], ['tension', .02]], light: { dir: 1, key: 'rgba(255,235,200,.16)' },
-    init: S => { const tDe = at(S, 'December'), tFo = at(S, 'four'), tHo = at(S, 'hours'), tSu = at(S, 'subject'), tRa = at(S, 'Raw'), tBu = at(S, 'burgers.'), tAn = at(S, 'And'), tEx = at(S, 'experts'), tTw = at(S, 'two'), tDo = at(S, 'dollars.'), EVX = 1120, EVY = 1340, EVS = 1.4, TOP = EVY - 150 * EVS;
-      S.D.cam = MC(S, [[0, 1.3, 1.45, 1250, 1320, 870, 900], [tSu - .3, 1.95, 2.12, 1160, 1220, 1040, 1060], [tAn - .2, 1.45, 1.6, 1100, 1180, 880, 900]], shakeAt([tBu, tEx], .35, 10));
+    init: S => { const tWi = at(S, 'witness'), tFo = at(S, 'four'), tHo = at(S, 'hours'), tSu = at(S, 'subject'), tRa = at(S, 'Burgers'), tBu = at(S, 'raw.'), tAn = at(S, 'other', -.25), tEx = at(S, 'experts'), tTw = at(S, 'two'), tDo = at(S, 'dollars.'), tIf = at(S, 'If'), tLs = at(S, 'loses'), tBi = at(S, 'bill.'), EVX = 1120, EVY = 1340, EVS = 1.4, TOP = EVY - 150 * EVS;
+      S.D.cam = MC(S, [[0, 1.3, 1.45, 1250, 1320, 870, 900], [tSu - .3, 1.95, 2.12, 1160, 1220, 1040, 1060], [tAn - .2, 1.45, 1.6, 1100, 1180, 880, 900], [tIf - .15, 1.85, 2.0, 1830, 1790, 1000, 1010]], shakeAt([tBu, tEx, tBi], .35, 10));
       const spin = lt => -1.1 + 4 * 6.283 * E.io(K.seg(lt, tFo - .1, tHo + .9));
       S.D.live = [(c, lt) => { tint(c, '20,14,30', .1); TW.glow(c, 880, 560, 150, '255,230,170', .25 + .05 * Math.sin(lt * 4)); clock(c, 880, 560, 56, spin(lt)); dust(c, lt, 30, '255,230,190', 400, 1800, 250, 900); BE.evidence(c, EVX, EVY, EVS); }];
       const burgerY = lt => { const k = K.seg(lt, tRa - .25, tBu); return TOP - 700 * (1 - E.inn(k)); };
-      S.D.figs = [{ x: JX, y: JY, s: JS, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.1) * 1.5; if (lt > tBu) o.mood = 'worried'; if (lt > tTw) { o.mood = 'shocked'; } } },
+      S.D.figs = [{ x: JX, y: JY, s: JS, ...BE.JIMMY('court'), pose: 'sit', facing: -1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.1) * 1.5; if (lt > tBu) o.mood = 'worried'; if (lt > tTw) { o.mood = 'shocked'; } if (lt > tLs) { o.mood = 'worried'; o.lean = 5; } } },
         { x: 650, y: 1330, s: 1.3, ...BE.LAWYER(1), pose: 'stand', facing: 1, mood: 'neutral', hold: null, anim: (o, lt) => { legs(o, lt, [[.3, 2.2, 620, 850], [3.6, 2.2, 850, 640], [tAn - .5, 1.1, 640, 850]], 1.3); if (lt > 3.6 + 2.2 && lt < tAn - .5) o.facing = 1;
             if (lt > tAn + .6) { o.facing = 1; o.mood = 'smug'; const h = K.seg(lt, tEx - .05, tEx + .1); o.arms = () => lt < tEx - .45 ? ({ shR: 40, elR: -80, shL: 10, elL: -20 }) : lt < tEx ? ({ shR: 140, elR: -40, shL: 10, elL: -20 }) : ({ shR: 75 - 10 * h, elR: -10, shL: 10, elL: -20, handR: 'open' }); }
             o.hold = lt > tAn - .5 && lt < tEx ? { near: (cc) => folder(cc, 0, 18, 1.1) } : null; if (lt > tEx + .6) o.pose = 'point'; } }];
       S.D.front = [(c, lt) => { BE.witnessBox(c, JX, JY, JS); if (lt > tEx) { const b = 1 - E.out(K.seg(lt, tEx, tEx + .2)); folder(c, 1010, TOP - 24 * b, 1.9); }
           if (lt > tRa - .25) { const k = K.seg(lt, tBu, tBu + .25), sq = lt > tBu ? 1 + .25 * Math.sin(k * Math.PI) : 1; c.save(); c.translate(1190, burgerY(lt)); c.scale(sq, 1 / sq); BE.burger(c, 0, 0, 2.6, 1); c.restore(); sparks(c, 1190, TOP - 40, lt, tBu, 10, '255,160,170', 160); }
           if (lt > tEx) sparks(c, 1010, TOP - 20, lt, tEx, 10, '255,240,200', 160); }];
-      S.D.over = [BADGE(), (c, lt) => dateTag(c, '2 DEC 2026 · NEW YORK', 400, 66, lt, tDe, 40, tSu - .2),
+      S.D.over = [BADGE({ alpha: 1 }), (c, lt) => dateTag(c, '2 DEC 2026 · NEW YORK', 420, 70, lt, tWi, 28, tSu - .2),
         (c, lt) => { if (lt > tSu - .3) return; const [x, y] = W2S(S, lt / (S.end - S.start), 880, 560); tag(c, x + 210, y, '4+ HOURS', lt, tHo, 'red', 1.6); },
         (c, lt) => card(c, 'THE SUBJECT: RAW BURGERS', lt, { at: tRa, x: 640, y: 110, px: 44, rot: -2, bg: GOLD, until: tAn - .2 }),
-        (c, lt) => { const a = TW.pop(lt, tTw - .4); if (a <= 0) return; const v = 270e6 * E.out(K.seg(lt, tTw - .1, tDo + .2)); c.save(); c.translate(1100, 165); c.scale(a, a); c.fillStyle = 'rgba(16,14,24,.82)'; rr(c, -400, -82, 800, 164, 20); c.fill(); c.strokeStyle = GOLD; c.lineWidth = 4; c.stroke(); JD.counter(c, -20, 0, 104, v, '$'); c.font = '104px Anton'; const tw = c.measureText(JD.fmt(v, '$')).width; if (lt > tDo + .2) txt(c, '+', -20 + tw / 2 + 34, -6, 100, GOLD, 'center', 'Anton'); c.restore(); },
-        (c, lt) => tag(c, 1100, 290, "THEIR EXPERTS' ESTIMATE", lt, tTw, 'blue', 1.45), vig];
-      S.D.sfx = [[tDe, 'pop', .2], [tFo, 'tick', .3], [tFo + .3, 'tick', .3], [tFo + .6, 'tick', .3], [tHo, 'chime', .25], [tHo + .2, 'pop', .2], [tSu - .3, 'whoosh', .3], [tRa - .25, 'whoosh_soft', .3], [tBu, 'thud', .55], [tBu + .03, 'hit', .3], [tRa, 'pop', .2],
-        [tAn - .5, 'footsteps', .3], [tEx, 'thud', .6], [tEx + .02, 'paper', .4], [tTw - .3, 'riser', .25], [tDo, 'coins', .35], [tDo + .2, 'stamp', .35]]; } },
+        (c, lt) => { const a = TW.pop(lt, tTw - .4); if (a <= 0 || lt > tIf - .15) return; const v = 270e6 * E.out(K.seg(lt, tTw - .1, tDo + .2)); c.save(); c.translate(1100, 165); c.scale(a, a); c.fillStyle = 'rgba(16,14,24,.82)'; rr(c, -400, -82, 800, 164, 20); c.fill(); c.strokeStyle = GOLD; c.lineWidth = 4; c.stroke(); JD.counter(c, -20, 0, 104, v, '$'); c.font = '104px Anton'; const tw = c.measureText(JD.fmt(v, '$')).width; if (lt > tDo + .2) txt(c, '+', -20 + tw / 2 + 34, -6, 100, GOLD, 'center', 'Anton'); c.restore(); },
+        (c, lt) => tag(c, 1100, 290, 'THEIR EXPERTS: $270M+', lt, tTw, 'blue', 1.45, tIf - .15), receipt(S, tIf, tBi), (c, lt) => card(c, 'HIS BILL?', lt, { at: tBi - .25, x: 1360, y: 150, px: 52, rot: 3, bg: '#e2342e', color: '#fff', until: 99 }), vig];
+      S.D.sfx = [[tFo, 'tick', .3], [tFo + .3, 'tick', .3], [tFo + .6, 'tick', .3], [tHo, 'chime', .25], [tHo + .2, 'pop', .2], [tSu - .3, 'whoosh', .3], [tRa - .25, 'whoosh_soft', .3], [tBu, 'thud', .55], [tBu + .03, 'hit', .3], [tRa, 'pop', .2],
+        [tAn - .5, 'footsteps', .3], [tEx, 'thud', .6], [tEx + .02, 'paper', .4], [tTw - .3, 'riser', .25], [tDo, 'coins', .35], [tDo + .2, 'stamp', .35], [tWi, 'pop', .15], [tIf - .15, 'whoosh', .3], [tIf + .1, 'paper', .35], [tLs, 'tension', .25], [tBi - .25, 'stamp', .45], [tBi, 'thud', .35]]; } },
 
-  // 0.2 studio: Jimmy walks the stage; screens flip to 1,000 SURGERIES and a house + key; a raw burger splats; a crack runs across the floor
+  // 0.2 studio: Jimmy walks the stage; screens flip to 1,000 SURGERIES and a house + key; a raw burger splats; on 'loses' a crack runs across the floor under him: WHAT IF HE LOSES?
   { plate: 'studio', bed: [['hum_loop', .06], ['office_loop', .03]], light: { dir: 1, key: 'rgba(255,210,170,.16)' },
-    init: S => { const tTh = at(S, 'thousand'), tHou = at(S, 'houses.'), tSo = at(S, 'So'), tBur = at(S, 'burger'), tDr = at(S, 'drag'), tCr = at(S, 'crack'), tEm = at(S, 'empire'), FL = 1180, BX = 1700;
+    init: S => { const tTh = at(S, 'thousand'), tHou = at(S, 'houses.'), tSo = at(S, 'So'), tBur = at(S, 'burger'), tDr = at(S, 'drag'), tWh = at(S, 'what'), tCr = at(S, 'loses?', -.15), tEm = at(S, 'loses?', .35), FL = 1180, BX = 1700;
       S.D.cam = MC(S, [[0, 1.3, 1.45, 1430, 1520, 800, 770], [tSo - .2, 1.65, 1.85, 1800, 1700, 980, 1000]], shakeAt([tBur, tCr], .4, 10));
       const crackPts = (() => { const P = [[BX, FL + 22]]; let x = BX, y = FL + 22, k = 0; while (x > 620) { x -= 50 + (k * 37) % 40; y = FL + 22 + Math.sin(k * 2.3) * 22 + (k % 2 ? 12 : -8); P.unshift([x, y]); k++; } x = BX; k = 0; while (x < 2560) { x += 50 + (k * 29) % 45; y = FL + 22 + Math.cos(k * 1.9) * 24; P.push([x, y]); k++; } return P; })();
       S.D.live = [(c, lt) => { tint(c, '30,10,40', .08); TW.glow(c, 1300, 420, 700, '255,170,120', .16 + .04 * Math.sin(lt * .8)); dust(c, lt, 26, '255,220,190', 600, 1900, 200, 900); TW.glow(c, 2310, 205, 90, '255,60,60', .25 + .2 * (Math.sin(lt * 4) > 0));
@@ -114,10 +123,10 @@ window.SHOTS = [
       S.D.figs = [{ x: 2750, y: FL, s: 1.35, ...BE.JIMMY(), pose: 'stand', facing: -1, mood: 'happy', talk: [0, 0], anim: (o, lt) => { if (!legs(o, lt, [[.1, 3.2, 2750, 1960]], 1.35)) { o.facing = -1; o.lean = Math.sin(lt * 1.2) * 2;
             o.pose = lt > tTh - .2 && lt < tHou ? 'point' : lt >= tHou && lt < tBur ? 'present' : 'stand'; if (lt > tBur) { o.mood = 'shocked'; o.pose = 'shrug'; } if (lt > tCr) { o.mood = 'worried'; o.pose = 'stand'; o.lean = 6; } } } }];
       S.D.front = [(c, lt) => { if (lt < tBur - .45) return; const k = K.seg(lt, tBur - .45, tBur), y = FL + 20 - 900 * (1 - E.inn(k)), sq = lt > tBur ? 1 + .35 * Math.sin(K.seg(lt, tBur, tBur + .3) * Math.PI) : 1; c.save(); c.translate(BX, y); c.scale(sq, 1 / sq); BE.burger(c, 0, 0, 2.4, 1); c.restore(); sparks(c, BX, FL - 20, lt, tBur, 10, '255,150,160', 150); }];
-      S.D.over = [BADGE(), (c, lt) => card(c, 'DRAGGED INTO COURT?', lt, { at: tDr, x: 560, y: 120, px: 44, rot: -2, bg: GOLD, until: tCr }),
-        (c, lt) => card(c, 'ONE CRACK IN HIS EMPIRE', lt, { at: tCr, x: 600, y: 120, px: 50, rot: 2, bg: '#e2342e', color: '#fff', until: 99 }), (c, lt) => flash(c, lt, tCr, .3, '255,255,255', .35), vig];
+      S.D.over = [BADGE(), (c, lt) => card(c, 'DRAGGED INTO COURT?', lt, { at: tDr, x: 560, y: 120, px: 44, rot: -2, bg: GOLD, until: tWh - .1 }),
+        (c, lt) => card(c, 'WHAT IF HE LOSES?', lt, { at: tWh - .1, x: 600, y: 120, px: 50, rot: 2, bg: '#e2342e', color: '#fff', until: 99 }), (c, lt) => flash(c, lt, tCr, .3, '255,255,255', .35), vig];
       S.D.sfx = [[.2, 'footsteps', .3], [tTh - .2, 'whoosh_soft', .3], [tTh, 'chime', .25], [tTh + .2, 'tick', .2], [tHou - .2, 'whoosh_soft', .3], [tHou + .1, 'chime', .2], [tSo, 'tension', .2], [tBur - .45, 'whoosh', .35], [tBur, 'thud', .55], [tBur + .02, 'hit', .35],
-        [tDr, 'pop', .2], [tCr - .1, 'creak', .4], [tCr, 'scrape', .4], [tCr + .05, 'thud', .4], [tEm, 'drum', .3]]; } },
+        [tDr, 'pop', .2], [tWh - .1, 'pop', .25], [tCr - .1, 'creak', .4], [tCr, 'scrape', .4], [tCr + .05, 'thud', .4], [tEm, 'drum', .3]]; } },
 
   // 0.3 TITLE: MRBEAST'S BURGER TRIAL slams in; a BEAST BURGER box opens with steam; burger pins pop out (300 restaurants) and turn to ghosts
   { plate: 'title', cam: { z: [1.0, 1.15], x: [1260, 1330], y: [720, 760] }, bed: [['wind_loop', .05], ['hum_loop', .05]], light: {},
