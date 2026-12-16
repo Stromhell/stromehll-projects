@@ -204,7 +204,7 @@ window.MB = (() => {
   // ======================= LIGHT PANELS (world) =======================
   MB.lightPanels = (c, x, y, w, n = 4, t = 0, o = {}) => {
     const step = w / n, pw = step * .74, ph = 18, lit = o.lit ?? 1, dl = o.drop ?? 320;
-    for (let i = 0; i < n; i++) { const px = x - w / 2 + step * (i + .5), fr = Math.floor(t * 18) + i * 97, f = lit * (hash(fr) > .93 ? .55 : .92 + .08 * Math.sin(t * 40 + i * 2.1));
+    for (let i = 0; i < n; i++) { const px = x - w / 2 + step * (i + .5), fr = Math.floor(t * 18) + i * 97, f = lit * (.96 + .04 * Math.sin(t * 1.1 + i * 2.1));
       c.save(); c.globalCompositeOperation = 'lighter'; const g = c.createLinearGradient(0, y, 0, y + dl); g.addColorStop(0, `rgba(235,245,255,${.22 * f})`); g.addColorStop(1, 'rgba(235,245,255,0)'); c.fillStyle = g; poly(c, [[px - pw / 2, y + ph], [px + pw / 2, y + ph], [px + pw * .95, y + dl], [px - pw * .95, y + dl]]); c.fill(); c.restore();
       c.fillStyle = '#8a8e98'; rr(c, px - pw / 2 - 6, y - 4, pw + 12, ph + 8, 4); c.fill(); ink(c, 2.5);
       const pg = c.createLinearGradient(0, y, 0, y + ph); pg.addColorStop(0, `rgba(255,255,255,${.6 + .4 * f})`); pg.addColorStop(1, `rgba(214,232,255,${.5 + .5 * f})`); c.fillStyle = pg; c.fillRect(px - pw / 2, y, pw, ph);
@@ -214,7 +214,7 @@ window.MB = (() => {
 
   // ======================= GLASS ROOM (world) =======================
   MB.glassRoom = (c, x, y, w, h, o = {}) => {
-    const d = Math.min(w, h) * .14, lit = cl(o.lit ?? 1), t = o.t ?? 0, fl = 1 - (o.flicker || 0) * (hash(Math.floor(t * 14)) > .8 ? .45 : .06 * Math.sin(t * 50)), L1 = lit * fl;
+    const d = Math.min(w, h) * .14, lit = cl(o.lit ?? 1), t = o.t ?? 0, fl = 1 - (o.flicker || 0) * .03 * (1 + Math.sin(t * 1.3)), L1 = lit * fl;
     const xl = x - w / 2, xr = x + w / 2, yt = y - h, bx0 = xl + d, bx1 = xr - d, by0 = yt + d * .7, byB = y - d * .5;
     const warm = o.tint === 'warm';
     c.save(); shadow(c, x, y + 6, w * .62, .35);

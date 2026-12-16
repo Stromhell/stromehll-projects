@@ -32,7 +32,7 @@ window.SHOTS = [
   { plate: 'sec_room', cam: { z: [1.5, 1.78], x: [1250, 1160], y: [880, 900] }, bed: [['hum_loop', .1], ['night_loop', .03]], light: { dir: 1, key: 'rgba(230,240,255,.22)' },
     init: S => { const tLi = at(S, 'lights'), tJa = at(S, 'Jake'), tNe = at(S, 'never'), tTu = at(S, 'Turning'), tTo = at(S, 'told'), tRu = at(S, 'ruin'), tTl = at(S, 'time-lapse.');
       const RX = 1280, RY = 1210, RW = 2100, RH = 1040, FL = 1170, BX = 930;
-      const fl = lt => (lt > tTu && lt < tTu + .5) ? .5 + .5 * Math.sin(lt * 70) : 1;
+      const fl = lt => (lt > tTu && lt < tTu + .5) ? 1 - .35 * Math.sin(Math.PI * (lt - tTu) / .5) : 1;
       S.D.figs = [{ x: BX + 190, y: FL, s: 1.45, ...MB.JAKE(), pose: 'sit', facing: 1, mood: 'worried', anim: (o, lt) => { o.lean = 3 + Math.sin(lt * 1.3) * 2; o.arms = SHIELD;
         if (lt > tTu - .2 && lt < tTo) { o.arms = () => ({ shR: 70, elR: -20, handR: 'point', shL: 25, elL: -50 }); o.mood = 'neutral'; } if (lt > tRu) { o.mood = 'sad'; o.lean = 6; } } }];
       S.D.live = [(c, lt) => { night(c, .6); MB.glassRoom(c, RX, RY, RW, RH, { t: lt, flicker: .5, n: 5, lit: fl(lt) });
