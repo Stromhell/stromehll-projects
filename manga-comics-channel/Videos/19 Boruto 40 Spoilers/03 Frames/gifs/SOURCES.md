@@ -1,0 +1,6 @@
+- anime-eyes-widen_1.mp4: https://media.tenor.com/busrU-VZNCAAAAAC/vanitas-no-carte-chloe.gif (search "anime eyes widen")
+- anime-eyes-widen_2.mp4: https://media.tenor.com/zeb7Wb4wVE0AAAAC/vnc-vanitas.gif (search "anime eyes widen")
+- anime-pondering_1.mp4: https://media.tenor.com/_qYjKjL_06wAAAAC/anime-thinking.gif (search "anime pondering")
+- anime-pondering_2.mp4: https://media.tenor.com/YTro9jpQ-M0AAAAC/shiki-ichinose-tougen-anki.gif (search "anime pondering")
+- anime-oh-no_1.mp4: https://media.tenor.com/4_he_xn_GokAAAAC/marin-kitagawa-oh-no.gif (search "anime oh no")
+- anime-oh-no_2.mp4: https://media.tenor.com/hKU2l9Bqk98AAAAC/ironmouse-vtuber.gif (search "anime oh no")
