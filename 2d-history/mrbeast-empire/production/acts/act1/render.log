@@ -1,0 +1,12 @@
+frames 150/1110  34 ms/frame
+frames 300/1110  55 ms/frame
+frames 450/1110  66 ms/frame
+frames 600/1110  68 ms/frame
+frames 750/1110  64 ms/frame
+frames 900/1110  73 ms/frame
+frames 1050/1110  67 ms/frame
+DONE 1110 frames 37.00s
+Traceback (most recent call last):
+  File "/home/user/repo/2d-history/shared/mix.py", line 5, in <module>
+    from scipy.io import wavfile
+ModuleNotFoundError: No module named 'scipy'
