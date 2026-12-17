@@ -60,7 +60,11 @@ def auto_script(p, dur):
             if "VO" in cells: col = cells.index("VO"); continue
             if col is not None and len(cells) > col and not set(cells[0]) <= set("-: "): vo.append(cells[col])
     if not vo: vo = re.findall(r"^(?:VO|NARRATOR):\s*(.+)$", txt, re.M)
-    if not vo: vo = [l for l in txt.splitlines() if len(l) > 20 and not l.startswith(("#", "|", "*", "-", ">"))]
+    if not vo:  # U12 (17 Dec): prose scripts: only the VO body after the first '---' line; skip GAG/action/note lines
+        lines = txt.splitlines(); cut = next((i for i, l in enumerate(lines) if l.strip() == "---"), None)
+        body = lines[cut + 1:] if cut is not None else lines
+        vo = [l for l in body if len(l) > 20 and not l.startswith(("#", "|", "*", "-", ">", "(", "["))
+              and not re.search(r"\bGAG\b|🤡|^\s*(?:SFX|MUSIC|NOTE|ACTION|CUT|ON SCREEN)\b", l, re.I)]
     vo = " ".join(vo)
     words = len(vo.split()); first = re.split(r"(?<=[.!?])\s", vo.strip())[0] if vo else ""
     o = {"vo_words": words, "first_sentence_words": len(first.split()), "first_sentence": first[:160],

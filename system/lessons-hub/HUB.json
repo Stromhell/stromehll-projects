@@ -945,6 +945,390 @@
    "source": "performance",
    "from": "",
    "added": "2026-12-14 10:43 UTC"
+  },
+  {
+   "id": "H78",
+   "channels": [
+    "all"
+   ],
+   "area": "tools",
+   "rule": "Free detailed backgrounds when every image API is out of quota: run SDXL-Turbo locally on CPU (diffusers, 2 steps, guidance 0, 1024x576 or 576x1024) = film-quality painted plates in ~40 s each; then Depth-Anything-V2-Small gives a depth map to cut mid/near alpha layers for a 2.5D parallax camera. Keep 'no text' in prompts (it writes gibberish signs).",
+   "evidence": "Ritual v4 14 Dec: 20 plates in ~15 min; Gemini image 429, HF router 410, fal 402, Creative Claw 0 credits all failed; scripts in songs/01 Ritual/05 Music Video/04 Build Files/v4",
+   "source": "thread",
+   "from": "Ritual music video",
+   "added": "2026-12-14 11:44 UTC"
+  },
+  {
+   "id": "H79",
+   "channels": [
+    "all"
+   ],
+   "area": "animation",
+   "rule": "For 'smooth animation' asks: render 60 fps, and make particle effects (rain, motes) continuous from fixed seeded positions moved by time, never reseeded every frame (reseeding reads as flicker). Slow in-engine camera moves still trip the slideshow check; add a gentle crop drift (zoom ~1.06, sine pan) in the final encode.",
+   "evidence": "Ritual v4 14 Dec: v3 rain reseeded per frame; v4 60 fps render ~55 min for 2x194 s on 4 workers; qa_auto flagged 45% still until drift added",
+   "source": "pushpam",
+   "from": "Ritual music video",
+   "added": "2026-12-14 11:44 UTC"
+  },
+  {
+   "id": "H80",
+   "channels": [
+    "all"
+   ],
+   "area": "editorial",
+   "rule": "Never reuse one transition type across a video: give every scene change its own (ffmpeg xfade has ~50: zoomin, smoothleft, circleopen, pixelize, hlwind, radial, horzclose...) and match the text move to it. Pushpam wants real footage, not cartoon/AI art, when it can be free: Mixkit free clips download from the cloud (curl the category page, read VideoObject contentUrl). Skip daytime clips for night songs; grading can't fix them.",
+   "evidence": "Ritual v5 15 Dec: v4 had the same 0.3 s crossfade + light sweep on all 27 cuts; Pushpam: repetitive, wants hyper-real, real images, no spend",
+   "source": "pushpam",
+   "from": "Ritual music video",
+   "added": "2026-12-14 21:39 UTC"
+  },
+  {
+   "id": "H81",
+   "channels": [
+    "all"
+   ],
+   "area": "tools",
+   "rule": "ffmpeg blend all_mode=screen on yuv420p turns light leaks magenta (it screens the chroma planes): convert both inputs to gbrp before blend, back to yuv420p after. For lyric overlays, render the page transparent (CDP setDefaultBackgroundColorOverride alpha 0, PNG) into two x264 files (colour + alphaextract matte), then alphamerge in the composite: small files, footage swappable without re-rendering text.",
+   "evidence": "Ritual v5 15 Dec: purple frames in leak transitions until gbrp blend",
+   "source": "thread",
+   "from": "Ritual music video",
+   "added": "2026-12-14 21:39 UTC"
+  },
+  {
+   "id": "H82",
+   "channels": [
+    "all"
+   ],
+   "area": "audio",
+   "rule": "Kokoro reads 'A M' as 'uh em': phonemize every abbreviation before voicing; for AM/PM write 'A.M.' or pass phonemes 'ˈeɪ ˈɛm'. To fix one word without touching picture, re-voice the line and nudge speed so the clip keeps its length",
+   "evidence": "Script 3 v6 -> v7, 15 Dec: k.tokenizer.phonemize showed ɐ ˈɛm; fixed clips at speed .866/.871 kept lengths within 0.1 s",
+   "source": "pushpam",
+   "from": "TigerGraph Script 3 thread",
+   "added": "2026-12-15 11:19 UTC"
+  },
+  {
+   "id": "H83",
+   "channels": [
+    "anime"
+   ],
+   "area": "performance",
+   "rule": "Anime Shorts bring views but ~1 sub per 3,000 views; every Short needs a spoken subscribe ask tied to a concrete promise (spoilers first), not only a watch-the-long CTA",
+   "evidence": "8 -> 9 subs 8-15 Dec while channel gained ~3,400 views, almost all Shorts",
+   "source": "performance",
+   "from": "",
+   "added": "2026-12-15 14:16 UTC"
+  },
+  {
+   "id": "H84",
+   "channels": [
+    "anime"
+   ],
+   "area": "tools",
+   "rule": "Zernio PUT /posts/{id} silently ignores a body with only 'platforms': send content + tags + the full platforms entry (platform, accountId as string, whole platformSpecificData), then GET to verify",
+   "evidence": "Naruto sealed TBV pinned-comment update, 15 Dec: platforms-only PUT returned 200 but nothing changed",
+   "source": "thread",
+   "from": "Naruto sealed TBV",
+   "added": "2026-12-15 14:18 UTC"
+  },
+  {
+   "id": "H85",
+   "channels": [
+    "anime"
+   ],
+   "area": "process",
+   "rule": "Never run Animagine art generation at the same time as Chatterbox or whisper on the 15 GB box; run art alone in sequence (art_all.sh), ~3 min/image",
+   "evidence": "OP1202S 15 Dec: parallel runs OOM-killed art jobs silently (no saved line)",
+   "source": "thread",
+   "from": "OP weekly thread",
+   "added": "2026-12-15 21:14 UTC"
+  },
+  {
+   "id": "H86",
+   "channels": [
+    "anime"
+   ],
+   "area": "audio",
+   "rule": "To hit -14 LUFS / -1 dBTP reliably: mix without loudnorm, alimiter limit 0.3 to wav, then volume gain + 192 kHz oversampled alimiter 0.7 + resample 48k; keep SFX ~7 dB under default",
+   "evidence": "OP1202S v3: single-pass loudnorm kept overshooting; v2 listen HIGH explosion clipping fixed by SFX -7 dB",
+   "source": "qa",
+   "from": "OP weekly thread",
+   "added": "2026-12-15 21:14 UTC"
+  },
+  {
+   "id": "H87",
+   "channels": [
+    "freelance"
+   ],
+   "area": "story",
+   "rule": "Explainer frames must be literally correct: counts, chains and labels in the picture must match the VO (N hops = N links plus a start node, '3 accounts' = 3 labelled nodes, show WHO matched), and never draw a visual that endorses what the narration dismisses (e.g. a PROOF stamp on slides when VO says 'not slides').",
+   "evidence": "Client round 2 on Script 7 storyboard v9 flagged frames 5, 9-10, 13, 16-17 for exactly these logic gaps (16 Dec 2026).",
+   "source": "pushpam",
+   "from": "TigerGraph S7 storyboard",
+   "added": "2026-12-16 07:51 UTC"
+  },
+  {
+   "id": "H88",
+   "channels": [
+    "anime"
+   ],
+   "area": "audio",
+   "rule": "Whisper-check the TAIL of every Chatterbox take: it can cut a line's last word; re-take and pad to the old length so timing holds",
+   "evidence": "BO40S L22 'él' clipped at 2:30, fixed with take22_1",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-16 14:45 UTC"
+  },
+  {
+   "id": "H89",
+   "channels": [
+    "anime"
+   ],
+   "area": "audio",
+   "rule": "Loop background music with a crossfade (acrossfade 4 s), never a plain concat: the 226 s bed had a silent gap at the loop",
+   "evidence": "BO40S v2 +53 dB jump at 3:46",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-16 14:45 UTC"
+  },
+  {
+   "id": "H90",
+   "channels": [
+    "all"
+   ],
+   "area": "process",
+   "rule": "qa_listen (flash-lite) HIGHs like 'audio cuts', 'applause', 'abrupt end' are often false: confirm with whisper transcript or a spectrogram before re-rendering",
+   "evidence": "BO40S v3 false cut at 0:44; SPBO40C 'applause' was a soft whoosh in a speech gap",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-16 14:45 UTC"
+  },
+  {
+   "id": "H91",
+   "channels": [
+    "anime"
+   ],
+   "area": "tools",
+   "rule": "Run Animagine in its own venv (/tmp/claude-0/art); diffusers breaks Chatterbox's transformers. Set HF_TOKEN from secrets for depth models (anonymous HF = 429)",
+   "evidence": "BO40S art + mangacut 16 Dec",
+   "source": "thread",
+   "from": "",
+   "added": "2026-12-16 14:45 UTC"
+  },
+  {
+   "id": "H92",
+   "channels": [
+    "anime"
+   ],
+   "area": "packaging",
+   "rule": "Shorts cut from a long must open on a fresh sentence (not 'Y esto...') and keep >=0.25 s lead-in before the first word",
+   "evidence": "SPBO40B re-cut to start on 'Kawaki'; SPBO40A first-frame speech flag",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-16 14:45 UTC"
+  },
+  {
+   "id": "H93",
+   "channels": [
+    "anime"
+   ],
+   "area": "editorial",
+   "rule": "Pushpam 16 Dec: every anime video uses HIGH-RESOLUTION manga pages (upscale low-res scans, e.g. ~784 px wide, with an anime upscaler like Real-ESRGAN x4plus_anime_6B before cropping) and MORE real anime clips; applies to new videos only",
+   "evidence": "Pushpam review of Boruto 40 spoilers (BO40S), 16 Dec 17:25 UTC",
+   "source": "pushpam",
+   "from": "",
+   "added": "2026-12-16 17:27 UTC"
+  },
+  {
+   "id": "H94",
+   "channels": [
+    "anime"
+   ],
+   "area": "tools",
+   "rule": "Manga pages must be hi-res (short side >=1400 px before crop/zoom); upscale low-res scans with manga-comics-channel/Tools/upscale/upscale_manga_v2.py (Real-ESRGAN x4plus_anime_6B, CPU ~18 s per small crop). OpenCV EDSR/FSRCNN is barely better than bicubic: don't use. More anime clips: 20-30% of runtime, each <=10 s (ANIME-CLIPS-RULES-v3.md).",
+   "evidence": "Pushpam 16 Dec Boruto 40 review; compare_bicubic_vs_esrgan_v1.jpg",
+   "source": "pushpam",
+   "from": "growth-thread",
+   "added": "2026-12-16 17:40 UTC"
+  },
+  {
+   "id": "H95",
+   "channels": [
+    "shorts"
+   ],
+   "area": "audio",
+   "rule": "Short cuts re-encoded to AAC overshoot true peak by ~1 dB: master Shorts audio with loudnorm I=-14:TP=-3 + alimiter 0.7, then qa_auto --kind reel",
+   "evidence": "Ritual Shorts v2: 3 clipping fails and one at -18 LUFS; TP=-1.5 still failed after AAC; TP=-3 gave 10/10 pass",
+   "source": "qa",
+   "from": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8CJwcpS14MAzpg86XU5Gddb",
+   "added": "2026-12-16 18:20 UTC"
+  },
+  {
+   "id": "H96",
+   "channels": [
+    "shorts"
+   ],
+   "area": "process",
+   "rule": "Never run two batch render jobs writing the same output names; verify every output with a full ffmpeg -f null decode before sharing (first-second frame grabs pass on corrupt files)",
+   "evidence": "Ritual Shorts 09/10 corrupt (1,800+ NAL errors) after overlapping make.py runs while the frame sheet looked fine",
+   "source": "thread",
+   "from": "cmsg_01Lc5CubZ5khWkxFXSFZXKQ8CJwcpS14MAzpg86XU5Gddb",
+   "added": "2026-12-16 18:20 UTC"
+  },
+  {
+   "id": "H97",
+   "channels": [
+    "stormi"
+   ],
+   "area": "tools",
+   "rule": "YouTube transcript via Chrome: open the transcript panel, store the text in window._tx, replace the page body with one element holding it (createElement, TrustedHTML blocks innerHTML), then read it with get_page_text; javascript_tool output is cut at ~1000 chars",
+   "evidence": "MB 16 Dec: full transcript pulled in one call",
+   "source": "thread",
+   "from": "MB thread",
+   "added": "2026-12-16 20:57 UTC"
+  },
+  {
+   "id": "H98",
+   "channels": [
+    "stormi"
+   ],
+   "area": "script",
+   "rule": "Write time words for the PUBLISH date, not the writing date: 'today/tonight' about a release goes wrong once the video is slotted days later; use 'this week' or a date",
+   "evidence": "MB act0/act5 said 'today it goes live' for a 16 Dec release; slot is 20 Dec or later",
+   "source": "thread",
+   "from": "MB thread",
+   "added": "2026-12-16 20:57 UTC"
+  },
+  {
+   "id": "H99",
+   "channels": [
+    "stormi"
+   ],
+   "area": "audio",
+   "rule": "Chatterbox clone misreads: 'write for' -> 'ride', 'cash' -> 'cache', 'crew friend' -> 'quiffon', 'to day thirty' -> 'today 30'; reword ('be a writer for', 'money', 'friend on the crew', 'all the way to day thirty') rather than respell",
+   "evidence": "MB gen.log whisper gate 16 Dec",
+   "source": "thread",
+   "from": "MB thread",
+   "added": "2026-12-16 20:57 UTC"
+  },
+  {
+   "id": "H100",
+   "channels": [
+    "stormi"
+   ],
+   "area": "tools",
+   "rule": "A wait loop 'while pgrep -f gen_mb.py' inside bash -c matches its own command line and never ends; wait on the pid instead",
+   "evidence": "MB act1 build stuck 20 min",
+   "source": "thread",
+   "from": "MB thread",
+   "added": "2026-12-16 20:57 UTC"
+  },
+  {
+   "id": "H101",
+   "channels": [
+    "stormi"
+   ],
+   "area": "animation",
+   "rule": "Shot openings must not be empty: panels/cards keyed to a later word leave 1-2 s of bare plate after the cut; fade the frame furniture in over the first 0.5 s and key only the numbers to words",
+   "evidence": "MB gate panel flagged blank frames at 3:07 and 3:55",
+   "source": "thread",
+   "from": "MB thread",
+   "added": "2026-12-16 20:57 UTC"
+  },
+  {
+   "id": "H102",
+   "channels": [
+    "anime"
+   ],
+   "area": "packaging",
+   "rule": "YT Studio Ask Studio makes strong anime thumbs (big emotional face, 2-3 word Spanish text) in ~8 min; pull them out with fetch(img.src,{credentials:'include'}) -> Zernio presign PUT; cover its stray corner logo with ours (thumb_gate_v1.py fix). Gate every thumb at tiny size among niche outliers, CTR and engagement >= 8, then A/B test 3 thumbs+titles. Upload into Studio file inputs via JS DataTransfer from media.zernio.com (CORS ok). Rules: 00 Channel/THUMBNAIL-AB-RULES-v1.md.",
+   "evidence": "1202 spoilers Studio thumbs scored 8.4/8.1 vs our 7.0; Imu test set 16 Dec",
+   "source": "pushpam",
+   "from": "growth-thread",
+   "added": "2026-12-16 21:27 UTC"
+  },
+  {
+   "id": "H103",
+   "channels": [
+    "anime"
+   ],
+   "area": "packaging",
+   "rule": "Anime ES niche: big channels post 2-3 spoiler UPDATES per chapter (filtraciones -> spoiler -> mas info), each 45-115k; theories win with 'el VERDADERO X de Y ¿twist?' CAPS titles; Boruto/Naruto why-question Shorts outperform subs x3-x6. Run Tools/research/yt_research_v2.py daily (YouTube Data API, Spanish filter, competitors resolved by name).",
+   "evidence": "API-RESEARCH-2026-12-16_v2.md: RayXaX 1202 x3 videos 46k/115k/83k; DonTmaui Imu origin 110k; Boruto byakugan short 174k x4.4",
+   "source": "performance",
+   "from": "growth-thread",
+   "added": "2026-12-16 21:51 UTC"
+  },
+  {
+   "id": "H104",
+   "channels": [
+    "stormi"
+   ],
+   "area": "animation",
+   "rule": "Never draw furniture over a plate that already has painted furniture; use a clean plate (no baked tables/benches) and draw one coherent set with contact shadows and props",
+   "evidence": "BE courtroom review 16 Dec: tables overlapped the plate's own",
+   "source": "pushpam",
+   "from": "",
+   "added": "2026-12-16 22:12 UTC"
+  },
+  {
+   "id": "H105",
+   "channels": [
+    "stormi"
+   ],
+   "area": "animation",
+   "rule": "Keep the subtitle box light (~.2 alpha + text stroke) and the edge vignette weak (~.18) so they never cover graphics",
+   "evidence": "BE review 16 Dec: vignette on the VO overlapped graphics",
+   "source": "pushpam",
+   "from": "",
+   "added": "2026-12-16 22:12 UTC"
+  },
+  {
+   "id": "H106",
+   "channels": [
+    "stormi"
+   ],
+   "area": "audio",
+   "rule": "Chatterbox: don't respell brand names (Feast-ables -> 'feast of bulls'); try the plain word first. Two-word sentences like 'Raw burgers.' misfire; reword into a fuller phrase",
+   "evidence": "BE VO 16 Dec whisper logs",
+   "source": "thread",
+   "from": "",
+   "added": "2026-12-16 22:12 UTC"
+  },
+  {
+   "id": "H107",
+   "channels": [
+    "stormi"
+   ],
+   "area": "process",
+   "rule": "Cutting a 6.6 min script to ~4.5 min (one spine, drop side stories, add a real payoff) raised the gate panel from 6.2 to 7.6; length band G03 then fails, so plan 6+ min of spine content",
+   "evidence": "BE gate v4 6.19 -> v5 7.58",
+   "source": "qa",
+   "from": "",
+   "added": "2026-12-16 22:12 UTC"
+  },
+  {
+   "id": "H108",
+   "channels": [
+    "stormi"
+   ],
+   "area": "process",
+   "rule": "Book YouTube posts with a custom thumbnail and tags without an API key: Zernio media_get_media_presigned_url + curl -T, then call_tool posts_create_post with media_items[].thumbnail, platformSpecificData.title and tags.",
+   "evidence": "MB long + 3 Shorts booked 16 Dec 2026 this way (posts 6b2311494a9c..., 6b231196...)",
+   "source": "thread",
+   "from": "MB thread",
+   "added": "2026-12-16 22:34 UTC"
+  },
+  {
+   "id": "H109",
+   "channels": [
+    "anime"
+   ],
+   "area": "performance",
+   "rule": "The anime gate's video-panel score does not predict long views: a long held at viral 6.5 and posted only as a test (Imu explainer) became the top long, while 8.7-8.9 gated longs sat at median. When a long's topic already won as a Short (same character/event), post it rather than hold it as draft on panel score alone; judge reach by topic heat (U14). Small sample: 3 gated longs.",
+   "evidence": "17 Dec pull: Imu gate 6.5 -> 12.3x median (108 views, 19.7/day); ONE PIECE 1201 gate 8.9 -> 1.0x; Naruto live action 8.7 -> 0.7x; Sarada Mangekyo long 490 views after its Shorts hit 32x",
+   "source": "performance",
+   "from": "",
+   "added": "2026-12-17 10:43 UTC"
   }
  ],
  "upgrades": [
@@ -1039,16 +1423,20 @@
    "target": "manga-comics-channel/Tools/artgen/animagine_gen.py",
    "change": "Add a batch mode (load the SDXL model once for N prompts, skip existing outputs) and a dependency check that pip-installs CPU torch + diffusers when missing",
    "why": "Fresh containers lack torch (script crashed); per-image reload wastes ~1 min each; batch of 8 at 24 steps = ~6.5 min/img on 4 CPU (see Videos/16 Jump Festa Naruto/04 Build Files/gen_art_jfn_v1.py)",
-   "status": "open",
-   "added": "2026-12-12 13:05 UTC"
+   "status": "done",
+   "added": "2026-12-12 13:05 UTC",
+   "result": "Tools/artgen/animagine_gen_v2.py: batch mode (model loaded once, skips existing outputs) + dependency check; used for BO40S 11 images",
+   "done": "2026-12-16 14:45 UTC"
   },
   {
    "id": "U12",
    "target": "system/stormi-gate/stormi_gate.py",
    "change": "auto script check: parse only the VO body after the '---' line and skip GAG/action lines (it now counts headers, gags and notes, so first_sentence and wpm are wrong)",
    "why": "DumDown Doomsday Leaks gate: first_sentence was the narrator-voice note, wpm 208-224 from counting gag lines",
-   "status": "open",
-   "added": "2026-12-14 00:07 UTC"
+   "status": "done",
+   "added": "2026-12-14 00:07 UTC",
+   "result": "stormi_gate.py live updated (old archived by evolve.py): Doomsday Leaks script now first_sentence 'Marvel's biggest movie of the year just got spoiled.', 1033 VO words vs 1500 before",
+   "done": "2026-12-17 10:43 UTC"
   },
   {
    "id": "U13",
@@ -1065,21 +1453,47 @@
    "why": "14 Dec: 12 gated anime posts all 8.5-8.9 but views 0.6x-48x; top-scored post underperformed",
    "status": "open",
    "added": "2026-12-14 10:43 UTC"
+  },
+  {
+   "id": "U15",
+   "target": "manga-comics-channel/Videos/11 Shorts Growth Dec/04 Build Files/make_short_v8.py",
+   "change": "bake fix_endaudio_v14 (CTA_WAV, CARD_AT, hold-to-CTA) and per-spec sub/ask into one make_short_v9 so Shorts need one command",
+   "why": "BO40S Shorts needed 3 tool hops and 2 new versions (Kokoro import, CTA cut)",
+   "status": "open",
+   "added": "2026-12-16 14:45 UTC"
+  },
+  {
+   "id": "U16",
+   "target": "manga-comics-channel/Tools/mangacut",
+   "change": "add an upscale step (Real-ESRGAN anime 4x via spandrel, own venv) for every page under 1500 px tall before mangacut renders",
+   "why": "Pushpam 16 Dec: manga images must be high resolution",
+   "status": "open",
+   "added": "2026-12-16 17:27 UTC"
+  },
+  {
+   "id": "U17",
+   "target": "system/lessons-hub/hub.py",
+   "change": "pair gate scores only with the same channel; Spearman per channel+format",
+   "why": "17 Dec: anime Zernio key returns old Stormi Shorts, which matched Stormi gate titles and were listed as anime gate misses",
+   "status": "done",
+   "added": "2026-12-17 10:43 UTC",
+   "result": "hub.py v1.2 live (old kept as hub_v2_2026-12-17.py): gate pairs same-channel only, Spearman per channel+format; anime shorts 15 gated span 0.1, anime longs 3, stormi longs 1",
+   "done": "2026-12-17 10:43 UTC"
   }
  ],
  "perf": {
   "stormi": {
    "long": {
-    "at": "2026-12-14 10:42 UTC",
-    "judged": 24,
-    "median_vpd": 1.05,
+    "at": "2026-12-17 10:43 UTC",
+    "judged": 25,
+    "median_vpd": 0.7,
     "top": [
      "Logan Paul Lost $100M by Refusing to Sell",
      "He Owned the World's Silver Mountain. He Went Bankrupt 4 Times",
      "The flydubai FZ1073 hijacking explained: how a co-pilot turned on his own flight at 34,000 feet."
     ],
     "bottom": [
-     "Why Thomas Edison Tried to Destroy Nikola Tesla",
+     "Why Tesla Screens Are Crashing Cars",
      "Cut This Cable and 99% of the Internet Reroutes",
      "The entire history of Rome explained, from the founding in 753 BC to the fall of Constantinople in 1453."
     ]
@@ -1087,28 +1501,28 @@
   },
   "anime": {
    "long": {
-    "at": "2026-12-14 10:42 UTC",
-    "judged": 9,
-    "median_vpd": 1.9,
+    "at": "2026-12-17 10:43 UTC",
+    "judged": 11,
+    "median_vpd": 1.6,
     "top": [
+     "mu no quiere a los niños: su trampa para atrapar a Luffy",
      "El verdadero poder del Mangekyo de Sarada",
-     "¡ASÍ TERMINA DEMON SLAYER! Tanjiro se CONVIERTE en el REY DEMONIO | Historia Completa del Manga",
-     "El golpe de Imu que sentenció a Elbaph | One Piece 1198"
+     "¡ASÍ TERMINA DEMON SLAYER! Tanjiro se CONVIERTE en el REY DEMONIO | Historia Completa del Manga"
     ],
     "bottom": [
-     "¡LUFFY MONO ATACA A DORRY Y BROGY! Y la CARTA de Lili revela a NEFERTARI | One Piece 1199",
-     "ONE PIECE 1201 | ¡GUNKO NO ES DRAGÓN CELESTIAL! El secreto de SHURI e IMU",
+     "¡LOS ELFOS HAN VUELTO! Toda la HISTORIA de Black Clover EXPLICADA | Parte 1 (Cap. 1-150)",
+     "NARUTO LIVE ACTION | ¿El actor de SHŌGUN será el HOKAGE? Todo lo CONFIRMADO de la PELÍCULA",
      "¡JULIUS NUNCA EXISTIÓ! Toda la HISTORIA de Black Clover EXPLICADA | Parte 2 (Cap. 151-334)"
     ]
    },
    "short": {
-    "at": "2026-12-14 10:42 UTC",
-    "judged": 53,
-    "median_vpd": 7.0,
+    "at": "2026-12-17 10:43 UTC",
+    "judged": 59,
+    "median_vpd": 6.3,
     "top": [
-     "Sarada por fin usa su MANGEKYO SHARINGAN 👁️ Boruto Two Blue Vortex 39 #shorts",
-     "IMU llega a ELBAPH y todo cambia 😨 One Piece 1198 #shorts",
-     "¡TANJIRO se convierte en el REY DEMONIO! 😱 El final de Demon Slayer #shorts"
+     "Shinobu se dejó DEVORAR a propósito 🦋 Demon Slayer #shorts",
+     "Hay un FUTURO donde BORUTO MUERE 😨 Boruto Two Blue Vortex 39 #shorts",
+     "Sarada por fin usa su MANGEKYO SHARINGAN 👁️ Boruto Two Blue Vortex 39 #shorts"
     ],
     "bottom": [
      "Lucia ne TRAILER wali dress pehni 😍 GTA 6 #shorts",
@@ -1119,9 +1533,9 @@
   },
   "finance": {
    "long": {
-    "at": "2026-12-14 10:42 UTC",
-    "judged": 14,
-    "median_vpd": 0.15000000000000002,
+    "at": "2026-12-17 10:43 UTC",
+    "judged": 16,
+    "median_vpd": 0.05,
     "top": [
      "Why did Outlook, US flights and Workday payroll all go down in the same 48 hours? The Microsoft outage, the FAA ground stop and the Workday outage explained.",
      "Why did Nvidia stock crash? Nvidia lost $400 billion in one morning, and a week later Jensen Huang stepped down as CEO.",
@@ -1136,9 +1550,9 @@
   },
   "dumdown": {
    "long": {
-    "at": "2026-12-14 10:42 UTC",
-    "judged": 13,
-    "median_vpd": 1.9,
+    "at": "2026-12-17 10:43 UTC",
+    "judged": 15,
+    "median_vpd": 1.6,
     "top": [
      "Dumbing Down ENTIRE Doomsday Trailer (All Secrets)",
      "Doctor Doom's Entire Life Explained (Funny Recap)",
@@ -1146,12 +1560,12 @@
     ],
     "bottom": [
      "Dumbing Down Agatha All Along For You (Agatha All Along Explained)",
-     "Secret Invasion But It Makes Sense Now (Funny Recap)",
-     "Dumbing Down ENTIRE Ironheart (Animated Breakdown)"
+     "Dumbing Down ENTIRE Ironheart (Animated Breakdown)",
+     "Secret Invasion But It Makes Sense Now (Funny Recap)"
     ]
    },
    "short": {
-    "at": "2026-12-14 10:42 UTC",
+    "at": "2026-12-17 10:43 UTC",
     "judged": 1,
     "median_vpd": 0.1,
     "top": [

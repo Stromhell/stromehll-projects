@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""hub.py v1 (11 Dec 2026) - cross-channel lessons hub for every thread on every channel.
+"""hub.py v1.2 (17 Dec 2026: gate pairs same-channel only, Spearman per channel+format; v1 11 Dec) - cross-channel lessons hub for every thread on every channel.
 Pushpam 11 Dec 2026 20:06 UTC: "keep learning what type of animations, story, script work, what gets [views], keep evolving
 and learning from mistakes from each other threads and keep upgrading everything".
 
@@ -76,13 +76,13 @@ def rows_from(posts):
 def gate_scores():
     g = {}
     for f in glob.glob(f"{PF}/system/stormi-gate/gates/*/GATE_*_v*.json"):
-        j = json.load(open(f)); g[(j.get("title") or "").lower()] = (j.get("raw_score"), j.get("verdict"), j.get("id"))
+        j = json.load(open(f)); g[(j.get("title") or "").lower()] = (j.get("raw_score"), j.get("verdict"), j.get("id"), "stormi")
         if j.get("youtube_id"): g[j["youtube_id"]] = g[(j.get("title") or "").lower()]
     for f in glob.glob(f"{PF}/manga-comics-channel/Videos/*/06 Launch/GATE_*_v*.json"):
         j = json.load(open(f))
         if isinstance(j, dict) and j.get("total") is not None:
             for k in ("title", "youtube_id"):
-                if j.get(k): g[str(j[k]).lower() if k == "title" else j[k]] = (round(j["total"] / 10, 2), j.get("result"), j.get("id"))
+                if j.get(k): g[str(j[k]).lower() if k == "title" else j[k]] = (round(j["total"] / 10, 2), j.get("result"), j.get("id"), "anime")
     return g
 
 def perf(d):
@@ -109,26 +109,28 @@ def perf(d):
                     "| tier | views | v/day | gate /10 | title |", "|---|---|---|---|---|"]
             for r in rs:  # pair EVERY judged gated video, not only the rows shown (was top-6/bottom-4 only = winners bias)
                 gs = G.get(r["yt"]) or G.get(r["title"].lower())
-                if gs and gs[0] is not None: pairs.append((gs[0], r["vpd"] / med, ch, r["title"]))
+                # v1.2 (17 Dec): only pair a gate with its own channel (anime key also returns old Stormi Shorts, which matched Stormi gates)
+                if gs and gs[0] is not None and gs[3] == ch: pairs.append((gs[0], r["vpd"] / med, ch, r["title"], kind))
             for r in rs[:6] + (rs[-4:] if len(rs) > 10 else []):
                 tier = "WIN" if r["vpd"] >= 1.5 * med else "LOSE" if r["vpd"] <= 0.5 * med else "mid"
                 gs = G.get(r["yt"]) or G.get(r["title"].lower())
-                rep.append(f"| {tier} | {r['views']} | {r['vpd']} | {gs[0] if gs else '-'} | {r['title'][:70]} |")
+                rep.append(f"| {tier} | {r['views']} | {r['vpd']} | {gs[0] if gs and gs[3] == ch else '-'} | {r['title'][:70]} |")
             d["perf"].setdefault(ch, {})[kind] = {"at": stamp, "judged": len(rs), "median_vpd": med,
                                                    "top": [r["title"] for r in rs[:3]], "bottom": [r["title"] for r in rs[-3:]]}
             rep.append("")
     rep += ["## Gate score vs real views (all channels)"]
-    spread = (max(p[0] for p in pairs) - min(p[0] for p in pairs)) if pairs else 0
-    if len(pairs) >= 5 and spread < 0.5:
-        rep.append(f"{len(pairs)} gated videos, but gate scores span only {spread:.1f} points: no correlation possible. Gate needs a wider score range (log scores of drafts/mid posts too) before it can be checked.")
-    elif len(pairs) >= 5:
-        xs = sorted(range(len(pairs)), key=lambda i: pairs[i][0]); ys = sorted(range(len(pairs)), key=lambda i: pairs[i][1])
-        rx = {i: r for r, i in enumerate(xs)}; ry = {i: r for r, i in enumerate(ys)}; n = len(pairs)
+    def rho_line(ps, label):
+        spread = (max(p[0] for p in ps) - min(p[0] for p in ps)) if ps else 0
+        if len(ps) < 5: return f"- {label}: {len(ps)} gated videos live; correlation starts at 5."
+        if spread < 0.5: return f"- {label}: {len(ps)} gated videos, scores span only {spread:.1f}: no correlation possible (log draft/mid scores too)."
+        xs = sorted(range(len(ps)), key=lambda i: ps[i][0]); ys = sorted(range(len(ps)), key=lambda i: ps[i][1])
+        rx = {i: r for r, i in enumerate(xs)}; ry = {i: r for r, i in enumerate(ys)}; n = len(ps)
         rho = 1 - 6 * sum((rx[i] - ry[i]) ** 2 for i in range(n)) / (n * (n * n - 1))
-        rep.append(f"Spearman rho = {rho:.2f} over {n} gated videos (1 = gate predicts views perfectly, 0 = no link). Under 0.3 = the gate needs recalibrating: add lessons on what it misses.")
-    else:
-        rep.append(f"{len(pairs)} gated videos live so far; correlation starts at 5.")
-    rep += [f"- {c}: gate {g} -> {v:.1f}x median, {t[:60]}" for g, v, c, t in pairs]
+        return f"- {label}: Spearman rho = {rho:.2f} over {n} (1 = gate predicts views, 0 = no link; under 0.3 = recalibrate)."
+    rep.append(rho_line(pairs, "all"))
+    for key in sorted({(p[2], p[4]) for p in pairs}):  # per channel+format: longs and Shorts have different medians
+        rep.append(rho_line([p for p in pairs if (p[2], p[4]) == key], f"{key[0]} {key[1]}s"))
+    rep += [f"- {c} {k}: gate {g} -> {v:.1f}x median, {t[:60]}" for g, v, c, t, k in pairs]
     rep += ["", "## Next", "Each WIN/LOSE and each gate miss -> `hub.py add --source performance ...`; a tool that should change -> `hub.py upgrade ...`."]
     os.makedirs(os.path.join(HERE, "perf"), exist_ok=True)
     out = os.path.join(HERE, "perf", f"PERF-CROSS_{now:%Y-%m-%d_%H%M}.md"); open(out, "w").write("\n".join(rep) + "\n"); return out
