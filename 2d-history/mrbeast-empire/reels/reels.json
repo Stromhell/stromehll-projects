@@ -1,0 +1,58 @@
+[
+ {
+  "id": 1,
+  "segs": [
+   {
+    "act": 3,
+    "t0": 10.15,
+    "t1": 44.85,
+    "wi": 29,
+    "wj": 126
+   }
+  ],
+  "hook": "MrBeast banged a clothes hanger on the table.",
+  "kicker": "THE HANGER MEETING"
+ },
+ {
+  "id": 2,
+  "segs": [
+   {
+    "act": 2,
+    "t0": 0.45,
+    "t1": 27.0,
+    "wi": 0,
+    "wj": 71
+   }
+  ],
+  "hook": "Fans opened MrBeast's burgers. They were raw.",
+  "kicker": "\"BRO, THIS IS RAW\""
+ },
+ {
+  "id": 3,
+  "segs": [
+   {
+    "act": 8,
+    "t0": 0.45,
+    "t1": 30.38,
+    "wi": 0,
+    "wj": 91
+   },
+   {
+    "act": 8,
+    "t0": 30.6,
+    "t1": 31.65,
+    "wi": 92,
+    "wj": 93
+   },
+   {
+    "act": 8,
+    "t0": 39.1,
+    "t1": 45.9,
+    "wi": 113,
+    "wj": 132
+   }
+  ],
+  "hook": "MrBeast could lose $270 million.",
+  "kicker": "WHAT'S AT STAKE"
+ }
+]

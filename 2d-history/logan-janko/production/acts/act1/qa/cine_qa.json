@@ -1,0 +1,29 @@
+{
+ "video": "/root/repo/2d-history/logan-janko/production/acts/act1/act1.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 13.5,
+   "at": "0:13.5",
+   "detail": "camera still for 3.8 s"
+  },
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 36.33,
+   "at": "0:36.3",
+   "detail": "camera still for 4.7 s"
+  },
+  {
+   "level": "FAIL",
+   "check": "slideshow overall",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "camera is still on 44% of the film (target < 35%): every shot needs a motivated move"
+  }
+ ],
+ "still_share": 0.442,
+ "shots": 12,
+ "median_shot_s": 2.42
+}

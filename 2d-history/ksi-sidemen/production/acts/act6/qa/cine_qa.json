@@ -1,0 +1,22 @@
+{
+ "video": "/home/user/stromehll-projects/2d-history/ksi-sidemen/production/acts/act6/act6.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "slideshow (camera frozen)",
+   "t": 56.17,
+   "at": "0:56.2",
+   "detail": "camera still for 3.7 s"
+  },
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "50% of shots are longer than 8 s (median 30.0 s)"
+  }
+ ],
+ "still_share": 0.128,
+ "shots": 2,
+ "median_shot_s": 30.0
+}

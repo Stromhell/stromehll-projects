@@ -1,0 +1,37 @@
+// EK long-video thumbnail (in-house). Usage: node mk_thumb.js OUT.jpg [variant]
+const { chromium } = require('playwright'); const path = require('path'), fs = require('fs');
+(async () => { const [out, variant = 'a'] = process.argv.slice(2);
+  const b = await chromium.launch({ args: ['--allow-file-access-from-files'] }); const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  p.on('pageerror', e => console.error('[pageerror]', e.message));
+  await p.goto('file://' + path.resolve(__dirname, '../production/acts/act0/act.html')); await p.waitForFunction(() => window.KIT_READY === true, null, { timeout: 120000 });
+  const logo = 'data:image/png;base64,' + fs.readFileSync(path.resolve(__dirname, '../../shared/brand/stormi-watermark.png')).toString('base64');
+  const url = await p.evaluate(async ({ variant, logo }) => {
+    const cv = document.getElementById('c'), c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0);
+    // background: podcast plate, zoomed, cool night grade + red rim
+    const im = KIT.imgs['podcast']; c.filter = 'blur(3px) brightness(.55) saturate(1.2)'; c.drawImage(im, 300, 120, 1960, 1102, 0, 0, 1920, 1080); c.filter = 'none';
+    let g = c.createRadialGradient(560, 520, 50, 560, 520, 900); g.addColorStop(0, 'rgba(255,90,90,.28)'); g.addColorStop(1, 'rgba(0,0,0,.55)'); c.fillStyle = g; c.fillRect(0, 0, 1920, 1080);
+    // Ethan big, shocked, left
+    c.save(); ANIM.figure(c, { x: 560, y: 1230, s: 3.0, ...EK.ETHAN(), pose: 'shrug', facing: 1, mood: 'shocked' }, 1.2, 0, { start: 0, end: 5 }); c.restore();
+    // notebook: big, tilted, right
+    c.save(); c.translate(1440, 470); c.rotate(.06); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 40; c.shadowOffsetY = 18; c.fillStyle = '#2a3a5a'; c.beginPath(); c.roundRect(-300, -330, 600, 690, 18); c.fill(); c.shadowColor = 'transparent';
+    c.fillStyle = '#f7f1e2'; c.beginPath(); c.roundRect(-288, -320, 576, 670, 10); c.fill();
+    c.strokeStyle = 'rgba(80,120,190,.35)'; c.lineWidth = 2; for (let y = -190; y < 330; y += 62) { c.beginPath(); c.moveTo(-270, y); c.lineTo(270, y); c.stroke(); }
+    c.strokeStyle = 'rgba(200,60,60,.5)'; c.beginPath(); c.moveTo(-220, -310); c.lineTo(-220, 340); c.stroke();
+    for (let i = 0; i < 10; i++) { const rx = -260 + i * 58; c.strokeStyle = '#c0c4ce'; c.lineWidth = 6; c.beginPath(); c.ellipse(rx, -326, 8, 20, 0, Math.PI * .9, Math.PI * 2.1); c.stroke(); }
+    c.fillStyle = '#1a1410'; c.font = '84px Anton'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('MY RULES', 0, -245);
+    c.fillStyle = '#1d2a6a'; c.font = '50px Caveat'; c.textAlign = 'left'; ['1. Cheating = despicable', '2. Employee = even worse', '3. Just get a divorce', '4. Apologise in detail'].forEach((l, i) => c.fillText(l, -200, -158 + i * 124));
+    c.strokeStyle = '#d42a2a'; c.lineWidth = 7; [0, 1, 2, 3].forEach(i => { c.beginPath(); c.moveTo(-205, -158 + i * 124); c.lineTo(230, -150 + i * 124); c.stroke(); });
+    c.restore();
+    // BROKEN stamp across notebook
+    EK.stamp(c, 1440, 520, 2.3, 'BROKEN', '#d42a2a', 1);
+    // headline bottom-left (not over face)
+    const words = variant === 'b' ? [['HE', '#ffd84a'], ['BROKE THEM', '#fff']] : [['HE WROTE', '#fff'], ['IT', '#ffd84a']];
+    c.font = '150px Anton'; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; let x = 70; const y = 1020;
+    c.lineJoin = 'round'; for (const [w, col] of words) { c.lineWidth = 22; c.strokeStyle = '#0a0a0e'; c.strokeText(w, x, y); c.fillStyle = col; c.fillText(w, x, y); x += c.measureText(w + ' ').width; }
+    // subject name highlighted
+    c.save(); c.font = '64px Anton'; const nm = 'ETHAN KLEIN'; const w2 = c.measureText(nm).width + 40; c.fillStyle = '#ffd84a'; c.translate(70, 790); c.rotate(-.03); c.beginPath(); c.roundRect(0, 0, w2, 88, 10); c.fill(); c.fillStyle = '#0a0a0e'; c.textBaseline = 'middle'; c.fillText(nm, 20, 48); c.restore();
+    // logo top-right
+    const L = new Image(); L.src = logo; await L.decode(); const lw = 150, lh = lw * L.height / L.width; c.globalAlpha = .95; c.drawImage(L, 1920 - lw - 36, 30, lw, lh); c.globalAlpha = 1;
+    return cv.toDataURL('image/jpeg', .92);
+  }, { variant, logo });
+  fs.writeFileSync(out, Buffer.from(url.split(',')[1], 'base64')); await b.close(); console.log('wrote', out); })();

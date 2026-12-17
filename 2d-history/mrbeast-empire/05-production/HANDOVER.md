@@ -1,0 +1,7 @@
+# HANDOVER: MrBeast Could Lose $270 Million Over Raw Burgers (BE, Stormi, 2D)
+BOOKED Fri 18 Dec 2026 16:00 UTC (9:30 PM IST), Zernio 6b230c5c59d1d8b48648b9ea, YouTube stormiexplaineverything, public. Pushpam OK 16 Dec 22:04 UTC ("u have my okay for them") after the courtroom/subtitle fix.
+Files: full v2 production/full/mrbeast-empire_full_v2.mp4 (4:28, Drive Renders), thumb launch/BE_thumb_v3.jpg, text launch/BE_Title_Description_v1.txt, launch kit https://claude.ai/artifact/JZyR1aw1D2RHSYfbNPxkFi. Drive AI/Stormi Explain Everything/MrBeast Burger Trial (2D).
+Shorts (reels/out/*_v5): S3 stakes 18 Dec 19:00 UTC 6b230ca39a884936ec829a87; S1 hanger 19 Dec 19:00 6b230ca52ff48d124041d422; S2 raw 20 Dec 19:00 6b230ca79a884936ec829a99. Link job re-links them to this long.
+Reschedule (+48 h, latest first, 22-23 + 29-31 Dec skipped): Ancient 18->20 Dec, NK 20->25, WW1 25->27, Japan 27->1 Jan, Spain 1->3, Entebbe 3->5, Suez 5->7, Napoleon 7->9, Mongols 9->11, WW2 11->13, Russia-NATO 13->15, Caesar 15->17, El Mencho 17->19, Twitter 19->21, Xbox 21->23, BlackRock 23->25, LEGO 25->27, McDonald's 27->29, Rothschild 29->31 Jan, Nike 31->2 Feb, Micromax 2->4 Feb. Sister MB video (contestants) takes 20 Dec next and shifts again.
+Gate: GATE_BE_v1 raw 7.58, DRAFT on listen 6.8 (clone voice) + G03 length; booked on Pushpam's OK (same as EK/Habsburg).
+Review fix (Pushpam 16 Dec 21:15 UTC): new plate plates/courtroom_v2.jpg (mk_courtroom_v2.js, no baked furniture) + BE.courtSet furniture; subtitle box .22 + stroke, vignette .18 (overrides in be_kit.js).

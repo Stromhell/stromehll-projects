@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset="utf-8"><title>BE act 5 - The mouldy lunch</title>
+<style>@font-face{font-family:Anton;src:url(../../../../shared/fonts/Anton.ttf)}@font-face{font-family:Oswald;src:url(../../../../shared/fonts/Oswald.ttf)}@font-face{font-family:Caveat;src:url(../../../../shared/fonts/Caveat.ttf)}@font-face{font-family:SourceSerif;src:url(../../../../shared/fonts/SourceSerif4.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../../../shared/rig_v5.js"></script><script src="../../../../shared/rig_leo.js"></script><script>window.RIGSTYLE = "gumball";</script><script src="../../../../shared/kit.js"></script><script src="../../../../shared/anim.js"></script>
+<script src="../../../../whatnot/production/tw_kit.js"></script><script src="../../../../whatnot/production/xu_kit.js"></script><script src="../../../../whatnot/production/jh_kit.js"></script><script src="../../../../whatnot/production/pr_kit.js"></script><script src="../../../../whatnot/production/wn_kit.js"></script>
+<script src="../../../../jack-doherty/production/jd_kit.js"></script><script src="../../../../linus-tech-tips/production/lt_kit.js"></script><script src="../../../../ksi-sidemen/production/ks_kit.js"></script><script src="../../../../logan-janko/production/lj_kit.js"></script><script src="../../../../gulf-monarchies/production/gm_kit.js"></script><script src="../../../../ethan-klein/production/ek_kit.js"></script><script src="../../be_kit.js"></script>
+<script src="timing.js"></script>
+<script>
+const K = KIT, A = ANIM, R = RIG, E = K.E, PL = '../../plates/';
+K.xfade = .12; // EK: short dissolves (long ones double-expose characters)
+const SW = 1920, SH = 1080, INK = TW.INK, RED = TW.RED, pop = TW.pop, fade = TW.fade;
+const backdrop = (name, b = .5, blur = 8) => (c) => { c.save(); c.filter = `blur(${blur}px) brightness(${b})`; const s2 = 1.06 * SW / 2560; c.setTransform(s2, 0, 0, s2, SW / 2 - 1280 * s2, SH / 2 - 720 * s2); c.drawImage(K.imgs[name], 0, 0, 2560, 1440); c.restore(); K.screen(c); };
+const CARRY = () => ({ shL: 30, elL: -75, shR: 35, elR: -75 });
+const endTitle = (secs) => { const T = window.TIMING; const last = T.shots[T.shots.length - 1]; T.shots.push({ i: T.shots.length, start: last.end, end: last.end + secs, vo_start: last.end, vo_end: last.end, text: '' }); T.dur = last.end + secs; };
+// BE act 5 - The mouldy lunch: Lunchly launch (Sept 2024), the mouldy kit + second box fine, podcast joke, Consumer Reports, crack 2.
+// Plates: supermarket_aisle, kitchen_night, podcast.
+for (const n of ['supermarket_aisle', 'kitchen_night', 'podcast']) K.load(n, PL + n + '.jpg');
+const rr = TW.rr, txt = TW.txt, GOLD = '#f2c14a';
+// word anchor with a fallback estimated from the word's place in the VO text
+const at = (S, w, off = 0) => { const T = (S.text || '').split(/\s+/).map(x => x.toLowerCase().replace(/[^a-z0-9']/g, '')), i = Math.max(0, T.indexOf(w.split(' ')[0].toLowerCase().replace(/[^a-z0-9']/g, ''))), vs = (S.vo_start ?? S.start) - S.start, ve = (S.vo_end ?? S.end) - S.start; return A.at(S, w, vs + (ve - vs) * i / Math.max(1, T.length)) + off; };
+// the same word again, searched after shot-time t0 (for repeated words)
+const atAfter = (S, w, t0, off = 0) => { const t = K.W(w, S.start + t0 + .05); return (t == null || t > S.end ? Math.min(S.end - S.start - .4, t0 + 1) : t - S.start) + off; };
+const ease = (lt, t0, a, b, d = .8) => a + (b - a) * E.io(K.seg(lt, t0, t0 + d));
+const card = (c, t, lt, o = {}) => K.card(c, t, lt, Object.assign({}, o, { px: Math.min(52, o.px ?? 42), until: o.until ?? (o.at ?? 0) + 3.6 }));
+const dateTag = (c, s, x, y, lt, t0, px = 40, until = 99) => { const a = E.back(K.seg(lt, t0, t0 + .35)) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.rotate(-.03); c.font = `${px}px Anton`; const w = c.measureText(s).width + 36; c.fillStyle = '#f4ead2'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -w / 2, -px * .75, w, px * 1.5, 6); c.fill(); c.stroke(); txt(c, s, 0, 0, px, '#8a2a1a', 'center', 'Anton'); c.restore(); };
+const ntag = (c, name, x, y, lt, t0, px = 32, until = 99) => { const a = pop(lt, t0, .4) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.font = `${px}px Anton`; const w = c.measureText(name).width + px * .9, h = px * 1.45; c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, -w / 2 + 6, -h / 2 + 6, w, h, 10); c.fill(); c.fillStyle = GOLD; c.strokeStyle = INK; c.lineWidth = 4; rr(c, -w / 2, -h / 2, w, h, 10); c.fill(); c.stroke(); txt(c, name, 0, 2, px, INK, 'center', 'Anton'); c.restore(); };
+const dust = (c, lt, n, col, x0, w, y0, h) => { for (let k = 0; k < n; k++) { const x = x0 + (k * 263 + lt * 14 * (1 + k % 3)) % w, y = y0 + (k * 151 + Math.sin(lt * .7 + k) * 40 + 4000) % h; c.fillStyle = `rgba(${col},${.12 + .1 * Math.sin(lt * 2 + k)})`; c.fillRect(x, y, 5, 5); } };
+const unscale = cc => { const m = cc.getTransform(); cc.setTransform(Math.hypot(m.a, m.b), 0, 0, Math.hypot(m.c, m.d), m.e, m.f); };
+const seat = (c, x, FL, s, f = 1, col = '#3a3a48') => TW.chair(c, x, FL, FL - 47.6 * s, f, col); // seat top = rig hip line for a figure whose y = FL
+const tag = (c, x, y, text, lt, t0, col, until = 99) => { if (lt < t0 || lt > until) return; BE.tag(c, x, y, pop(lt, t0) * (1 - K.seg(lt, until - .3, until)), text, col); };
+// camera cuts inside one shot: L = [[t, {z:[a,b], x:[a,b], y:[a,b]}], ...] (t = shot time of the cut); each segment drifts on its own
+const cuts = (S, L) => { const dur = S.end - S.start; let cur = L[0][1]; const cam = { ease: u => { const lt = u * dur; let i = 0; while (i + 1 < L.length && lt >= L[i + 1][0]) i++; cur = L[i][1]; const a = L[i][0], b = i + 1 < L.length ? L[i + 1][0] : dur; return E.sine(K.clamp((lt - a) / Math.max(.01, b - a))); } };
+  ['z', 'x', 'y'].forEach(k => Object.defineProperty(cam, k, { get: () => cur[k], enumerable: true })); return cam; };
+// swap in another painted plate for part of a shot (a second location inside one VO paragraph)
+const plateIn = (name, a, b) => (c, lt) => { if (lt >= a && lt < b) c.drawImage(K.imgs[name], 0, 0, 2560, 1440); };
+const only = (a, b) => (o, lt) => { if (lt < a || lt >= b) o.x = -6000; };
+const tint = (c, col) => { c.fillStyle = col; c.fillRect(0, 0, 2560, 1440); };
+const coin = (c, x, y, r, spin = 0) => { c.save(); c.translate(x, y); c.scale(Math.max(.15, Math.abs(Math.cos(spin))), 1); c.fillStyle = '#f2c14a'; c.strokeStyle = INK; c.lineWidth = 3; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#ffe08a'; c.beginPath(); c.arc(-r * .2, -r * .2, r * .45, 0, 7); c.fill(); txt(c, '$', 0, 2, r * 1.1, '#a8781e', 'center', 'Anton'); c.restore(); };
+// speech bubble with a tail to (tx, ty)
+const sbub = (c, s, x, y, lt, t0, until = 99, px = 38, tx = null, ty = null) => { const a = E.back(K.seg(lt, t0, t0 + .3)) * (1 - K.seg(lt, until - .3, until)); if (a <= 0) return; c.save(); c.translate(x, y); c.scale(a, a); c.font = `${px}px Anton`; const lines = s.split('\n'), w = Math.max(...lines.map(l => c.measureText(l).width)) + 50, h = lines.length * px * 1.2 + 30;
+  c.fillStyle = '#fff'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -w / 2, -h / 2, w, h, 24); c.fill(); c.stroke(); if (tx != null) { const bx = Math.max(-w / 2 + 40, Math.min(w / 2 - 40, (tx - x) * .35)); c.beginPath(); c.moveTo(bx - 18, h / 2 - 3); c.lineTo((tx - x) / a, (ty - y) / a); c.lineTo(bx + 18, h / 2 - 3); c.fill(); c.stroke(); c.fillRect(bx - 16, h / 2 - 8, 32, 8); }
+  lines.forEach((l, i) => txt(c, l, 0, -h / 2 + 15 + px * .6 + i * px * 1.2, px, INK, 'center', 'Anton')); c.restore(); };
+// rival kit box (generic, red, plain type)
+const rival = (c, x, y, s, rot = 0) => { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.fillStyle = '#c8402e'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, -60, -78, 120, 78, 6); c.fill(); c.stroke(); c.fillStyle = '#e8b040'; c.fillRect(-60, -30, 120, 12); txt(c, 'LUNCH KIT', 0, -54, 24, '#fff', 'center', 'Anton'); c.restore(); };
+const burst = (c, x, y, u, s = 1) => { if (u <= 0 || u >= 1) return; c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = `rgba(255,240,170,${1 - u})`; c.lineWidth = 7; for (let k = 0; k < 10; k++) { const a = k * Math.PI / 5; c.beginPath(); c.moveTo(Math.cos(a) * (20 + 60 * u), Math.sin(a) * (20 + 60 * u)); c.lineTo(Math.cos(a) * (50 + 90 * u), Math.sin(a) * (50 + 90 * u)); c.stroke(); } c.restore(); TW.glow(c, x, y, 160 * s, '255,240,170', .6 * (1 - u)); };
+const tick = (c, x, y, s, u) => { if (u <= 0) return; c.save(); c.translate(x, y); c.scale(s * E.back(u), s * E.back(u)); c.fillStyle = '#2fa84a'; c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.arc(0, 0, 46, 0, 7); c.fill(); c.stroke(); c.strokeStyle = '#fff'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(-20, 2); c.lineTo(-5, 18); c.lineTo(22, -16); c.stroke(); c.restore(); };
+// clear plastic film over a tray (peel 0..1 lifts it away)
+const film = (c, x, y, s, peel = 0, torn = 0) => { const a = 1 - peel; if (a <= 0) return; c.save(); c.translate(x, y - 80 * s - peel * 120 * s); c.rotate(-peel * .5); c.globalAlpha = a; c.fillStyle = 'rgba(220,240,255,.35)'; c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 3; rr(c, -68 * s, -4 * s, 136 * s, 30 * s, 6); c.fill(); c.stroke(); c.fillStyle = 'rgba(255,255,255,.5)'; c.fillRect(-50 * s, 2 * s, 40 * s, 5 * s); if (torn) { c.strokeStyle = '#c8262e'; c.lineWidth = 4; c.beginPath(); c.moveTo(40 * s, -4 * s); c.lineTo(50 * s, 8 * s); c.lineTo(44 * s, 14 * s); c.lineTo(58 * s, 24 * s); c.stroke(); } c.restore(); };
+const ringLight = (c, x, y, r, lt) => { c.save(); c.strokeStyle = '#f4f2ea'; c.lineWidth = 14; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke(); c.restore(); TW.glow(c, x, y, r * 2.6, '255,250,235', .28 + .03 * Math.sin(lt * 3)); };
+const tripodPhone = (c, x, y, s, lt) => { c.save(); c.strokeStyle = '#1a1a20'; c.lineWidth = 5; c.beginPath(); c.moveTo(x, y - 70 * s); c.lineTo(x - 30 * s, y); c.moveTo(x, y - 70 * s); c.lineTo(x + 30 * s, y); c.moveTo(x, y - 70 * s); c.lineTo(x, y); c.stroke(); c.fillStyle = '#1b1b22'; c.strokeStyle = INK; c.lineWidth = 3; rr(c, x - 26 * s, y - 150 * s, 52 * s, 90 * s, 8); c.fill(); c.stroke(); c.fillStyle = '#3a4a66'; c.fillRect(x - 21 * s, y - 144 * s, 42 * s, 78 * s); if (Math.sin(lt * 5) > 0) { c.fillStyle = '#ff3030'; c.beginPath(); c.arc(x + 12 * s, y - 136 * s, 5 * s, 0, 7); c.fill(); } c.restore(); };
+// podcast desk front (covers the plate desk so seated hosts sit behind it)
+const podDesk = (c, lt, x0 = 700, x1 = 1860, y0 = 968) => { c.save(); c.fillStyle = '#1c1820'; c.strokeStyle = INK; c.lineWidth = 6; rr(c, x0, y0, x1 - x0, 30, 6); c.fill(); c.stroke(); c.fillStyle = '#26212c'; c.fillRect(x0 + 20, y0 + 30, x1 - x0 - 40, 1440 - y0); c.strokeRect(x0 + 20, y0 + 30, x1 - x0 - 40, 1440 - y0);
+  for (let k = 0; k < 22; k++) { c.fillStyle = `hsla(${(k * 16 + lt * 70) % 360},90%,62%,.7)`; c.fillRect(x0 + 40 + k * (x1 - x0 - 80) / 22, y0 + 60, (x1 - x0 - 80) / 22 - 8, 8); } c.restore(); TW.glow(c, (x0 + x1) / 2, y0 + 64, 500, '200,90,255', .12); };
+const laugh = (t0, t1) => (o, lt) => { if (lt > t0 && lt < t1) { o.mood = 'happy'; o.talk = true; o.lean = -6 + Math.sin(lt * 11) * 5; o.arms = () => ({ shL: 40, elL: -100, shR: 40, elR: -100, handL: 'open', handR: 'open' }); } };
+
+window.SHOTS = [
+  // 5.0 supermarket: Logan + KSI walk in either side of Jimmy, fist-bump on 'launch'; Jimmy lifts a LUNCHLY tray; cut: end-cap where LUNCHLY trays shove LUNCH KIT boxes off
+  { plate: 'supermarket_aisle', cam: { z: [1.3, 1.45], x: [1180, 1240], y: [900, 880] }, bed: [['hum_loop', .07], ['crowd_loop', .04]], light: { dir: -1, key: 'rgba(255,250,235,.18)' },
+    init: S => { const tSe = at(S, 'September'), tJi = at(S, 'Jimmy'), tLo = at(S, 'Logan'), tKs = at(S, 'KSI'), tLa = at(S, 'launch'), tLu = at(S, 'Lunchly'), tTh = at(S, 'their'), tRi = at(S, 'rival'), tSo = at(S, 'sold'), tHe = at(S, 'healthier'), FL = 1330, s = 1.5;
+      const JX = 1180, LX = 970, KX = 1390, P0 = tTh + .25, PD = 1.4, SL = [1830, 1990, 2150], SH = [1010, 1190], DX0 = 1745;
+      S.D.cam = cuts(S, [[0, { z: [1.3, 1.45], x: [1180, 1240], y: [900, 880] }], [tTh, { z: [1.95, 2.12], x: [1900, 1960], y: [1060, 1030] }]]);
+      const bump = lt => lt > tLa - .25 && lt < tLa + .7;
+      S.D.figs = [
+        { x: JX, y: FL, s, ...BE.JIMMY(), pose: 'stand', facing: 1, mood: 'happy', anim: (o, lt) => { if (bump(lt)) o.arms = () => ({ shR: 70, elR: -40, handR: 'fist', shL: 60, elL: -30, handL: 'fist' }); if (lt > tLu - .1) { o.pose = 'present'; o.hold = { near: cc => BE.lunchTray(cc, 0, 44, .85, 0) }; } if (lt > tTh) { o.facing = 1; o.mood = 'smug'; } } },
+        { x: -300, y: FL, s, ...BE.LOGAN(), facing: 1, mood: 'happy', walk: { x0: 150, x1: LX, t0: .15, dur: 2.6 }, talk: [tLo, tLo + .4], anim: (o, lt) => { if (bump(lt)) o.arms = () => ({ shR: 82, elR: -12, handR: 'fist' }); if (lt > tLa + .7 && lt < tTh) o.pose = 'cheer'; } },
+        { x: 2700, y: FL, s, ...BE.KSI(), facing: -1, mood: 'happy', walk: { x0: 2480, x1: KX, t0: .4, dur: 2.6 }, anim: (o, lt) => { if (bump(lt)) o.arms = () => ({ shR: 82, elR: -12, handR: 'fist' }); if (lt > tTh) { o.facing = 1; o.pose = 'point'; } if (lt > tHe) { o.pose = 'stand'; o.arms = () => ({ shR: 20, elR: -110, handR: 'fist' }); } } }];
+      const push = lt => E.io(K.seg(lt, P0, P0 + PD));
+      S.D.live = [(c, lt) => { tint(c, 'rgba(255,250,235,.04)'); for (let k = 0; k < 4; k++) TW.glow(c, 640 + k * 420, 60, 260, '255,255,245', .12 + .04 * Math.sin(lt * 9 + k * 2)); dust(c, lt, 18, '255,255,240', 300, 2000, 200, 900);
+          // end-cap display
+          c.save(); c.fillStyle = 'rgba(0,0,0,.25)'; c.beginPath(); c.ellipse(1990, FL, 300, 30, 0, 0, 7); c.fill(); c.fillStyle = '#5a6270'; c.strokeStyle = INK; c.lineWidth = 6; c.fillRect(DX0 - 10, 820, 24, FL - 820); c.strokeRect(DX0 - 10, 820, 24, FL - 820); c.fillRect(2236, 820, 24, FL - 820); c.strokeRect(2236, 820, 24, FL - 820);
+          for (const y of SH) { c.fillStyle = '#8a929e'; rr(c, DX0 - 20, y, 520, 22, 4); c.fill(); c.stroke(); } rr(c, DX0 - 20, 760, 520, 80, 10); c.fillStyle = '#f2c14a'; c.fill(); c.stroke(); txt(c, 'NEW!  LUNCH AISLE', 1990, 802, 44, INK, 'center', 'Anton'); c.restore();
+          const p = push(lt), v = 520 / PD;
+          SH.forEach((y, r) => { SL.forEach((x0, i) => { const xr = x0 - 520 * p; const tf = P0 + PD * (x0 - DX0 - 40) / 520; if (xr > DX0 + 40) rival(c, xr, y, 1); else { const dt = Math.max(0, lt - tf), xx = DX0 + 40 - v * .7 * dt, yy = Math.min(FL - (i * 30), y + 1500 * dt * dt), rot = -Math.min(1.6, dt * 4); rival(c, Math.max(1560 + i * 60 + r * 20, xx), yy, 1, yy >= FL - i * 30 ? -1.57 * (i % 2) : rot); } });
+            SL.forEach((x0, i) => { const xt = x0 + 560 * (1 - p); if (xt < 2600) BE.lunchTray(c, xt, y, 1.05, 0); }); });
+          if (lt > tHe) TW.glow(c, 1990, 1000, 360, '255,220,90', .25 * K.seg(lt, tHe, tHe + .5)); }];
+      S.D.front = [(c, lt) => burst(c, JX + 10, FL - 320, K.seg(lt, tLa, tLa + .5), 1.2), (c, lt) => { if (lt < tTh) { ntag(c, 'LOGAN PAUL', LX, FL - 680, lt, tLo, 30, tTh); ntag(c, 'KSI', KX, FL - 680, lt, tKs, 30, tTh); } }];
+      S.D.over = [(c, lt) => BE.badge(c, lt, { mode: 'box', cracks: 1, dotted: true }), (c, lt) => dateTag(c, 'SEPT 2024', 220, 110, lt, tSe, 46), (c, lt) => card(c, 'LUNCHLY', lt, { at: tLu - .1, x: 960, y: 130, px: 60, rot: -3, bg: GOLD, until: tTh }),
+        (c, lt) => card(c, "SOLD AS 'THE HEALTHIER LUNCH'", lt, { at: tHe - .2, x: 760, y: 150, px: 40, rot: 2, bg: '#fff', until: 99 }), (c, lt) => card(c, 'VS. THE OLD LUNCH KITS', lt, { at: tRi, x: 640, y: 560, px: 32, rot: -2, until: tHe - .2 })];
+      S.D.sfx = [[.2, 'footsteps', .35], [tSe, 'pop', .2], [tLo, 'pop', .2], [tKs, 'pop', .2], [tLa, 'hit', .35], [tLa + .05, 'pop', .3], [tLu, 'chime', .2], [P0, 'scrape', .35], [P0 + .5, 'thud', .3], [P0 + .8, 'thud', .25], [P0 + 1.1, 'thud', .3], [tHe, 'chime', .25]]; } },
+
+  // 5.1 kitchen at night: Rosanna (stylised) films herself opening a kit -> mould; magnifier close-up with dates; second box fine; broken seal?
+  { plate: 'kitchen_night', cam: { z: [1.45, 1.6], x: [1250, 1300], y: [900, 880] }, bed: [['night_loop', .06], ['hum_loop', .05]], light: { dir: 1, key: 'rgba(255,240,220,.2)' },
+    init: S => { const tWi = at(S, 'Within'), tRo = at(S, 'Rosanna'), tOp = at(S, 'opened'), tCa = at(S, 'camera'), tFo = at(S, 'found'), tMo = at(S, 'mould'), tTw = at(S, 'two'), tUs = at(S, 'use-by'), tSe = at(S, 'second'), tFi = at(S, 'fine'), tBr = at(S, 'broken'), tSea = at(S, 'seal'), tLo = at(S, 'looked'), FL = 1330, s = 1.95, BX = 1130, TX = 1310, TY = 1100, T2 = 1620;
+      S.D.cam = cuts(S, [[0, { z: [1.45, 1.6], x: [1240, 1290], y: [900, 880] }], [tMo - .15, { z: [2.4, 2.6], x: [1400, 1370], y: [960, 950] }], [tSe - .3, { z: [1.55, 1.7], x: [1480, 1420], y: [900, 890] }]]);
+      const mould = lt => K.seg(lt, tFo - .3, tMo + .6);
+      S.D.figs = [{ x: BX, y: FL, s, ...BE.BAKER(), pose: 'stand', facing: 1, mood: 'happy', talk: [tCa, tFo], anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2;
+        if (lt > tOp - .3 && lt < tMo) o.pose = 'reach'; if (lt >= tMo) { o.mood = 'shocked'; o.pose = 'stand'; o.arms = () => ({ shL: 150, elL: -140, shR: 150, elR: -140, handL: 'open', handR: 'open' }); o.lean = -6; }
+        if (lt > tSe - .3) { o.mood = 'neutral'; o.arms = undefined; o.pose = 'present'; } if (lt > tFi) o.mood = 'happy'; if (lt > tLo - .2) { o.pose = 'think'; o.mood = 'worried'; } } }];
+      S.D.live = [(c, lt) => { tint(c, 'rgba(10,14,40,.22)'); TW.glow(c, 1170, 560, 360, '200,220,255', .14 + .03 * Math.sin(lt * .8)); c.fillStyle = '#26262c'; c.fillRect(1712, 940, 16, 400); ringLight(c, 1720, 840, 110, lt); dust(c, lt, 22, '220,230,255', 600, 1500, 400, 700); }];
+      S.D.front = [(c, lt) => { // island counter
+          c.save(); c.fillStyle = 'rgba(0,0,0,.3)'; c.fillRect(760, 1120, 1040, 20); c.fillStyle = '#4a3a30'; c.strokeStyle = INK; c.lineWidth = 6; c.fillRect(780, 1122, 1000, 400); c.strokeRect(780, 1122, 1000, 400); for (let k = 0; k < 4; k++) { c.strokeRect(800 + k * 245, 1160, 225, 300); c.fillStyle = '#6a5040'; c.fillRect(870 + k * 245, 1180, 80, 10); c.fillStyle = '#4a3a30'; }
+          c.fillStyle = '#e8e4dc'; rr(c, 750, 1092, 1060, 34, 6); c.fill(); c.stroke(); c.restore();
+          tripodPhone(c, 880, TY, 1.1, lt);
+          BE.lunchTray(c, TX, TY, 1.7, mould(lt)); film(c, TX, TY, 1.7, K.seg(lt, tOp, tOp + .6), lt > tBr - .2 ? 1 : 0);
+          if (lt > tSe - .6) { const u = E.out(K.seg(lt, tSe - .6, tSe)); BE.lunchTray(c, T2 + 300 * (1 - u), TY, 1.7, 0); film(c, T2 + 300 * (1 - u), TY, 1.7, 0); tick(c, T2, TY - 210, 1, K.seg(lt, tFi, tFi + .35)); }
+          // broken seal callout
+          if (lt > tBr - .2) { const u = E.out(K.seg(lt, tBr - .2, tBr + .3)); c.save(); c.strokeStyle = `rgba(230,40,40,${u})`; c.lineWidth = 8; c.beginPath(); c.arc(TX + 85, TY - 125, 60 * u, 0, 7); c.stroke(); c.restore(); }
+          // magnifier close-up (close camera beat)
+          const mg = K.seg(lt, tMo - .1, tMo + .4) * (1 - K.seg(lt, tSe - .5, tSe - .3)); if (mg > 0) { const bx = TX + 20 * 1.7, by = TY - 30 * 1.7, lx = bx + 120 + Math.sin(lt * 2) * 6, ly = by - 110 + Math.cos(lt * 1.7) * 4, R0 = 90 * E.back(mg);
+            c.save(); c.beginPath(); c.arc(lx, ly, R0, 0, 7); c.clip(); c.fillStyle = '#f4efe2'; c.fillRect(lx - R0, ly - R0, R0 * 2, R0 * 2); c.translate(lx, ly); c.scale(2.6, 2.6); c.translate(-bx, -by); BE.lunchTray(c, TX, TY, 1.7, 1); c.restore();
+            c.save(); c.strokeStyle = '#2a2a30'; c.lineWidth = 16; c.beginPath(); c.moveTo(lx + R0 * .72, ly + R0 * .72); c.lineTo(lx + R0 * 1.4, ly + R0 * 1.5); c.stroke(); c.strokeStyle = '#c8a050'; c.lineWidth = 12; c.beginPath(); c.arc(lx, ly, R0, 0, 7); c.stroke(); c.restore(); TW.glow(c, lx - R0 * .3, ly - R0 * .4, R0 * .5, '255,255,255', .25); } }];
+      S.D.over = [(c, lt) => BE.badge(c, lt, { mode: 'box', cracks: 1, dotted: true }), (c, lt) => dateTag(c, 'WITHIN WEEKS', 250, 110, lt, tWi, 40, tMo - .2), (c, lt) => BE.nameTile(c, lt, 'ROSANNA PANSINO', tRo, 'YOUTUBE BAKER'),
+        (c, lt) => card(c, 'ON CAMERA', lt, { at: tCa - .2, x: 1180, y: 150, px: 36, rot: 2, bg: '#fff', until: tMo - .2 }),
+        (c, lt) => card(c, 'MOULD', lt, { at: tMo, x: 330, y: 170, px: 64, rot: -4, bg: '#8fd04a', until: tSe - .35 }),
+        (c, lt) => dateTag(c, 'USE BY: DEC 8', 1480, 330, lt, tUs - .5, 40, tSe - .35), (c, lt) => dateTag(c, 'OPENED: OCT 16', 1480, 430, lt, tTw - .1, 40, tSe - .35), (c, lt) => card(c, '2 MONTHS EARLY', lt, { at: tUs + .2, x: 1480, y: 540, px: 34, rot: 3, bg: GOLD, until: tSe - .35 }),
+        (c, lt) => card(c, 'SECOND BOX: FINE', lt, { at: tFi - .2, x: 1150, y: 140, px: 40, rot: -2, bg: '#c8f0c0', until: tBr - .1 }), (c, lt) => card(c, 'A BROKEN SEAL?', lt, { at: tBr, x: 1150, y: 140, px: 44, rot: 2, bg: GOLD, until: 99 })];
+      S.D.sfx = [[tWi, 'pop', .2], [tRo, 'whoosh_soft', .2], [tOp, 'paper', .35], [tCa, 'camera_shutter', .25], [tMo - .1, 'whoosh', .25], [tMo, 'hit', .35], [tMo + .1, 'breath', .3], [tUs - .5, 'pop', .2], [tTw, 'pop', .2], [tSe - .6, 'scrape', .25], [tFi, 'chime', .3], [tBr, 'paper_tear', .3], [tSea, 'tick', .2]]; } },
+
+  // 5.2 podcast: Logan + KSI laugh at the mics; cheese bubble; Jimmy's line; Consumer Reports card + COMPANY DISPUTES; crack 2
+  { plate: 'podcast', cam: { z: [1.35, 1.5], x: [1280, 1240], y: [800, 780] }, bed: [['hum_loop', .08], ['crowd_loop', .02]], light: { dir: 1, key: 'rgba(255,150,220,.14)' },
+    init: S => { const tPo = at(S, 'podcast'), tJo = at(S, 'joked'), tI = at(S, 'I'), tCh = at(S, 'cheese'), tJi = at(S, 'Jimmy'), tIn = at(S, 'inspected.'), tCo = at(S, 'Consumer'), tHe = at(S, 'healthier'), tHo = at(S, 'hold'), tDi = at(S, 'disagrees.'), tCr = at(S, 'Crack'), SY = 1090, s = 1.45, LX = 860, KX = 1700;
+      S.D.cam = cuts(S, [[0, { z: [1.35, 1.5], x: [1280, 1240], y: [800, 780] }], [tI - .1, { z: [2.0, 2.16], x: [1000, 1060], y: [740, 730] }], [tJi - .1, { z: [1.6, 1.75], x: [1420, 1360], y: [770, 760] }], [tCo - .1, { z: [1.3, 1.44], x: [1250, 1310], y: [820, 790] }]]);
+      const worried = (o, lt) => { if (lt > tCo) { o.mood = 'worried'; o.arms = undefined; o.lean = 2; o.talk = false; } };
+      S.D.figs = [
+        { x: LX, y: SY, s, ...BE.LOGAN(), pose: 'sit', facing: 1, mood: 'smug', talk: [tPo, tJo], anim: (o, lt) => { o.lean = Math.sin(lt * 1.3) * 2; laugh(tJo, tI)(o, lt); if (lt >= tI && lt < tJi) { o.talk = true; o.mood = 'smug'; o.arms = () => ({ shR: 60, elR: -80, handR: 'open' }); } laugh(tJi, tCo)(o, lt); worried(o, lt); } },
+        { x: KX, y: SY, s, ...BE.KSI(), pose: 'sit', facing: -1, mood: 'happy', anim: (o, lt) => { o.lean = Math.sin(lt * 1.2 + 1) * 2; laugh(tJo, tCo)(o, lt); worried(o, lt); } }];
+      S.D.live = [(c, lt) => { tint(c, 'rgba(20,6,40,.2)'); TW.glow(c, 1300, 300, 520, '255,90,200', .14 + .05 * Math.sin(lt * 3)); TW.glow(c, 1600, 290, 120, '90,230,255', .2 + .1 * Math.sin(lt * 5)); dust(c, lt, 24, '255,200,255', 500, 1600, 200, 800); seat(c, LX, SY, s, 1, '#2a2436'); seat(c, KX, SY, s, -1, '#2a2436'); }];
+      S.D.front = [(c, lt) => { podDesk(c, lt); c.save(); c.fillStyle = '#c8302a'; rr(c, 1235, 925, 90, 40, 8); c.fill(); c.strokeStyle = INK; c.lineWidth = 3; c.stroke(); txt(c, 'ON AIR', 1280, 946, 22, `rgba(255,255,255,${.6 + .4 * (Math.sin(lt * 4) > 0)})`, 'center', 'Anton'); c.restore();
+          BE.lunchTray(c, 1120, 968, .9, 1); BE.lunchTray(c, 1450, 968, .9, .6);
+          sbub(c, 'I LIKE MY CHEESE\nMOULDY, BRO', 1270, 560, lt, tI - .05, tJi - .05, 40, LX + 45, 818);
+          for (const [x, t0, k] of [[LX + 150, tJo, 0], [KX - 160, tJo + .3, 1], [KX - 150, tJi + .2, 2]]) { const u = K.seg(lt, t0, t0 + 1.4); if (u > 0 && u < 1) { c.save(); c.globalAlpha = 1 - u; txt(c, 'HA!', x + (k ? -1 : 1) * 30 * u, 720 - 90 * u, 54, '#ffe2fa', 'center', 'Anton'); c.restore(); } } }];
+      S.D.over = [(c, lt) => BE.badge(c, lt, { mode: 'box', cracks: 2, crackAt: tCr, dotted: true }), (c, lt) => card(c, 'ON THEIR PODCAST', lt, { at: tPo - .2, x: 420, y: 130, px: 40, rot: -3, bg: GOLD, until: tI - .1 }),
+        (c, lt) => { if (lt > tJi - .1 && lt < tCo - .1) { EK.quote(c, 940, 210, 760, 'EVERY KIT IS INSPECTED', K.seg(lt, tJi, tJi + .4), { who: 'JIMMY' }); tag(c, 940, 370, 'HIS CLAIM', lt, tJi + .4, 'blue'); } },
+        (c, lt) => { const a = E.back(K.seg(lt, tCo - .1, tCo + .3)); if (a <= 0) return; c.save(); c.translate(960, 290); c.scale(a, a); c.rotate(-.02); c.fillStyle = 'rgba(0,0,0,.35)'; rr(c, -244, -150, 500, 300, 10); c.fill(); c.fillStyle = '#fbf8ee'; c.strokeStyle = INK; c.lineWidth = 5; rr(c, -250, -160, 500, 300, 10); c.fill(); c.stroke();
+          c.fillStyle = '#c8262e'; c.fillRect(-250, -160, 500, 60); txt(c, 'CONSUMER REPORTS', 0, -128, 38, '#fff', 'center', 'Anton'); txt(c, "'HEALTHIER' CLAIM", 0, -50, 40, INK, 'center', 'Anton'); c.fillStyle = '#ccc'; for (let k = 0; k < 3; k++) c.fillRect(-200, -10 + k * 26, 400 - k * 60, 10);
+          c.restore(); if (lt > tHo - .2) LJ.stamp(c, 990, 380, .8, "DOESN'T HOLD UP", '#c8262e', K.seg(lt, tHo - .2, tHo + .2)); },
+        (c, lt) => tag(c, 960, 500, 'COMPANY DISPUTES', lt, tDi - .3, 'grey')];
+      S.D.sfx = [[tPo, 'pop', .2], [tJo, 'crowd_cheer', .12], [tJo + .2, 'pop', .2], [tI - .05, 'pop', .3], [tCh, 'whoosh_soft', .15], [tJi, 'paper', .3], [tIn, 'tick', .2], [tCo - .1, 'whoosh', .25], [tCo + .1, 'paper', .3], [tHo, 'stamp', .4], [tDi - .3, 'pop', .25], [tCr, 'stamp', .5], [tCr + .05, 'thud', .3]]; } },
+];
+// LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
+(window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
+const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
+A.build(); K.boot();
+</script></body></html>

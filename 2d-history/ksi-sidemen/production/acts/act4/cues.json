@@ -1,0 +1,437 @@
+{
+ "dur": 73.432,
+ "cues": [
+  {
+   "t": 0.1,
+   "name": "footsteps",
+   "gain": 0.3
+  },
+  {
+   "t": 0.6,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 5.24,
+   "name": "whoosh_soft",
+   "gain": 0.2
+  },
+  {
+   "t": 5.42,
+   "name": "creak",
+   "gain": 0.3
+  },
+  {
+   "t": 6.44,
+   "name": "scrape",
+   "gain": 0.25
+  },
+  {
+   "t": 8.18,
+   "name": "alarm",
+   "gain": 0.1
+  },
+  {
+   "t": 8.28,
+   "name": "crowd_cheer",
+   "gain": 0.25
+  },
+  {
+   "t": 10.26,
+   "name": "coins",
+   "gain": 0.3
+  },
+  {
+   "t": 11.3,
+   "name": "crowd_cheer",
+   "gain": 0.2
+  },
+  {
+   "t": 13.12,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 13.62,
+   "name": "riser",
+   "gain": 0.25
+  },
+  {
+   "t": 14.96,
+   "name": "chime",
+   "gain": 0.35
+  },
+  {
+   "t": 16.094,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 16.194,
+   "name": "crowd_loop",
+   "gain": 0.1
+  },
+  {
+   "t": 16.664,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 17.604,
+   "name": "crowd_cheer",
+   "gain": 0.2
+  },
+  {
+   "t": 20.334,
+   "name": "run_steps",
+   "gain": 0.3
+  },
+  {
+   "t": 22.534,
+   "name": "thud",
+   "gain": 0.45
+  },
+  {
+   "t": 23.034,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 22.984,
+   "name": "crowd_cheer",
+   "gain": 0.5
+  },
+  {
+   "t": 23.084,
+   "name": "drum",
+   "gain": 0.3
+  },
+  {
+   "t": 24.044,
+   "name": "whoosh_soft",
+   "gain": 0.25
+  },
+  {
+   "t": 25.004,
+   "name": "tick",
+   "gain": 0.2
+  },
+  {
+   "t": 25.524,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 26.904,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 27.659,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 28.314,
+   "name": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 30.514,
+   "name": "typing",
+   "gain": 0.3
+  },
+  {
+   "t": 32.314,
+   "name": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 32.974,
+   "name": "tick",
+   "gain": 0.2
+  },
+  {
+   "t": 33.674,
+   "name": "paper",
+   "gain": 0.2
+  },
+  {
+   "t": 35.274,
+   "name": "phone_ring",
+   "gain": 0.15
+  },
+  {
+   "t": 35.524,
+   "name": "phone_ring",
+   "gain": 0.15
+  },
+  {
+   "t": 35.774,
+   "name": "phone_ring",
+   "gain": 0.15
+  },
+  {
+   "t": 36.024,
+   "name": "phone_ring",
+   "gain": 0.15
+  },
+  {
+   "t": 36.234,
+   "name": "tension",
+   "gain": 0.25
+  },
+  {
+   "t": 37.094,
+   "name": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 37.194,
+   "name": "scrape",
+   "gain": 0.15
+  },
+  {
+   "t": 38.049,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 38.464,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 38.744,
+   "name": "whoosh_soft",
+   "gain": 0.3
+  },
+  {
+   "t": 38.744,
+   "name": "chime",
+   "gain": 0.25
+  },
+  {
+   "t": 41.064,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 42.864,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 43.424,
+   "name": "typing",
+   "gain": 0.3
+  },
+  {
+   "t": 44.024,
+   "name": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 45.264,
+   "name": "tick",
+   "gain": 0.2
+  },
+  {
+   "t": 46.064,
+   "name": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 47.064,
+   "name": "tension",
+   "gain": 0.2
+  },
+  {
+   "t": 48.319,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 48.194,
+   "name": "paper",
+   "gain": 0.35
+  },
+  {
+   "t": 49.792,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 49.912,
+   "name": "scrape",
+   "gain": 0.12
+  },
+  {
+   "t": 50.342,
+   "name": "scrape",
+   "gain": 0.12
+  },
+  {
+   "t": 50.772,
+   "name": "scrape",
+   "gain": 0.12
+  },
+  {
+   "t": 51.202,
+   "name": "scrape",
+   "gain": 0.12
+  },
+  {
+   "t": 51.632,
+   "name": "scrape",
+   "gain": 0.12
+  },
+  {
+   "t": 52.062,
+   "name": "scrape",
+   "gain": 0.12
+  },
+  {
+   "t": 51.692,
+   "name": "chime",
+   "gain": 0.2
+  },
+  {
+   "t": 53.752,
+   "name": "whoosh_soft",
+   "gain": 0.3
+  },
+  {
+   "t": 54.992,
+   "name": "tick",
+   "gain": 0.2
+  },
+  {
+   "t": 57.572,
+   "name": "stamp",
+   "gain": 0.35
+  },
+  {
+   "t": 58.272,
+   "name": "paper",
+   "gain": 0.2
+  },
+  {
+   "t": 59.067,
+   "name": "whoosh_soft",
+   "gain": 0.5
+  },
+  {
+   "t": 59.242,
+   "name": "pop",
+   "gain": 0.2
+  },
+  {
+   "t": 60.302,
+   "name": "breath",
+   "gain": 0.25
+  },
+  {
+   "t": 63.202,
+   "name": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 64.282,
+   "name": "whoosh",
+   "gain": 0.45
+  },
+  {
+   "t": 64.482,
+   "name": "wind_loop",
+   "gain": 0.2
+  },
+  {
+   "t": 65.042,
+   "name": "typing",
+   "gain": 0.25
+  },
+  {
+   "t": 66.742,
+   "name": "footsteps",
+   "gain": 0.3
+  },
+  {
+   "t": 68.162,
+   "name": "tension",
+   "gain": 0.3
+  },
+  {
+   "t": 69.182,
+   "name": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 71.582,
+   "name": "thud",
+   "gain": 0.35
+  }
+ ],
+ "beds": [
+  {
+   "start": 0,
+   "end": 16.794,
+   "name": "crowd_loop",
+   "gain": 0.08
+  },
+  {
+   "start": 0,
+   "end": 16.794,
+   "name": "hum_loop",
+   "gain": 0.06
+  },
+  {
+   "start": 15.994,
+   "end": 28.359,
+   "name": "crowd_loop",
+   "gain": 0.25
+  },
+  {
+   "start": 27.559,
+   "end": 38.748999999999995,
+   "name": "hum_loop",
+   "gain": 0.1
+  },
+  {
+   "start": 27.559,
+   "end": 38.748999999999995,
+   "name": "birds_loop",
+   "gain": 0.05
+  },
+  {
+   "start": 37.949,
+   "end": 49.019,
+   "name": "hum_loop",
+   "gain": 0.1
+  },
+  {
+   "start": 48.219,
+   "end": 59.766999999999996,
+   "name": "office_loop",
+   "gain": 0.08
+  },
+  {
+   "start": 48.219,
+   "end": 59.766999999999996,
+   "name": "hum_loop",
+   "gain": 0.06
+  },
+  {
+   "start": 58.967,
+   "end": 74.232,
+   "name": "hum_loop",
+   "gain": 0.08
+  },
+  {
+   "start": 58.967,
+   "end": 74.232,
+   "name": "wind_loop",
+   "gain": 0.05
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+frames 150/1799  76 ms/frame
+frames 300/1799  62 ms/frame
+frames 450/1799  57 ms/frame
+frames 600/1799  55 ms/frame
+frames 750/1799  55 ms/frame
+frames 900/1799  54 ms/frame
+frames 1050/1799  51 ms/frame
+frames 1200/1799  49 ms/frame
+frames 1350/1799  65 ms/frame
+frames 1500/1799  72 ms/frame
+frames 1650/1799  70 ms/frame
+DONE 1799 frames 59.98s
+/home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed ksi-sidemen/production/acts/act6/mix.wav 59.98s
+WROTE ksi-sidemen/production/acts/act6/act6.mp4
