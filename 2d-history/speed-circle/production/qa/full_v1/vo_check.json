@@ -1,0 +1,38 @@
+[
+ {
+  "t": "0:43.1",
+  "missing": "a m p",
+  "heard_instead": "amp",
+  "recheck_found": 0.33
+ },
+ {
+  "t": "1:17.0",
+  "missing": "twenty twenty one",
+  "heard_instead": "2021",
+  "recheck_found": 0.0
+ },
+ {
+  "t": "1:26.1",
+  "missing": "twenty twenty three",
+  "heard_instead": "2023",
+  "recheck_found": 0.0
+ },
+ {
+  "t": "1:36.7",
+  "missing": "twenty twenty three",
+  "heard_instead": "2023",
+  "recheck_found": 0.0
+ },
+ {
+  "t": "2:27.3",
+  "missing": "twenty twenty five",
+  "heard_instead": "2025",
+  "recheck_found": 0.0
+ },
+ {
+  "t": "5:39.8",
+  "missing": "5 s end card",
+  "heard_instead": "",
+  "recheck_found": 0.0
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "video": "/home/user/stromehll-projects/2d-history/speed-circle/production/acts/act3/act3.mp4",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "cut rhythm",
+   "t": 0,
+   "at": "0:00.0",
+   "detail": "100% of shots are longer than 8 s (median 12.5 s)"
+  }
+ ],
+ "still_share": 0.148,
+ "shots": 5,
+ "median_shot_s": 12.5
+}

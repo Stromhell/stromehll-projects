@@ -1,0 +1,16 @@
+frames 150/1662  54 ms/frame
+frames 300/1662  56 ms/frame
+frames 450/1662  52 ms/frame
+frames 600/1662  48 ms/frame
+frames 750/1662  46 ms/frame
+frames 900/1662  44 ms/frame
+frames 1050/1662  46 ms/frame
+frames 1200/1662  48 ms/frame
+frames 1350/1662  50 ms/frame
+frames 1500/1662  53 ms/frame
+frames 1650/1662  57 ms/frame
+DONE 1662 frames 55.40s
+/home/user/stromehll-projects/2d-history/shared/mix.py:14: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  sr, x = wavfile.read(p); x = x.astype(np.float32)
+mixed speed-circle/production/acts/act4/mix.wav 55.40s
+WROTE speed-circle/production/acts/act4/act4.mp4
