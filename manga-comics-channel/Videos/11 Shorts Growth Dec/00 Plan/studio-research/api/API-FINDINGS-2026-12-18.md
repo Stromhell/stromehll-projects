@@ -1,0 +1,6 @@
+# API findings 18 Dec 2026 (15:50 UTC) - only what's new
+- BORUTO 40 FULL SPOILERS ARE OUT in Spanish: Tigre de Bengala "Momoshiki Elimina a Sarada" 89K/44 h, PokeDra "BORUSHIKI Ataca a SARADA" 64K, Dauro Manga "MOMOSHIKI TOMA EL CONTROL" 28K (+ animeexplained text). ACTION: asked the coordinator for a BORUTO 40 SPOILERS 2 long at 19 Dec 23:00 UTC; Sarada Mangekyo long moves to 23 Dec (the booking thread does it). We had only peek-1 coverage; rivals are already on update 2-3 (H103 again).
+- One Piece 1202 is in "review" phase now: DonTmaui's 1202 Review 82K in 15 h (5.5K/h) and RayXaX 93K. Release-day chapter video (20 Dec) should frame as review + Brook "despertar de las almas" + Gunko future Mugiwara (Tigre) angle.
+- Shorts outliers: Naruto "cosas que no tienen sentido" (767K, x4.4) and "¿Qué fruta se comió el hijo de Luffy?" (667K, x20) = what-if/nonsense question Shorts on backbone anime win big. Add 1 "pregunta absurda" backbone Short per day as a test.
+- Trending-other candidates: Hunter x Hunter 420 (DonTmaui 47K in 39 h, manga back), JJK S4 date question (ToAnime x2.5), DAN DA DAN manga (PokeDra 73K), Muichiro theory Short 118K. HxH goes on the trending list for 1-in-3 slots.
+- Chrome Studio Research skipped: Studio was on the other channel (Pushpam's own use), A/B tests (Imu 16 Dec, God Valley 17 Dec, Boruto 40 18 Dec) too young for a winner.
