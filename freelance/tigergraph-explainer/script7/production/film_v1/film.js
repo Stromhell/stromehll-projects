@@ -32,6 +32,8 @@
     h.live = fn => LIVE.push({i, fn});
     // camera key: look at (fx,fy) of this station's 1920x1080 frame, pushed in by d px, orbit offsets ry/rx in degrees
     h.cam = (t, fx = 960, fy = 540, d = 0, ry, rx) => { const v = rot([fx - OX, fy - OY, 0], s.ry, s.rx); if (ry === undefined) ry = d > 120 ? (fx - 960) / 960 * 7 : (fx - 960) / 960 * 2.5; if (rx === undefined) rx = d > 120 ? -(fy - 540) / 540 * 4.5 : 0; KEYS.push({t, v: [s.pos[0] + v[0], s.pos[1] + v[1], s.pos[2] + v[2], s.ry + ry, s.rx + rx, d], id: s.id}); };
+    // frame a set of elements: m = share of the frame their union may fill; the union is centred on screen, never cropped
+    h.fr = (t, els, m = .8, ry = 0, rx = 0, o = {}) => { const bs = [].concat(els).filter(Boolean).map(e => BOX.get(e)).filter(b => b && b[2] > b[0]); if (!bs.length) return h.cam(t, 960, 540, 0, ry, rx); const l = Math.min(...bs.map(b => b[0])), tp = Math.min(...bs.map(b => b[1])), r = Math.max(...bs.map(b => b[2])), bt = Math.max(...bs.map(b => b[3])); const k = Math.max(.8, Math.min(o.max ?? 1.7, 1920 * m / (r - l), 1080 * m / (bt - tp))); h.cam(t, (l + r) / 2 + (o.dx || 0), (tp + bt) / 2 - (540 - OY) / k + (o.dy || 0), P * (1 - 1 / k), ry, rx); };
     h.shake = (t, amp = 9) => SHK.push({t, amp});
     h.sfx = (t, name, g = 1) => CUES.push({t: +t.toFixed(3), name, g});
     return h;
@@ -53,8 +55,12 @@
     return `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${hgt}">${s}</svg>`)}")`;
   }
 
+  const BOX = new Map();
   let CAMF, NETS, PL, REV = [], EF = [];
   function build() {
+    // storyboard boxes: every element's box as seen from its own station pose, measured before any tween touches it (used by h.fr)
+    S.forEach((s, i) => { $('WORLD').style.transform = `rotateX(${-s.rx}deg) rotateY(${-s.ry}deg) translate3d(${-s.pos[0]}px,${-s.pos[1]}px,${-s.pos[2]}px)`; const k = 1920 / innerWidth, se = $('st' + s.id.slice(1)); se.style.display = 'block'; se.querySelectorAll('*').forEach(e => { const r = e.getBoundingClientRect(); BOX.set(e, [r.left * k, r.top * k, r.right * k, r.bottom * k]); }); se.style.display = ''; });
+    $('WORLD').style.transform = '';
     const H = S.map(helper);
     S.forEach((s, i) => { const h = H[i], fn = SCN[s.id]; if (fn) fn(h); else { h.cam(h.A, 960, 540, -60); h.cam(h.E, 960, 540, 60); }
       [...h.el.children].forEach((c, k) => { if (!c._a) h.inn(c, s.t0 + .25 + k * .09); });

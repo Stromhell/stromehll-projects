@@ -25,3 +25,8 @@ render_film.js needs `node_modules` linked to a Playwright install.
 ## Known limits
 - Audio levels are measured, not listened to by a person.
 - 4x sub-frame blur showed ghost copies on the fastest moves, so v1 uses 8x.
+
+## Camera framing (added after the first render check)
+- `h.fr(t, elements, share, yaw, pitch)` frames a set of elements from their storyboard boxes (measured before any tween runs, with stations forced visible), centred and never cropped. Hand-typed camera coordinates cropped cards and left empty frames; almost every key now uses h.fr.
+- Review method that caught it: 2 stills per second of the whole film at quarter size (424 stills in about 2 minutes), read as 6x6 contact sheets, before the long render.
+- render_film.js: with 8 sub-frames, slow frames (camSpeed < 400) reuse every second capture.
