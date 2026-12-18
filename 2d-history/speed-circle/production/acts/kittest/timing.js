@@ -1,0 +1,1 @@
+window.TIMING={"dur": 9, "shots": [{"i": 0, "start": 0, "end": 3, "vo_start": 0.2, "vo_end": 2.8, "text": "Kai Speed Ray Reggie Fanum."}, {"i": 1, "start": 3, "end": 6, "vo_start": 3.2, "vo_end": 5.8, "text": "Adin Jake Banks cameraman friends."}, {"i": 2, "start": 6, "end": 9, "vo_start": 6.2, "vo_end": 8.8, "text": "The circle breaks."}], "words": [], "estimated": true}

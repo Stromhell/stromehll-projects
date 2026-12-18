@@ -1,0 +1,2 @@
+# KC script v1: Kai Cenat Spent $3.7 Million on His Friends. Then They Left.
+Stormi Explain Everything, 2D, en-GB. Research source: youtu.be/-9CxVAZnVO0 (HJ Wizards, 'IShowSpeed Was Right About Keeping His Circle Small', 22:42, 629K views, 12 Dec 2026); facts cross-checked (Dexerto/IBTimes/HotNewHipHop/Tribune on 30 Sep 2026 stream, Reggie claims denied, Ray leaving, $3.7M claim). Original script, own structure: Kai is the protagonist, Speed the counterweight; device = THE WALLET (a running '$ CARRIED' meter for Kai vs Speed's small 'TEAM' badge).
