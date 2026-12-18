@@ -1,0 +1,21 @@
+{
+ "id": "BO40P2",
+ "title": "BORUTO 40 SPOILERS 2 | ¡MOMOSHIKI toma a BORUTO y APUÑALA a SARADA! Kawaki vs Borushiki",
+ "youtube_id": null,
+ "zernio_post_id": "6b2588badc3871f3c745cce5",
+ "scheduled_for": "2026-12-19T23:00:00Z",
+ "render": "BO40P2_ES_v4.mp4 (6:29, -14.7 LUFS, peak -2.1 dBTP, 30 fps CFR, decode OK)",
+ "gate_version": "QUALITY-GATE-v8",
+ "scores": {"fact": 18, "trend_timing": 15, "hook": 13, "retention": 12, "packaging": 13, "technical": 9, "value_vs_competitors": 7},
+ "total": 87,
+ "viral_panel": {"rayxax_regular": 6.8, "boruto_theory_fan": 8.0, "casual_latam_teen": 7.4, "lapsed_naruto_fan": 6.9, "spoiler_hunter": 7.6},
+ "viral": 7.34,
+ "result": "POST",
+ "listen": "qa_listen 8.0/10, 0 HIGH; MEDIUM intro/3:43 SFX peaks fixed in v4 (-3 dB), 0:15 VO pause kept (bed under it)",
+ "music_gap_db": 23.4,
+ "repeat_frames": 0,
+ "colour_share": 0.86,
+ "anime_clips": "7 clips + 4 clip shots in hook burst (~22 s, ~6%: official Boruto footage is scarce; colour comes from 20 own art pieces + colour aura bg)",
+ "edit_rules_v2": "E2 burst 10 shots + title card at 7 s; E3 re-hook 0:35; E4 86% colour frames; E5 98 shots, cut every ~4 s; E6 question cards per section; E7 6.5 min (material does not support 9+ without padding); E8 mascot reactions + sign-off",
+ "notes": "Sarada stab reveal by 0:16. 'según los spoilers' framing; own art + older official pages only, no leaked raws. Judge caps: AI voice, short clip share."
+}

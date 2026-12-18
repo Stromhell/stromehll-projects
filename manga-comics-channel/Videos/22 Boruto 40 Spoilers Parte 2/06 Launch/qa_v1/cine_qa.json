@@ -1,0 +1,50 @@
+{
+ "video": "/tmp/claude-0/BO40P2_ES_v1.mp4",
+ "findings": [
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 37.33,
+   "at": "0:37.3",
+   "detail": "19% of the frame unchanged across the cut while 69% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 212.83,
+   "at": "3:32.8",
+   "detail": "16% of the frame unchanged across the cut while 53% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 341.5,
+   "at": "5:41.5",
+   "detail": "22% of the frame unchanged across the cut while 66% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 364.0,
+   "at": "6:04.0",
+   "detail": "16% of the frame unchanged across the cut while 56% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "cut leak (old scene still on screen)",
+   "t": 379.17,
+   "at": "6:19.2",
+   "detail": "22% of the frame unchanged across the cut while 50% changed"
+  },
+  {
+   "level": "FAIL",
+   "check": "edge exposed (camera past the background)",
+   "t": 66.17,
+   "at": "1:06.2",
+   "detail": "black strip at the frame side: clamp camera/whip offset to the plate"
+  }
+ ],
+ "still_share": 0.027,
+ "shots": 121,
+ "median_shot_s": 3.17
+}
