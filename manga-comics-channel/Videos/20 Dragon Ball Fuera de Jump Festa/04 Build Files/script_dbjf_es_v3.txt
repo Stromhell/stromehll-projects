@@ -1,0 +1,49 @@
+# DRAGON BALL fuera de la JUMP FESTA - Stormi Knows Anime, español LatAm v3 (18 Dec 2026). Publish 25 Dec 2026 23:00 UTC (after JF 19-20 Dec).
+# v3 = panel v2 (5.4) fixes: fact-consistent hook/rights lines, shorter Toriyama line, re-loop after subscribe, final bet matches reason. v2 = viral panel fixes on v1 (4.3/10): poster/gallery claims as reported, no subscribe ask in hook, open loop (Iyoku company) in hook,
+# Toriyama-wanted-to-end tie-in moved into the hook, plain-language rights summary, subscribe ask at ~55%, padding cut, "casi tres años" (ch103 = Mar 2024).
+# JF line (line 11, "Toyotaro... ni una fecha de regreso") must be re-checked after 20 Dec against real Jump Festa coverage, then voiced/patched.
+# Sources: 00 Source/RESEARCH-NOTES_v1.md. Format: PAGE | options | narration. ch=NN chapter. c=x,y,w,h crop; ai=card in 03 Frames/art. Each crop/card used once.
+@ Gancho
+1 | ch=1 bg=black punch ai=card_poster.png stamp=¿Y_GOKU? | Por primera vez en años, Goku no aparece en el póster de la Jump Festa. Y Dragon Ball Super ni siquiera está en su galería de arte.
+1 | ch=1 bg=speed:#e3262e punch ai=card_swap.png stamp=FUERA | En la misma lista, en su lugar, entró el manga de un videojuego: Metaphor ReFantazio.
+13 | ch=103 bg=black c=0.0,0.0,1.0,0.45 | Y en la feria más grande de la Shonen Jump, ni un solo anuncio del regreso del manga.
+54 | ch=104 bg=aura:#ffb21d c=0.05,0.2,0.9,0.55 | Toriyama quiso terminar Dragon Ball varias veces, y nunca lo dejaron. Hoy es al revés: todos quieren más Goku, y el manga lleva casi tres años parado.
+5 | ch=103 bg=speed:#1d6bff c=0.0,0.0,0.5,1.0 | Y Shueisha deja su manga fuera de su propia feria. Te cuento por qué, quién controla de verdad a Goku, y qué anime sí llega en dos mil veintisiete.
+38 | ch=67 bg=black c=0.0,0.5,1.0,0.5 | Y quédate hasta el final, porque hay una empresa, fundada por el ex jefe de Dragon Ball en Shueisha, que podría cambiarlo todo.
+@ Qué pasó en la Jump Festa
+1 | ch=1 bg=halftone:#1d6bff ai=card_nov2.png | Todo empezó el dos de noviembre. La web oficial de la Jump Festa dos mil veintisiete actualizó su lista de obras.
+9 | ch=42 bg=black c=0.0,0.0,1.0,0.6 | En la zona Jump Original Art World se muestran páginas originales y dibujos firmados. Dragon Ball Super siempre estaba ahí.
+1 | ch=1 bg=black ai=card_three.png | Esta vez salieron tres títulos de golpe. Dragon Ball Super, Dragon Ball SD y Dragon Ball Super Divers. Sin ninguna explicación.
+7 | ch=42 bg=speed:#7a3cff c=0.0,0.0,1.0,0.5 | Dragon Ball no desapareció del todo de la feria. Pero el manga, el corazón de todo, se quedó fuera.
+35 | ch=104 bg=black page | Toyotaro, el dibujante del manga, sigue dibujando a Goku. Pero en la Jump Festa no hubo ni una fecha de regreso.
+@ Casi tres años sin manga
+1 | ch=1 bg=paper ai=card_timeline.png | El contexto, rápido. Akira Toriyama murió el uno de marzo de dos mil veinticuatro. Diecinueve días después salió el capítulo ciento tres.
+41 | ch=103 bg=paper c=0.0,0.0,1.0,0.5 | Fue el final del arco de Super Hero. Y desde entonces, la historia principal está en pausa. Casi tres años.
+7 | ch=104 bg=halftone:#e3262e c=0.0,0.25,1.0,0.75 | Solo hubo un capítulo especial, el ciento cuatro, en febrero de dos mil veinticinco. Una precuela de Goten y Trunks como Saiyaman X.
+36 | ch=104 bg=aura:#ffd23d c=0.45,0.0,0.55,1.0 | Toyotaro siguió publicando bocetos en la revista V Jump. Y en agosto dijo que todo lo que hace es para el regreso de la serie.
+2 | ch=103 bg=speed:#1d6bff c=0.0,0.0,1.0,0.7 | Pero un regreso necesita algo más que ganas. Necesita que los dueños de Dragon Ball se pongan de acuerdo.
+@ La guerra por Goku
+1 | ch=1 bg=black punch ai=card_rights.png stamp=LA_EMPRESA | Y aquí está la empresa que te prometí. En dos mil veintitrés, Akio Iyoku, el jefe de Dragon Ball dentro de Shueisha, dejó la editorial.
+1 | ch=1 bg=halftone:#1d6bff ai=card_iyoku.png | Y fundó su propia compañía. Se llama Capsule Corporation Tokyo, como la empresa de Bulma.
+1 | ch=1 bg=halftone:#e3262e ai=card_shueisha.png | Según varios medios, el plan sería este: Shueisha se queda con el manga, y la empresa de Iyoku movería el anime y los videojuegos.
+37 | ch=67 bg=speed:#e3262e c=0.0,0.0,1.0,0.55 | Pero desde la muerte de Toriyama, esas negociaciones no se han cerrado. Los derechos siguen en el aire.
+1 | ch=1 bg=paper ai=card_bird.png | Y hay otra pista. Bird Studio, el estudio de Toriyama, movió su sede a Tokio en agosto. Y en su directiva están dos familiares de Toriyama, y también Iyoku.
+1 | ch=1 bg=black ai=card_teoria.png stamp=TEORÍA | Por eso algunos fans creen que el manga podría salir de la V Jump y volver con el equipo de Iyoku. Ojo, es una teoría. Nadie lo ha confirmado.
+30 | ch=103 bg=aura:#e3262e c=0.0,0.0,1.0,0.55 | En resumen. El manga es de Shueisha, pero el anime y los juegos podrían pasar a otra empresa. Y mientras nadie firme, Goku queda en medio.
+10 | ch=1 bg=speed:#ffb21d c=0.0,0.0,1.0,0.5 | Si te gustan las noticias de anime antes que nadie, suscríbete. Aquí llegan primero.
+34 | ch=104 bg=halftone:#7a3cff c=0.0,0.0,1.0,0.5 | Pero espera, porque esto cambia qué Dragon Ball vas a ver primero. Al final te digo cuál de tres caminos creo que va a pasar.
+@ Lo que sí viene
+1 | ch=1 bg=halftone:#ffb21d ai=card_beerus.png | Porque Dragon Ball no está muerto. Desde el once de octubre se emite Dragon Ball Super: Beerus, el remake de Super, en Fuji TV.
+21 | ch=1 bg=black c=0.45,0.15,0.55,0.6 | Rehace la Batalla de los Dioses, la Resurrección de Freezer y el Universo seis, con animación y música nuevas.
+1 | ch=1 bg=aura:#7a3cff ai=card_patrol.png | Y en enero, en el evento Genkidamatsuri, se anunció otro anime: Dragon Ball Super, la Patrulla Galáctica.
+45 | ch=43 bg=black punch c=0.0,0.25,1.0,0.75 stamp=MORO | Adapta el arco de Moro, el villano que devora planetas, y que los fans llevan años pidiendo ver animado.
+45 | ch=42 bg=black c=0.0,0.0,1.0,0.5 | Todavía no tiene fecha. Y no se sabe si será serie o película.
+@ Qué puede pasar
+1 | ch=1 bg=black ai=card_caminos.png | Entonces, ¿qué viene para Goku? Yo veo tres caminos.
+14 | ch=43 bg=speed:#ffb21d c=0.0,0.0,1.0,0.6 | Uno. Un evento de Dragon Ball en enero, como el Genkidamatsuri de este año, con la fecha de la Patrulla Galáctica.
+27 | ch=67 bg=black c=0.0,0.0,1.0,0.5 | Dos. El anime va primero, y el manga vuelve cuando se arregle lo de los derechos.
+7 | ch=43 bg=speed:#7a3cff c=0.0,0.0,1.0,0.65 | Tres. El manga cambia de casa, con el equipo de Iyoku, lejos de la V Jump.
+45 | ch=103 bg=paper c=0.25,0.0,0.75,0.4 | Mi apuesta: primero el anime. La fecha de la Patrulla Galáctica llega en un evento de enero, y el manga vuelve después, cuando se firme lo de los derechos.
+@ Cierre
+1 | ch=1 bg=halftone:#ffb21d ai=card_pregunta.png | Y tú, ¿crees que el manga de Dragon Ball Super vuelve en dos mil veintisiete? Sí, no, o cambia de revista. Te leo en los comentarios.
+12 | ch=1 bg=aura:#1d6bff c=0.0,0.1,1.0,0.75 | Feliz Navidad. Suscríbete para tener las noticias de anime primero, y nos vemos en el próximo video.

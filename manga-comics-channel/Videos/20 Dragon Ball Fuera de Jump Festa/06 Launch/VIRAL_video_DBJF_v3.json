@@ -1,0 +1,66 @@
+{
+  "id": "DBJF_ES_v3",
+  "kind": "video_long",
+  "file": "/tmp/db/render/DBJF_ES_v3.mp4",
+  "judge_note": "Harsh panel. Judged from the 2-3 s frame sheets, cut/motion sheets, extra stills (1:18-1:42 tile), script v2, qa_listen v3, thumb and feed mockup. Not watched in full.",
+  "panel": [
+    {
+      "viewer": "Casual 16-yo from Shorts",
+      "click": 6, "hook": 7, "retention": 5, "engagement": 5, "share": 3,
+      "weighted": 5.2,
+      "why": "The 0-4 s face burst and the 'GOKU NO ESTA' card at 0:05 hold him. From 1:37 on it turns into corporate charts: a static timeline 1:37-1:44, Shueisha vs Capsule Corp 2:19-2:45, Bird Studio's board 2:49-3:00, a 'Teoria' card shown 4 times 3:01-3:13. That plays like a business report read by a robot ('Chueisha', 'Biyomp'), and he swipes away around 2:20. There is no meme moment to share."
+    },
+    {
+      "viewer": "Hardcore manga reader",
+      "click": 7, "hook": 6, "retention": 6, "engagement": 7, "share": 4,
+      "weighted": 6.0,
+      "why": "He already read the 2 Nov gallery news in November (Game Rant/Screen Rant), so nothing is new unless the Jump Festa patch adds something. He catches 'nunca lo dejaron' (0:20, Toriyama did end DB in 1995), the 'en su lugar' swap implied at 0:12, and Daima/Broly footage (0:42-0:48, 1:03, 1:22) over a DBS-manga story. Daima is never mentioned in 'que anime si llega'. He comments to correct, not to share."
+    },
+    {
+      "viewer": "Theory lover",
+      "click": 7, "hook": 7, "retention": 7, "engagement": 8, "share": 5,
+      "weighted": 6.8,
+      "why": "'La guerra secreta por Goku' plus the company tease at 0:38 is his bait. The loop pays off at 2:16 (Iyoku / Capsule Corp Tokyo), the 3-path prediction at 4:22-4:58 and the Si/No/Cambia de revista poll at 4:58 give him something to argue about. The theory itself is thin: one fan theory, labelled 'no confirmado', with no evidence beyond the board seat. Nothing new enough to repost."
+    },
+    {
+      "viewer": "RayXaX / DonTmaui regular",
+      "click": 5, "hook": 6, "retention": 5, "engagement": 5, "share": 3,
+      "weighted": 4.8,
+      "why": "His channels cover the same story in 8-15 min, with a human voice and the actual Jump Festa outcome, usually on 20-21 Dec. This tiny channel arrives 5 days later in 5:20 with a TTS voice that flattens 'Beerus' (3:46) and garbles 'V Jump' (2:03). The mid-video 'suscribete' (3:16-3:25 over 4 Kefla repeats) feels cheap. No reason to pick this over his usual creators."
+    },
+    {
+      "viewer": "Lapsed anime fan",
+      "click": 7, "hook": 7, "retention": 7, "engagement": 5, "share": 6,
+      "weighted": 6.4,
+      "why": "'Goku left out after Toriyama' is pure curiosity bait, and the short runtime suits him. The timeline (1:37) and 'DBS: Beerus remake on Fuji TV' (3:47) are useful news he will pass on ('did you know the manga has been stopped for 3 years?'). The rights section loses him a little, and he won't comment."
+    }
+  ],
+  "video": 5.84,
+  "verdict": "BELOW the 7.0 long-video bar: re-edit + repackage, then re-score after the Jump Festa patch.",
+  "top_fixes": [
+    "PACKAGING (biggest lever). The title truncates on mobile at ~60 chars just as 'la guerra secreta' starts. Front-load the conflict, e.g. 'Goku FUERA de la Jump Festa: la guerra por DRAGON BALL tras Toriyama' (keep DRAGON BALL in caps; drop 'secreta', the negotiations are publicly reported). Thumb: swap the puffed-cheek meme Goku for a shocked or angry Goku frame from the hook burst (0:00.2 or 0:03.2). Put the real crossed-out Jump Festa poster or the DBS logo with a red X in the dashed box instead of the '?', and keep '¿Y GOKU?'. If Jump Festa had any DB stage news on 19-20 Dec, put it on the thumb ('NI UN ANUNCIO' or the real news).",
+    "HOOK 0:00-0:20: patch lines 3 and 11 with the real Jump Festa outcome, and SHOW proof. Replace the '?' placeholder at 0:05 with a crop of the actual poster or the official gallery list (sourced on screen), and change the 0:12 'DBS -> Metaphor' arrow card to 'SALE DBS / ENTRA METAPHOR' (it was added, not shown to replace it). If DB/Toei did have a Jump Festa stage, retitle 'Fuera de la Jump Festa' to 'el MANGA fuera de la Jump Festa' everywhere (title, 0:07 card, timeline 'DIC 2026'), or the hook is false.",
+    "KILL REPEATS AND STATIC HOLDS (breaks the v7 no-repeat rule and E5). The A-B-A card returns at 0:51/0:57, 1:11/1:17, 2:19/2:25 and 2:35/2:40. Bird Studio card x3 (2:49-3:00), Teoria card x4 (3:01-3:13), the Kefla clip x4 (3:16-3:23), the same panel x3 at 4:47-4:55, the Gamma 2 panel held ~11 s (1:24-1:36), the timeline frozen ~8 s (1:37-1:44) and the Toriyama's World panel ~9 s (0:23-0:31). Replace each return with a new crop or clip, using on-topic visuals: Capsule Corp logo/building clips for line 18 ('como la empresa de Bulma'), Toyotaro-era DBS manga panels for the rights talk. Drop the Daima/Broly cutaways on DBS-manga lines.",
+    "STRUCTURE: there is no 'PARTE 2' card (PARTE 1 at 0:49, then PARTE 3 at 2:16), which looks sloppy. Add a question card '¿POR QUÉ ESTÁ PARADO?' at ~1:34 on line 12 ('El contexto, rapido') and a 4-6 shot mini re-hook before PARTE 3 (E3). Move or cut the mid-roll subscribe ask (line 24, 3:16-3:25) that sits right after the theory. Replace it with an early comment prompt ('¿vuelve en 2027? Dimelo ya en comentarios') and keep the subscribe for the end.",
+    "AUDIO: re-voice only the affected lines with respellings: Shueisha (0:31, 0:45, 2:24, 3:17 -> 'Shu-ei-sha'), V Jump (2:03 and lines 22/34 -> 'Uve Yamp'), Beerus (3:46 -> 'Bírus'), Iyoku (2:21). Cut the whooshes at 0:15/2:15/4:44 by 3 dB and remove the comic yawn SFX at 4:56 (it undercuts 'Mi apuesta'). Let the outro bed swell 5:12-5:19."
+  ],
+  "factual_or_misleading": [
+    "Lines 3 and 11 ('ni un solo anuncio' / 'no hubo ni una fecha de regreso') state Jump Festa results in the past tense. The event is 19-20 Dec and the video was rendered 18 Dec, so this is unverified until patched. If wrong, it is a hard-fail fact error.",
+    "Title, 0:07 card ('DRAGON BALL FUERA DE LA JUMP FESTA') and timeline 'DIC 2026 Fuera de la Jump Festa' overstate it. Only the DBS manga/gallery entries (DBS, DB SD, DBS Divers) were removed; DB merch was still sold and Toyotarou attends independently. Line 10 admits this, but the packaging does not.",
+    "Line 2 / card 0:12 'en su lugar ... Metaphor ReFantazio' with an arrow implies a direct swap. The sources only say Metaphor was added in the same 2 Nov update.",
+    "Line 4 'Toriyama quiso terminar Dragon Ball varias veces, y nunca lo dejaron' is hyperbole: he did end it in 1995. Say 'y no lo dejaron'.",
+    "Line 4 'el manga lleva casi tres años parado' conflicts with ch.104 (Feb 2025). Line 13 correctly says 'la historia principal', so use that wording in line 4 too.",
+    "Title 'guerra secreta': the Shueisha / Capsule Corp Tokyo split is a 2024 press report (Bunshun, Toyo Keizai) of unfinished negotiations, not a secret war. The card says 'segun varios medios', but the title doesn't hedge.",
+    "'Goku no aparece en el poster por primera vez en anos' rests on Screen Rant/OtakuKart only, and the video shows no poster (the 0:05 card is a '?' placeholder)."
+  ],
+  "risks": [
+    "Jump Festa outcome unknown at render: if DB/Toei had a stage or Toyotarou news on 19-20 Dec, the title premise breaks and becomes a hard fail.",
+    "Stale news: the core story dates from 2-13 Nov. By 25 Dec the big Spanish channels will have done their Jump Festa recap on 20-21 Dec, so we are 4-5 days late (the Trend cap applies).",
+    "Content ID / copyright: Toei film trailers (Broly, Super Hero, Daima) plus Shueisha colour pages taken from a scan mirror could cause claims or regional blocks. Keep clips short and transformed.",
+    "Length 5:20 against competitors' 8-15 min and E7's 9-14 min target: fine for retention, but low watch time per view and thin compared with rivals.",
+    "Synthetic narrator (voice naturalness 5.5/10 in listen) with mispronounced key names lowers trust for hardcore and RayXaX-type viewers. Listen judges swing (8.9 vs 7.0 on identical audio), so don't rely on the high score.",
+    "Repeated cards/clips (see fix 3) likely fail the v7 no-repeat check as rendered.",
+    "Missing PARTE 2 card: if the YouTube chapters mirror the cards, the chapter list will look broken.",
+    "Christmas-night post (25 Dec 23:00 UTC = 17:00 CDMX): holiday viewing is high, but competing family time may soften the first-hour CTR test."
+  ]
+}
