@@ -40,3 +40,194 @@ act1 vo-02 take0 0.70 | Your friends lift you up, so you lift your friends | You
 act1 vo-02 take1 0.70 | Your friends lift you up, so you lift your friends | Your friends lift you up, so you lift your friends up.
 act1 vo-02 take2 1.00 | Your friends lift you up, so you lift your friends | Your friends lift you up, so you lift your friends up.
 DONE act1 vo-02
+act1 vo-03 take0 1.00 | Then Kai became the biggest streamer on Twitch. | Then Kai became the biggest streamer on Twitch.
+act1 vo-03 take0 1.00 | Subathons, record subscriber counts, famous guests | Subathons. Record Subscriber Counts. Famous Guests.
+act1 vo-03 take0 1.00 | And the bigger he got, the more people he could li | And the bigger he got, the more people he could lift.
+DONE act1 vo-03
+act1 vo-04 take0 1.00 | His closest friend in streaming lived by the oppos | His closest friend in streaming lived by the opposite rule.
+act1 vo-04 take0 0.94 | When Twitch banned Speed for good in December twen | When Pitch banned Speed for good in December 2021, he didn't
+act1 vo-04 take1 1.00 | When Twitch banned Speed for good in December twen | When Twitch banned speed for good in December 2021, he didn'
+act1 vo-04 take0 1.00 | He went home and built his own platform, alone. | He went home and built his own platform alone.
+DONE act1 vo-04
+act1 vo-05 take0 -0.06 | Kai didn't mind. | Guy didn't mind. I hear that.
+act1 vo-05 take1 0.33 | Kai didn't mind. | Guide in mind.
+act1 vo-05 take2 0.67 | Kai didn't mind. | I didn't mind
+LOW act1 vo-05 0.67 Kai didn't mind.
+act1 vo-05 take0 0.70 | By twenty twenty-three he was calling Speed his li | By 2023 he was calling Speed his little brother and the two 
+act1 vo-05 take1 0.70 | By twenty twenty-three he was calling Speed his li | By 2023 he was calling Speed his little brother and the two 
+act1 vo-05 take2 1.00 | By twenty twenty-three he was calling Speed his li | By 2023 he was calling Speed his little brother and the two 
+DONE act1 vo-05
+act2 vo-01 take0 0.61 | Then came the trip that shows Kai's whole bet in a | Then game the trip that shows Kai's whole bet in a single mo
+act2 vo-01 take1 0.43 | Then came the trip that shows Kai's whole bet in a | Then came the trip that shows guys hold back in a single mom
+act2 vo-01 take2 0.91 | Then came the trip that shows Kai's whole bet in a | Then came the trip that shows Kai's whole bed in a single mo
+act2 vo-01 take0 1.00 | In twenty twenty-three, Kai and Speed flew to Japa | In 2023, Kai and Speed flew to Japan to film that show.
+DONE act2 vo-01
+act2 vo-02 take0 1.00 | A young fan from Taiwan called Ray tracked them do | A young fan from Taiwan called Ray tracked them down and tur
+act2 vo-02 take0 1.00 | Most streamers would have given him a shout-out an | Most streamers would have given him a shout out and moved on
+act2 vo-02 take0 0.00 | Kai took him in. | KAITU KIMIN
+act2 vo-02 take1 0.75 | Kai took him in. | I took him in.
+act2 vo-02 take2 1.00 | Kai took him in. | Kai took him in.
+DONE act2 vo-02
+act2 vo-03 take0 0.73 | Ray got parts in Kai's projects. | Regot parts in Kai's projects
+act2 vo-03 take1 0.83 | Ray got parts in Kai's projects. | We got parts in Kai's projects.
+act2 vo-03 take2 1.00 | Ray got parts in Kai's projects. | Ray got parts in Kai's projects.
+act2 vo-03 take0 1.00 | Kai helped with a trip home for his graduation. | Kai helped with the trip home for his graduation.
+act2 vo-03 take0 1.00 | Later, Kai helped him move to America, into one of | Later, Kai helped him move to America into one of Kai's hous
+act2 vo-03 take0 1.00 | A stranger from a stream had become family. | A stranger from a stream had become family.
+DONE act2 vo-03
+act2 vo-04 take0 1.00 | Speed was on the exact same trip. | Speed was on the exact same trip.
+act2 vo-04 take0 1.00 | When it ended, he packed his suitcase and flew hom | When it ended, he packed his suitcase and flew home.
+act2 vo-04 take0 1.00 | No new housemate. | No new housemate
+act2 vo-04 take0 1.00 | His team stayed small and paid: a cameraman who ha | His team stayed small and paid, a cameraman who had filmed h
+DONE act2 vo-04
+act2 vo-05 take0 1.00 | Both ways looked like they were working. | Both ways looked like they were working.
+act2 vo-05 take0 1.00 | Speed pulled more than a million live viewers in I | Speed pulled more than a million live viewers in Indonesia a
+act2 vo-05 take0 1.00 | And Kai was about to make his biggest bet yet. | and Kai was about to make his biggest bet yet
+DONE act2 vo-05
+act3 vo-01 take0 1.00 | In March twenty twenty-five, Kai announced a house | In March 2025, Kai announced the house for his friends.
+act3 vo-01 take0 1.00 | They called themselves the Clover Boys: people he  | They called themselves the Clover Boys, people he had met at
+act3 vo-01 take0 1.00 | Ray was one of them. | Ray was one of them
+DONE act3 vo-01
+act3 vo-02 take0 1.00 | Then the bills came in. | Then the bills came in
+act3 vo-02 take0 1.00 | The house. | the house
+act3 vo-02 take0 1.00 | The security. | the security.
+act3 vo-02 take0 0.00 | The trips. | The tips
+act3 vo-02 take1 0.70 | The trips. | the trips.
+act3 vo-02 take2 1.00 | The trips. | the trips.
+act3 vo-02 take0 0.70 | The chances. | The Chances
+act3 vo-02 take1 1.00 | The chances. | The Chances
+act3 vo-02 take0 1.00 | By Kai's own count, between three point six and th | by Kai's own count between 3.6 and 3.7 million dollars all f
+act3 vo-02 take0 0.70 | For a while, the internet loved him for it, and us | For a while, the internet loved him for it and used it to at
+act3 vo-02 take1 1.00 | For a while, the internet loved him for it, and us | For a while, the internet loved him for it and used it to at
+DONE act3 vo-02
+act3 vo-03 take0 0.57 | But there's a catch. | But there is a catch.
+act3 vo-03 take1 1.00 | But there's a catch. | But there's a catch.
+act3 vo-03 take0 0.73 | A M P were friends before the money. | AMP were friends before the money.
+act3 vo-03 take1 0.55 | A M P were friends before the money. | A MP, both friends before the money.
+act3 vo-03 take2 0.73 | A M P were friends before the money. | AMP were friends before the money.
+LOW act3 vo-03 0.73 A M P were friends before the money.
+act3 vo-03 take0 0.83 | The Clover Boys mostly came after it. | The Plover Boys mostly came after it.
+act3 vo-03 take1 1.00 | The Clover Boys mostly came after it. | The Clover Boys mostly came after it.
+act3 vo-03 take0 1.00 | Their house, their chances and their audience all  | Their house, their chances and their audience all ran throug
+act3 vo-03 take0 0.00 | Kai. | guide
+act3 vo-03 take1 -0.30 | Kai. | Kaeyi?
+act3 vo-03 take2 -1.50 | Kai. | event.  Thank you very much.  Thank you very much.  Thank yo
+LOW act3 vo-03 0.00 Kai.
+DONE act3 vo-03
+act3 vo-04 take0 1.00 | And it was already wearing him down. | and it was already wearing him down.
+act3 vo-04 take0 0.95 | Before his Streamer University had even started, h | Before his swimmer university had even started, he said he w
+act3 vo-04 take0 0.70 | It was all coming out of his own pocket, he said. | It was all coming out of his own pocket, he said.
+act3 vo-04 take1 1.00 | It was all coming out of his own pocket, he said. | It was all coming out of his own pocket, he said.
+DONE act3 vo-04
+act3 vo-05 take0 1.00 | Even Speed leaned on Kai's generosity. | Even speed leaned on Kai's generosity.
+act3 vo-05 take0 0.93 | When Speed's little brother Jamal wanted a place a | When Speed's little brother Jamal wanted a place at Streamo 
+act3 vo-05 take1 0.80 | When Speed's little brother Jamal wanted a place a | When Spee's little brother Jamal wanted a place at Shreemah 
+act3 vo-05 take2 0.80 | When Speed's little brother Jamal wanted a place a | When Spee's little brother Jamal wanted a place at Srima Uni
+act3 vo-05 take0 0.62 | He just phoned Kai, and Kai promised to look at it | He just warned Kai, and Kai promised to look at it straight 
+act3 vo-05 take1 0.70 | He just phoned Kai, and Kai promised to look at it | He just phoned Kai, and Kai promised to look at it straight 
+act3 vo-05 take2 1.00 | He just phoned Kai, and Kai promised to look at it | He just phoned Kai and Kai promised to look at it straight a
+DONE act3 vo-05
+act4 vo-01 take0 1.00 | Then, this autumn, the circle started to crack. | Then, this autumn, the circle started to crack.
+act4 vo-01 take0 0.80 | Reggie, one of the Clover Boys, walked away. | Reggie, one of the Plover boys, walked away.
+act4 vo-01 take1 1.00 | Reggie, one of the Clover Boys, walked away. | Reggie one of the clover boys walked away
+act4 vo-01 take0 1.00 | He said he had felt left out, while still thanking | He said he had felt left out, while still thanking Kai for t
+DONE act4 vo-01
+act4 vo-02 take0 0.89 | Days later, Reggie made further claims about Kai a | Days later, Laji made further claims about Kai and the group
+act4 vo-02 take1 0.89 | Days later, Reggie made further claims about Kai a | Days later, Reji made further claims about Kai and the group
+act4 vo-02 take2 1.00 | Days later, Reggie made further claims about Kai a | Days later, Reggie made further claims about Kai and the gro
+act4 vo-02 take0 1.00 | Kai denied them, and said he would sue. | Kai denied them and said he would sue.
+act4 vo-02 take0 0.63 | Then came that live stream on the thirtieth of Sep | Then came that live stream on the 30th of September.
+act4 vo-02 take1 0.93 | Then came that live stream on the thirtieth of Sep | Then came that live stream on the 30th of September.
+act4 vo-02 take2 0.93 | Then came that live stream on the thirtieth of Sep | Then came that live stream on the 30th of September.
+DONE act4 vo-02
+act4 vo-03 take0 0.67 | I'm done, Kai said. | I am done, Kai said.
+act4 vo-03 take1 1.00 | I'm done, Kai said. | I'm done, Kai said.
+act4 vo-03 take0 0.57 | I'm putting myself first. | I am putting myself first.
+act4 vo-03 take1 0.57 | I'm putting myself first. | I am putting myself first.
+act4 vo-03 take2 0.57 | I'm putting myself first. | I am putting myself first.
+LOW act4 vo-03 0.57 I'm putting myself first.
+act4 vo-03 take0 0.70 | Even if it means feeling like I have no friends. | Even if it means feeling like I have no friends.
+act4 vo-03 take1 0.70 | Even if it means feeling like I have no friends. | even if it means feeling like I have no friends.
+act4 vo-03 take2 1.00 | Even if it means feeling like I have no friends. | Even if it means feeling like I have no friends.
+act4 vo-03 take0 0.90 | Hours later, Ray, the fan from Japan, was gone as  | Hours later, Rei, the fan from Japan, was gone as well.
+act4 vo-03 take1 0.95 | Hours later, Ray, the fan from Japan, was gone as  | Hours later, the fan from Japan was gone as well.
+act4 vo-03 take2 0.90 | Hours later, Ray, the fan from Japan, was gone as  | Hours later, Ri, the fan from Japan was gone as well.
+DONE act4 vo-03
+act4 vo-04 take0 1.00 | If this sounds familiar, it is. | If this sounds familiar, it is.
+act4 vo-04 take0 1.00 | Jake Paul gave Team Ten a house, managers and bran | Jake Paul gave Team 10 a house, managers and brand deals and
+act4 vo-04 take0 1.00 | Faze Banks rebuilt Faze around young streamers, an | FaZe Banks rebuilt FaZe around young streamers and several o
+act4 vo-04 take0 0.70 | Both men said the same thing. | Both men said the same thing.
+act4 vo-04 take1 0.60 | Both men said the same thing. | Both mens are the same thing.
+act4 vo-04 take2 1.00 | Both men said the same thing. | Both men said the same thing.
+act4 vo-04 take0 1.00 | I gave you everything. | I gave you everything.
+DONE act4 vo-04
+act4 vo-05 take0 1.00 | The Sidemen lasted more than ten years, because th | The Sidemen lasted more than 10 years because they were frie
+act4 vo-05 take0 1.00 | A crew carried by one wallet is fragile. | A crew carried by one wallet is fragile.
+DONE act4 vo-05
+act5 vo-01 take0 1.00 | So, was Speed right? | So, was speed right?
+act5 vo-01 take0 1.00 | Here's what the comments missed. | Here's what the comments missed.
+act5 vo-01 take0 1.00 | Speed was never against other creators. | Speed was never against other creators.
+act5 vo-01 take0 1.00 | A viral clip that month said he refused to collab  | A viral clip that month said he refused to collab with other
+act5 vo-01 take0 0.70 | But in the full stream, he said the opposite. | But in the full stream, he said the opposite.
+act5 vo-01 take1 1.00 | But in the full stream, he said the opposite. | But in the full stream, he said the opposite.
+act5 vo-01 take0 1.00 | He wished he did more. | He wished he did more.
+act5 vo-01 take0 1.00 | Four days later, he streamed with another creator. | 4 days later, he streamed with another creator.
+DONE act5 vo-01
+act5 vo-02 take0 1.00 | And Speed didn't get here alone. | and speed didn't get here alone.
+act5 vo-02 take0 0.86 | Aiden Ross gave him his first big audience. | Aaron Ross gave him his first big audience.
+act5 vo-02 take1 0.86 | Aiden Ross gave him his first big audience. | Edin Ross gave him his first big audience.
+act5 vo-02 take2 1.00 | Aiden Ross gave him his first big audience. | Aiden Ross gave him his first big audience.
+act5 vo-02 take0 0.95 | When Twitch banned him, it was Kai who went to an  | When Twitch banned him, it was Kai who went to an award show
+DONE act5 vo-02
+act5 vo-03 take0 0.80 | Speed's way has a price too. | speeds way has a price too
+act5 vo-03 take1 1.00 | Speed's way has a price too. | Speed's way has a price too.
+act5 vo-03 take0 0.70 | On one world tour, he admitted he felt alone and n | On one world tour, he admitted he felt alone and needed some
+act5 vo-03 take1 1.00 | On one world tour, he admitted he felt alone and n | On one world tour, he admitted he felt alone and needed some
+act5 vo-03 take0 1.00 | A small circle protects your money. | A small circle protects your money.
+act5 vo-03 take0 1.00 | It doesn't always protect you. | It doesn't always protect you
+DONE act5 vo-03
+act5 vo-04 take0 0.67 | And through all of it, Kai still calls Speed famil | And through all of it, Kaist and Cole's Speed family.
+act5 vo-04 take1 1.00 | And through all of it, Kai still calls Speed famil | and through all of it, Kai still calls speed family.
+act5 vo-04 take0 1.00 | He says Speed motivates him now. | He says, speed motivates him now.
+act5 vo-04 take0 1.00 | The boy who once asked Kai for advice has become t | The boy who once asked Kai for advice has become the one Kai
+DONE act5 vo-04
+act5 vo-05 take0 1.00 | Kai's bet didn't fail because he was generous. | Kai's bet didn't fail because he was generous.
+act5 vo-05 take0 1.00 | It cracked because too many people stood on one pa | It cracked because too many people stood on one pair of shou
+act5 vo-05 take0 0.89 | Speed's way kept his money safe, and left him lone | Speed's wake kept his money safe and left him lonely.
+act5 vo-05 take1 0.78 | Speed's way kept his money safe, and left him lone | Spree's wear kept his money safe and left him lonely.
+act5 vo-05 take2 0.89 | Speed's way kept his money safe, and left him lone | Speed's wake kept his money safe and left him lonely.
+act5 vo-05 take0 1.00 | So which would you pick? | So, which would you pick?
+act5 vo-05 take0 0.75 | Kai's way, where everyone gets a chance, or Speed' | Kai's way, where everyone gets a chance, or speeds where the
+act5 vo-05 take1 0.92 | Kai's way, where everyone gets a chance, or Speed' | Kai's way where everyone gets a chance or speeds where the c
+act5 vo-05 take2 0.92 | Kai's way, where everyone gets a chance, or Speed' | Kai's way where everyone gets a chance or speeds where the c
+act5 vo-05 take0 1.00 | Tell me in the comments. | Tell me in the comments.
+DONE act5 vo-05
+ALL_DONE
+act0 vo-03 take0 1.00 | By Kai's own count, he had put around three point  | By Kai's own count, he had put around 3.7 million dollars of
+act0 vo-03 take0 1.00 | And the internet gave its verdict with one name, S | and the internet gave its verdict with one name, speed
+act0 vo-03 take0 0.86 | Kai's best friend, I Show Speed, never built a cre | Kai's best friend Aisho Speed never built a crew at all.
+act0 vo-03 take1 1.00 | Kai's best friend, I Show Speed, never built a cre | Kai's best friend, I show speed, never built a crew at all.
+DONE act0 vo-03
+ALL_DONE
+act1 vo-05 take0 1.00 | Kai didn't mind at all. | Kai didn't mind at all.
+act1 vo-05 take0 1.00 | By twenty twenty-three he was calling Speed his li | By 2023 he was calling Speed his little brother and the two 
+DONE act1 vo-05
+ALL_DONE
+act3 vo-03 take0 1.00 | But there's a catch. | But there's a catch.
+act3 vo-03 take0 0.73 | A M P were friends before the money. | IMP were friends before the money.
+act3 vo-03 take1 0.73 | A M P were friends before the money. | A MP were friends before the money.
+act3 vo-03 take2 0.73 | A M P were friends before the money. | AMP were friends before the money.
+act3 vo-03 take3 0.73 | A M P were friends before the money. | A MP were friends before the money.
+LOW act3 vo-03 0.73 A M P were friends before the money.
+act3 vo-03 take0 1.00 | The Clover Boys mostly came after it. | The Clover Boys mostly came after it.
+act3 vo-03 take0 1.00 | Their house, their chances and their audience all  | Their house, their chances and their audience all ran throug
+DONE act3 vo-03
+ALL_DONE
+act4 vo-03 take0 1.00 | I'm done, Kai said, and I'm putting myself first,  | I'm done," Kai said, and I'm putting myself first, even if i
+act4 vo-03 take0 0.80 | Hours later, Ray, the fan from Japan, was gone as  | Hours later, Ri, the friend from Japan, was gone as well.
+act4 vo-03 take1 0.90 | Hours later, Ray, the fan from Japan, was gone as  | Hours later, Ri, the fan from Japan was gone as well.
+act4 vo-03 take2 0.90 | Hours later, Ray, the fan from Japan, was gone as  | Hours later, Rei, the fan from Japan, was gone as well.
+act4 vo-03 take3 0.90 | Hours later, Ray, the fan from Japan, was gone as  | Hours later, Rei, the fan from Japan was gone as well.
+DONE act4 vo-03
+ALL_DONE
+RETAKES_DONE

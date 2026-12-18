@@ -64,7 +64,7 @@ window.SHOTS = [
       S.D.live = [(c, lt) => { night(c, .35); TW.glow(c, 1950, 350, 260, '200,220,255', .2 + .04 * Math.sin(lt)); TW.glow(c, 1450, 720, 200, '120,180,255', .14 + .06 * Math.sin(lt * 3.1));
         SC.houseKey(c, 640, 560, 1.0, lt); dust(c, lt, 18, '220,220,255', 300, 2000, 250, 800); }];
       S.D.front = [(c, lt) => { const hx = held.x - 120 * (held.f || 1), dx = lt > wStart ? 1 : 0; SC.suitcase(c, hx, 1290, .72, { t: lt * (1 + 3 * dx), handle: K.clamp((lt - (tAn - .4)) / .5), sticker: 'TAIPEI' }); }];
-      S.D.over = [(c, lt) => ntag(c, 'RAY', 640, 330, lt, tRa, 40, tLe),
+      S.D.over = [(c, lt) => ntag(c, 'RAY', 940, 420, lt, tRa, 40, tLe),
         (c, lt) => card(c, 'A FEW HOURS LATER', lt, { at: Math.max(.05, tFe - .1), x: 960, y: 110, px: 40, rot: -2, bg: '#fff', until: tRa + 1 }),
         (c, lt) => card(c, 'FROM TAIWAN · FREE PLACE TO LIVE', lt, { at: tTa, x: 960, y: 110, px: 38, rot: 2, bg: GOLD, until: tAn }),
         (c, lt) => { if (lt > tAn - .2) SC.phone(c, 1500, 330, 1.25, { mode: 'chat', name: 'RAY', t: lt - tAn + .2, lines: [["i'm moving out", true], ['leaving too', true]] }); }];
@@ -87,7 +87,7 @@ window.SHOTS = [
       S.D.sfx = [[.05, 'whoosh_soft', .2], [tCo, 'pop', .25], [tTh, 'coins_cascade', .35], [tMo, 'coins', .3], [tFr, 'chime', .3], [tIn, 'pop', .2], [tVe, 'typing', .3], [tVe + .55, 'pop', .2], [tVe + 1.1, 'pop', .2], [tSp - 1.3, 'footsteps', .3], [tSp, 'hit', .4], [tIs, 'pop', .25], [tCr, 'stamp', .3]]; } },
 
   // 0.3 stage_blue: Kai's big circle vs Speed's tiny circle; on the big screen the viral clip plays and is snipped short (CLIP CUT SHORT); title card THE $3.7 MILLION CIRCLE
-  { plate: 'stage_blue', cam: { z: [1.0, 1.15], x: [1280, 1360], y: [700, 720] }, bed: [['crowd_loop', .05], ['hum_loop', .04]], light: { dir: 1, key: 'rgba(150,200,255,.2)' },
+  { plate: 'stage_blue', noAF: 1, cam: { z: [1.0, 1.15], x: [1280, 1360], y: [700, 720] }, bed: [['crowd_loop', .05], ['hum_loop', .04]], light: { dir: 1, key: 'rgba(150,200,255,.2)' },
     init: S => { const tCl = at(S, 'clip'), tHe = at(S, 'hero'), tCu = at(S, 'cut'), tSh = at(S, 'short.'), tRe = at(S, 'real'), tSt = at(S, 'stranger'), tCo = at(S, 'comments.'), tTi = at(S, 'This');
       const FL = 885, s = .82, KX = 820, SX = 1800;
       S.D.figs = [{ x: KX, y: FL, s, ...SC.KAI(), pose: 'stand', facing: 1, mood: 'neutral', anim: (o, lt) => { o.lean = Math.sin(lt * 1.2) * 2; o.arms = gest(lt, [() => ({ shR: 40, elR: -60 }), () => ({ shL: 50, elL: -40 }), undefined]); if (lt > tRe) { o.pose = 'think'; o.arms = undefined; } } },
@@ -111,6 +111,14 @@ window.SHOTS = [
           txt(c, 'CIRCLE', 6, 76, 140, 'rgba(0,0,0,.6)', 'center', 'Anton'); txt(c, 'CIRCLE', 0, 70, 140, '#fff', 'center', 'Anton'); c.restore(); }];
       S.D.sfx = [[.05, 'whoosh_soft', .2], [tCl, 'pop', .25], [tHe, 'crowd_cheer', .25], [tCu, 'paper_tear', .4], [tSh, 'scrape', .3], [tRe, 'tension', .25], [tCo, 'typing', .2], [tTi - .3, 'riser', .3], [tTi, 'hit', .45], [tTi + .1, 'swell', .3]]; } },
 ];
+
+// auto-frame (framing sweep): push the cam in so the main people fill >= ~40% of frame height, centred on them; cam drift kept, kit clamps to the plate
+(window.SHOTS || []).forEach(D => { if (!D || !D.init || D.noAF || (D.cam && D.cam.ease)) return; const f0 = D.init; D.init = S => { f0(S);
+  const F = (S.D.figs || []).filter(o => o.x > 80 && o.x < 2480 && (o.s ?? 1) > .4 && !o.bg && o.pose !== 'lie'); if (!F.length) return;
+  const s = Math.max(...F.map(o => o.s ?? 1)), FL = Math.max(...F.map(o => o.y)), x0 = Math.min(...F.map(o => o.x)), x1 = Math.max(...F.map(o => o.x));
+  const c = D.cam || (D.cam = {}), zc = c.z ? Math.min(c.z[0], c.z[1]) : 1, need = (D.afZ || 2.1) / s; if (zc >= need * .97) return;
+  const fit = 2560 * .92 / (x1 - x0 + 200 * s), z0 = Math.max(zc, Math.min(need, Math.max(fit, need * .8))), cx = (x0 + x1) / 2 + (D.afX || 0), cy = FL - 600 / z0;
+  const dx = c.x && c.x[1] < c.x[0] ? -1 : 1; c.z = [z0, z0 + .16]; c.x = [cx - 40 * dx, cx + 40 * dx]; c.y = [cy, cy - 10]; }; });
 // LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
 (window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
 const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };

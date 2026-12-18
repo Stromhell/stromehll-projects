@@ -20,16 +20,16 @@ const ringC = (c, x, y, r, o, boxes) => { c.save(); c.beginPath(); for (const [a
 const fbox = (x, fl, s, pad = 30) => [x - 75 * s - pad, fl - 410 * s - pad, x + 75 * s + pad, fl + 20];
 window.SHOTS = [
   // 1.0 living_room: the AMP mates hang out; Fanum shows a sketch on his phone; Kai walks in from the right and becomes member six
-  { plate: 'living_room', cam: { z: [1.0, 1.16], x: [1300, 1400], y: [820, 840] }, bed: [['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,220,170,.18)' },
+  { plate: 'living_room', afX: 140, cam: { z: [1.0, 1.16], x: [1300, 1400], y: [820, 840] }, bed: [['hum_loop', .05]], light: { dir: -1, key: 'rgba(255,220,170,.18)' },
     init: S => { const tAm = at(S, 'A'), tMa = at(S, 'mates'), tMo = at(S, 'money.'), tFa = at(S, 'Fanum'), tSk = at(S, 'sketches'), tBr = at(S, 'brought'), tSi = at(S, 'sixth');
       const FL = 1290, s = 1.0, FX = [560, 760, 1160, 1360];
       const fr = FX.map((x, i) => ({ x, y: FL, s, ...SC.FRIEND(i * 2 + 1), pose: 'stand', facing: i < 2 ? 1 : -1, mood: 'happy', anim: (o, lt) => { o.lean = Math.sin(lt * 1.4 + i) * 2; o.arms = gest(lt + i * .9, [undefined, () => ({ shR: 60, elR: -60 }), () => ({ shL: 40, elL: -80 })]); if (lt > tMa && lt < tMo + .5 && i % 2) o.pose = 'cheer'; else o.pose = 'stand'; if (lt > tSi) { o.pose = 'cheer'; o.facing = 1; } } }));
       S.D.figs = [...fr, { x: 960, y: FL, s: s, ...SC.FANUM(), pose: 'stand', facing: 1, mood: 'happy', hold: PHONE, anim: (o, lt) => { o.arms = () => ({ shR: 40, elR: -110 }); o.lean = Math.sin(lt) * 2; if (lt > tSk) { o.arms = () => ({ shR: 85, elR: -10 }); o.mood = 'happy'; } if (lt > tBr + .8) { o.pose = 'wave'; o.arms = undefined; } } },
-        { x: 2800, y: FL, s, ...SC.KAI(), pose: 'stand', facing: -1, mood: 'happy', anim: (o, lt) => { if (!path(o, lt, [[tBr - 1.4, 2.2, 2800, 1700]], s)) { o.pose = lt > tSi ? 'cheer' : 'wave'; } } }];
+        { x: 2800, y: FL, s, ...SC.KAI(), pose: 'stand', facing: -1, mood: 'happy', anim: (o, lt) => { if (!path(o, lt, [[tBr - 1.4, 2.2, 2800, 1560]], s)) { o.pose = lt > tSi ? 'cheer' : 'wave'; } } }];
       S.D.live = [(c, lt) => { night(c, .15); TW.glow(c, 1950, 350, 260, '200,220,255', .18 + .04 * Math.sin(lt)); TW.glow(c, 1450, 720, 200, '120,180,255', .12 + .06 * Math.sin(lt * 2.7)); dust(c, lt, 20, '255,230,190', 200, 2200, 200, 900); }];
       S.D.over = [(c, lt) => card(c, 'AMP', lt, { at: tAm, x: 520, y: 120, px: 52, rot: -3, bg: GOLD, until: 99 }),
         (c, lt) => card(c, 'MATES BEFORE MONEY', lt, { at: tMa, x: 960, y: 120, px: 42, rot: 2, bg: '#fff', until: tFa }),
-        (c, lt) => ntag(c, 'FANUM', 820, 330, lt, tFa, 38, tSi + 1.5),
+        (c, lt) => ntag(c, 'FANUM', 950, 380, lt, tFa, 38, tSi + 1.5),
         (c, lt) => card(c, 'MEMBER No. 6', lt, { at: tSi, x: 1300, y: 160, px: 46, rot: -2, bg: '#e2342e', color: '#fff', until: 99 })];
       S.D.sfx = [[.05, 'whoosh_soft', .2], [tAm, 'stamp', .3], [tMa, 'crowd_cheer', .15], [tFa, 'pop', .25], [tSk, 'pop', .2], [tBr - 1.4, 'footsteps', .3], [tSi, 'hit', .35], [tSi + .1, 'crowd_cheer', .25]]; } },
 
@@ -63,7 +63,7 @@ window.SHOTS = [
       S.D.sfx = [[.05, 'whoosh_soft', .2], [tBi, 'riser', .25], [tTw, 'crowd_cheer', .25], [tSu, 'pop', .25], [tRe, 'coins_cascade', .3], [tGu - 1.4, 'footsteps', .25], [tGu + .4, 'pop', .25], [tLf, 'chime', .3]]; } },
 
   // 1.3 teen_room: Speed's own room. BANNED stamp (DEC 2021); no content house, no crew: he sets up his own tripod camera and builds alone
-  { plate: 'teen_room', cam: { z: [1.05, 1.22], x: [1300, 1400], y: [860, 880] }, bed: [['night_loop', .05], ['hum_loop', .04]], light: { dir: 1, key: 'rgba(170,200,255,.18)' },
+  { plate: 'teen_room', afX: 220, cam: { z: [1.05, 1.22], x: [1300, 1400], y: [860, 880] }, bed: [['night_loop', .05], ['hum_loop', .04]], light: { dir: 1, key: 'rgba(170,200,255,.18)' },
     init: S => { const tCl = at(S, 'closest'), tOp = at(S, 'opposite'), tBa = at(S, 'banned'), tDe = at(S, 'December'), tCo = at(S, 'content'), tCr = at(S, 'crew.'), tHo = at(S, 'home'), tBu = at(S, 'built'), tAl = at(S, 'alone.');
       const FL = 1280, s = 1.05, SX = 1250;
       S.D.figs = [{ x: SX, y: FL, s, ...SC.SPEED(), pose: 'cheer', facing: 1, mood: 'happy', anim: (o, lt) => { o.lean = Math.sin(lt * 3) * 3; if (lt > tOp) { o.pose = 'stand'; o.arms = gest(lt, [() => ({ shR: 70, elR: -30 }), () => ({ shL: 70, elL: -30 })]); } if (lt > tBa) { o.mood = 'shocked'; o.pose = 'shrug'; o.arms = undefined; } if (lt > tCo) { o.mood = 'neutral'; o.pose = 'stand'; o.arms = gest(lt, [() => ({ shR: 30, elR: -20 }), () => ({ shR: 50, elR: -80 })]); }
@@ -71,11 +71,11 @@ window.SHOTS = [
       S.D.live = [(c, lt) => { night(c, .25); TW.glow(c, 1960, 900, 260, '120,200,255', .2 + .07 * Math.sin(lt * 2.3)); MB.tripodCam(c, 2050, FL, 1.0, lt > tBu, -1); dust(c, lt, 18, '210,220,255', 300, 2000, 200, 900);
         SC.circle(c, 900, 420, 120, { n: 1, t: lt, glow: '120,200,255', alpha: K.clamp((lt - tCr) / .5) * (1 - K.seg(lt, tAl + 1.5, tAl + 2)), label: 'CREW: JUST HIM' }); }];
       S.D.over = [(c, lt) => card(c, 'THE OPPOSITE RULE', lt, { at: tOp - .2, x: 1300, y: 110, px: 44, rot: -2, bg: '#fff', until: tBa }),
-        (c, lt) => { if (lt > tBa) EK.stamp(c, 1300, 170, 1, 'TWITCH: BANNED', '#c8262e', K.seg(lt, tBa, tBa + .3)); },
+        (c, lt) => { const a = K.seg(lt, tBa - .05, tBa + .12) * (1 - K.seg(lt, tCo - .45, tCo - .1)); if (a <= 0) return; const k = 1 + .7 * (1 - E.io(K.seg(lt, tBa - .05, tBa + .12))); c.save(); c.globalAlpha = a; c.translate(1300, 190); c.rotate(-.06); c.scale(k, k); c.font = '78px Anton'; const w = c.measureText('TWITCH: BANNED').width + 80; c.fillStyle = 'rgba(0,0,0,.4)'; rr(c, -w / 2 + 10, -62, w, 124, 12); c.fill(); c.fillStyle = '#d2222c'; c.strokeStyle = '#fff'; c.lineWidth = 8; rr(c, -w / 2, -72, w, 124, 12); c.fill(); c.stroke(); txt(c, 'TWITCH: BANNED', 0, -8, 78, '#fff', 'center', 'Anton'); c.restore(); },
         (c, lt) => dtag(c, 360, 330, 'DEC 2021', lt, tDe),
         (c, lt) => card(c, 'NO CONTENT HOUSE · NO CREW', lt, { at: tCo, x: 1300, y: 300, px: 38, rot: 2, bg: GOLD, until: tHo + .5 }),
         (c, lt) => card(c, 'BUILT ALONE', lt, { at: tBu, x: 1300, y: 300, px: 50, rot: -2, bg: '#e2342e', color: '#fff', until: 99 })];
-      S.D.sfx = [[.05, 'whoosh_soft', .2], [tCl, 'pop', .2], [tOp, 'pop', .2], [tBa, 'stamp', .45], [tDe, 'thud', .3], [tCo, 'paper', .2], [tCr, 'pop', .2], [tHo - .2, 'footsteps', .25], [tBu, 'camera_shutter', .3], [tAl, 'chime', .3]]; } },
+      S.D.sfx = [[.05, 'whoosh_soft', .2], [tCl, 'pop', .2], [tOp, 'pop', .2], [tBa, 'stamp', .5], [tBa + .02, 'hit', .45], [tDe, 'thud', .3], [tCo, 'paper', .2], [tCr, 'pop', .2], [tHo - .2, 'footsteps', .25], [tBu, 'camera_shutter', .3], [tAl, 'chime', .3]]; } },
 
   // 1.4 chatshow 2023: Kai puts an arm round Speed: LITTLE BROTHER; a contract slides in and is signed: OUR OWN SHOW
   { plate: 'chatshow', cam: { z: [1.05, 1.22], x: [1360, 1460], y: [860, 880] }, bed: [['city_loop', .04], ['hum_loop', .04]], light: { dir: -1, key: 'rgba(255,220,180,.18)' },
@@ -90,3 +90,11 @@ window.SHOTS = [
           txt(c, 'OUR OWN SHOW', 0, -66, 34, INK, 'center', 'Anton'); c.fillStyle = 'rgba(0,0,0,.25)'; for (let j = 0; j < 3; j++) c.fillRect(-140, -30 + j * 26, 280 - j * 50, 8); const u = K.seg(lt, tSh, tSh + .8); c.strokeStyle = '#2a4aa0'; c.lineWidth = 4; c.beginPath(); for (let k = 0; k <= 20 * u; k++) { const x = -140 + k * 6; const y = 72 + Math.sin(k * 1.3) * 8; k ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); c.restore(); if (lt > tTo) EK.stamp(c, 1560, 300, .7, 'SIGNED', '#2a8a3a', K.seg(lt, tTo, tTo + .3)); }];
       S.D.sfx = [[.05, 'whoosh_soft', .2], [tTw, 'stamp', .3], [tLi, 'pop', .25], [tBr, 'crowd_cheer', .2], [tSi - .2, 'paper', .3], [tSh, 'typing', .15], [tTo, 'stamp', .4], [tTo + .2, 'chime', .3]]; } },
 ];
+
+// auto-frame (framing sweep): push the cam in so the main people fill >= ~40% of frame height, centred on them; cam drift kept, kit clamps to the plate
+(window.SHOTS || []).forEach(D => { if (!D || !D.init || D.noAF || (D.cam && D.cam.ease)) return; const f0 = D.init; D.init = S => { f0(S);
+  const F = (S.D.figs || []).filter(o => o.x > 80 && o.x < 2480 && (o.s ?? 1) > .4 && !o.bg && o.pose !== 'lie'); if (!F.length) return;
+  const s = Math.max(...F.map(o => o.s ?? 1)), FL = Math.max(...F.map(o => o.y)), x0 = Math.min(...F.map(o => o.x)), x1 = Math.max(...F.map(o => o.x));
+  const c = D.cam || (D.cam = {}), zc = c.z ? Math.min(c.z[0], c.z[1]) : 1, need = (D.afZ || 2.1) / s; if (zc >= need * .97) return;
+  const fit = 2560 * .92 / (x1 - x0 + 200 * s), z0 = Math.max(zc, Math.min(need, Math.max(fit, need * .8))), cx = (x0 + x1) / 2 + (D.afX || 0), cy = FL - 600 / z0;
+  const dx = c.x && c.x[1] < c.x[0] ? -1 : 1; c.z = [z0, z0 + .16]; c.x = [cx - 40 * dx, cx + 40 * dx]; c.y = [cy, cy - 10]; }; });

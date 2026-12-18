@@ -120,17 +120,17 @@ window.SHOTS = [
         (c, lt) => { const items = [['A HOUSE', tHo], ['MANAGERS', tMa], ['BRAND DEALS', tBr]]; const out = fadeOut(lt, tFz + .2); items.forEach(([s, t0], i) => MB.card(c, 300, 90 + i * 92, 380, s, seg(lt, t0 - .2, t0 + .2) * out, { px: 36, col: i === 0 ? GOLD : '#f6eedc' })); },
         (c, lt) => { const out = fadeOut(lt, tFz + .2); EK.claim(c, 760, 150, .95, "FORMER MEMBERS' CLAIMS", seg(lt, tLv - .2, tLv + .2) * out); EK.claim(c, 760, 210, .95, 'JAKE APOLOGISED', seg(lt, tLv + .4, tLv + .8) * out, 'blue'); },
         // FaZe house inset (living room): Banks + young streamers, they walk out together
-        (c, lt) => { const a = pop(lt, tFz - .3, .45); if (a <= 0) return; const X0 = 1020, Y0 = 70, W = 860, H = 460, sx = 300, sy = 560, sw = 1700, sc = W / sw, IF = 1300;
+        (c, lt) => { const a = pop(lt, tFz - .3, .45); if (a <= 0) return; const X0 = 1020, Y0 = 70, W = 860, H = 460, sx = 600, sy = 780, sw = 1100, sc = W / sw, IF = 1300;
           c.save(); c.translate(X0 + W / 2, Y0 + H / 2); c.scale(a, a); c.translate(-X0 - W / 2, -Y0 - H / 2); c.fillStyle = 'rgba(0,0,0,.4)'; c.fillRect(X0 + 10, Y0 + 12, W, H); c.beginPath(); c.rect(X0, Y0, W, H); c.save(); c.clip();
           c.translate(X0, Y0); c.scale(sc, sc); c.translate(-sx, -sy); c.drawImage(K.imgs.living_room, 0, 0, 2560, 1440);
           // Christmas lights + small tree
           for (let k = 0; k < 16; k++) TW.glow(c, 420 + k * 100, 640 + 14 * Math.sin(k), 30, k % 2 ? '255,80,80' : '120,255,140', .5 + .3 * Math.sin(lt * 2 + k));
-          c.fillStyle = '#2f7a3a'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(560, IF - 360); c.lineTo(450, IF - 30); c.lineTo(670, IF - 30); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#6a4a2a'; c.fillRect(545, IF - 30, 30, 30);
+          c.fillStyle = '#2f7a3a'; c.strokeStyle = INK; c.lineWidth = 6; c.beginPath(); c.moveTo(720, IF - 360); c.lineTo(610, IF - 30); c.lineTo(830, IF - 30); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#6a4a2a'; c.fillRect(705, IF - 30, 30, 30);
           A.figure(c, { x: 900, y: IF, s: 1.0, ...SC.BANKS(), seed: 61, pose: lt > tEv - .2 ? 'shrug' : lt > tWo ? 'reach' : 'present', facing: 1, mood: lt > tWo ? 'sad' : 'happy' }, lt, 0, S);
           [0, 1, 2].forEach(i => { const x0 = 1160 + i * 190; A.figure(c, { x: x0, y: IF, s: .95, ...SC.FRIEND(i + 4), seed: 70 + i, pose: 'stand', facing: -1, mood: 'neutral', walk: { x0, x1: x0 + 1500, t0: tWo + i * .2, dur: 3 } }, lt, 0, S); });
           c.restore(); c.strokeStyle = INK; c.lineWidth = 8; c.strokeRect(X0, Y0, W, H);
           txt(c, 'FAZE', X0 + 70, Y0 + 40, 40, '#fff', 'center', 'Anton'); c.restore();
-          ntag(c, 'FAZE BANKS', X0 + 300, Y0 + H - 330, lt, tFz, 28, tXm);
+          ntag(c, 'FAZE BANKS', X0 + 234, Y0 + 150, lt, tFz, 28, tXm);
           MB.dateTag(c, X0 + W - 130, Y0 + H - 30, 'CHRISTMAS DAY', seg(lt, tXm - .2, tXm + .2)); },
         (c, lt) => { const a = seg(lt, tBo - .2, tEv + .1); EK.quote(c, 420, 300, 520, 'I GAVE YOU EVERYTHING', a, { who: 'JAKE PAUL' }); EK.quote(c, 1450, 650, 520, 'I GAVE YOU EVERYTHING', seg(lt, tEv - .4, tEv), { who: 'FAZE BANKS' }); }];
       S.D.sfx = [[tFa, 'pop', .25], [tJk, 'pop', .2], [tTe, 'pop', .25], [tHo, 'coins', .25], [tMa, 'pop', .2], [tBr, 'coins', .25], [l0 + .2, 'footsteps', .35], [l0 + 1.6, 'footsteps', .3], [tLv, 'door_slam', .25],
@@ -139,20 +139,28 @@ window.SHOTS = [
   // 4.5 the Sidemen studio: five friends who grew up together, 10+ YEARS; vs Kai alone in a circle held up by one wallet, which cracks: FRAGILE
   { plate: 'studio', cam: { z: [1.02, 1.16], x: [1180, 1420], y: [860, 900] }, bed: [['hum_loop', .06]], light: { dir: 1, key: 'rgba(255,200,160,.14)' },
     init: S => { const tSi = at(S, 'Sidemen'), tTe = at(S, 'ten'), tFr = at(S, 'friends'), tGr = at(S, 'grew'), tNo = at(S, 'not'), tMo = at(S, "money."), tCr = at(S, 'crew'), tWa = at(S, 'wallet'), tFg = at(S, 'fragile');
-      const FL = 1330, GX = [300, 500, 700, 900, 1100], CX = 1960, CY = FL - 220;
-      S.D.figs = [...GX.map((x, i) => ({ x, y: FL, s: .94, ...SC.FRIEND(i * 2 + (i > 2 ? 1 : 0)), seed: 80 + i, pose: 'stand', facing: i < 2 ? 1 : -1, mood: 'happy',
+      const FL = 1330, GX = [350, 530, 710, 890, 1070], CX = 1720, CY = FL - 300;
+      S.D.figs = [...GX.map((x, i) => ({ x, y: FL, s: 1.3, ...SC.FRIEND(i * 2 + (i > 2 ? 1 : 0)), seed: 80 + i, pose: 'stand', facing: i < 2 ? 1 : -1, mood: 'happy',
           anim: (o, lt) => { if (lt > tFr - .2 && lt < tNo) o.pose = (i + Math.floor(lt / 1.3)) % 3 === 0 ? 'cheer' : (i % 2 ? 'wave' : 'shrug'); if (lt > tNo + .3) { o.pose = i === 2 ? 'point' : 'stand'; o.facing = 1; } } })),
         { x: CX, y: FL, s: 1.4, ...SC.KAI(), seed: 7, pose: 'stand', facing: -1, mood: 'neutral', anim: (o, lt) => { if (lt > tWa - .2) { o.pose = 'present'; o.mood = 'worried'; } if (lt > tFg) { o.pose = 'shrug'; o.mood = 'sad'; } } }];
       S.D.live = [(c, lt) => { const on = seg(lt, tNo - .3, tNo + .4);
-          if (on > 0) { c.save(); c.globalAlpha = on; SC.circle(c, CX, CY, 330, { n: 9, t: lt, crack: seg(lt, tFg - .3, tFg + 1), leave: [0, 0, seg(lt, tFg, tFg + 1), 0, 0, seg(lt, tFg + .2, tFg + 1.2), 0, 0, 0], glow: '255,200,80' }); c.restore(); }
+          if (on > 0) { c.save(); c.globalAlpha = on; SC.circle(c, 1400, FL - 450, 150, { n: 9, t: lt, crack: seg(lt, tFg - .3, tFg + 1), leave: [0, 0, seg(lt, tFg, tFg + 1), 0, 0, seg(lt, tFg + .2, tFg + 1.2), 0, 0, 0], glow: '255,200,80' }); c.restore(); }
           for (let k = 0; k < 5; k++) TW.glow(c, 300 + k * 200, FL - 500, 140, '255,190,120', .12 + .05 * Math.sin(lt * 1.4 + k)); dust(c, lt, 22, '255,230,190', 0, 2560, 200, 1000); }];
-      S.D.front = [(c, lt) => { const a = seg(lt, tWa - .3, tWa + .2); if (a > 0) { const y = FL - 720 - 10 * Math.sin(lt * 2) + 40 * seg(lt, tFg, tFg + .6); wallet(c, CX, y, 1.1 * a, seg(lt, tWa, tWa + .6)); for (let k = 0; k < 3; k++) coin(c, CX - 120 + k * 120, y - 120 - 20 * Math.sin(lt * 2 + k), 22 * a); } }];
+      S.D.front = [(c, lt) => { const a = seg(lt, tWa - .3, tWa + .2); if (a > 0) { const y = FL - 450 - 10 * Math.sin(lt * 2) + 40 * seg(lt, tFg, tFg + .6); wallet(c, 1400, y, .7 * a, seg(lt, tWa, tWa + .6)); for (let k = 0; k < 3; k++) coin(c, 1340 + k * 60, y - 80 - 20 * Math.sin(lt * 2 + k), 22 * a); } }];
       S.D.over = [(c, lt) => MB.card(c, 360, 110, 440, 'SIDEMEN', seg(lt, tSi - .2, tSi + .2), { px: 48, sub: '10+ YEARS' }),
         (c, lt) => MB.card(c, 420, 270, 560, 'FRIENDS WHO GREW UP TOGETHER', seg(lt, tGr - .3, tGr + .1), { px: 34, col: '#f6eedc' }),
         (c, lt) => MB.card(c, 1350, 120, 520, 'NOT HELD UP BY ONE WALLET', seg(lt, tNo - .2, tNo + .2) * fadeOut(lt, tCr), { px: 34, col: '#f6eedc' }),
         (c, lt) => MB.card(c, 1350, 120, 520, 'ONE WALLET = FRAGILE', seg(lt, tCr - .1, tCr + .3), { px: 40, col: '#ff7a6a' })];
       S.D.sfx = [[tSi, 'pop', .3], [tTe, 'tick', .25], [tFr, 'crowd_cheer', .1], [tGr, 'pop', .25], [tNo, 'whoosh', .25], [tMo, 'coins', .3], [tCr, 'pop', .25], [tWa, 'coins_cascade', .2], [tFg, 'paper_tear', .3], [tFg + .15, 'thud', .35]]; } },
 ];
+
+// auto-frame (framing sweep): push the cam in so the main people fill >= ~40% of frame height, centred on them; cam drift kept, kit clamps to the plate
+(window.SHOTS || []).forEach(D => { if (!D || !D.init || D.noAF || (D.cam && D.cam.ease)) return; const f0 = D.init; D.init = S => { f0(S);
+  const F = (S.D.figs || []).filter(o => o.x > 80 && o.x < 2480 && (o.s ?? 1) > .4 && !o.bg && o.pose !== 'lie'); if (!F.length) return;
+  const s = Math.max(...F.map(o => o.s ?? 1)), FL = Math.max(...F.map(o => o.y)), x0 = Math.min(...F.map(o => o.x)), x1 = Math.max(...F.map(o => o.x));
+  const c = D.cam || (D.cam = {}), zc = c.z ? Math.min(c.z[0], c.z[1]) : 1, need = (D.afZ || 2.1) / s; if (zc >= need * .97) return;
+  const fit = 2560 * .92 / (x1 - x0 + 200 * s), z0 = Math.max(zc, Math.min(need, Math.max(fit, need * .8))), cx = (x0 + x1) / 2 + (D.afX || 0), cy = FL - 600 / z0;
+  const dx = c.x && c.x[1] < c.x[0] ? -1 : 1; c.z = [z0, z0 + .16]; c.x = [cx - 40 * dx, cx + 40 * dx]; c.y = [cy, cy - 10]; }; });
 // LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
 (window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
 const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };

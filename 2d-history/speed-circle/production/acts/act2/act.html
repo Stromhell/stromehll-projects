@@ -57,15 +57,16 @@ window.SHOTS = [
       S.D.sfx = [[0, 'whoosh_soft', .2], [tBe, 'pop', .2], [tTw, 'stamp', .3], [tKa, 'whoosh', .25], [tJa, 'crowd_cheer', .15], [tJa + .1, 'drum', .25], [tSh, 'chime', .2]]; } },
 
   // 2.1 Tokyo hotel room: Kai streams; Ray walks in; 'shout-out and move on' gets struck out; Kai takes him in
-  { plate: 'tokyo_room', cam: { z: [1.15, 1.32], x: [1300, 1380], y: [860, 880] }, bed: [['city_loop', .05], ['hum_loop', .04]],
+  { plate: 'tokyo_room', noAF: 1, cam: { z: [1.42, 1.58], x: [980, 1060], y: [880, 870] }, bed: [['city_loop', .05], ['hum_loop', .04]],
     init: S => { const tYo = at(S, 'young'), tTa = at(S, 'Taiwan'), tRa = at(S, 'Ray'), tTu = at(S, 'turned'), tSt = at(S, 'stream.'), tMo = at(S, 'Most'), tSo = at(S, 'shout-out'), tMv = at(S, 'moved'), tTo = at(S, 'took'), tIn = at(S, 'in.');
       const FL = 1300, S1 = 1.4;
-      S.D.figs = [{ x: 700, y: FL, s: S1, ...SC.KAI('stream'), pose: 'stand', facing: 1, mood: 'happy', talk: [tYo - .2, tTu], anim: (o, lt) => { gest(o, lt, .4); if (lt > tTu) { o.pose = 'cheer'; o.mood = 'shocked'; } if (lt > tMo) { gest(o, lt, 0, ['stand', 'shrug']); o.mood = 'neutral'; } if (lt > tTo) { o.pose = 'present'; o.mood = 'happy'; o.x = 700 + 520 * E.io(K.seg(lt, tTo, tTo + 1.2)); } } },
-        { x: 2900, y: FL, s: S1 * .97, ...SC.RAY(), pose: 'stand', facing: -1, mood: 'happy', walk: { x0: 2900, x1: 1900, t0: tRa - .6, dur: 2.2 }, anim: (o, lt) => { if (lt > tRa + 1.7) { gest(o, lt, 1, ['wave', 'stand', 'shrug']); o.facing = -1; } if (lt > tTo) { o.pose = 'cheer'; } } }];
+      S.D.figs = [{ x: 760, y: FL, s: S1, ...SC.KAI('stream'), pose: 'stand', facing: 1, mood: 'happy', talk: [tYo - .2, tTu], anim: (o, lt) => { gest(o, lt, .4); if (lt > tTu) { o.pose = 'cheer'; o.mood = 'shocked'; } if (lt > tMo) { gest(o, lt, 0, ['stand', 'shrug']); o.mood = 'neutral'; } if (lt > tTo) { o.pose = 'present'; o.mood = 'happy'; o.x = 760 + 220 * E.io(K.seg(lt, tTo, tTo + 1.0)); o.facing = 1; } } },
+        { x: 1250, y: FL, s: S1 * .97, ...SC.RAY(), pose: 'stand', facing: -1, mood: 'happy', walk: { x0: 2100, x1: 1250, t0: tTu - .9, dur: 1.6 }, anim: (o, lt) => { if (lt > tRa + 1.7) { gest(o, lt, 1, ['wave', 'stand', 'shrug']); o.facing = -1; } if (lt > tTo) { o.pose = 'cheer'; } } }];
       S.D.live = [(c, lt) => { c.save(); c.globalAlpha = fadeIn(lt); MB.tripodCam(c, 380, 1300, 1.3, lt, 1); for (const [x, col] of [[660, '255,80,120'], [1330, '80,220,255'], [1880, '255,220,80']]) TW.glow(c, x, 560, 120, col, .18 + .1 * Math.sin(lt * 1.7 + x)); c.restore(); dust(c, lt, 16, '200,220,255', 300, 1900, 250, 700); }];
       S.D.front = [(c, lt) => { heart(c, 1560, 820 - 60 * K.seg(lt, tTo + .6, tIn + 1.5), 1.6, K.seg(lt, tTo + .6, tTo + .9)); }];
       S.D.over = [(c, lt) => SC.streamUI(c, 40, 30, 640, 280, { t: lt, viewers: 248000, title: 'KAI LIVE: TOKYO', alpha: fadeIn(lt), chat: lt > tTu ? ['WHO IS THAT??', 'RAY FOUND THEM', 'from TAIWAN?!', 'W fan', 'let him in'] : undefined }),
         (c, lt) => card(c, 'A FAN FROM TAIWAN', lt, { at: tTa, x: 1440, y: 110, px: 44, rot: 2, bg: GOLD, until: tMo - .2 }),
+        (c, lt) => { const a = K.seg(lt, tTu, tTu + .3); if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(10,12,24,.9)'; c.strokeStyle = '#fff'; c.lineWidth = 3; rr(c, 700, 30, 230, 180, 12); c.fill(); c.stroke(); c.fillStyle = '#c99a72'; c.beginPath(); c.arc(815, 125, 46, 0, 7); c.fill(); c.fillStyle = '#1c1c28'; c.beginPath(); c.arc(815, 108, 48, Math.PI, 0); c.fill(); c.strokeStyle = INK; c.lineWidth = 3; for (const ex of [797, 833]) { c.beginPath(); c.arc(ex, 128, 12, 0, 7); c.stroke(); } c.beginPath(); c.arc(815, 148, 12, .2, Math.PI - .2); c.stroke(); c.fillStyle = '#e2342e'; rr(c, 710, 40, 70, 26, 6); c.fill(); txt(c, 'GUEST', 745, 54, 18, '#fff', 'center', 'Anton'); txt(c, 'RAY', 815, 192, 22, '#fff', 'center', 'Anton'); c.restore(); },
         (c, lt) => ntag(c, 'RAY', 1500, 240, lt, tRa + .9, 36, tMo),
         (c, lt) => { card(c, 'SHOUT-OUT. MOVE ON.', lt, { at: tSo, x: 1300, y: 110, px: 44, rot: -2, bg: '#fff', until: tTo - .1 }); if (lt > tMv && lt < tTo - .1) strike(c, 1300, 110, 520, lt, tMv); },
         (c, lt) => card(c, 'KAI TOOK HIM IN', lt, { at: tTo, x: 1300, y: 110, px: 50, rot: -2, bg: '#e2342e', color: '#fff', until: 99 })];
@@ -83,7 +84,7 @@ window.SHOTS = [
       S.D.over = [(c, lt) => { list.forEach(([s, t0], i) => { const a = E.back(K.seg(lt, t0, t0 + .35)); if (a <= 0) return; c.save(); c.translate(60, 120 + i * 92); c.scale(a, a); c.fillStyle = 'rgba(14,14,22,.88)'; c.strokeStyle = INK; c.lineWidth = 4; rr(c, 0, -34, 560, 68, 12); c.fill(); c.stroke(); c.fillStyle = '#4ae08a'; c.beginPath(); c.arc(36, 0, 18, 0, 7); c.fill(); c.stroke(); c.strokeStyle = '#fff'; c.lineWidth = 5; c.beginPath(); c.moveTo(27, 1); c.lineTo(34, 9); c.lineTo(46, -8); c.stroke(); txt(c, s, 68, 2, 30, '#fff', 'left', 'Anton'); c.restore(); }); },
         (c, lt) => flight(c, 860, 200, 1180, 230, K.seg(lt, tLa, tAm + .8), K.seg(lt, tLa - .3, tLa) * (1 - K.seg(lt, tHo - .2, tHo + .1)), 'TAIWAN', 'USA'),
         (c, lt) => { if (lt > tHo - .2) SC.houseKey(c, 1010, 170, 1.1 * E.back(K.seg(lt, tHo - .2, tHo + .2)), lt); },
-        (c, lt) => { const s = lt < tFa - .2 ? 'A STRANGER FROM A STREAM' : 'A STRANGER FROM A STREAM = FAMILY'; card(c, s, lt, { at: tSt, x: 960, y: 600, px: 46, rot: -2, bg: lt < tFa - .2 ? '#fff' : GOLD, until: 99 }); }];
+        (c, lt) => { const s = lt < tFa - .2 ? 'A STRANGER FROM A STREAM' : 'A STRANGER FROM A STREAM = FAMILY'; card(c, s, lt, { at: tSt, x: 1330, y: 330, px: 44, rot: -2, bg: lt < tFa - .2 ? '#fff' : GOLD, until: 99 }); }];
       S.D.sfx = [[tPa, 'pop', .25], [tGr - .3, 'pop', .25], [tGr, 'crowd_cheer', .12], [tLa, 'whoosh', .25], [tAm - .3, 'pop', .25], [tAm, 'creak', .2], [tHo - .2, 'chime', .3], [tSt, 'paper', .2], [tFa, 'swell', .35]]; } },
 
   // 2.3 Tokyo hotel room, end of trip: Speed packs, handle up, walks to the door; cameraman films; Speed's tiny paid circle
@@ -113,12 +114,19 @@ window.SHOTS = [
       S.D.live = [(c, lt) => { splitPlate(c, 'creator_room', XS, lt); c.save(); c.globalAlpha = fadeIn(lt);
           for (let k = 0; k < 14; k++) { const x = 80 + k * 88, y = 520 + Math.sin(lt * 3 + k) * 8; c.fillStyle = ['#e2342e', '#f2c14a', '#4ae08a', '#fff'][k % 4]; c.fillRect(x, y, 22, 30); }
           TW.glow(c, 1900, 760, 380, '200,90,255', .14 + .06 * Math.sin(lt * 1.4)); c.restore(); dust(c, lt, 22, '255,240,200', 40, 1200, 300, 800); }];
-      S.D.over = [(c, lt) => card(c, 'BOTH WAYS WORKED', lt, { at: tBo, x: 960, y: 110, px: 44, rot: -2, bg: '#fff', until: tPu - .1 }),
+      S.D.over = [(c, lt) => card(c, lt < tKa ? "KAI'S WAY: WORKING" : "KAI'S BIGGEST BET", lt, { at: tBo, x: 1480, y: 110, px: 42, rot: -2, bg: lt < tKa ? '#fff' : '#e2342e', color: lt < tKa ? INK : '#fff', until: 99 }),
         (c, lt) => { const a = K.seg(lt, tPu - .3, tPu + .1); if (a > 0) SC.streamUI(c, 40, 30, 600, 270, { t: Math.max(0, lt - tPu + .3) * (2.4 / Math.max(.6, tIn - tPu)), viewers: 1000000, title: 'SPEED LIVE: INDONESIA', alpha: a, chat: ['SPEED!!!', 'INDONESIA LOVES YOU', 'W SPEED', '1 MILLION', 'jakarta here'] }); },
-        (c, lt) => card(c, '1,000,000+ LIVE · INDONESIA ALONE', lt, { at: tIn, x: 480, y: 360, px: 34, rot: 2, bg: GOLD, until: 99 }),
-        (c, lt) => card(c, "KAI'S BIGGEST BET", lt, { at: tBi - .2, x: 1480, y: 110, px: 48, rot: -2, bg: '#e2342e', color: '#fff', until: 99 })];
+        (c, lt) => card(c, lt < tMi ? "SPEED'S WAY: WORKING" : '1,000,000+ LIVE · INDONESIA', lt, { at: tBo, x: 500, y: 365, px: 32, rot: 2, bg: GOLD, until: 99 })];
       S.D.sfx = [[tBo, 'pop', .2], [tPu, 'riser', .25], [tMi, 'crowd_cheer', .35], [tIn, 'stamp', .3], [tAl, 'drum', .25], [tKa, 'whoosh', .25], [tBi, 'heartbeat', .35], [tYe, 'hit', .3]]; } },
 ];
+
+// auto-frame (framing sweep): push the cam in so the main people fill >= ~40% of frame height, centred on them; cam drift kept, kit clamps to the plate
+(window.SHOTS || []).forEach(D => { if (!D || !D.init || D.noAF || (D.cam && D.cam.ease)) return; const f0 = D.init; D.init = S => { f0(S);
+  const F = (S.D.figs || []).filter(o => o.x > 80 && o.x < 2480 && (o.s ?? 1) > .4 && !o.bg && o.pose !== 'lie'); if (!F.length) return;
+  const s = Math.max(...F.map(o => o.s ?? 1)), FL = Math.max(...F.map(o => o.y)), x0 = Math.min(...F.map(o => o.x)), x1 = Math.max(...F.map(o => o.x));
+  const c = D.cam || (D.cam = {}), zc = c.z ? Math.min(c.z[0], c.z[1]) : 1, need = (D.afZ || 2.1) / s; if (zc >= need * .97) return;
+  const fit = 2560 * .92 / (x1 - x0 + 200 * s), z0 = Math.max(zc, Math.min(need, Math.max(fit, need * .8))), cx = (x0 + x1) / 2 + (D.afX || 0), cy = FL - 600 / z0;
+  const dx = c.x && c.x[1] < c.x[0] ? -1 : 1; c.z = [z0, z0 + .16]; c.x = [cx - 40 * dx, cx + 40 * dx]; c.y = [cy, cy - 10]; }; });
 // LJ: every shot keeps the camera moving (qa slideshow rule): z move >= .14, x drift >= 60 plate px
 (window.SHOTS || []).forEach(D => { const c = D && D.cam; if (!c) return; const g = (k, m) => { const v = c[k]; if (Array.isArray(v) && v.length === 2 && Math.abs(v[1] - v[0]) < m) c[k] = [v[0], v[0] + m * (v[1] >= v[0] ? 1 : -1)]; }; g('z', .14); g('x', 60); });
 const _build = A.build; A.build = () => { const T2 = window.TIMING; K.setWords(T2.words); T2.shots.forEach((S, i) => { const D = window.SHOTS[i]; if (!D) return; D.live = D.live || []; D.front = D.front || []; D.over = D.over || []; S.D = D; S.vo_start = S.vo_start ?? S.start; if (D.init) D.init(S); }); _build(); };
