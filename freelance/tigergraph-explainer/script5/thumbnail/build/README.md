@@ -1,0 +1,1 @@
+Thumbnail v1 (17 Dec 2026), 1280x720. Stills from anim_v16 via `node render_film.js OUT --still 60,66 --scale 1` (gauge crop 715,495,1210,920 of t=60; bg t=66). Fonts ../../../fonts, logo 02-storyboard/build/logo_white.png. Render: node shot.js s5.

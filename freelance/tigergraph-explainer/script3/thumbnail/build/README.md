@@ -1,0 +1,1 @@
+Thumbnail v1 (17 Dec 2026), 1280x720. Stills from anim_v6 via `node render_film.js OUT --still 14,128 --scale 1` (card crop 90,190,1600,1000 of t=14; bg t=128). Fonts ../../../fonts (Urbane Heavy/Bold), logo 02-storyboard/build/logo_white.png. Render: node shot.js s3 (paths inside point at /tmp/th/build; copy fonts+logo next to the html).

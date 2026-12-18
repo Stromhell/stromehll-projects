@@ -1,0 +1,1 @@
+Built 18 Dec: plates rendered from the video (node plate.js <anim dir> bg|net <t> out.png; Script5 anim_v16 t=66, Script3 anim_v6 t=128), elements use the video's own CSS (style.css/style3.css). Render: node shot.js s3 s5 (1920 layout, 2/3 scale = 1280x720).

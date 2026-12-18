@@ -1,0 +1,44 @@
+<html><head><style>
+@font-face{font-family:U;src:url(Urbane-Heavy.woff2);font-weight:900}
+@font-face{font-family:U;src:url(Urbane-Bold.woff2);font-weight:700}
+@font-face{font-family:U;src:url(Urbane-Medium.woff2);font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;font-family:U;color:#fff;background:#0a2a52;position:relative}
+.field{position:absolute;right:0;top:0;width:560px;height:720px;background:#0e3566}
+h1{position:absolute;left:64px;top:190px;font-weight:900;font-size:116px;line-height:.95;letter-spacing:-.035em}
+p{position:absolute;left:64px;top:330px;width:560px;font-weight:700;font-size:46px;line-height:1.12;letter-spacing:-.01em;color:#cfe5fa}
+.logo{position:absolute;left:64px;bottom:58px;height:40px}
+svg{position:absolute;left:720px;top:0}
+text{font-family:U}
+
+body{background:radial-gradient(ellipse 55% 70% at 74% 48%,#1f5d9e 0%,rgba(20,70,130,0) 70%),radial-gradient(ellipse 60% 60% at 20% 40%,#123f75 0%,rgba(10,40,80,0) 75%),linear-gradient(160deg,#0b2d58 0%,#061a36 100%)}
+.field{display:none}
+.net{position:absolute;inset:0;background:url(net2.svg)}
+h1{text-shadow:0 0 28px rgba(120,190,255,.55),0 0 60px rgba(63,169,245,.35)}
+p{text-shadow:0 0 18px rgba(95,176,240,.5)}
+.card rect{fill:#0d2f5c;fill-opacity:1;stroke:#5fb0f0;stroke-opacity:.75;stroke-width:2}
+.card{filter:drop-shadow(0 0 18px rgba(63,169,245,.55))}
+.card text{fill:#fff!important}
+.or rect{fill:#ff6d1b}
+.or{filter:drop-shadow(0 0 14px rgba(255,109,27,.85))}
+.ln{filter:drop-shadow(0 0 8px rgba(255,109,27,.9))}
+.bl{filter:drop-shadow(0 0 10px rgba(95,176,240,.8))}
+.gt{filter:drop-shadow(0 0 12px rgba(255,140,60,.8))}
+</style></head><body><div class=net></div>
+<h1>Agentic AI</h1>
+<p>Showing the evidence behind a decision</p>
+<img class=logo src=logo_white.png>
+<svg width="560" height="720" viewBox="0 0 560 720">
+ <path class=ln d="M280 200 L130 318 L405 436 L130 554" stroke="#ff7a1f" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+ <g class=card transform="translate(280,138)"><rect x="-245" y="-62" width="490" height="124" rx="28" fill="#fff"/>
+  <text y="-8" text-anchor="middle" font-size="30" font-weight="700" fill="#0a2a52">Roll back config change?</text>
+  <g class=or transform="translate(-75,30)"><rect x="-62" y="-20" width="124" height="40" rx="20" fill="#ff6d1b" style="fill:#ff6d1b;stroke:none"/><text y="8" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">Approve</text></g>
+  <g transform="translate(75,30)"><rect x="-62" y="-20" width="124" height="40" rx="20" fill="none" stroke="#9fd3fa" stroke-width="2" style="fill:none;stroke:#9fd3fa"/><text y="8" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">Reject</text></g>
+ </g>
+ <g class=or font-weight="700" font-size="25" fill="#fff" text-anchor="middle">
+  <g transform="translate(130,318)"><rect x="-75.0" y="-28" width="150" height="56" rx="28" fill="#ff7a1f"/><text y="9">Alert</text></g><g transform="translate(405,436)"><rect x="-105.0" y="-28" width="210" height="56" rx="28" fill="#ff7a1f"/><text y="9">Payments API</text></g><g transform="translate(130,554)"><rect x="-90.0" y="-28" width="180" height="56" rx="28" fill="#ff7a1f"/><text y="9">DB cluster</text></g>
+ </g>
+ <path class=ln d="M130 582 L280 660" stroke="#ff7a1f" stroke-width="5" stroke-linecap="round"/>
+ <g class=card transform="translate(330,660)" font-weight="700" font-size="25" fill="#fff" text-anchor="middle"><rect x="-120" y="-28" width="240" height="56" rx="28" fill="#fff"/><text y="9" fill="#0a2a52">Config change</text></g>
+</svg>
+</body></html>

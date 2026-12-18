@@ -1,0 +1,12 @@
+@font-face{font-family:U;src:url(Urbane-Heavy.woff2);font-weight:900}
+@font-face{font-family:U;src:url(Urbane-Bold.woff2);font-weight:700}
+@font-face{font-family:U;src:url(Urbane-Demi-Bold.woff2);font-weight:600}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;background:#071a33;font-family:U;color:#fff;position:relative}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+h1{position:absolute;font-weight:900;line-height:.98;letter-spacing:-1px;text-shadow:0 6px 30px rgba(0,10,30,.7)}
+.o{color:#ff6d1b}.b{color:#3fa9f5}
+.logo{position:absolute;height:44px}
+.pill{position:absolute;font-weight:700;font-size:26px;padding:10px 22px;border-radius:40px;background:rgba(8,30,60,.85);border:2px solid rgba(63,169,245,.7)}
+.card{position:absolute;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 2px rgba(63,169,245,.5)}
