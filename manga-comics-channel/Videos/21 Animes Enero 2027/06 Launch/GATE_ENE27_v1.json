@@ -1,0 +1,93 @@
+{
+ "id": "ENE27",
+ "title": "¡ENERO 2027 VIENE CARGADO! Los 10 ANIMES más esperados (One Punch Man, Sakamoto Days, JJK y más)",
+ "youtube_id": null,
+ "zernio_post_id": "6b2597b8afee69a713da1b9e",
+ "version": "video v4 (ENE27_ES_v4.mp4 = r3/ENE27_ES_v4j), script v4",
+ "date": "2026-12-18",
+ "scores": {
+  "fact": {
+   "v": 13,
+   "max": 15,
+   "note": "every date from official PV/site or Gizmodo/animeschedule; Golden Kamuy dropped after official-site check; JJK S4 undated as of 18 Dec -> must update after JF stage 19 Dec"
+  },
+  "trend_timing": {
+   "v": 12,
+   "max": 15,
+   "note": "posts 28 Dec, 10-12 days before the premieres; winter-season lists are a yearly search spike; not a chapter-day video"
+  },
+  "hook": {
+   "v": 13,
+   "max": 15,
+   "note": "E2 burst 10 cuts + TOP 10 ANIME / ENERO 2027 card by 6.2 s, Saitama named in line 1, #1-fight open loop at 0:15, #10 at 0:22"
+  },
+  "retention": {
+   "v": 11,
+   "max": 15,
+   "note": "cut every 2-4 s, 13 bursts, re-hook + open loop at 0:32, 5 question cards, 5 mascot reactions, 22 clips (22%), full-frame colour; minus: 7.8 min (E7 asks 9-14, not padded), synthetic voice -2"
+  },
+  "packaging": {
+   "v": 13,
+   "max": 15,
+   "note": "96-char title, hook in first 26 chars; thumb gate CTR 8.0 / ENG 8.1; desc + 13 chapters + 30 tags; palette less neon than rivals"
+  },
+  "technical": {
+   "v": 13,
+   "max": 15,
+   "note": "-14.1 LUFS, TP -1.6, decode clean, CFR 30; qa_auto flags left = source/style-inherent (black borders inside official key art, chunk splits of one still, card scale-in); listen 8.3 with only the AI-voice MEDIUM (channel exception)"
+  },
+  "value": {
+   "v": 7,
+   "max": 10,
+   "note": "dates + where to watch + One Piece bonus + facts (Sekiro 10M, remake history); rival list videos offer the same core"
+  }
+ },
+ "total": 82,
+ "viral": 6.6,
+ "result": "POSTED AS TEST",
+ "listen": {
+  "score": 8.3,
+  "items": [
+   "AI TTS delivery MEDIUM (channel exception)"
+  ],
+  "audio_tokens": 11679
+ },
+ "music_gap_db": 25.6,
+ "repeat_frames": 0,
+ "viral_detail": {
+  "video": 6.6,
+  "panel": [
+   {
+    "viewer": "casual 16-yo from Shorts",
+    "score": 6.9,
+    "line": "Saitama + Sakamoto in 5 s, quick cuts, I would watch to #1"
+   },
+   {
+    "viewer": "hardcore manga reader",
+    "score": 6.2,
+    "line": "useful dates, little new for me"
+   },
+   {
+    "viewer": "theory lover",
+    "score": 5.8,
+    "line": "no theory, it is a calendar"
+   },
+   {
+    "viewer": "RayXaX/DonTmaui regular",
+    "score": 6.6,
+    "line": "edited like the big channels now, voice still AI"
+   },
+   {
+    "viewer": "lapsed anime fan",
+    "score": 7.3,
+    "line": "exactly what I needed to catch up, sharing with a friend"
+   }
+  ],
+  "fixes": [
+   "human/expressive voice",
+   "longer per-title detail to reach 9+ min",
+   "more saturated thumb variant for the A/B"
+  ]
+ },
+ "decision": "Missed 85 / 7 after one full rework (v3 -> v4). Booked as a TEST like the 1202 theory / Imu / God Valley longs (coordinator policy, Pushpam: decide ourselves). First long on ANIME-EDIT-RULES-v2: compare its retention curve with Boruto 40 to judge the new edit rules."
+}
