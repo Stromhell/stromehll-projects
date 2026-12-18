@@ -1,0 +1,61 @@
+# LOS 10 ANIMES MÁS ESPERADOS DE ENERO 2027 - Stormi Knows Anime, español LatAm, v1 (18 Dec 2026, fact fixes applied)
+# Slot: lunes 28 Dec 23:00 UTC. Time words written for the publish date ("en dos semanas", "este enero").
+# Facts: 00 Source/RESEARCH-NOTES_v1.md. Dates = Japan premiere unless a platform is named. JJK S4 has NO date yet: slot JJK is a placeholder until the Jump Festa stage (19 Dec 15:25 JST).
+# Format: SRC | options | narration. SRC '-' = still image (img=file in 03 Frames/art or kv), clip slots are added after render with anime_clips_v2 (CLIP-PLAN_v1.md).
+# Rule E1: first reveal (#10) by ~0:18. Visual change every <=4 s (build splits shots). Each image used once.
+@ Gancho
+- | bg=black punch img=kv/opm_visual05.jpg stamp=ENERO_2027 | Enero de dos mil veintisiete viene cargado. Saitama vuelve a la tele, Sakamoto regresa a Netflix, y un videojuego de los más difíciles de la historia se convierte en anime.
+- | bg=speed:#e3262e img=kv/sak_visual2.jpg | Aquí tienes los diez estrenos más esperados de enero, con fecha y dónde verlos. Y el número uno tiene una pelea que los fans llevan años esperando.
+- | bg=aura:#ffd23d img=kv/yt_YM7D08Ozmwg.jpg stamp=+_BONUS_ONE_PIECE | Y quédate hasta el final, porque te dejo un bonus de One Piece que llega apenas termina enero.
+@ 10. YAIBA
+- | bg=halftone:#e3262e img=kv/yt_tvlnX7dBve0.jpg stamp=#10 | Número diez. Yaiba, Samurai Legend, temporada dos. Y ojo con el autor. Es Gosho Aoyama, el mismo creador de Detective Conan.
+- | bg=black img=kv/yaiba_still1.jpg | Yaiba fue su manga antes de Conan, de los años noventa. Y ahora tiene un remake moderno, hecho por Wit Studio, el estudio de las primeras temporadas de Attack on Titan.
+- | bg=paper img=kv/yaiba_still2.jpg stamp=9_DE_ENERO | La segunda temporada es el arco de Kaguya, y se estrena el nueve de enero en Japón. La primera temporada está en Netflix Latinoamérica. Es puro shonen clásico. Espadas, poderes raros y mucha comedia.
+@ 9. SPICE AND WOLF
+- | bg=aura:#c98a2b img=kv/yt_f57L5B90WSM.jpg stamp=#9 | Número nueve. Spice and Wolf, Merchant Meets the Wise Wolf, temporada dos.
+- | bg=paper img=kv/sw_holo.png | Holo, la loba sabia, y Lawrence, el comerciante, siguen su viaje. Aquí no hay peleas. Hay negocios, trampas con monedas, y la química de pareja más querida del anime de fantasía.
+- | bg=black img=kv/sw_ogp.jpg stamp=13_DE_ENERO | Se estrena la noche del trece de enero en Japón. Si te gustó Frieren por la calma y el viaje, esta es para ti.
+@ 8. AKANE-BANASHI
+- | bg=halftone:#7a3cff img=kv/yt_tkTiGj-Czio.jpg stamp=#8 | Número ocho. Akane-banashi, temporada dos. Viene de la Shonen Jump, la misma revista de One Piece.
+- | bg=black img=kv/akane_still1.jpg | Akane es una chica que quiere ser maestra del rakugo, el arte de contar historias en Japón. Su padre fue expulsado de ese mundo frente a todos. Y ella quiere vengarlo, ganando en el escenario.
+- | bg=paper img=kv/akane_still2.jpg stamp=ENERO_EN_NETFLIX | Suena tranquilo, pero cada función se siente como una pelea de shonen. La segunda temporada llega en enero, y Netflix la tiene confirmada.
+@ 7. HISTORIE
+- | bg=black img=kv/yt_GM1Y206Unwg.jpg stamp=#7 | Número siete. Historie. Y este nombre te tiene que sonar por su autor. Hitoshi Iwaaki, el creador de Parasyte.
+- | bg=speed:#7a3cff img=kv/yt_MSYV142dqsg.jpg | Es la historia de Éumenes, un esclavo que termina como general de Alejandro Magno. Y sí, pasó de verdad. Éumenes existió.
+- | bg=paper img=kv/historie_still1.jpg stamp=8_DE_ENERO | Se estrena el ocho de enero con dos episodios seguidos. Inteligencia, guerra y traiciones. Para los que aman Vinland Saga.
+@ 6. SEKIRO
+- | bg=black punch img=kv/yt_IRjuAemfaQE.jpg stamp=#6 | Número seis. Y este es el videojuego que te prometí. Sekiro, No Defeat.
+- | bg=speed:#e3262e img=kv/sekiro_still1.jpg | Sekiro es uno de los juegos más difíciles de FromSoftware, los de Elden Ring. Fue el juego del año en dos mil diecinueve. Y ahora es anime.
+- | bg=black img=kv/sekiro_still2.jpg | En Japón ya se vio en cines en septiembre, como una película. Pero en Crunchyroll llega en enero como serie, en ocho episodios, uno por semana, y con más escenas que la versión de cine.
+- | bg=paper img=kv/sekiro_still3.jpg stamp=ENERO_EN_CRUNCHYROLL | Lobo, el shinobi de un solo brazo, protegiendo a su joven señor. Si jugaste Sekiro, ya sabes lo que se viene.
+@ 5. SHANGRI-LA FRONTIER
+- | bg=aura:#1d6bff img=kv/yt_r9DnqHnNDh4.jpg stamp=#5 | Número cinco. Shangri-La Frontier, temporada tres.
+- | bg=speed:#1d6bff img=kv/slf_still1.jpg | Sunraku es un gamer que solo juega juegos basura, los peores del mercado. Y por eso es un monstruo cuando por fin entra a un juego bueno.
+- | bg=black img=kv/slf_ogp.png stamp=10_DE_ENERO | La tercera temporada se estrena el diez de enero, y dura seis meses seguidos. Medio año de Sunraku. Y el opening es de Porno Graffitti, la banda del opening de Fullmetal Alchemist.
+@ 4. MASHLE
+- | bg=halftone:#ffd23d img=kv/yt_RBZQCHzX2wY.jpg stamp=#4 | Número cuatro. Mashle, temporada tres.
+- | bg=aura:#ffd23d img=kv/mash_vs1.jpg | Mash vive en un mundo de magia, no tiene ni una gota de magia, y lo resuelve todo a puños. Y comiendo pan con crema.
+- | bg=black img=kv/mash_ogp.jpg | La segunda temporada se volvió viral en todo el mundo por el opening Bling Bang Bang Born, de Creepy Nuts. Seguro lo bailaste sin saber de dónde era.
+- | bg=paper img=kv/mashle_still1.jpg stamp=9_DE_ENERO | La tercera adapta el examen final, el arco de los Visionarios Divinos, con Innocent Zero ya en guerra abierta. Se estrena el nueve de enero en Crunchyroll.
+@ 3. SAKAMOTO DAYS
+- | bg=speed:#e3262e punch img=kv/yt_l0jhSyImrVs.jpg stamp=#3 | Número tres. Sakamoto Days, temporada dos.
+- | bg=paper img=kv/sak_visual1.jpg | El mejor asesino del mundo se retiró por amor, engordó y abrió una tienda. Pero el mundo no lo deja en paz.
+- | bg=black img=kv/sak_visual3.jpg | En la segunda temporada, Sakamoto y Shin se meten en la escuela de asesinos de Japón, para encontrar pistas de Slur, el villano.
+- | bg=halftone:#e3262e img=kv/sak_ogp.jpg stamp=18_DE_ENERO | Se estrena el dieciocho de enero en Japón, y llega a Netflix a nivel mundial.
+@ 2. JUJUTSU KAISEN
+- | bg=aura:#7a3cff punch img=kv/yt_HGCsAcFzaFw.jpg stamp=#2 | Número dos. Jujutsu Kaisen, temporada cuatro. La segunda parte del Juego del Sacrificio.
+- | bg=black img=kv/jjk_still1.jpg | MAPPA ya publicó el teaser, y suma más de veinte millones de vistas. Pero hasta hoy, no tiene día de estreno confirmado.
+- | bg=paper img=kv/jjk_still2.jpg stamp=¿ENERO? | El rumor más fuerte es enero, como pasó con la primera parte. Si se confirma, la ponemos aquí. Y si no, la vas a ver antes que nadie en este canal.
+@ 1. ONE PUNCH MAN
+- | bg=speed:#ffd23d punch img=kv/yt_QHV4icHXpwo.jpg stamp=#1 | Y el número uno. One Punch Man, temporada tres, segunda parte.
+- | bg=black img=kv/opm_visual04.jpg | La primera parte salió en octubre de dos mil veinticinco y fue de las más criticadas del año por la animación. Así que esta segunda parte tiene algo que demostrar.
+- | bg=aura:#e3262e img=kv/yt_iOFHoZWeEw4.jpg | Porque aquí sigue el arco de la Asociación de Monstruos. Y al final de ese camino está Garou, el cazador de héroes, contra Saitama. La pelea que los fans llevan años esperando.
+- | bg=paper img=kv/opm_still1.jpg stamp=9_DE_ENERO | Se estrena el nueve de enero en Japón. Y en el tráiler, Garou ya se ve como un monstruo de verdad.
+- | bg=halftone:#e3262e img=kv/opm_visual06.jpg | Ahora dime en los comentarios. ¿Va a estar a la altura, o va a decepcionar otra vez?
+@ Bonus One Piece
+- | bg=aura:#ffb21d punch img=kv/yt_dywWkusTgcU.jpg stamp=BONUS | Y el bonus. No es de enero, pero llega justo después. The One Piece. El remake de One Piece desde el capítulo uno, hecho por Wit Studio para Netflix.
+- | bg=paper img=kv/top_still1.jpg stamp=4_DE_FEBRERO | Se estrena el cuatro de febrero. Luffy, Zoro, Nami y todo el East Blue, con animación nueva de principio a fin.
+- | bg=black img=kv/top_still2.jpg | Es la puerta perfecta para que tu amigo que nunca vio One Piece por fin empiece. Mándale este video.
+@ Cierre
+- | bg=halftone:#1d6bff img=kv/opm_visual03.jpg | Esos son los diez. ¿Cuál vas a ver primero? Te leo en los comentarios.
+- | bg=stars img=kv/top_still3.jpg | Y si quieres los spoilers de One Piece y Boruto antes que nadie, suscríbete. Aquí llegan primero.
