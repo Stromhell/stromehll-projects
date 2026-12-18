@@ -1,0 +1,70 @@
+# BORUTO 40 SPOILERS 2 (BO40P2) - Stormi Knows Anime, español LatAm v3 (18 Dec 2026; v3 = line 48 reworded after whisper check; v2 = ANIME-EDIT-RULES-v2: re-hook montage + open loop at ~0:35, section question cards (stamp on each section's first line), colour-first (bg=blur panels, 20 own colour art), mascot reactions (gif=mascot_*), sign-off line, longer theory part)
+# Source: full chapter 40 spoilers (unofficial, 17-18 Dec 2026): Anime Explained (17 Dec), Portal Boruto Brasil (X), PT YouTube "CAP. 40 COMPLETO" (Fp2TY9ei7W0); coordinator: also Tigre de Bengala, PokeDra Clover, Dauro Manga. Chapter out Sun 20 Dec (Manga Plus / VIZ).
+# Always "según los spoilers". Visuals: older TBV pages (ch25, 29, 36-39, English balloons blanked + Spanish cap=), own Animagine art (b*/c*.png, original designs), official PV clips + a 7 s hook burst added after render. NEVER ch40 raws.
+# Options: ai=art file, c=x,y,w,h crop, cap=Spanish caption, stamp=big text, gif=reaction, burst=img,img,... (line split into quick colour shots).
+@ Gancho
+1 | ch=40 bg=black punch ai=b1_horn.png stamp=MOMOSHIKI_DESPERTÓ | Según los spoilers del capítulo cuarenta de Boruto, Momoshiki toma el control de Boruto.
+1 | ch=40 bg=speed:#e3262e punch ai=b2_glasses_shock.png stamp=¡ATACA_A_SARADA! | Y lo primero que hace es atacar a Sarada. Por la espalda. Justo en la nuca.
+12 | ch=37 bg=blur:#e3262e c=0.0,0.0,0.62,0.55 cap=«La_hija_de_Sasuke..._es_la_mayor_debilidad_de_Boruto.» | Y no fue casualidad. Alguien lo planeó. Y ese alguien es Code.
+6 | ch=39 bg=blur:#1d6bff c=0.45,0.0,0.55,0.32 cap=«Si_Momoshiki_sale,_el_trato_se_acaba.» | Kawaki ya lo había avisado. Si Momoshiki sale, el trato se acaba.
+35 | ch=38 bg=blur:#7a3cff c=0.5,0.38,0.5,0.62 gif=mascot_shake | Hoy te cuento todo el capítulo, paso a paso. Ojo, son spoilers, el capítulo oficial sale este domingo.
+1 | ch=40 bg=black burst=b8_watch.png,c6_clash.png,c3_rods_glare.png,c1_sharingan.png,b5_arm_fire.png | Y quédate hasta el final, porque al final del capítulo hay una pelea que nadie esperaba, y una decisión que puede cambiarlo todo.
+@ Himawari y Kurama
+1 | ch=40 bg=paper ai=b3_rabbit.png stamp=¿QUÉ_SABE_HIMAWARI? | El capítulo empieza con Himawari, abrazando su conejo de peluche.
+6 | ch=39 bg=blur:#ffb21d c=0.0,0.3,0.6,0.4 cap=«¿Lo_vas_a_enfrentar_como_defensora_de_Konoha?» | No deja de pensar en la pregunta de Kawaki. ¿Proteger a la Hoja, o proteger a Boruto?
+1 | ch=40 bg=aura:#ff7a1d ai=b4_fox.png | Entonces le pide ayuda a Kurama, que vive dentro de ella.
+1 | ch=40 bg=black ai=c2_fox_face.png | Kurama volvió a nacer, pero guarda recuerdos de cientos de años. Y le cuenta la verdad sobre el día del ataque de Delta.
+34 | ch=38 bg=blur:#e3262e c=0.66,0.42,0.34,0.32 stamp=FUE_KAWAKI | El que se puso delante de los rayos no fue Boruto. Fue Kawaki. Justo al revés de la página del primer adelanto.
+5 | ch=39 bg=blur:#1d6bff c=0.0,0.58,0.58,0.42 | Así que Himawari ya sabe que su recuerdo es falso. Y que Kawaki le salvó la vida.
+2 | ch=39 bg=blur:#ffd23d c=0.33,0.0,0.67,0.6 | Si no viste la primera parte, con el adelanto oficial, te la dejo aquí arriba.
+@ La llama de Code
+1 | ch=40 bg=black punch ai=b5_arm_fire.png stamp=¿QUÉ_PLANEA_CODE? | Mientras tanto, en el escondite de Jura, Code activa su brazo prostético.
+1 | ch=40 bg=aura:#7a3cff ai=c5_will.png | Y recuerda el momento en que el espíritu de Isshiki le pasó la voluntad de los Otsutsuki.
+41 | ch=39 bg=blur:#7a3cff c=0.0,0.0,1.0,0.3 | Y según los spoilers, esa voluntad es justo lo que Code quiere despertar en alguien más.
+41 | ch=39 bg=blur:#e3262e c=0.0,0.56,1.0,0.44 gif=anime-eyes-widen_1 | Guarda este detalle, porque es la clave del final del capítulo.
+@ El trato de Shikamaru
+1 | ch=40 bg=black ai=c7_interrogation.png | Luego vemos a Shikamaru, que sigue siendo interrogado por Kobu.
+8 | ch=37 bg=blur:#1d6bff c=0.55,0.15,0.45,0.85 | Shikamaru recuerda lo que le dijo Koji. Kobu planea hacer a Konohamaru el noveno Hokage.
+9 | ch=37 bg=blur:#ffb21d c=0.0,0.0,0.62,0.3 | Y según los spoilers, Shikamaru le ofrece un trato a Kobu. Otro trato más en esta historia.
+34 | ch=38 bg=blur:#1d6bff c=0.0,0.0,1.0,0.17 | Konoha está dividida por dentro, justo cuando más lo necesita. Y eso va a importar muy pronto.
+@ Boruto llega con Sarada
+40 | ch=39 bg=blur:#1d6bff c=0.3,0.18,0.7,0.5 stamp=¿SARADA_SE_SALVA? | Ahora sí. Boruto se teletransporta con Sarada a la casa de Himawari.
+11 | ch=39 bg=blur:#ffd23d c=0.5,0.0,0.5,0.45 cap=«Quiero_curar_a_Sarada._Me_teletransporto_cerca_de_Himawari.» | Justo lo que había planeado al final del capítulo treinta y nueve.
+1 | ch=40 bg=aura:#7a3cff ai=b11_frog.png | Koji revisa a Sarada a través de su sapo. Tiene el brazo derecho y la pierna izquierda rotos.
+11 | ch=39 bg=blur:#e3262e c=0.0,0.4,0.48,0.6 | Boruto quiere ir por Himawari para que la cure. Pero Sarada lo detiene, y le da las gracias por salvarla.
+1 | ch=40 bg=aura:#ffd23d punch ai=b6_hug.png stamp=BORUTO_LLORA | Y Boruto se quiebra. Se culpa por ponerla en peligro. Llora por miedo a que muera. Y la abraza.
+11 | ch=39 bg=blur:#ff4fa0 c=0.52,0.5,0.48,0.5 gif=mascot_bounce | Sarada no se lo esperaba para nada. Y siendo sinceros, nosotros tampoco.
+1 | ch=40 bg=halftone:#ff4fa0 ai=b9_two_women.png | Eida mira la escena emocionada. Y Sumire se pone triste, por el dolor de Boruto, y porque Sarada está con el chico que ella quiere.
+1 | ch=40 bg=paper ai=b10_eye.png | Luego hay un recuerdo. Boruto recuperándose junto a Sasuke, después de perder su ojo derecho.
+12 | ch=39 bg=blur:#7a3cff c=0.0,0.0,0.45,0.26 | Y lo que más alegra a Boruto es esto. Sarada todavía recuerda al Boruto de verdad.
+12 | ch=39 bg=blur:#ff4fa0 c=0.55,0.0,0.45,0.4 | Eida dice que Sarada es lo que mantiene a Boruto anclado a quien es. Y Sarada le dice que Sumire y Eida también lo recuerdan.
+12 | ch=39 bg=blur:#e3262e c=0.3,0.3,0.4,0.33 gif=anime-oh-no_1 | Quédate con eso. Tres chicas recuerdan al verdadero Boruto. Ahora viene lo peor.
+@ La traición
+1 | ch=40 bg=speed:#e3262e punch ai=c4_over.png stamp=¿POR_QUÉ_LA_ATACÓ? | De repente, Boruto apuñala a Sarada en la nuca, arriba de la columna.
+35 | ch=38 bg=blur:#7a3cff c=0.0,0.62,0.55,0.38 | Le crece el cuerno de los Otsutsuki. Ya no es Boruto. Es Momoshiki.
+40 | ch=36 bg=blur:#7a3cff c=0.0,0.0,0.62,0.27 cap=«Lo_siento._Ya_es_tarde.» | ¿Y cómo pasó? Según los spoilers, fue obra de Code.
+41 | ch=39 bg=blur:#e3262e punch c=0.38,0.27,0.62,0.3 | Con el muñón de su brazo derecho, Code usó una resonancia de chakra, y sacó el lado oscuro de Boruto.
+4 | ch=29 bg=blur:#7a3cff c=0.0,0.0,0.6,0.6 | Su plan es que Momoshiki siga adelante con la voluntad de los Otsutsuki.
+4 | ch=29 bg=speed:#e3262e c=0.55,0.0,0.45,0.58 stamp=QUIERE_MATAR_A_SUMIRE_Y_EIDA | Y ahora Momoshiki quiere matar a Sumire y a Eida, para tener el control total del cuerpo de Boruto.
+9 | ch=37 bg=blur:#1d6bff c=0.55,0.0,0.45,0.35 | Y tiene sentido. Las que recuerdan al verdadero Boruto son justo las que lo mantienen a raya.
+1 | ch=40 bg=black ai=c8_split.png gif=mascot_shake | Piénsalo. Sarada, Sumire y Eida son su ancla. Y Momoshiki va directo por las tres.
+@ Kawaki contra Borushiki
+1 | ch=40 bg=speed:#1d6bff punch ai=b7_rods.png stamp=¿KAWAKI_LO_MATA? | Entonces aparece Kawaki. Lanza sus barras negras. Pero Borushiki las esquiva.
+6 | ch=38 bg=blur:#1d6bff c=0.4,0.0,0.6,0.36 cap=«Voy_a_matar_a_Boruto._De_verdad._Esta_vez.» | Kawaki lo dijo en el treinta y ocho. Esta vez va a matar a Boruto de verdad.
+1 | ch=40 bg=black ai=c3_rods_glare.png | Y ahora tiene la excusa perfecta. Momoshiki salió, y el trato se acabó.
+1 | ch=40 bg=aura:#ffb21d ai=b8_watch.png | Y el capítulo cierra con Himawari, mirando cómo pelean sus dos hermanos.
+6 | ch=39 bg=blur:#ffb21d c=0.0,0.7,0.55,0.3 | La pregunta de Kawaki ya no es teoría. Ahora Himawari tiene que elegir.
+@ Mis teorías
+8 | ch=37 bg=blur:#e3262e c=0.28,0.38,0.45,0.62 cap=«Vi_un_futuro_donde_Momoshiki_toma_la_conciencia_de_Boruto..._y_todo_se_va_al_infierno.» stamp=¿QUÉ_VIENE_AHORA? | Koji ya lo había visto. Un futuro donde Momoshiki toma la conciencia de Boruto, y todo se va al infierno.
+35 | ch=38 bg=blur:#7a3cff c=0.0,0.0,0.62,0.18 cap=«Hay_muchas_posibilidades_de_que_te_vuelva_a_poseer.» | Y en el treinta y ocho se lo advirtió a Boruto. Hay muchas posibilidades de que Momoshiki lo vuelva a poseer.
+12 | ch=39 bg=blur:#e3262e c=0.55,0.42,0.45,0.58 stamp=DOS_FUTUROS | Y recuerda los dos futuros de Koji. En uno, Jura regresa y Boruto muere. Y si ahora ataca Kawaki, ese futuro se acerca.
+40 | ch=25 bg=blur:#7a3cff c=0.0,0.0,1.0,0.75 cap=«Si_derrotamos_a_Jura..._te_daré_mi_cuerpo.» | Mi primera teoría. Esto es el precio del trato del capítulo veinticinco. Boruto le prometió su cuerpo a Momoshiki.
+1 | ch=40 bg=black ai=c1_sharingan.png | Segunda teoría. Sarada no muere. Tiene el Mangekyo, Himawari está justo ahí, y Kurama puede ayudar a curarla.
+40 | ch=39 bg=blur:#ffd23d c=0.0,0.15,0.4,0.55 | Y si Sarada despierta, es la única que puede llegar al Boruto de verdad. Eida ya lo dijo. Ella es su ancla.
+1 | ch=40 bg=black ai=c6_clash.png | Tercera teoría. Kawaki no gana esta pelea. Borushiki tiene todo el poder de Momoshiki, y Momoshiki nunca ha sido fácil de vencer.
+1 | ch=40 bg=black ai=b12_konoha.png gif=mascot_bounce | Y la gran pregunta es Himawari. ¿Va a pelear contra su hermano, o lo va a salvar?
+@ Cuándo sale
+2 | ch=39 bg=blur:#1d6bff c=0.0,0.55,0.33,0.45 gif=anime-eyes-widen_2 stamp=¿CUÁNDO_SALE? | El capítulo cuarenta sale este domingo veinte de diciembre, gratis en Manga Plus. Y apenas salga, lo traigo aquí.
+5 | ch=39 bg=blur:#ffd23d c=0.0,0.0,1.0,0.26 | Si quieres los spoilers de Boruto antes que nadie, suscríbete y activa la campanita.
+2 | ch=39 bg=blur:#e3262e c=0.6,0.55,0.4,0.45 | Y dime en los comentarios. ¿Himawari elige a Boruto, o a Kawaki?
+34 | ch=38 bg=blur:#7a3cff c=0.0,0.17,0.6,0.5 gif=mascot_bounce | Soy Stormi, y aquí los spoilers llegan primero. Nos vemos en el próximo.
