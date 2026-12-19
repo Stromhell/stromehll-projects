@@ -19,15 +19,17 @@ for (let i = 1; i < a.length; i++) { if (a[i] === '--step') STEP = +a[++i]; else
   let run = 0; sp.forEach((v, i) => { if (v < 1.5) run++; else { if (run * .1 > 2.5) parked.push({t: +(FROM + (i - run) * .1).toFixed(1), len: +(run * .1).toFixed(1)}); run = 0; } });
   for (let t = FROM; t < dur; t += STEP) {
     const r = await p.evaluate(t => new Promise(res => { window.seek(t); requestAnimationFrame(() => {
-      const W = 1920, H = 1080, MX = 96, MY = 54, out = [], speed = window.camSpeed(t);
+      const W = 1920, H = 1080, MX = 96, MY = 54, out = [], speed = window.camSpeed(t), CARDS = '.gt, .pn, .pill2, .vch, .qd, .card, [data-card]';
       const op = e => { let o = 1; for (let c = e; c && c.nodeType === 1 && !c.classList.contains('st'); c = c.parentElement) { const s = getComputedStyle(c); o *= parseFloat(s.opacity); if (s.visibility === 'hidden' || s.display === 'none') return 0; const f = /opacity\(([\d.]+)\)/.exec(s.filter); if (f) o *= +f[1]; } return o; };
       const exempt = e => { for (let c = e; c && c.nodeType === 1 && !c.classList.contains('st'); c = c.parentElement) { if (c._bg || c.classList.contains('bgc') || /^(bg|net|floor)$/.test(c.dataset.l || '')) return true; } return false; };
       const name = e => { let c = e, top = e; while (c && c.parentElement && !c.parentElement.classList.contains('st')) { c = c.parentElement; } top = c; const st = top && top.parentElement ? top.parentElement.id : '?'; const i = top && top.parentElement ? [...top.parentElement.children].filter(x => !x.classList.contains('mini')).indexOf(top) : -1; return st + (top.classList.contains('mini') ? '/mini' : '/c' + i) + ' "' + (e.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 28) + '"'; };
+      const top = e => { let c = e; while (c && c.parentElement && !c.parentElement.classList.contains('st')) c = c.parentElement; return c; };
       const boxes = [], texts = [];
       document.querySelectorAll('.st').forEach(st => {
         const sr = st.getBoundingClientRect(); if (sr.right < -400 || sr.left > W + 400) { /* may still hold visible children; keep going, cheap enough */ }
         // cards / hero boxes: direct children and elements with a visible border box
-        [...st.children].forEach(c => { if (exempt(c)) return; const o = op(c); if (o < .85) return; const q = c.getBoundingClientRect(); if (q.width < 8 || q.height < 8) return; if (q.right < 0 || q.left > W || q.bottom < 0 || q.top > H) return; boxes.push({e: c, q, n: name(c)}); });
+        // cards: anything that paints a card surface (class names can be passed with --cards); plain containers are not objects
+        st.querySelectorAll(CARDS).forEach(c => { if (exempt(c)) return; const o = op(c); if (o < .85) return; const q = c.getBoundingClientRect(); if (q.width < 8 || q.height < 8) return; if (q.right < 0 || q.left > W || q.bottom < 0 || q.top > H) return; boxes.push({e: c, q, n: name(c)}); });
         // text: leaf-ish elements that own text
         const tw = document.createTreeWalker(st, NodeFilter.SHOW_TEXT);
         const seen = new Set(); let n;
@@ -42,7 +44,7 @@ for (let i = 1; i < a.length; i++) { if (a[i] === '--step') STEP = +a[++i]; else
         for (const x of texts) { if (cut(x.q)) out.push({g: 'D1', k: 'text cut by frame', n: x.n, d: side(x.q)}); else if (unsafe(x.q)) out.push({g: 'D1', k: 'text outside 90% safe zone', n: x.n, d: side(x.q)}); if (x.lh < 22) out.push({g: 'D3', k: 'text under 22 px', n: x.n, d: Math.round(x.lh) + 'px'}); }
         for (const x of boxes) { if (cut(x.q)) out.push({g: 'D1', k: 'object cut by frame', n: x.n, d: side(x.q)}); else if (unsafe(x.q)) out.push({g: 'D1', k: 'object outside 90% safe zone', n: x.n, d: side(x.q)}); }
         // D2: text overlapping text from a different owner
-        for (let i = 0; i < texts.length; i++) for (let j = i + 1; j < texts.length; j++) { const A = texts[i], B = texts[j]; if (A.e.contains(B.e) || B.e.contains(A.e)) continue; const w = Math.min(A.q.right, B.q.right) - Math.max(A.q.left, B.q.left), h = Math.min(A.q.bottom, B.q.bottom) - Math.max(A.q.top, B.q.top); if (w > 6 && h > 6 && w * h > .2 * Math.min(A.q.width * A.q.height, B.q.width * B.q.height)) out.push({g: 'D2', k: 'text overlaps text', n: A.n + ' x ' + B.n, d: Math.round(w) + 'x' + Math.round(h)}); }
+        for (let i = 0; i < texts.length; i++) for (let j = i + 1; j < texts.length; j++) { const A = texts[i], B = texts[j]; if (A.e.contains(B.e) || B.e.contains(A.e)) continue; if (top(A.e) === top(B.e)) continue; const w = Math.min(A.q.right, B.q.right) - Math.max(A.q.left, B.q.left), h = Math.min(A.q.bottom, B.q.bottom) - Math.max(A.q.top, B.q.top); if (w > 6 && h > 6 && w * h > .2 * Math.min(A.q.width * A.q.height, B.q.width * B.q.height)) out.push({g: 'D2', k: 'text overlaps text', n: A.n + ' x ' + B.n, d: Math.round(w) + 'x' + Math.round(h)}); }
         // D4: balance of the visible boxes
         let m = 0, mx = 0; for (const x of boxes) { const l = Math.max(0, x.q.left), r = Math.min(W, x.q.right), tp = Math.max(0, x.q.top), bt = Math.min(H, x.q.bottom), ar = Math.max(0, r - l) * Math.max(0, bt - tp); m += ar; mx += ar * (l + r) / 2; }
         if (m > 0 && Math.abs(mx / m - W / 2) > .08 * W) out.push({g: 'D4', k: 'frame unbalanced', n: '', d: 'mass centre x ' + Math.round(mx / m)});

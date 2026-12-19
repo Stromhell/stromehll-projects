@@ -23,7 +23,7 @@ Risks: clutter must stay under 40% opacity behind text; headline inside safe zon
 VO: Start with your workload, not the brand. Before you shortlist anyone, find the answers to these questions.
 Beats:
 - 23.96 word by word "Match the workload," then "not the brand" with the underline drawing on "brand"; tiles behind dim.
-- 27.2 "Before you shortlist anyone": NEW slate: the first slate steps aside; three vendor name chips line up as a shortlist and a bracket closes around them, paused (not ticked).
+- 27.2 "Before you shortlist anyone": NEW slate: the first slate steps aside; the line appears word by word and three neutral vendor chips (Vendor A, B, C) pop as the shortlist, then dim.
 - 29.5 "find the answers to these questions": line 2 appears word by word; five numbered discs 1 to 5 pop in a row under it, one per word beat; camera slow push.
 Exit: disc 1 leads the eye into scene 03 (travel direction kept).
 
@@ -62,8 +62,8 @@ VO: Then add real conditions. Hundreds of users at once. Data changing while you
 - 95.3 gauge 3 the same (latency mini); "not on an idle server": idle label struck through.
 - 98.0 recap wide: three gauges with their cards, headline, balanced, safe.
 
-## Scene 07 (99.9 to 106.6) importance 3 (turn)
-- headline word by word; distributed platform cluster builds node by node; camera slow push then pull; "separate from the rest": the rest fall back and dim, the cluster rises (value separation K4).
+## Scenes 07, 11, 15, 19 (chapter checklist) importance 2
+- The evaluation checklist returns at the end of each chapter. Panel arrives, chapter number and its line appear word by word on the voice, the camera eases in as the row gets its tick, then eases out. Text block and panel are always framed together so nothing is cut (v2 cut the text when it pushed on the panel alone).
 
 ## Scene 08 (106.6 to 121.5) importance 2
 - question headline word by word; "most graph databases offer vector search": vendor tiles each get a vector badge one by one, camera pans along them; "isn't the right question": the question chip "Does it have vectors?" is struck and cools down; pull out.
@@ -76,9 +76,6 @@ VO: Then add real conditions. Hundreds of users at once. Data changing while you
 ## Scene 10 (134.1 to 141.3) importance 2
 - left: the pile of similar text (close, then slides left); right: the connected graph (push); wide two-up with a centred "or" split, caption word by word.
 
-## Scene 11 (141.3 to 150.7) importance 2
-- headline word by word with "AI-ready" emphasised; left a traditional graph with a vector index bolted on (dim, bracket), right the unified engine; camera pushes to the unified one, pull out.
-
 ## Scene 12 (150.7 to 160.0) importance 2
 - "banking, healthcare, or government": three chips pop on their words, camera close on chips; "why the system made a certain decision": decision card appears centre, camera pushes, a "Why?" bubble lands; headline word by word; pull out.
 
@@ -87,9 +84,6 @@ VO: Then add real conditions. Hundreds of users at once. Data changing while you
 
 ## Scene 14 (171.3 to 178.5) importance 1
 - headline word by word; tiles appear centre one by one on "role-based access", "encryption", "audit logs", each with its mini inside the tile; previous one steps left; quick recap of three.
-
-## Scene 15 (178.5 to 186.6) importance 3
-- statement word by word, centred, large; "can't be trusted": accent on "trusted", stamp cools; calm hold (R4).
 
 ## Scene 16 (186.6 to 196.2) importance 2
 - "ask for proof" headline; "Not slides": decks swept away left; "production customers": three customer cards rise; camera pushes then pulls.
@@ -100,8 +94,13 @@ VO: Then add real conditions. Hundreds of users at once. Data changing while you
 ## Scene 18 (219.7 to 232.3) importance 2
 - headline word by word; scorecard columns appear one by one on the three questions, camera pans left to right; ticks land on the question marks' end; recap.
 
-## Scene 19 (232.3 to 240.3) importance 2
-- checklist card centre; "your own data": data pours in; "the only benchmark that counts": 5 / 5 pops; headline word by word; slow push.
-
 ## Scene 20 (240.3 to end) importance 3 (close)
 - "Match the platform to the workload." word by word; logo arrives once; CTA pill; quiet, slow drift, clean last 3 s.
+
+## As built (changes from the cards after the still review)
+- Scene 01: a closing beat was added for "So what should enterprises evaluate...": question pill plus AI workloads and ML workloads chips.
+- Scene 04: opening is the spoken question with Analytics, AI workloads and "Start with performance" chips; the storyboard headline "Synthetic is not your workload" arrives word by word in the closing recap. The left-to-right pan is small because the whole screen must stay inside the safe zone.
+- Scene 05: no pan across the chart; a slow push while the steps are counted keeps the full hop chain inside the frame.
+- Scene 09: the headline "Can one query do both?" arrives in the recap, when the voice asks it.
+- Scene 12 and 13: headlines arrive in the recap; the path shot widens as the path grows so no node is cut.
+- Scene 14: one shot per tile with its explainer under the caption, then the recap.
