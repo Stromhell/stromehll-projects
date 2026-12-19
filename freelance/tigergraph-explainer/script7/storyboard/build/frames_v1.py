@@ -1,0 +1,582 @@
+"""TigerGraph Script 7 storyboard v1: How to evaluate a graph database for AI and ML workloads.
+Look: real CSS 3D (perspective stage, floors, standing cards, glass cubes, tilted screens) after the
+client's Pinterest refs (floating glass icon tiles, tilted UI screens, glowing horizon arcs).
+Every element carries data-l = bg | net | floor | mid | hero | text  -> per-layer PNGs for After Effects.
+frames_v1.py -> frames_v1/*.html + scenes_v1.json ; node shoot_v1.js -> full PNG + layer PNGs."""
+import json, os, random, math, sys
+H = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(H, sys.argv[1] if len(sys.argv) > 1 else "frames_v1")
+BLUE, ORANGE, NAVY, INK = "#43a4dc", "#ec6408", "#0a2647", "#0d1620"
+F = "../../../../fonts/"
+
+CSS = f"""
+@font-face{{font-family:Urbane;font-weight:300;src:url({F}Urbane-Light.woff2)}}
+@font-face{{font-family:Urbane;font-weight:500;src:url({F}Urbane-Medium.woff2)}}
+@font-face{{font-family:Urbane;font-weight:600;src:url({F}Urbane-Demi-Bold.woff2)}}
+@font-face{{font-family:Urbane;font-weight:700;src:url({F}Urbane-Bold.woff2)}}
+*{{margin:0;padding:0;box-sizing:border-box}}
+body{{width:1920px;height:1080px;overflow:hidden;position:relative;font-family:Urbane,sans-serif;color:#fff;background:#020a16}}
+.L{{position:absolute;inset:0;transform-style:preserve-3d}}
+.W{{position:absolute;inset:0;perspective:1700px;perspective-origin:50% 42%;transform-style:preserve-3d}}
+.o{{position:absolute;transform-style:preserve-3d}}
+.bgd{{background:radial-gradient(1300px 760px at 50% -8%,rgba(67,164,220,.42),transparent 66%),linear-gradient(180deg,#0a2647 0%,#051429 55%,#020a16 100%)}}
+.bgl{{background:radial-gradient(1100px 700px at 50% 112%,rgba(67,164,220,.5),transparent 70%),linear-gradient(180deg,#ffffff 0%,#eaf5fc 55%,#c6e5f7 100%)}}
+.bgb{{background:radial-gradient(1000px 700px at 50% 0%,rgba(255,255,255,.42),transparent 70%),linear-gradient(180deg,#6cc0ec 0%,#43a4dc 50%,#1f6fa3 100%)}}
+.lt{{color:{NAVY}}}
+.floor{{width:4200px;height:2600px;background:
+ repeating-linear-gradient(0deg,rgba(110,190,240,.34) 0 2px,transparent 2px 130px),
+ repeating-linear-gradient(90deg,rgba(110,190,240,.34) 0 2px,transparent 2px 130px);
+ -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 0%,rgba(0,0,0,.5) 40%,transparent 72%)}}
+.lt .floor{{background:repeating-linear-gradient(0deg,rgba(67,164,220,.30) 0 2px,transparent 2px 130px),repeating-linear-gradient(90deg,rgba(67,164,220,.30) 0 2px,transparent 2px 130px)}}
+.arc{{width:2900px;height:1500px;border-radius:50%;background:radial-gradient(ellipse at 50% 0%,#0d3a66 0%,#04101f 55%,#020a16 100%);
+ box-shadow:0 -6px 0 rgba(150,215,255,.85),0 -30px 120px rgba(67,164,220,.75),inset 0 30px 90px rgba(67,164,220,.45)}}
+.gt{{border-radius:36px;border:2px solid transparent;
+ background:linear-gradient(160deg,rgba(38,82,132,.92),rgba(7,22,44,.97)) padding-box,
+ linear-gradient(140deg,#bfe9ff 0%,rgba(67,164,220,.55) 35%,rgba(67,164,220,.15) 60%,#8fd3ff 100%) border-box;
+ box-shadow:inset 0 2px 0 rgba(255,255,255,.35),inset 0 -14px 34px rgba(67,164,220,.22),0 12px 0 -3px #071a33,0 0 46px rgba(67,164,220,.35),0 46px 90px rgba(0,0,0,.6)}}
+.gw{{border-radius:34px;background:linear-gradient(150deg,rgba(255,255,255,.98),rgba(226,242,252,.94));border:1.5px solid #fff;
+ box-shadow:inset 0 2px 0 #fff,0 10px 0 -3px #b9dcf1,0 0 0 1px rgba(67,164,220,.2),0 40px 80px rgba(10,38,71,.25);color:{NAVY}}}
+.hl{{position:absolute;font-weight:700;letter-spacing:-1.5px;line-height:1.04;text-shadow:0 6px 30px rgba(0,0,0,.45)}}
+.lt .hl{{color:{NAVY};text-shadow:none}}
+.hl em{{font-style:normal;color:{ORANGE}}} .hl b{{color:#8fd3ff}} .lt .hl b{{color:#1a6da3}}
+.kick{{position:absolute;font-size:25px;letter-spacing:5px;text-transform:uppercase;font-weight:600;color:#8fd3ff}}
+.lt .kick{{color:#1a6da3}}
+.cap{{font-size:30px;font-weight:600;color:#d6eefb;white-space:nowrap}}
+.lt .cap{{color:{NAVY}}}
+.pill{{display:inline-flex;align-items:center;gap:12px;padding:14px 28px;border-radius:50px;font-size:28px;font-weight:600;white-space:nowrap}}
+.disc{{display:flex;align-items:center;justify-content:center;border-radius:50%;font-weight:700;flex:none}}
+.ill{{position:absolute;padding:8px 16px;border-radius:10px;font-size:24px;letter-spacing:2px;text-transform:uppercase;font-weight:600;background:rgba(255,255,255,.12);color:#cfe9f8;border:1px solid rgba(190,230,255,.35)}}
+svg{{overflow:visible}}
+"""
+
+# ---------- icons ----------
+P = {
+ "search": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/>',
+ "graph": '<circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><circle cx="12" cy="10" r="2.2"/><path d="M7 7l3 2M17 7l-3 2M12 12.2v3.6"/>',
+ "depth": '<circle cx="4" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M6 12h4M14 12h4"/><path d="M4 5v2M12 5v2M20 5v2"/>',
+ "grow": '<path d="M4 20V10M10 20V6M16 20v-8M22 20V3"/>',
+ "ai": '<rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/><path d="M9.5 14.5l2.5-5 2.5 5M10.3 13h3.4"/>',
+ "code": '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/>',
+ "shield": '<path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+ "lock": '<rect x="4.5" y="10.5" width="15" height="11" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 15v2.5"/>',
+ "key": '<circle cx="7.5" cy="14.5" r="4.5"/><path d="M10.8 11.2L20 2M16 6l3 3M14 8l2.5 2.5"/>',
+ "log": '<path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4M9 11h6M9 14.5h6M9 18h4"/>',
+ "users": '<circle cx="9" cy="8" r="3.3"/><path d="M3 20c.6-3.6 3-5.6 6-5.6s5.4 2 6 5.6"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.2c2.6.2 4.2 2 4.6 5"/>',
+ "live": '<path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6"/><path d="M17.7 2.5v4h-4M6.3 21.5v-4h4"/>',
+ "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
+ "alert": '<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5v.5"/>',
+ "user": '<circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4.4 4-7 8-7s7.2 2.6 8 7"/>',
+ "card": '<rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6 15h4"/>',
+ "tx": '<path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5"/>',
+ "phone": '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',
+ "list": '<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="4.5" cy="18" r="1.3"/>',
+ "bank": '<path d="M3 9.5L12 4l9 5.5z"/><path d="M5 10v8M9.7 10v8M14.3 10v8M19 10v8M3 21h18"/>',
+ "car": '<path d="M3 16v-3.5l2.2-5A2 2 0 0 1 7 6.3h10a2 2 0 0 1 1.8 1.2l2.2 5V16"/><path d="M3 16h18v2.5H3z"/><circle cx="7" cy="16" r="1.6"/><circle cx="17" cy="16" r="1.6"/>',
+ "ad": '<rect x="2.5" y="4.5" width="19" height="14" rx="2"/><path d="M6.5 15l2.5-6.5 2.5 6.5M7.3 13h3.4M14.5 8.5v6.5h1.5a3.2 3.2 0 0 0 0-6.5z"/>',
+ "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+ "doc": '<path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4M9 12h6M9 16h6"/>',
+ "db": '<ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+}
+_gid = [0]
+def icon(n, size=56, col=None, sw=2):
+    _gid[0] += 1; g = f"g{_gid[0]}"
+    stroke = col or f"url(#{g})"
+    defs = "" if col else f'<defs><linearGradient id="{g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f7ff"/><stop offset=".55" stop-color="#8fd3ff"/><stop offset="1" stop-color="{BLUE}"/></linearGradient></defs>'
+    return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{stroke}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round" style="display:block">{defs}{P[n]}</svg>'
+
+# ---------- placement ----------
+def o(x, y, inner, z=0, rx=0, ry=0, rz=0, l="mid", w=None, h=None, cls="", st="", blur=0, op=1):
+    t = f"translate(-50%,-50%) translate3d(0,0,{z}px) rotateX({rx}deg) rotateY({ry}deg) rotateZ({rz}deg)"
+    sz = (f"width:{w}px;" if w else "") + (f"height:{h}px;" if h else "")
+    fx = f"filter:blur({blur}px);" if blur else ""
+    return f'<div class="o {cls}" data-l="{l}" style="left:{x}px;top:{y}px;{sz}transform:{t};opacity:{op};{fx}{st}">{inner}</div>'
+
+def stand(x, y, inner, tilt, l="mid", z=0):
+    """element standing upright on a tilted floor plane (plane coords)"""
+    return (f'<div class="o" data-l="{l}" style="left:{x}px;top:{y}px;transform:translate(-50%,-100%) translateZ({z}px) rotateX({-tilt}deg);transform-origin:50% 100%">{inner}</div>')
+
+def plane(x, y, w, h, inner, tilt=62, l="mid", rz=0, svg="", sc=1):
+    return (f'<div class="o" data-l="{l}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;transform:translate(-50%,-50%) scale({sc}) rotateX({tilt}deg) rotateZ({rz}deg)">'
+            f'<svg width="{w}" height="{h}" style="position:absolute;left:0;top:0">{svg}</svg>{inner}</div>')
+
+def floor(y=980, tilt=80, l="floor", op=1):
+    return o(960, y, '<div class="floor"></div>', rx=tilt, l=l, w=4200, h=2600, op=op)
+
+def arc(top=840, l="floor", op=1):
+    return f'<div class="o arc" data-l="{l}" style="left:-490px;top:{top}px;opacity:{op}"></div>'
+
+def net(seed=1, dark=True, op=1.0, clear=(560, 1360, 220, 860)):
+    """faint graph network behind everything; keeps the middle clear"""
+    r = random.Random(seed); pts = []
+    while len(pts) < 46:
+        x, y = r.uniform(30, 1890), r.uniform(30, 1050)
+        if clear[0] < x < clear[1] and clear[2] < y < clear[3]: continue
+        pts.append((x, y))
+    col = "#8fd3ff" if dark else BLUE
+    s = []
+    for i, (x, y) in enumerate(pts):
+        d = sorted(range(len(pts)), key=lambda j: (pts[j][0]-x)**2 + (pts[j][1]-y)**2)[1:3]
+        for j in d:
+            if j > i: s.append(f'<line x1="{x:.0f}" y1="{y:.0f}" x2="{pts[j][0]:.0f}" y2="{pts[j][1]:.0f}" stroke="{col}" stroke-width="1.4" opacity=".22"/>')
+    for x, y in pts:
+        s.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r.uniform(2.5,5):.1f}" fill="{col}" opacity=".45"/>')
+    return f'<svg data-l="net" width="1920" height="1080" style="position:absolute;left:0;top:0;opacity:{op}">{"".join(s)}</svg>'
+
+def hl(x, y, text, size=76, align="left", w=None, l="text", anchor="tl"):
+    tr = {"tl": "", "tc": "translateX(-50%)", "c": "translate(-50%,-50%)"}[anchor]
+    return f'<div class="hl" data-l="{l}" style="left:{x}px;top:{y}px;font-size:{size}px;text-align:{align};{f"width:{w}px;" if w else "white-space:nowrap;"}transform:{tr}">{text}</div>'
+
+def kick(x, y, text, anchor="tl"):
+    tr = "translateX(-50%)" if anchor == "tc" else ""
+    return f'<div class="kick" data-l="text" style="left:{x}px;top:{y}px;transform:{tr};white-space:nowrap">{text}</div>'
+
+def gtile(ic=None, label="", w=200, h=200, text="", fs=34, cls="gt", sub=""):
+    inner = ""
+    if ic: inner += f'<div style="display:flex;justify-content:center">{icon(ic, int(min(w,h)*.42))}</div>'
+    if text: inner += f'<div style="font-size:{fs}px;font-weight:700;text-align:center;line-height:1.05;letter-spacing:-.5px">{text}</div>'
+    if sub: inner += f'<div style="font-size:{int(fs*.55)}px;font-weight:500;text-align:center;opacity:.75;margin-top:6px">{sub}</div>'
+    lab = f'<div class="cap" style="position:absolute;top:{h+22}px;left:50%;transform:translateX(-50%)">{label}</div>' if label else ""
+    return f'<div class="{cls}" style="position:relative;width:{w}px;height:{h}px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">{inner}{lab}</div>'
+
+def tg_tile(w=330, h=190):
+    return (f'<div class="gt" style="width:{w}px;height:{h}px;display:flex;align-items:center;justify-content:center;'
+            f'box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 12px 0 -3px #071a33,0 0 70px rgba(236,100,8,.0),0 0 60px rgba(67,164,220,.55),0 46px 90px rgba(0,0,0,.6)">'
+            f'<img src="../logo_white_tight.png" style="width:{w*.78:.0f}px"></div>')
+
+def name_tile(name, w=330, h=190, fs=40, badge=False):
+    b = (f'<div class="pill" style="position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);font-size:27px;padding:10px 20px;white-space:nowrap;'
+         f'background:#0d3a66;border:1.5px solid #8fd3ff;color:#dff3ff">{icon("search",26,"#8fd3ff",2.4)} Vector search <span style="color:#7fe0a8">&#10003;</span></div>') if badge else ""
+    return (f'<div class="gt" style="position:relative;width:{w}px;height:{h}px;display:flex;align-items:center;justify-content:center">'
+            f'<div style="display:flex;align-items:center;gap:14px">{icon("db", int(fs*1.15))}<span style="font-size:{fs}px;font-weight:700;letter-spacing:-.5px">{name}</span></div>{b}</div>')
+
+CHECK = ["Fast at depth, at your scale", "Native hybrid graph + vector", "Explainable and auditable",
+         "Production proof at your scale", "Tested on your own data"]
+
+def checklist(ticked, hi, rows=4, w=900):
+    rs = []
+    for i in range(rows):
+        on = i < ticked; h = i == hi
+        disc_bg = BLUE if on else "rgba(255,255,255,.08)"
+        mark = icon("check", 34, "#fff", 3.2) if on else f'<span style="font-size:24px;opacity:.5">{i+1}</span>'
+        txt = (f'<span style="font-size:{40 if h else 32}px;font-weight:{700 if h else 600};opacity:{1 if on else 0}">{CHECK[i]}</span>'
+               + ("" if on else '<span style="position:absolute;left:96px;top:50%;width:380px;height:14px;margin-top:-7px;border-radius:7px;background:rgba(255,255,255,.10)"></span>'))
+        glow = "background:rgba(67,164,220,.20);box-shadow:0 0 0 2px #8fd3ff,0 0 50px rgba(67,164,220,.6);" if h else ""
+        rs.append(f'<div style="position:relative;display:flex;align-items:center;gap:26px;padding:22px 26px;border-radius:24px;{glow}">'
+                  f'<div class="disc" style="width:64px;height:64px;background:{disc_bg};border:2px solid {"#bfe9ff" if on else "rgba(255,255,255,.2)"}">{mark}</div>{txt}</div>')
+    head = (f'<div style="display:flex;align-items:center;gap:16px;margin:0 26px 14px;font-size:22px;letter-spacing:4px;text-transform:uppercase;font-weight:600;color:#8fd3ff">'
+            f'{icon("list",30,"#8fd3ff")} Evaluation checklist</div>')
+    return f'<div class="gt" style="width:{w}px;padding:40px 34px">{head}{"".join(rs)}</div>'
+
+def page(theme, body):
+    bg = {"dark": "bgd", "light": "bgl", "blue": "bgb"}[theme]
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head>'
+            f'<body class="{"lt" if theme=="light" else ""}"><div class="L {bg}" data-l="bg"></div><div class="W">{body}</div></body></html>')
+
+FR = {}
+def fr(fid, theme):
+    def deco(fn):
+        FR[fid] = (theme, fn); return fn
+    return deco
+
+# ===================== CHAPTER 1 =====================
+@fr("f01", "dark")
+def f01():
+    tiles = [  # far cloud of tiles (shuffling), x,y,z,rx,ry,rz,kind
+        (250, 250, -900, 12, 30, -8, "graph"), (1650, 220, -1000, -10, -28, 10, "db"), 
+         (960, 120, -1300, 0, 0, 4, "depth"), (110, 560, -500, 0, 40, -4, "code"),
+        (1820, 560, -560, 0, -40, 6, "shield"), (560, 80, -1100, 30, 10, 0, "grow"), (1380, 60, -1150, 30, -10, 0, "live"),
+    ]
+    s = arc(860) + net(1)
+    for x, y, z, rx, ry, rz, ic in tiles:
+        s += o(x, y, gtile(ic, w=170, h=170), z=z, rx=rx, ry=ry, rz=rz, l="mid", blur=2.5 if z < -900 else 1, op=.75)
+    s += o(450, 440, name_tile("Neo4j"), z=60, rx=8, ry=24, rz=-6, l="hero")
+    s += o(1470, 440, name_tile("Amazon Neptune", w=430, fs=36), z=20, rx=8, ry=-24, rz=5, l="hero")
+    s += o(960, 350, tg_tile(), z=200, rx=10, ry=0, rz=-2, l="hero")
+    s += o(760, 210, name_tile("Others", w=240, h=150, fs=30), z=-380, rx=-4, ry=14, rz=-10, l="mid", blur=1, op=.85)
+    s += o(1200, 190, name_tile("Others", w=240, h=150, fs=30), z=-420, rx=-4, ry=-14, rz=8, l="mid", blur=1, op=.8)
+    s += hl(960, 690, 'Which graph database for <b>AI</b>?', 96, "center", anchor="tc")
+    s += kick(960, 640, "Chapter 1 &middot; The 5 questions to ask", "tc")
+    return s
+
+@fr("f02", "dark")
+def f02():
+    s = arc(860, op=.9) + net(1, op=.7)
+    for x, y, z, ry, rz, t, w in [(420, 300, -500, 24, -6, "Neo4j", 330), (1500, 300, -540, -24, 5, "Amazon Neptune", 430), (300, 860, -800, 30, 4, "Others", 240), (1640, 880, -820, -30, -6, "Others", 240)]:
+        s += o(x, y, name_tile(t, w=w), z=z, rx=6, ry=ry, rz=rz, l="mid", blur=3, op=.55)
+    s += o(960, 200, tg_tile(), z=-620, rx=6, rz=-2, l="mid", blur=3, op=.55)
+    # the light line that freezes the shuffle
+    s += o(960, 690, '<div style="width:1500px;height:4px;border-radius:2px;background:linear-gradient(90deg,transparent,#bfe9ff 20%,#fff 50%,#bfe9ff 80%,transparent);box-shadow:0 0 30px #8fd3ff,0 0 80px rgba(67,164,220,.8)"></div>', l="hero")
+    s += hl(960, 400, 'Match the <em>workload</em>,', 112, "center", anchor="tc")
+    s += hl(960, 540, 'not the brand', 112, "center", anchor="tc")
+    return s
+
+@fr("f03", "dark")
+def f03():
+    q = [("depth", "Query depth", "How deep do queries go?"), ("grow", "Size and change", "How big? How fast does it change?"),
+         ("ai", "AI retrieval", "Will AI models retrieve from it?"), ("code", "Query language", "Who writes queries, in what?"),
+         ("shield", "Governance", "What do security and audit demand?")]
+    s = floor(1010, 80) + net(3, op=.8, clear=(380, 1540, 150, 960))
+    # staircase of slabs receding back and up (one at a time)
+    for i, (ic, t, sub) in enumerate(q):
+        z = -i * 170; y = 900 - i * 150; x = 1130 + i * 30
+        card = (f'<div class="gt" style="width:820px;height:140px;display:flex;align-items:center;gap:30px;padding:0 38px">'
+                f'<div class="disc" style="width:72px;height:72px;background:{BLUE};font-size:36px;box-shadow:0 0 24px rgba(67,164,220,.8)">{i+1}</div>'
+                f'{icon(ic,62)}<div style="font-size:56px;font-weight:700;letter-spacing:-.5px;white-space:nowrap">{t}</div></div>')
+        s += o(x, y, card, z=z, rx=14, ry=-16, l="hero", op=1)
+    s += hl(110, 380, 'Before you<br>shortlist:<br><b>5 questions</b>', 84)
+    return s
+
+# ===================== CHAPTER 2 =====================
+@fr("f04", "light")
+def f04():
+    bars = "".join(f'<div style="flex:1;height:{h}%;border-radius:10px 10px 0 0;background:linear-gradient(180deg,#5fd39a,#22b573);box-shadow:0 0 18px rgba(34,181,115,.45)"></div>' for h in (62, 70, 78, 84, 90, 95))
+    screen = (f'<div class="gw" style="width:980px;height:620px;padding:46px 54px;position:relative;overflow:hidden">'
+              f'<div style="display:flex;justify-content:space-between;align-items:center"><div style="font-size:30px;font-weight:700">Vendor benchmark</div>'
+              f'<div class="pill" style="font-size:22px;padding:10px 20px;background:#e8f7ef;color:#178a55">All green &#10003;</div></div>'
+              f'<div style="position:absolute;left:54px;right:54px;bottom:60px;top:150px;display:flex;align-items:flex-end;gap:26px;border-bottom:3px solid rgba(10,38,71,.15)">{bars}</div>'
+              f'<div style="position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.75) 75%,rgba(255,255,255,.95));"></div></div>')
+    s = floor(1010, 80) + net(4, dark=False, op=.8, clear=(300, 1700, 120, 1000))
+    s += o(1230, 520, screen, z=-40, rx=6, ry=-26, l="hero")
+    s += o(1340, 200, '<div style="padding:16px 34px;border:6px solid #ec6408;border-radius:18px;color:#ec6408;font-size:46px;font-weight:700;letter-spacing:5px;background:rgba(255,255,255,.85)">SYNTHETIC TEST</div>', z=120, ry=-26, rz=-7, l="hero")
+    # fading dust on the right edge of the screen
+    r = random.Random(7)
+    dust = "".join(f'<div style="position:absolute;left:{r.uniform(0,300):.0f}px;top:{r.uniform(0,600):.0f}px;width:{r.uniform(6,16):.0f}px;height:{r.uniform(6,16):.0f}px;border-radius:3px;background:#7fd4a6;opacity:{r.uniform(.25,.7):.2f}"></div>' for _ in range(40))
+    s += o(1700, 560, f'<div style="position:relative;width:300px;height:600px">{dust}</div>', z=40, ry=-26, l="mid")
+    s += hl(110, 300, 'Synthetic<br><span style="color:#ec6408">&ne;</span> your<br>workload', 104)
+    s += o(330, 840, '<div style="display:flex;gap:14px"><span class="pill" style="background:#fff;color:#0a2647;box-shadow:0 10px 30px rgba(10,38,71,.15)">Simple lookups</span><span class="pill" style="background:#fff;color:#0a2647;box-shadow:0 10px 30px rgba(10,38,71,.15)">Small data</span></div>', l="text", cls="ost")
+    s += kick(110, 230, "Chapter 2 &middot; Real-time performance")
+    return s
+
+@fr("f05", "dark")
+def f05():
+    W_, H_ = 1240, 620; X0, Y0, X1, Y1 = 150, 80, 1180, 520
+    xs = {2: 0, 5: .22, 10: .6, 15: 1.0}
+    def px(d): return X0 + (X1 - X0) * xs[d]
+    typ = [(2, .12), (5, .36), (10, .72), (15, .97)]; bfd = [(2, .08), (5, .1), (10, .13), (15, .16)]
+    def path(pts): return " ".join(f'{"M" if i==0 else "L"}{px(d):.0f},{Y1-(Y1-Y0)*v:.0f}' for i, (d, v) in enumerate(pts))
+    def curve(pts):
+        p = [(px(d), Y1 - (Y1 - Y0) * v) for d, v in pts]; s = f"M{p[0][0]:.0f},{p[0][1]:.0f}"
+        for a, b in zip(p, p[1:]):
+            mx = (a[0] + b[0]) / 2; s += f" C{mx:.0f},{a[1]:.0f} {mx:.0f},{b[1]:.0f} {b[0]:.0f},{b[1]:.0f}"
+        return s
+    ticks = "".join(f'<line x1="{px(d):.0f}" y1="{Y0}" x2="{px(d):.0f}" y2="{Y1}" stroke="#8fd3ff" stroke-opacity=".14" stroke-width="2"/>'
+                    f'<text x="{px(d):.0f}" y="{Y1+50}" fill="#d6eefb" font-size="30" font-weight="700" text-anchor="middle">{d}</text>' for d in xs)
+    dots = "".join(f'<circle cx="{px(d):.0f}" cy="{Y1-(Y1-Y0)*v:.0f}" r="11" fill="#9aa9b8"/>' for d, v in typ)
+    dots += "".join(f'<circle cx="{px(d):.0f}" cy="{Y1-(Y1-Y0)*v:.0f}" r="12" fill="{BLUE}" stroke="#e8f7ff" stroke-width="4"/>' for d, v in bfd)
+    svg = (f'<svg width="{W_}" height="{H_}" style="position:absolute;left:0;top:0;font-family:Urbane">{ticks}'
+           f'<line x1="{X0}" y1="{Y1}" x2="{X1+20}" y2="{Y1}" stroke="#d6eefb" stroke-width="3"/><line x1="{X0}" y1="{Y0-20}" x2="{X0}" y2="{Y1}" stroke="#d6eefb" stroke-width="3"/>'
+           f'<path d="{curve(typ)}" stroke="#9aa9b8" stroke-width="8" fill="none" stroke-linecap="round"/>'
+           f'<path d="{curve(bfd)}" stroke="{BLUE}" stroke-width="26" opacity=".25" fill="none"/><path d="{curve(bfd)}" stroke="#7fd0ff" stroke-width="9" fill="none" stroke-linecap="round"/>{dots}'
+           f'<text x="{X1-10}" y="{Y1-(Y1-Y0)*.97-30}" fill="#c9d3dc" font-size="30" font-weight="700" text-anchor="end">Typical database</text>'
+           f'<text x="{X1-10}" y="{Y1-(Y1-Y0)*.16-34}" fill="#8fd3ff" font-size="32" font-weight="700" text-anchor="end">Built for depth</text>'
+           f'<text x="{(X0+X1)/2:.0f}" y="{Y1+100}" fill="#d6eefb" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="3">QUERY DEPTH (STEPS)</text>'
+           f'<text x="{X0-50}" y="{(Y0+Y1)/2:.0f}" fill="#d6eefb" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="3" transform="rotate(-90 {X0-50} {(Y0+Y1)/2:.0f})">RESPONSE TIME</text></svg>')
+    panel = f'<div class="gt" style="position:relative;width:{W_}px;height:{H_+70}px">{svg}<div class="ill" style="left:190px;top:26px">Illustrative</div></div>'
+    s = floor(1040, 80) + net(5, op=.7, clear=(200, 1720, 120, 1000))
+    s += o(1040, 590, panel, z=-160, rx=14, ry=-16, l="hero")
+    # hop chain under the depth axis: 15 steps receding
+    hops = "".join(f'<div class="disc" style="position:absolute;left:{i*86}px;top:0;width:40px;height:40px;background:{"#7fd0ff" if i in (1,4,9,14) else "rgba(143,211,255,.35)"};box-shadow:0 0 {18 if i in (1,4,9,14) else 0}px #43a4dc"></div>' for i in range(15))
+    s += o(1060, 965, f'<div style="position:relative;width:1250px;height:40px"><div style="position:absolute;left:20px;right:20px;top:18px;height:4px;background:rgba(143,211,255,.45)"></div>{hops}</div>', rx=70, z=160, l="mid")
+    s += hl(110, 70, 'Test at depth: <b>5, 10, 15 steps</b>', 70)
+    return s
+
+def dial(label, ic, val, sub):
+    r = 170; L = math.pi * (r - 24)
+    a = math.pi * (1 - val)
+    nx, ny = r + (r - 50) * math.cos(a), r - (r - 50) * math.sin(a)
+    ticks = "".join(f'<line x1="{r+(r-60)*math.cos(math.pi*k/10):.0f}" y1="{r-(r-60)*math.sin(math.pi*k/10):.0f}" x2="{r+(r-74)*math.cos(math.pi*k/10):.0f}" y2="{r-(r-74)*math.sin(math.pi*k/10):.0f}" stroke="#d6eefb" stroke-opacity=".5" stroke-width="3"/>' for k in range(11))
+    g = (f'<svg width="{2*r}" height="{r+10}" style="display:block;margin:0 auto">{ticks}'
+         f'<path d="M24,{r} A{r-24},{r-24} 0 0 1 {2*r-24},{r}" stroke="rgba(255,255,255,.12)" stroke-width="26" fill="none" stroke-linecap="round"/>'
+         f'<path d="M24,{r} A{r-24},{r-24} 0 0 1 {2*r-24},{r}" stroke="#7fd0ff" stroke-width="26" fill="none" stroke-linecap="round" stroke-dasharray="{L*val:.0f} 2000" style="filter:drop-shadow(0 0 10px #43a4dc)"/>'
+         f'<line x1="{r}" y1="{r}" x2="{nx:.0f}" y2="{ny:.0f}" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="{r}" cy="{r}" r="16" fill="#fff"/></svg>')
+    return (f'<div class="gt" style="width:440px;height:400px;padding:34px 20px;border-radius:50px;display:flex;flex-direction:column;align-items:center;gap:14px">'
+            f'<div style="display:flex;align-items:center;gap:14px">{icon(ic,46)}<span style="font-size:36px;font-weight:700">{label}</span></div>{g}'
+            f'<div style="font-size:24px;font-weight:500;opacity:.8;text-align:center">{sub}</div></div>')
+
+@fr("f06", "dark")
+def f06():
+    s = arc(900) + net(6, op=.7, clear=(120, 1800, 160, 960))
+    s += o(430, 600, dial("Concurrency", "users", .78, "Hundreds of users at once"), z=90, rx=10, ry=26, l="hero")
+    s += o(960, 560, dial("Live updates", "live", .6, "Data changing mid-query"), z=230, rx=10, l="hero")
+    s += o(1490, 600, dial("Latency", "clock", .4, "Under production load"), z=90, rx=10, ry=-26, l="hero")
+    s += hl(960, 70, 'Test under <b>real conditions</b>', 72, "center", anchor="tc")
+    return s
+
+def check_frame(n, seed):
+    s = floor(1030, 80) + net(seed, op=.75, clear=(380, 1700, 80, 1000))
+    s += o(1100, 540, checklist(n, n - 1), z=0, rx=8, ry=-20, l="hero")
+    s += o(1100, 540, '<div style="width:1000px;height:600px;border-radius:50%;background:radial-gradient(closest-side,rgba(67,164,220,.35),transparent)"></div>', z=-300, l="mid")
+    s += hl(110, 120, f'<span style="font-size:150px;color:#8fd3ff">{n}</span><span style="font-size:60px;opacity:.6"> / 5</span>', 150)
+    s += hl(110, 330, CHECK[n-1].replace(", ", ",<br>").replace(" + ", "<br>+ ").replace(" and ", "<br>and "), 58, w=480)
+    return s
+
+@fr("f07", "dark")
+def f07(): return check_frame(1, 7)
+
+# ===================== CHAPTER 3 =====================
+@fr("f08", "dark")
+def f08():
+    s = floor(1000, 80) + net(8, op=.7, clear=(100, 1820, 300, 900))
+    names = [("Neo4j", 340), ("Amazon Neptune", 430), ("TigerGraph", 340), ("Others", 300), ("Others", 300)]
+    for i, (n, w) in enumerate(names):
+        z = 230 - i * 100; x = 330 + i * 330; y = 580 - i * 8
+        t = tg_tile(w, 210) if n == "TigerGraph" else None
+        if n == "TigerGraph":
+            t = t[:-6] + (f'<div class="pill" style="position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);font-size:27px;padding:10px 20px;white-space:nowrap;background:#0d3a66;border:1.5px solid #8fd3ff;color:#dff3ff">{icon("search",26,"#8fd3ff",2.4)} Vector search <span style="color:#7fe0a8">&#10003;</span></div></div>')
+            t = t.replace('class="gt" style="', 'class="gt" style="position:relative;', 1)
+        else:
+            t = name_tile(n, w=w, h=210, fs=38, badge=True)
+        s += o(x, y, t, z=z, rx=6, ry=-28, l="hero" if i < 3 else "mid", blur=0 if i < 3 else 1.2)
+    s += hl(960, 110, 'AI-ready <span style="opacity:.55">vs</span> <b>traditional</b>?', 84, "center", anchor="tc")
+    s += kick(960, 52, "Chapter 3 &middot; Hybrid search: native vs bolted-on", "tc")
+    s += o(960, 950, '<div class="pill" style="font-size:34px;background:rgba(255,255,255,.1);border:1.5px solid rgba(190,230,255,.4);color:#dff3ff">&ldquo;Does it have vectors?&rdquo; is the wrong question</div>', l="text", cls="ost")
+    return s
+
+def cube(sz=380, label="One engine"):
+    h = sz / 2
+    face = (f'position:absolute;left:0;top:0;width:{sz}px;height:{sz}px;border-radius:26px;background:linear-gradient(150deg,rgba(143,211,255,.30),rgba(10,38,71,.55));'
+            f'border:3px solid rgba(191,233,255,.95);box-shadow:inset 0 0 70px rgba(67,164,220,.75),0 0 40px rgba(67,164,220,.35)')
+    tf = [f"translateZ({h}px)", f"rotateY(180deg) translateZ({h}px)", f"rotateY(90deg) translateZ({h}px)",
+          f"rotateY(-90deg) translateZ({h}px)", f"rotateX(90deg) translateZ({h}px)", f"rotateX(-90deg) translateZ({h}px)"]
+    faces = "".join(f'<div style="{face};transform:{t}"></div>' for t in tf)
+    core = f'<div style="position:absolute;left:{h-70}px;top:{h-70}px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,#ffffff 0%,#8fd3ff 30%,rgba(67,164,220,.0) 70%)"></div>'
+    front = (f'<div style="position:absolute;left:0;top:0;width:{sz}px;height:{sz}px;transform:translateZ({h+1}px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">'
+             f'{icon("graph",90)}<div style="font-size:46px;font-weight:700">{label}</div><div style="font-size:28px;opacity:.85">graph + vector</div></div>')
+    return f'<div style="position:relative;width:{sz}px;height:{sz}px;transform-style:preserve-3d">{core}{faces}{front}</div>'
+
+@fr("f09", "dark")
+def f09():
+    s = arc(900, op=.85) + net(9, op=.6, clear=(80, 1840, 180, 900))
+    r = random.Random(9)
+    cloud = "".join(f'<div style="position:absolute;left:{r.gauss(130,60):.0f}px;top:{r.gauss(110,48):.0f}px;width:14px;height:14px;border-radius:50%;background:#bfe9ff;box-shadow:0 0 12px #43a4dc;opacity:{r.uniform(.4,1):.2f}"></div>' for _ in range(38))
+    s += o(330, 360, f'<div style="position:relative;width:260px;height:220px">{cloud}</div>', z=-120, ry=24, l="hero")
+    s += o(330, 220, '<div class="cap">Similarity</div>', z=-120, ry=24, l="mid")
+    path = (f'<svg width="300" height="200"><path d="M20,160 L110,80 L200,140 L280,40" stroke="#7fd0ff" stroke-width="6" fill="none"/>'
+            + "".join(f'<circle cx="{x}" cy="{y}" r="16" fill="#0a2647" stroke="#bfe9ff" stroke-width="5"/>' for x, y in ((20,160),(110,80),(200,140),(280,40))) + '</svg>')
+    s += o(330, 720, path, z=-120, ry=24, l="hero")
+    s += o(330, 850, '<div class="cap">Connections</div>', z=-120, ry=24, l="mid")
+    # streams into the cube
+    s += f'<svg data-l="mid" width="1920" height="1080" style="position:absolute;left:0;top:0"><path d="M520,370 C700,380 760,480 840,520" stroke="#8fd3ff" stroke-width="5" fill="none" stroke-dasharray="2 14" stroke-linecap="round"/><path d="M520,690 C700,680 760,600 840,560" stroke="#8fd3ff" stroke-width="5" fill="none" stroke-dasharray="2 14" stroke-linecap="round"/><path d="M1190,540 L1300,540" stroke="#7fd0ff" stroke-width="7" fill="none"/><path d="M1285,524 L1310,540 L1285,556" stroke="#7fd0ff" stroke-width="7" fill="none"/></svg>'
+    s += o(975, 540, cube(), rx=-18, ry=32, l="hero")
+    ans = (f'<div class="gt" style="width:460px;padding:30px 32px"><div style="font-size:25px;letter-spacing:3px;font-weight:600;color:#8fd3ff">ANSWER + PATH</div>'
+           f'<div style="font-size:40px;font-weight:700;margin:10px 0 18px">3 linked accounts</div>'
+           f'<svg width="390" height="70"><path d="M24,35 H366" stroke="#7fd0ff" stroke-width="5"/>' + "".join(f'<circle cx="{24+114*i}" cy="35" r="20" fill="{"#ec6408" if i==3 else "#0a2647"}" stroke="#bfe9ff" stroke-width="5"/>' for i in range(4)) + '</svg>'
+           f'<div style="display:flex;justify-content:space-between;font-size:25px;opacity:.9;margin-top:6px"><span>Case</span><span>Similar</span><span>Linked</span><span>Account</span></div></div>')
+    s += o(1590, 540, ans, z=40, rx=6, ry=-22, l="hero")
+    s += hl(960, 70, 'Can <b>one query</b> do both?', 76, "center", anchor="tc")
+    chips = "".join(f'<span class="pill" style="background:rgba(255,255,255,.1);border:1.5px solid rgba(190,230,255,.4);color:#dff3ff">{t}</span>' for t in ("One query?", "Updated together?", "Connected context?"))
+    s += o(960, 985, f'<div style="display:flex;gap:18px">{chips}</div>', l="text", cls="ost")
+    return s
+
+@fr("f10", "dark")
+def f10():
+    s = floor(1010, 80) + net(10, op=.6, clear=(60, 1860, 200, 960))
+    r = random.Random(4); pile = ""
+    for i in range(9):
+        pile += (f'<div class="o" style="left:{r.uniform(-120,120):.0f}px;top:{r.uniform(-60,140):.0f}px;transform:translate3d(0,0,{i*14}px) rotateZ({r.uniform(-28,28):.0f}deg)">'
+                 f'<div style="width:250px;height:150px;border-radius:16px;background:linear-gradient(160deg,#5c6b7a,#2d3946);border:1.5px solid #8a99a8;padding:22px;box-shadow:0 14px 30px rgba(0,0,0,.5)">'
+                 + "".join(f'<div style="height:10px;border-radius:5px;background:#a9b6c3;opacity:.6;margin-bottom:12px;width:{r.uniform(55,95):.0f}%"></div>' for _ in range(5)) + '</div></div>')
+    s += o(500, 560, f'<div style="position:relative;width:250px;height:150px;transform-style:preserve-3d">{pile}</div>', rx=48, rz=-8, l="hero", st="transform-origin:50% 50%")
+    s += o(500, 860, '<div class="cap" style="color:#c9d3dc;font-size:38px">A pile of similar text</div>', l="text", cls="ost")
+    # connected subgraph
+    nodes = [(0, 0, 1), (-180, -120, 0), (190, -110, 0), (-220, 110, 0), (200, 140, 0), (0, 230, 0), (10, -240, 0)]
+    edges = [(0, 1), (0, 2), (0, 3), (0, 4), (4, 5), (3, 5), (1, 6), (2, 6)]
+    sv = "".join(f'<line x1="{300+nodes[a][0]}" y1="{300+nodes[a][1]}" x2="{300+nodes[b][0]}" y2="{300+nodes[b][1]}" stroke="#7fd0ff" stroke-width="6"/>' for a, b in edges)
+    nd = "".join(f'<div class="o" style="left:{300+x-45}px;top:{300+y-45}px;transform:translateZ({30 if c else 10}px)">{gtile(["user","card","tx","phone","bank","doc","alert"][i], w=90, h=90) if not c else gtile("user", w=120, h=120)}</div>' for i, (x, y, c) in enumerate(nodes))
+    s += o(1420, 530, f'<div style="position:relative;width:600px;height:600px;transform-style:preserve-3d"><svg width="600" height="600" style="position:absolute;left:0;top:0">{sv}</svg>{nd}</div>', rx=40, rz=8, l="hero")
+    s += o(1420, 860, '<div class="cap" style="color:#8fd3ff;font-size:38px">Connected context</div>', l="text", cls="ost")
+    s += o(960, 560, '<div style="font-size:54px;font-weight:700;opacity:.5">vs</div>', l="text")
+    s += hl(960, 80, 'What does the <b>AI</b> actually get?', 72, "center", anchor="tc")
+    return s
+
+@fr("f11", "dark")
+def f11(): return check_frame(2, 11)
+
+# ===================== CHAPTER 4 =====================
+@fr("f12", "light")
+def f12():
+    scr = (f'<div class="gw" style="width:900px;height:560px;padding:40px 44px;position:relative">'
+           f'<div style="display:flex;gap:10px;margin-bottom:28px">' + "".join(f'<span style="width:16px;height:16px;border-radius:50%;background:{c}"></span>' for c in ("#ff7b6b", "#ffc35a", "#66d18f")) + '</div>'
+           f'<div style="display:flex;align-items:center;gap:24px">{gtile("user", w=110, h=110)}<div><div style="font-size:26px;letter-spacing:3px;font-weight:600;color:#1a6da3">CUSTOMER 48213</div>'
+           f'<div style="font-size:40px;font-weight:700">Account review</div></div>'
+           f'<div class="pill" style="margin-left:auto;background:#ec6408;color:#fff">{icon("alert",30,"#fff")} Flagged</div></div>'
+           f'<div style="margin-top:52px;font-size:54px;font-weight:700;line-height:1.1;color:#0a2647">Why did the system<br>flag this customer?</div>'
+           f'<div style="position:absolute;right:52px;bottom:44px;width:30px;height:56px;border-left:4px solid #43a4dc;animation:none"></div></div>')
+    s = floor(1010, 80) + net(12, dark=False, op=.8, clear=(260, 1760, 100, 1000))
+    s += o(1330, 540, scr, z=0, rx=10, ry=-22, l="hero")
+    s += hl(110, 250, '&ldquo;Why did it<br><em>decide</em> that?&rdquo;', 88)
+    tags = "".join(f'<span class="pill" style="background:#fff;color:#0a2647;box-shadow:0 10px 30px rgba(10,38,71,.15)">{t}</span>' for t in ("Banking", "Healthcare", "Government"))
+    s += o(110, 860, f'<div style="display:flex;gap:14px">{tags}</div>', l="text", cls="ost", st="transform:translate(0,-50%)")
+    s += kick(110, 190, "Chapter 4 &middot; Explainability and audit")
+    return s
+
+@fr("f13", "dark")
+def f13():
+    recs = [("alert", "Alert A-1187", "Rule v3.2 &middot; 12 Nov", True), ("user", "Customer 48213", "CRM &middot; 02 Nov"),
+            ("tx", "Transfer $9,800", "Core banking &middot; 11 Nov"), ("phone", "Shared device", "Device log &middot; 10 Nov"),
+            ("bank", "Watchlist match", "Sanctions list &middot; Nov")]
+    pos = [(330, 1280), (740, 900), (1150, 1200), (1560, 820), (1970, 1120)]
+    T = 64
+    lines = "".join(f'<line x1="{a[0]}" y1="{a[1]}" x2="{b[0]}" y2="{b[1]}" stroke="#7fd0ff" stroke-width="10"/><line x1="{a[0]}" y1="{a[1]}" x2="{b[0]}" y2="{b[1]}" stroke="#43a4dc" stroke-width="40" opacity=".25"/>' for a, b in zip(pos, pos[1:]))
+    lines += "".join(f'<ellipse cx="{x}" cy="{y}" rx="120" ry="120" fill="rgba(67,164,220,.25)" stroke="#8fd3ff" stroke-width="4"/>' for x, y in pos)
+    cards = ""
+    for i, ((ic, t, sub, *hot), (x, y)) in enumerate(zip(recs, pos)):
+        hotc = "box-shadow:0 0 0 3px #ec6408,0 12px 0 -3px #071a33,0 0 50px rgba(236,100,8,.45),0 46px 90px rgba(0,0,0,.6);" if hot else ""
+        c = (f'<div class="gt" style="width:400px;padding:26px 28px;{hotc}"><div style="display:flex;align-items:center;gap:18px">{icon(ic,52, "#ec6408" if hot else None)}'
+             f'<div style="font-size:36px;font-weight:700;line-height:1.1">{t}</div></div>'
+             f'<div style="margin-top:14px;font-size:28px;font-weight:500;color:#cfe9f8;white-space:nowrap">{sub}</div></div>')
+        cards += stand(x, y - 30, c, T, l="hero")
+    s = net(13, op=.6, clear=(60, 1860, 120, 1000))
+    s += plane(1040, 700, 2300, 2000, cards, tilt=T, rz=-5, svg=lines, l="mid", sc=.74)
+    s += o(1560, 120, '<div class="pill" style="background:rgba(255,255,255,.1);border:1.5px solid rgba(190,230,255,.45);color:#dff3ff;font-size:28px">Saved alert, replayed as it was</div>', l="text", cls="ost")
+    s += hl(110, 70, 'The <b>path</b> behind<br>every answer', 76)
+    return s
+
+@fr("f14", "dark")
+def f14():
+    s = arc(880) + net(14, op=.7, clear=(160, 1760, 160, 940))
+    for x, z, ry, rz, ic, lab in ((470, -60, 24, -6, "lock", "Access control"), (960, 60, 0, 0, "key", "Encryption"), (1450, -60, -24, 6, "log", "Audit logs")):
+        s += o(x, 500, gtile(ic, label=lab, w=330, h=330), z=z, rx=12, ry=ry, rz=rz, l="hero")
+    s += hl(960, 90, 'Then check <b>the basics</b>', 72, "center", anchor="tc")
+    return s
+
+@fr("f15", "dark")
+def f15(): return check_frame(3, 15)
+
+# ===================== CHAPTER 5 =====================
+@fr("f16", "light")
+def f16():
+    r = random.Random(16); decks = ""
+    titles = ["Benchmark deck", "Vision 2027", "Roadmap", "Architecture", "Why us", "Quarterly update", "Performance claims"]
+    for i, t in enumerate(titles):
+        decks += (f'<div class="o" style="left:{r.uniform(-140,140):.0f}px;top:{r.uniform(-70,70):.0f}px;transform:translate3d(0,0,{i*22}px) rotateZ({r.uniform(-22,22):.0f}deg)">'
+                  f'<div class="gw" style="width:440px;height:250px;border-radius:18px;padding:30px"><div style="font-size:30px;font-weight:700">{t}</div>'
+                  f'<div style="margin-top:22px;height:12px;width:70%;border-radius:6px;background:#cfe6f4"></div><div style="margin-top:12px;height:12px;width:50%;border-radius:6px;background:#cfe6f4"></div>'
+                  f'<div style="position:absolute;right:30px;bottom:26px;display:flex;gap:8px;align-items:flex-end">' + "".join(f'<div style="width:22px;height:{h}px;background:#9fd3f2;border-radius:4px"></div>' for h in (30, 50, 70, 90)) + '</div></div></div>')
+    s = floor(1010, 80) + net(16, dark=False, op=.8, clear=(200, 1800, 100, 1000))
+    s += o(1300, 700, f'<div style="position:relative;width:440px;height:250px;transform-style:preserve-3d">{decks}</div>', rx=50, rz=-10, l="mid")
+    s += o(1330, 400, '<div style="padding:22px 56px;border:10px solid #ec6408;border-radius:26px;color:#ec6408;font-size:120px;font-weight:700;letter-spacing:10px;background:rgba(255,255,255,.82);box-shadow:0 30px 70px rgba(236,100,8,.25)">PROOF</div>', z=200, rx=14, rz=-9, l="hero")
+    s += hl(110, 300, 'Not slides.<br><b>Production proof</b><br>at your scale', 86)
+    s += kick(110, 230, "Chapter 5 &middot; Proof to demand")
+    return s
+
+@fr("f17", "dark")
+def f17():
+    cases = [("bank", "Top global bank", "50M", "transactions a day, analysed for fraud"),
+             ("car", "Jaguar Land Rover", "3 weeks<br>&rarr; 45 min", "supply chain analysis"),
+             ("ad", "Xandr", "15", "properties, customer data connected")]
+    s = arc(900) + net(17, op=.7, clear=(100, 1820, 160, 960))
+    for (ic, who, big, sub), x, ry, z in zip(cases, (430, 960, 1490), (28, 0, -28), (-170, 110, -170)):
+        c = (f'<div class="gt" style="width:470px;height:560px;padding:44px 40px;display:flex;flex-direction:column">'
+             f'<div style="display:flex;align-items:center;gap:18px">{icon(ic,58)}<div style="font-size:32px;font-weight:700">{who}</div></div>'
+             f'<div style="margin-top:auto;font-size:{96 if len(big)<6 else 64}px;font-weight:700;color:#8fd3ff;line-height:1;letter-spacing:-1px">{big}</div>'
+             f'<div style="margin-top:16px;font-size:28px;font-weight:500;line-height:1.3">{sub}</div></div>')
+        s += o(x, 560, c, z=z, rx=8, ry=ry, l="hero")
+    s += hl(960, 70, 'What <b>TigerGraph</b> customers run', 64, "center", anchor="tc")
+    s += o(960, 1010, '<div class="ill" style="position:static">TigerGraph customer examples</div>', l="text", z=0)
+    return s
+
+@fr("f18", "dark")
+def f18():
+    T = 58
+    rows = ("Correct result?", "Latency target met?", "Original alert reproduced?")
+    def col(name, tg=False):
+        head = (f'<img src="../logo_white_tight.png" style="height:40px">' if tg else f'<div style="display:flex;align-items:center;gap:12px">{icon("db",44)}<span style="font-size:36px;font-weight:700">{name}</span></div>')
+        rr = "".join(f'<div style="display:flex;align-items:center;gap:18px;padding:18px 0;border-top:1.5px solid rgba(190,230,255,.22)"><div style="width:42px;height:42px;border-radius:10px;border:3px solid #8fd3ff;flex:none"></div><span style="font-size:27px;font-weight:600">{t}</span></div>' for t in rows)
+        return f'<div class="gt" style="width:470px;padding:34px 34px 22px"><div style="height:64px;display:flex;align-items:center;justify-content:center;margin-bottom:14px">{head}</div>{rr}</div>'
+    cards = stand(560, 1050, col("Neo4j"), T, l="hero") + stand(1150, 1050, col("Amazon Neptune"), T, l="hero") + stand(1740, 1050, col("", True), T, l="hero")
+    lines = "".join(f'<rect x="{x-300}" y="980" width="600" height="160" rx="40" fill="rgba(67,164,220,.18)" stroke="#8fd3ff" stroke-width="3"/>' for x in (560, 1150, 1740))
+    s = net(18, op=.6, clear=(60, 1860, 150, 1000))
+    s += plane(960, 560, 2300, 1400, cards, tilt=T, svg=lines, l="mid", sc=.8)
+    s += floor(1060, 80, op=.8)
+    s += hl(960, 60, 'Same <b>scorecard</b> for every platform', 64, "center", anchor="tc")
+    return s
+
+@fr("f19", "dark")
+def f19():
+    s = floor(1030, 80) + net(19, op=.75, clear=(380, 1700, 60, 1020))
+    s += o(1100, 540, checklist(5, 4, rows=5), z=0, rx=8, ry=-20, l="hero")
+    s += hl(110, 120, '<span style="font-size:150px;color:#8fd3ff">5</span><span style="font-size:60px;opacity:.6"> / 5</span>', 150)
+    s += hl(110, 330, 'The only<br>benchmark<br>that <em>counts</em>', 64, w=480)
+    return s
+
+@fr("f20", "blue")
+def f20():
+    s = net(20, op=.5, clear=(300, 1620, 200, 880))
+    s += o(960, 1640, '<div style="width:3000px;height:1500px;border-radius:50%;background:radial-gradient(ellipse at 50% 0%,#ffffff 0%,#d8eefa 35%,#9fd3f2 100%);box-shadow:0 -30px 120px rgba(255,255,255,.7)"></div>', rx=0, l="floor")
+    s += o(960, 380, '<img src="../logo_white.png" style="width:900px;display:block">', l="hero", z=170)
+    s += hl(960, 540, 'Match the platform to the workload.', 64, "center", anchor="tc")
+    s += o(960, 720, f'<div class="pill" style="background:#fff;color:{NAVY};font-size:36px;padding:20px 54px;box-shadow:0 20px 50px rgba(8,40,70,.35)">Start free &rarr;</div>', l="text", cls="ost", z=80)
+    return s
+
+# ===================== scenes data =====================
+SC = [
+ ("f01", 1, "0:00", "Logo tiles shuffle in 3D depth: TigerGraph, Neo4j, Amazon Neptune and others swap places on a glowing horizon.",
+  "Neo4j. Amazon Neptune. TigerGraph. Choosing a graph database for AI used to be a developer's call. Now it's an AI infrastructure decision. So what should enterprises evaluate when choosing a graph database for AI and ML workloads?",
+  "Which graph database for AI?", "Tiles orbit and swap depth (Z shuffle), camera slow push. Name tiles are placeholders: final uses the official logos."),
+ ("f02", 1, "0:17", "The tiles freeze and fall back out of focus; a line of light cuts across.",
+  "Start with your workload, not the brand. Before you shortlist anyone, find the answers to these questions.",
+  "Match the workload, not the brand", "Tiles freeze, rack-focus back in Z; light line draws left to right; 'workload' lights orange."),
+ ("f03", 1, "0:25", "Five questions stack up one at a time as glass slabs on a staircase going back into depth.",
+  "How deep do your queries go? How big will your graph get, and how fast does it change? Will AI models retrieve from it? Who writes the queries, and in what language? And what do your security and audit rules demand?",
+  "1. Query depth 2. Size and change 3. AI retrieval 4. Query language 5. Governance", "Each slab rises from the floor on its spoken line; camera cranes up the stairs."),
+ ("f04", 2, "0:50", "A vendor's demo chart, all green, on a tilted screen, stamped 'Synthetic test'. It dissolves to dust.",
+  "Which capabilities matter most for both analytics and AI workloads? Start with performance. Every vendor has a fast benchmark. Most of them test simple lookups on small data.",
+  "Synthetic ≠ your workload", "Bars grow, stamp drops with a small shake, then the screen breaks into particles to the right."),
+ ("f05", 2, "1:03", "Latency chart on a 3D panel: query depth 2, 5, 10, 15 steps; grey 'Typical database' climbs steeply, blue 'Built for depth' stays low. A 15-hop chain runs along the floor.",
+  "So benchmark the queries your business actually runs. The key test is depth. Most databases are quick one or two steps out. The question is what happens at five, ten or fifteen steps, across billions of connections.",
+  "Test at depth: 5, 10, 15 steps", "Illustrative only: no measured numbers until the client runs the same transfer-tracing query on each platform. Hops light up at 2, 5, 10, 15 as each line draws."),
+ ("f06", 2, "1:18", "Three speedometer dials in a curved 3D row: concurrency, live updates, latency under load.",
+  "Then add real conditions. Hundreds of users at once. Data changing while you query it. Latency under production load, not on an idle server.",
+  "Concurrency · Live updates · Latency under load", "Dials rise in turn, needles swing on each spoken condition; no numbers on the dials."),
+ ("f07", 2, "1:30", "The evaluation checklist panel, line 1 ticks.",
+  "That's where purpose-built, distributed graph platforms separate from the rest.",
+  "✓ Fast at depth, at your scale", "Tick draws, row glows; the same panel returns at the end of every chapter."),
+ ("f08", 3, "1:40", "A row of database tiles going back into depth, each with a 'Vector search ✓' badge.",
+  "So what separates an AI-ready graph database from a traditional one? Today, most graph databases offer vector search. So \"does it have vectors?\" isn't the right question.",
+  "AI-ready vs traditional?", "Badges pop on one after another down the row; camera tracks along it."),
+ ("f09", 3, "1:52", "One query flows through one glass engine (3D cube), combining a vector cloud and a graph path, and returns an answer with its path.",
+  "Ask how vectors and graph work together. Like, can one query combine similarity with multi-step connections? Do they update together?",
+  "One query? · Updated together? · Connected context?", "Both streams pour into the cube, the cube turns, the answer card slides out with its path."),
+ ("f10", 3, "2:05", "Split in depth: a messy pile of similar text on the left, a connected 3D subgraph on the right.",
+  "Or does the AI get connected context, or just a pile of similar text?",
+  "Connected context?", "Left pile enters from the left and slumps; right graph links up node by node from the right."),
+ ("f11", 3, "2:12", "Checklist, line 2 ticks.",
+  "That's what makes a graph database AI-ready, rather than a traditional graph with a vector index attached.",
+  "✓ Native hybrid graph + vector", "Same panel, second tick."),
+ ("f12", 4, "2:20", "A tilted review screen: Customer 48213 flagged. The screen asks: 'Why did the system flag this customer?'",
+  "In banking, healthcare, or government, someone at some point will ask why the system made a certain decision.",
+  "\"Why did it decide that?\"", "Question types on, cursor blinks; sector pills land on each word."),
+ ("f13", 4, "2:30", "Mock: last month's saved alert replayed. The answer expands into a path of linked records standing on a 3D floor, each with source, time and the rule version.",
+  "So check whether the database can show the path behind each answer: which records, which connections, and when the data changed.",
+  "The path behind every answer", "Mock data (no real customer). Camera flies along the path from the alert back to the watchlist record; each card stands up as the line reaches it."),
+ ("f14", 4, "2:44", "Lock, key and audit-log glass icons float in 3D.",
+  "Then check the basics: role-based access, encryption, and full audit logs.",
+  "Access control · Encryption · Audit logs", "Icons rise on each word, slow idle float and rim glow."),
+ ("f15", 4, "2:52", "Checklist, line 3 ticks.",
+  "If a platform can't explain its answers, it can't be trusted with regulated AI.",
+  "✓ Explainable and auditable", "Same panel, third tick."),
+ ("f16", 5, "3:00", "A 'PROOF' stamp slams onto a pile of slide decks.",
+  "Finally, ask for proof. Not slides: production customers running workloads like yours, at your scale.",
+  "Production proof at your scale", "Decks drop onto the pile, stamp slams down in Z with a camera shake."),
+ ("f17", 5, "3:10", "Three case cards fan out in 3D: a top global bank, Jaguar Land Rover, Xandr.",
+  "For TigerGraph, that means a top global bank analysing 50 million transactions a day for fraud. For example, Jaguar Land Rover cutting supply chain analysis from three weeks to 45 minutes. And Xandr connecting customer data across 15 properties.",
+  "Global bank: 50M transactions/day · JLR: 3 weeks → 45 min · Xandr: 15 properties", "Cards flip in one by one; numbers count up. Source: TigerGraph customer examples (client link). Company names as text until logos are approved."),
+ ("f18", 5, "3:32", "Three neutral columns standing on a 3D floor: Neo4j, Amazon Neptune, TigerGraph, each with the same empty scorecard.",
+  "Give every platform the same scorecard. Does it return the correct result? Does it meet your latency target? Can it reproduce the original alert?",
+  "Same scorecard for every platform: Correct result? · Latency target met? · Original alert reproduced?", "Neutral: same colour, same size, no ticks filled. Rows light across all three columns together on each question."),
+ ("f19", 5, "3:47", "The full checklist: four lines ticked, then a fifth: 'Tested on your own data'.",
+  "Then test your shortlist on your own data. Because that's the only benchmark that counts.",
+  "✓ Tested on your own data", "Line 4 (production proof) ticks, then line 5 slides in and ticks with the strongest glow."),
+ ("f20", 5, "3:56", "End card: TigerGraph logo on TG Blue. CTA: Start free.",
+  "Match the platform to the workload. TigerGraph.",
+  "Match the platform to the workload.", "Clean hold, soft glow only."),
+]
+
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    for fid, (theme, fn) in FR.items():
+        open(os.path.join(OUT, fid + ".html"), "w").write(page(theme, fn()))
+    json.dump([dict(id=a, ch=b, t=c, visual=d, vo=e, ost=f, motion=g) for a, b, c, d, e, f, g in SC],
+              open(os.path.join(H, "scenes_v1.json"), "w"), indent=1, ensure_ascii=False)
+    print(len(FR), "frames ->", OUT)
