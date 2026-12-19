@@ -13,3 +13,9 @@ Render: Drive AI/Stormi Knows Anime/21 Animes Enero 2027/Renders/ENE27_ES_v4.mp4
 ## Open
 - Jump Festa JJK stage Sat 19 Dec 15:25 JST: if JJK S4 gets a date, re-voice lines 37-39 (#2), rebuild/re-render, swap media with Tools/zernio_swap_video.py on post 6b2597b8afee69a713da1b9e, re-score as GATE_ENE27_v2.
 - After live: growth thread does Ask Studio thumbs + A/B (THUMBNAIL-AB-RULES-v1), gate_link_v1.py, compare retention with Boruto 40 (edit rules v2 test).
+
+## 19 Dec 2026 update (v6, final)
+- Jump Festa 2027 JJK stage dated JJK S4 for OCTOBER 2027 -> #2 is now The Guy She Was Interested In Wasn't a Guy at All (CloverWorks, 8 Jan, Crunchyroll, Nirvana "Breed" OP); JJK stays as a one-line news drop ("OCTUBRE 2027").
+- Script 04 Build Files/script_ene27_es_v6.txt (v5 = text, v6 = images), vo_chatterbox_ene27_v5.py (new respells), assemble_ene27_v6.py (guy.mp4 KV-motion source, JJK clip only under the JJK line, bonus clip 9.1-13.4). Chain /tmp chain_v6.sh = chain_v5 with v6.
+- Master: Chatterbox speech has ~15 dB crest -> loudnorm/linear gain stall at -16. Used 192k alimiter limit 0.82 attack 0.5 release 8 after x1.75 gain, then -0.9 dB: -14.8 LUFS, TP -1.7.
+- Render Drive Renders/ENE27_ES_v6.mp4, swapped on Zernio 6b2597b8afee69a713da1b9e (28 Dec 23:00 UTC), launch 06 Launch/LAUNCH_ES_v3.md (title now "...Sekiro y más"), gate GATE_ENE27_v2.json 83 / 6.7 TEST.
