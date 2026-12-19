@@ -1,0 +1,73 @@
+# v4 (19 Dec): listen HIGH: "cenó" heard as "se enojó" -> "fue a cenar con Yahagi".
+# v3 (19 Dec): line 9 drops "Modulo" (TTS said "Mogro"), scene SFX via sfx= (crowd, thud, heartbeat, shutter, paper, cards, phone).
+# v2 (19 Dec): caps say Hokage (TTS respell leaked), B&W art never on black (E4), 3 crops moved off leftover English balloons.
+# JUMP FESTA 2027: NARUTO SHADOW RISING (JFN) - Stormi Knows Anime, español LatAm v1 (19 Dec 2026)
+# Facts only from: Jump Festa 2027 Naruto stage (19 Dec), Kishimoto's message (Kyodo/Niigata Nippo, CBR, Denfaminico, MANTANWEB), naruto-official.com, NYCC 10 Oct (Project Rasengan).
+# Rules: ANIME-EDIT-RULES-v3 (hook burst + title card, re-hook 0:30, colour first, cut every 5-8 s, question cards, mascot, SFX, animated slates), ANIME-CLIPS-RULES-v3 (clips 20-30%), Short 1 hook = line 1.
+# Options: ai=art, c=x,y,w,h crop on page (ch=chapter), cap=Spanish caption, stamp=big text, gif=reaction, burst=img,img,...
+@ Gancho
+1 | ch=1 bg=blur:#ff8a1e punch ai=mangaka.png stamp=¡VUELVE! | Kishimoto vuelve a dibujar Naruto. Y lo hizo por culpa de Hollywood.
+1 | ch=1 bg=speed:#ff8a1e punch ai=n8_magazine.png stamp=SHONEN_JUMP_2027 | En la Jump Festa lo confirmaron. Naruto Shadow Rising sale en el dos mil veintisiete, cada semana, en la Shonen Jump.
+1 | ch=1 bg=blur:#ff8a1e c=0.0,0.0,1.0,0.62 cap=Capítulo_1,_1999 sfx=paper_tear | Un manga nuevo, escrito y dibujado por el propio Kishimoto. Doce años después del final de Naruto.
+1 | ch=4 bg=blur:#1d6bff c=0.0,0.17,1.0,0.4 cap=El_Equipo_7,_otra_vez_juntos | Con el Equipo siete otra vez juntos, Sakura recién convertida en mamá, y un secreto del Primer Hokage.
+1 | ch=1 bg=black burst=n3_rivals.png,n14_shadow2.png,n9_wall.png,n10_hat.png,n4_cliff.png | Pero lo que más me impactó fue el mensaje de Kishimoto. Hay una parte que no te va a gustar, y te la cuento al final.
+1 | ch=1 bg=aura:#ff8a1e ai=stage.png gif=mascot_bounce sfx=crowd_cheer | Vamos por partes, porque el escenario de Naruto dejó muchísimo.
+@ ¿Cuándo sale?
+1 | ch=1 bg=aura:#ffd23d ai=calendar.png stamp=¿CUÁNDO_SALE? | Primero, lo que todos preguntan. ¿Cuándo sale?
+1 | ch=1 bg=paper ai=n8_magazine.png | Lo oficial es esto. Sale en el dos mil veintisiete, en la revista Shonen Jump, como serie semanal. Todavía no hay mes exacto.
+1 | ch=1 bg=blur:#ff8a1e ai=cards.png stamp=6_MESES | Y no es una serie larga. Es una serie corta, de unos seis meses. Como la secuela corta de Jujutsu Kaisen.
+1 | ch=1 bg=aura:#1d6bff ai=n12_reader.png gif=anime-fangirl_1 | Kishimoto dijo que podría durar más o menos, según la popularidad. O sea, si la leemos, puede crecer.
+1 | ch=1 bg=paper ai=fans.png | Y el detalle importante: no es una historia de relleno. Es Kishimoto dibujando cada página, como en los viejos tiempos.
+@ ¿Por qué volvió?
+1 | ch=1 bg=black punch ai=n6_filmset.png stamp=¿POR_QUÉ_VOLVIÓ? | Ahora, la parte que nadie esperaba. ¿Por qué volvió?
+1 | ch=1 bg=blur:#7a3cff c=0.0,0.62,1.0,0.38 cap=Kishimoto,_creador_de_Naruto | Kishimoto contó que después de quince años dibujando Naruto, terminó agotado. Casi dejó de dibujar.
+1 | ch=1 bg=paper ai=n5_dinner.png sfx=camera_shutter | Pero cuando empezó a moverse la película de Hollywood, fue a cenar con Yahagi, el editor que lo acompañó al principio de Naruto.
+1 | ch=1 bg=aura:#ff8a1e ai=n6_filmset.png | Y el editor le dijo algo así: dibuja Naruto otra vez, aunque sea un poco, para apoyar la película.
+49 | ch=1 bg=blur:#ffd23d c=0.0,0.0,1.0,0.36 gif=naruto-crying-happy_1 | Kishimoto quería ayudar de otra forma. Pero pensó que lo único que él podía dar de verdad, era un manga.
+1 | ch=1 bg=blur:#e3262e ai=mangaka.png stamp=SU_ÚLTIMO_TRABAJO | Y lo tomó como su último gran trabajo con Naruto.
+1 | ch=1 bg=aura:#1d6bff ai=n6_filmset.png gif=mascot_shake | Por cierto, esa película es la de Destin Daniel Cretton, el director de Shang Chi. Ya hicimos un video completo sobre ella.
+@ Las dos condiciones
+1 | ch=1 bg=paper ai=n11_scroll.png stamp=2_CONDICIONES | Pero Kishimoto puso dos condiciones antes de aceptar.
+17 | ch=138 bg=blur:#ff8a1e c=0.0,0.5,1.0,0.5 cap=Condición_1:_que_Naruto_crezca | La primera: que Naruto creciera de verdad en la historia, y que fuera el protagonista. No un invitado.
+1 | ch=1 bg=black punch ai=n14_shadow2.png | La segunda: que hubiera un muro de verdad. Un enemigo con sentido.
+1 | ch=1 bg=aura:#7a3cff ai=shadow.png | Dijo que si no encontraba esas dos cosas, no lo iba a forzar.
+49 | ch=1 bg=blur:#ffd23d c=0.0,0.36,1.0,0.36 gif=anime-wow_1 | Y mientras armaba la historia, las encontró. Y ahí sí tuvo ganas de dibujar.
+@ ¿De qué trata?
+1 | ch=1 bg=black punch ai=n10_hat.png stamp=¿DE_QUÉ_TRATA? | Entonces, ¿de qué trata Shadow Rising?
+1 | ch=1 bg=aura:#ff8a1e ai=n10_hat.png | Según Kishimoto, es la historia de la decisión de Naruto antes de convertirse en Hokage.
+1 | ch=1 bg=paper ai=n13_gate.png | O sea, pasa en el hueco entre Naruto y Boruto. Ese tiempo que nunca vimos.
+1 | ch=4 bg=blur:#1d6bff c=0.0,0.55,1.0,0.45 cap=Naruto,_Sasuke_y_Sakura | El Equipo siete se vuelve a juntar. Naruto, Sasuke y Sakura, en un viaje por el camino. Una historia de viaje.
+1 | ch=1 bg=aura:#ffb21d ai=n2_mother.png stamp=SAKURA,_MAMÁ | Sakura acaba de ser mamá. Y eso encaja con el primer avance, donde se la ve mirando a una bebé.
+5 | ch=3 bg=blur:#e3262e c=0.28,0.32,0.57,0.36 cap=Sasuke_le_pone_un_apodo_nuevo | Sasuke le pone a Naruto un apodo nuevo. Todavía no sabemos cuál, y yo ya quiero saberlo.
+9 | ch=1 bg=blur:#2fbf71 c=0.0,0.0,1.0,0.5 stamp=EL_SECRETO_DEL_PRIMER_HOKAGE | Y en el camino, tocan el secreto del Primer Hokage. Sí, el fundador de la Hoja.
+1 | ch=1 bg=black ai=n4_cliff.png gif=anime-shocked-face_1 | Un secreto que, en teoría, ya conocíamos todo. Pues parece que no.
+@ El muro de Naruto
+1 | ch=1 bg=black punch ai=n9_wall.png stamp=NARUTO_CHOCA_CON_UN_MURO sfx=thud | Y aquí viene lo mejor. Naruto choca con un muro.
+1 | ch=1 bg=aura:#e3262e ai=n9_wall.png | Kishimoto lo describe como una historia de remontada. Naruto cae, y tiene que levantarse.
+43 | ch=1 bg=blur:#ffd23d c=0.0,0.0,1.0,0.45 cap=«No_se_rinde» | Y lo que lo levanta es la última persona que todavía no lo reconoce.
+1 | ch=1 bg=aura:#7a3cff ai=n14_shadow2.png gif=anime-thinking-hard_1 | ¿Quién es? No lo dijeron. Y esa es la gran pregunta de este manga.
+1 | ch=120 bg=blur:#1d6bff c=0.0,0.0,1.0,0.26 cap=«Hokage_contra_Hokage» | En el primer adelanto, Naruto levanta el sombrero de Hokage, y se enfrenta a Sasuke en una pelea muy fuerte.
+@ Teoría
+1 | ch=1 bg=black punch ai=n3_rivals.png stamp=TEORÍA | Ojo, esto ya es teoría mía, no es oficial.
+1 | ch=1 bg=aura:#1d6bff ai=n3_rivals.png | La última persona que no reconoce a Naruto podría ser alguien del pasado de la Hoja. Alguien que no confía en un Hokage con el Zorro adentro.
+26 | ch=1 bg=blur:#ff8a1e c=0.0,0.0,1.0,0.62 cap=El_Zorro_de_Nueve_Colas | Y eso conectaría con el secreto del Primer Hokage, que fue el que controló a las bestias con cola.
+1 | ch=137 bg=blur:#2fbf71 c=0.0,0.0,1.0,0.6 cap=Los_Hokage_de_la_Hoja | Si es así, Shadow Rising podría responder por qué la Hoja todavía teme a su propio héroe.
+1 | ch=1 bg=aura:#ffd23d ai=n12_reader.png gif=mascot_bounce | Te leo en los comentarios. ¿Quién crees que es esa última persona?
+@ El resto de Project Rasengan
+1 | ch=1 bg=aura:#ff8a1e ai=n11_scroll.png stamp=¿QUÉ_MÁS_VIENE? | Y Shadow Rising no viene solo. ¿Qué más viene?
+1 | ch=1 bg=paper ai=calendar.png | Project Rasengan tiene un plan oficial de tres años, del dos mil veintisiete al dos mil veintinueve.
+1 | ch=1 bg=black punch ai=stage.png stamp=ANIME,_CARTAS_Y_JUEGOS | Y en ese plan hay de todo. Anime, cartas, juegos y manga.
+1 | ch=1 bg=aura:#1d6bff ai=cards.png sfx=knap | También el Naruto Card Game, que sale en junio del dos mil veintisiete.
+1 | ch=1 bg=paper ai=phone.png sfx=phone_ring | Y un juego nuevo para celulares. En la Jump Festa ya se podía probar por primera vez en Japón.
+12 | ch=1 bg=blur:#7a3cff c=0.3,0.37,0.7,0.21 cap=Naruto_x_Ninku | Y el crossover Naruto por Ninku, de cuatro episodios, sigue en camino. Fecha, todavía ninguna.
+@ Boruto y el escenario
+1 | ch=1 bg=aura:#e3262e ai=mic.png stamp=EL_ESCENARIO | En el escenario estuvieron las voces originales. Junko Takeuchi, Naruto. Noriaki Sugiyama, Sasuke. Y Chie Nakamura, Sakura.
+1 | ch=1 bg=paper ai=fans.png gif=anime-clapping-crowd_1 sfx=crowd_cheer | Imagínate escuchar a esos tres juntos, mientras anuncian que vuelve el Equipo siete.
+1 | ch=1 bg=aura:#1d6bff ai=stage.png | Y Boruto cumple diez años. Por eso tuvo su propio escenario de aniversario los dos días.
+@ El final
+1 | ch=1 bg=blur:#e3262e punch ai=n7_hand.png stamp=LA_PARTE_TRISTE | Y ahora, lo que te prometí al principio.
+1 | ch=1 bg=paper ai=n7_hand.png sfx=heartbeat | Kishimoto avisó que ya no ve bien los detalles pequeños, ni con lentes. Y que le duele un tendón del dedo medio de la mano derecha.
+21 | ch=3 bg=blur:#ffd23d c=0.15,0.53,0.5,0.24 cap=«Puede_que_haya_partes_toscas» | Por eso pidió paciencia, porque puede que algunas páginas salgan menos pulidas.
+1 | ch=1 bg=aura:#ff8a1e ai=mangaka.png | Pero lo está haciendo igual. Con el dolor, con la vista cansada, por Naruto.
+1 | ch=1 bg=black ai=n1_road.png gif=naruto-crying-happy_2 | Si eso no es el espíritu de Naruto, no sé qué es.
+1 | ch=1 bg=aura:#ff8a1e ai=n1_road.png gif=mascot_shake | Suscríbete, porque cuando salga el primer capítulo de Shadow Rising, lo vas a ver aquí primero. Nos vemos, ninja.
